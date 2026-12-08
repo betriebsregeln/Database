@@ -281,5 +281,3 @@ oder dem Beschäftigten dem Referat Innerer Dienst mitgeteilt und mit diesem die
 (2) Die Dienstvereinbarung kann unter Einhaltung einer Frist von drei Monaten zum Ende eines Monats schriftlich gekündigt werden. Nach Eingang der Kündigung müssen unverzüglich Verhandlungen über den Abschluss einer neuen Dienstvereinbarung aufgenommen werden. Die gekündigte Dienstvereinbarung gilt bis zum Abschluss dieser Verhandlungen fort, längstens jedoch für die Dauer eines Jahres, gerechnet ab dem Zeitpunkt des Wirksamwerdens der Kündigung.
 
 <!-- Original: Seite 13 von 13 -->
-
-<!-- Temporärer Synchronisationstest, nicht mergen. -->
