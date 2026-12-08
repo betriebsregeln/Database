@@ -5,6 +5,7 @@ import re
 import subprocess
 from collections import defaultdict
 from pathlib import Path, PurePosixPath
+from urllib.parse import urlsplit
 
 import yaml
 
@@ -101,6 +102,41 @@ def lesen_md(text):
     return data, match
 
 
+def ist_beleg_url(wert):
+    if (not isinstance(wert, str) or not wert
+            or any(c.isspace() or ord(c) < 33 or ord(c) == 127 for c in wert)
+            or "\\" in wert):
+        return False
+    try:
+        parts = urlsplit(wert)
+        return bool(parts.scheme in ("https", "http") and parts.hostname
+                    and parts.username is None and parts.password is None
+                    and (parts.port is None or 1 <= parts.port <= 65535))
+    except ValueError:
+        return False
+
+
+def regeltyp_nachweis_pruefen(meta, alt=None):
+    if alt is not None and all(meta.get(k) == alt.get(k) for k in (
+            "regeltyp", "regeltyp_sicherheit", "regeltyp_beleg", "original")):
+        return
+    sicherheit = meta.get("regeltyp_sicherheit")
+    if sicherheit is not None and sicherheit not in ("sicher", "unsicher"):
+        raise Formatfehler("regeltyp_sicherheit muss sicher oder unsicher sein.")
+    if sicherheit != "sicher":
+        return
+    beleg = meta.get("regeltyp_beleg")
+    if isinstance(beleg, dict):
+        if beleg.get("art") == "dokument":
+            if ist_beleg_url(meta.get("original")):
+                return
+            raise Formatfehler("regeltyp_sicherheit: sicher mit Belegart dokument braucht einen Original-Link.")
+        if ist_beleg_url(beleg.get("quelle")):
+            return
+    raise Formatfehler("regeltyp_sicherheit: sicher braucht einen Link in regeltyp_beleg.quelle "
+                       "oder einen Original-Link bei Belegart dokument. Ohne Beleg: unsicher.")
+
+
 def feldformat(meta, folder, mapping):
     if not ID.fullmatch(folder.name) or meta.get("dokument_id") != folder.name:
         raise Formatfehler("dokument_id muss eine br-ID sein und zum Ordnernamen passen.")
@@ -186,6 +222,7 @@ def neue_dateien(root, folder, members, mapping, generated_ok, stellen, generate
     source = lesen(root, md)
     meta, marker = lesen_md(source)
     art = feldformat(meta, folder, mapping)
+    regeltyp_nachweis_pruefen(meta)
     bereitstellung_pruefen(root, meta, stellen)
     has_art = "art" in meta
     prior_json = None
@@ -227,10 +264,11 @@ def vorhandene_dateien(root, base, folder, members, prior_members):
     if meta.get("dokument_id") != folder.name:
         raise Formatfehler("dokument.md: dokument_id darf nicht geändert werden.")
     previous = json_lesen(git_blob(root, base, js)) if js in prior_members else None
+    old_meta, mark = lesen_md(git_blob(root, base, md)) if md in prior_members else ({}, None)
+    regeltyp_nachweis_pruefen(meta, old_meta)
     if previous is not None:
         if md not in prior_members:
             raise Formatfehler("Der Altbestand hat nur JSON. Altdaten vor der Umstellung in Markdown prüfen.")
-        old_meta, mark = lesen_md(git_blob(root, base, md))
         differences = [k for k in old_meta.keys() | previous["metadaten"].keys()
                        if k not in old_meta or k not in previous["metadaten"]
                        or old_meta[k] != previous["metadaten"][k]]
@@ -408,6 +446,17 @@ def stelle_synchronisieren(vorher, jetzt):
         elif typ not in listen[key]["regeltypen"]:
             listen[key]["regeltypen"].append(typ)
         index = listen_nach_typ(listen)
+    for typ, eintrag in typen.items():
+        alt = alt_typen.get(typ, {})
+        sicherheit = eintrag.get("regeltyp_sicherheit")
+        quelle = eintrag.get("quelle")
+        if typ in alt_typen and sicherheit == alt.get("regeltyp_sicherheit") and quelle == alt.get("quelle"):
+            continue
+        if sicherheit is not None and sicherheit not in ("sicher", "unsicher"):
+            raise Formatfehler(f"hat_regeltypen.{typ}: regeltyp_sicherheit muss sicher oder unsicher sein.")
+        if sicherheit == "sicher" and not ist_beleg_url(quelle):
+            raise Formatfehler(f"hat_regeltypen.{typ}: sicher braucht einen Link in quelle. "
+                               "Ohne Beleg: unsicher.")
     return {"hat_regeltypen": list(typen.values()), "namenslisten": listen}
 
 

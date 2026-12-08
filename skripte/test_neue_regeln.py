@@ -36,11 +36,41 @@ class NeueRegelnTest(unittest.TestCase):
         output.write_text(text)
 
     def rule(self, folder="Weisungen/br2", typ="dienstanweisung", extra="",
-             identifier="br2", title="Neue Anweisung", certainty="sicher", provider="bs62"):
+             identifier="br2", title="Neue Anweisung", certainty="unsicher", provider="bs62"):
         self.put(f"{folder}/dokument.md",
                  f"---\ndokument_id: {identifier}\ntitel: {title}\nregeltyp: {typ}\nregeltyp_sicherheit: {certainty}\n"
                  f"bereitgestellt_von: {provider}\n{extra}---\n\n## Text\n")
         self.git("add", ".")
+
+    def test_sichere_neue_regel_braucht_expliziten_beleg(self):
+        for extra in ("", "regeltyp_beleg: {rechtsgrundlage: Test}\n",
+                      "regeltyp_beleg: {quelle: ftp://example.org/pdf}\n",
+                      "regeltyp_beleg: {art: dokument}\n"):
+            self.rule(certainty="sicher", extra=extra)
+            with self.assertRaisesRegex(app.Formatfehler, "sicher.*Link"):
+                app.pruefen(self.root, self.base)
+        for extra in ("regeltyp_beleg: {quelle: https://example.org/liste}\n",
+                      "regeltyp_beleg: {art: dokument}\noriginal: https://example.org/regel.pdf\n"):
+            self.rule(certainty="sicher", extra=extra)
+            self.assertTrue(app.pruefen(self.root, self.base))
+
+    def test_stelle_sicher_nur_mit_quelle_altstand_bleibt_erhalten(self):
+        alt = {"hat_regeltypen": [{"regeltyp": "tarifvertrag", "regeltyp_sicherheit": "sicher"}]}
+        self.assertTrue(app.stelle_synchronisieren(alt, alt))
+        with self.assertRaisesRegex(app.Formatfehler, "tarifvertrag: sicher braucht"):
+            app.stelle_synchronisieren({}, alt)
+        for status, quelle in (("unsicher", None), ("sicher", "https://example.org/tarif.pdf#page=14")):
+            neu = {"hat_regeltypen": [dict(alt["hat_regeltypen"][0], regeltyp_sicherheit=status, quelle=quelle)]}
+            self.assertTrue(app.stelle_synchronisieren({}, neu))
+        with self.assertRaisesRegex(app.Formatfehler, "sicher oder unsicher"):
+            app.stelle_synchronisieren({}, {"hat_regeltypen": [{"regeltyp": "tarifvertrag", "regeltyp_sicherheit": "nicht_sicher"}]})
+
+    def test_entfernter_regelbeleg_und_ungeaenderter_altstand(self):
+        alt = {"regeltyp": "dienstanweisung", "regeltyp_sicherheit": "sicher"}
+        app.regeltyp_nachweis_pruefen(dict(alt, titel="Neuer Titel"), alt)
+        alt["regeltyp_beleg"] = {"quelle": "https://example.org/liste"}
+        with self.assertRaisesRegex(app.Formatfehler, "sicher braucht"):
+            app.regeltyp_nachweis_pruefen(dict(alt, regeltyp_beleg={}), alt)
 
     def test_new_stelle_requires_at_least_one_regeltyp(self):
         path = "Stellen/00001-00400/bs63.md"
