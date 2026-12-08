@@ -15,11 +15,3 @@ heutige_geltung: ungeprüft
 volltext_anfrage: https://fragdenstaat.de/anfrage/dienstvereinbarung-zum-tragen-von-protokollkleidung/
 online_recherche_am: '2026-12-08'
 ---
-
-# Dienstvereinbarung zum Tragen von Protokollkleidung
-
-> [!NOTE]
-> Name bekannt, Inhalt nicht. Bei der Recherche am 8. Dezember 2026 war kein öffentlicher Volltext auffindbar.
-
-- [Namensliste des Bundeskanzleramts](https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526)
-- [Bestehende Volltextanfrage bei FragDenStaat](https://fragdenstaat.de/anfrage/dienstvereinbarung-zum-tragen-von-protokollkleidung/)
