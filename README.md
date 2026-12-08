@@ -1,8 +1,16 @@
 # Betriebsregeln: Dokumentenbank
 
+Wir befreien Betriebsregen.
+
+Menschen müssen sich an Gesetze halten. 
+Wenn sie in einem Unternehmen arbeiten, aber auch an z.B. Tarifverträge, Dienst,- oder Betriebsvereinbarungen und Dienstanweisungen.
+Diese Betriebsregeln sammeln wir und bauen damit https://betriebsregeln.org auf.
+Damit in Zukunft jedes Wesen die Möglichkeit bekommt zu sehen was gilt.
+
+
+
 - [Vereinbarungen](Vereinbarungen/)
 - [Weisungen](Weisungen/)
 - [Importregeln und Feldbeschreibung](IMPORT.md)
-- [YAML-Vorlage zum Kopieren](Vorlagen/dokument.md)
 
-`dokument.md` ist die Quelle für Text und Metadaten; `dokument.json` ist der daraus erzeugte Export. Dieses öffentliche Repo ist keine private Sicherung. Ein automatischer Import in die Website ist noch nicht eingerichtet.
+`dokument.md` ist die Quelle für Text und Metadaten; `dokument.json` ist der daraus erzeugte Export.
