@@ -16,6 +16,12 @@ gilt_fuer:
   fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526
   hinweis: Zuordnung aus der Namensliste; persönlicher Geltungsbereich und heutige Geltung sind nicht geprüft.
 heutige_geltung: ungeprüft
-volltext_anfrage: https://fragdenstaat.de/anfrage/dienstvereinbarung-zum-tragen-von-protokollkleidung/
+anfragen:
+- url: https://fragdenstaat.de/anfrage/dienstvereinbarung-zum-tragen-von-protokollkleidung/
+  gestellt_am: '2026-12-05'
+  ziele:
+  - ziel: hauptdokument
+    ergebnis: offen
+    geprueft_am: '2026-12-08'
 online_recherche_am: '2026-12-08'
 ---
