@@ -23,14 +23,10 @@ transkription:
   hinweis: Transkription von ChatGPT. Bei Zweifeln mit dem Original vergleichen.
   redaktionelle_hinweise:
   - Das Inhaltsverzeichnis, das Logo und der Unterschriftsblock sind ausgelassen.
-  - Anlage 8 ist als Lesetext übernommen. Die Verweise unter Originaldokumente führen bei Vordrucken auf die offiziellen PDF-Seiten.
+  - Anlage 8 ist als Lesetext übernommen. Vordrucke sind direkt an ihren amtlichen PDF-Seiten verlinkt.
   - Die in Musterschreiben zusätzlich erwähnte Liste der BEM-Beratenden ist im veröffentlichten PDF nicht enthalten.
-originaldatei:
-  status: nur_verlinkt
-  abrufdatum: '2026-12-08'
-  hinweis: Die PDF enthält sichtbare Unterschriften. Für die unveränderte Weiterveröffentlichung liegt kein eindeutiger Nachnutzungsbeleg
-    vor.
-  verweisdatei: Originaldokumente/original.md
+original_status: nur_verlinkt
+original_abrufdatum: '2026-12-08'
 anlagen:
 - nummer: '1'
   name: Einladung zum BEM-Gespräch
@@ -38,119 +34,102 @@ anlagen:
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-1.md
 - nummer: 2a
   name: BEM-Rückmeldebogen
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=29
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-2a.md
 - nummer: 2b
   name: 'Erweiterter Rückmeldebogen: BEM-Annahme'
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=31
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-2b.md
 - nummer: 2c
   name: 'Erweiterter Rückmeldebogen: BEM-Ablehnung'
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=33
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-2c.md
 - nummer: '3'
   name: Kontaktbogen
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=34
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-3.md
 - nummer: '4'
   name: Erinnerungsschreiben
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=35
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-4.md
 - nummer: '5'
   name: Protokoll über das BEM-Erstgespräch
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=38
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-5.md
 - nummer: 6a
   name: Maßnahmenplan A
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=39
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-6a.md
 - nummer: 6b
   name: Maßnahmenplan B
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=41
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-6b.md
 - nummer: 6c
   name: Maßnahmenplan C
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=44
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-6c.md
 - nummer: 7a
   name: Verlaufsdokumentation fürs Erstgespräch
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=48
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-7a.md
 - nummer: 7b
   name: Verlaufsdokumentation für Folgegespräche
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=49
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-7b.md
 - nummer: '8'
   name: Datenschutzerklärung zum BEM
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=50
   abrufdatum: '2026-12-08'
   art: lesetext
   status: transkribiert
-  datei: Originaldokumente/anlage-8.md
 - nummer: '9'
   name: Verschwiegenheitserklärung
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=56
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-9.md
 - nummer: '10'
   name: Einwilligung zur Weitergabe von Daten an Dritte
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=58
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-10.md
 - nummer: '11'
   name: BEM-Abschlussprotokoll
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=59
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-11.md
 - nummer: '12'
   name: Feedbackbogen
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=60
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-12.md
 ---
 
 <!-- Original: Seite 1 von 61 -->
@@ -158,6 +137,9 @@ anlagen:
 # Dienstvereinbarung über das Betriebliche Eingliederungsmanagement (BEM) an der Universität Hamburg
 
 [Fundstelle anzeigen](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf)
+
+> [!NOTE]
+> Das amtliche Original enthält sichtbare Unterschriften auf PDF-Seite 26. Sie sind nicht Teil der Transkription.
 
 zwischen der Universität Hamburg (Dienststelle) und dem Personalrat für das Technische, Bibliotheks- und Verwaltungspersonal (TVPR) und dem Personalrat für das wissenschaftliche Personal (WIPR)
 
@@ -735,51 +717,51 @@ treffen.
 
 ## Anlage 1
 
-[Einladung zum BEM-Gespräch](Originaldokumente/anlage-1.md)
+[Einladung zum BEM-Gespräch](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=27)
 
 ## Anlage 2a
 
-[BEM-Rückmeldebogen](Originaldokumente/anlage-2a.md)
+[BEM-Rückmeldebogen](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=29)
 
 ## Anlage 2b
 
-[Erweiterter Rückmeldebogen: BEM-Annahme](Originaldokumente/anlage-2b.md)
+[Erweiterter Rückmeldebogen: BEM-Annahme](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=31)
 
 ## Anlage 2c
 
-[Erweiterter Rückmeldebogen: BEM-Ablehnung](Originaldokumente/anlage-2c.md)
+[Erweiterter Rückmeldebogen: BEM-Ablehnung](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=33)
 
 ## Anlage 3
 
-[Kontaktbogen](Originaldokumente/anlage-3.md)
+[Kontaktbogen](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=34)
 
 ## Anlage 4
 
-[Erinnerungsschreiben](Originaldokumente/anlage-4.md)
+[Erinnerungsschreiben](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=35)
 
 ## Anlage 5
 
-[Protokoll über das BEM-Erstgespräch](Originaldokumente/anlage-5.md)
+[Protokoll über das BEM-Erstgespräch](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=38)
 
 ## Anlage 6a
 
-[Maßnahmenplan A](Originaldokumente/anlage-6a.md)
+[Maßnahmenplan A](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=39)
 
 ## Anlage 6b
 
-[Maßnahmenplan B](Originaldokumente/anlage-6b.md)
+[Maßnahmenplan B](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=41)
 
 ## Anlage 6c
 
-[Maßnahmenplan C](Originaldokumente/anlage-6c.md)
+[Maßnahmenplan C](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=44)
 
 ## Anlage 7a
 
-[Verlaufsdokumentation fürs Erstgespräch](Originaldokumente/anlage-7a.md)
+[Verlaufsdokumentation fürs Erstgespräch](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=48)
 
 ## Anlage 7b
 
-[Verlaufsdokumentation für Folgegespräche](Originaldokumente/anlage-7b.md)
+[Verlaufsdokumentation für Folgegespräche](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=49)
 
 ## Anlage 8
 
@@ -921,16 +903,16 @@ Mir ist der Inhalt dieser Datenschutzaufklärung erläutert worden. Ich habe ein
 
 ## Anlage 9
 
-[Verschwiegenheitserklärung](Originaldokumente/anlage-9.md)
+[Verschwiegenheitserklärung](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=56)
 
 ## Anlage 10
 
-[Einwilligung zur Weitergabe von Daten an Dritte](Originaldokumente/anlage-10.md)
+[Einwilligung zur Weitergabe von Daten an Dritte](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=58)
 
 ## Anlage 11
 
-[BEM-Abschlussprotokoll](Originaldokumente/anlage-11.md)
+[BEM-Abschlussprotokoll](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=59)
 
 ## Anlage 12
 
-[Feedbackbogen](Originaldokumente/anlage-12.md)
+[Feedbackbogen](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=60)

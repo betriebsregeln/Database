@@ -25,12 +25,9 @@ evaluationen:
   fristbeginn: Inkrafttreten
   fundstelle: § 18 Abs. 1 Satz 2
   durchführung: ungeprüft
-original: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/
-originaldatei:
-  status: abgelegt
-  datei: Originaldokumente/original.pdf
-  abrufdatum: '2026-12-08'
-  sha256: 6251e79199bdb261fc64f8a618c93cfaf0a91f6bac8231a9698cb588f4220357
+original: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
+original_status: nur_verlinkt
+original_abrufdatum: '2026-12-08'
 freigabequelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/#nachricht-1095476
 transkription:
   hinweis: Transkription von ChatGPT. Bei Zweifeln mit dem Original vergleichen.
@@ -44,7 +41,7 @@ anlagen: []
 
 # Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
 
-[Fundstelle anzeigen](https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/)
+[Fundstelle anzeigen](https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1)
 
 ## Inhaltsverzeichnis
 

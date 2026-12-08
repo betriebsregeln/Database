@@ -20,11 +20,8 @@ evaluationen:
   rhythmus: bei Bedarf
   durchführung: ungeprüft
 freigabequelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
-originaldatei:
-  status: nur_vorgang
-  abrufdatum: '2026-12-08'
-  hinweis: Keine eigenständige Vorschau des Hauptdokuments verifiziert.
-  verweisdatei: Originaldokumente/original.md
+original_status: nur_vorgang
+original_abrufdatum: '2026-12-08'
 anlagen:
 - nummer: '1'
   name: Ausnahmeregelungen zur DV Arbeitszeit und Arbeitsort
@@ -32,28 +29,24 @@ anlagen:
   abrufdatum: '2026-12-08'
   art: lesetext
   status: transkribiert
-  datei: Originaldokumente/anlage-1.md
 - nummer: '2'
   name: Arbeitszeiten der Servicebereiche
   quelle: https://fragdenstaat.de/dokumente/276711-anlage2-arbeitszeitundarbeitserfassung-20231010/?page=1
   abrufdatum: '2026-12-08'
   art: lesetext
   status: transkribiert
-  datei: Originaldokumente/anlage-2.md
 - nummer: '3'
   name: Arbeitszeit und Arbeitszeiterfassung
   quelle: https://fragdenstaat.de/dokumente/276712-anlage3-arbeitszeitundarbeitszeiterfassung-20231025/?page=1
   abrufdatum: '2026-12-08'
   art: lesetext
   status: transkribiert
-  datei: Originaldokumente/anlage-3.md
 - nummer: '4'
   name: Ärztliche Bescheinigung zur Vorlage beim Arbeitgeber
   quelle: https://fragdenstaat.de/dokumente/276713-anlage4-rztlichebescheinigungzurvorlagebeimarbeitgeber/?page=1
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: Originaldokumente/anlage-4.md
 - nummer: '5'
   name: Langzeitkonten
   status: fehlt
@@ -573,7 +566,7 @@ Die Dauer einer Abwesenheit wird grundsätzlich nicht als Arbeitszeit angerechne
 
 ## Anlage 4
 
-[Ärztliche Bescheinigung zur Vorlage beim Arbeitgeber](Originaldokumente/anlage-4.md)
+[Ärztliche Bescheinigung zur Vorlage beim Arbeitgeber](https://fragdenstaat.de/dokumente/276713-anlage4-rztlichebescheinigungzurvorlagebeimarbeitgeber/?page=1)
 
 ## Anlage 5
 
