@@ -59,7 +59,8 @@ class NeueRegelnTest(unittest.TestCase):
         self.assertIn("transparenz: Test", output)
         meta, mark = app.lesen_md(output)
         self.assertEqual(mark[2], "Text\n")
-        self.assertEqual(meta["namenslisten"]["dienstvereinbarungen"], app.UNBEKANNTE_LISTE)
+        self.assertEqual(meta["namenslisten"]["dienstvereinbarungen"],
+                         {"regeltypen": list(app.STANDARD_BUENDEL["dienstvereinbarungen"]), "nachweise": {}})
         self.put(path, output)
         self.git("add", ".")
         self.assertEqual(app.pruefen(self.root, self.base), {})
@@ -79,7 +80,11 @@ class NeueRegelnTest(unittest.TestCase):
         previous = {"hat_regeltypen": [a,b], "namenslisten": lists}
         result = app.stelle_synchronisieren(previous,{**previous,"hat_regeltypen":[b]})
         self.assertEqual(result["hat_regeltypen"], [b])
-        self.assertEqual(result["namenslisten"], {k:v for k,v in lists.items() if k != "dienstvereinbarungen"})
+        group = result["namenslisten"]["dienstvereinbarungen"]
+        self.assertEqual(group["regeltypen"], ["rahmendienstvereinbarung", "einzelrahmendienstvereinbarung"])
+        self.assertEqual(group["nachweise"], {})
+        self.assertEqual(result["namenslisten"]["betriebsvereinbarungen"]["nachweise"]["betriebsvereinbarung"], lists["betriebsvereinbarungen"])
+        self.assertEqual(result["namenslisten"]["dienstvorschriften"]["nachweise"]["dienstvorschrift"], lists["dienstvorschriften"])
 
     def test_removed_list_removes_its_type_and_keeps_remaining_list(self):
         path = Path("Stellen/00001-00400/bs62.md")
@@ -95,7 +100,8 @@ class NeueRegelnTest(unittest.TestCase):
         out = app.pruefen(self.root,base)[path]
         meta,mark = app.lesen_md(out)
         self.assertEqual(meta["hat_regeltypen"], [{"regeltyp":"betriebsvereinbarung"}])
-        self.assertEqual(meta["namenslisten"], {"betriebsvereinbarungen":{"quelle":"Test"}})
+        self.assertEqual(meta["namenslisten"]["betriebsvereinbarungen"]["nachweise"],
+                         {"betriebsvereinbarung": {"quelle":"Test"}})
         self.assertEqual(meta["name"], "Beispiel")
         self.assertEqual(mark[2], "Text\n")
 
@@ -105,7 +111,23 @@ class NeueRegelnTest(unittest.TestCase):
         with self.assertRaisesRegex(app.Formatfehler, "mindestens"):
             app.stelle_synchronisieren(old,{"hat_regeltypen":[a],"namenslisten":{}})
         now = app.stelle_synchronisieren({},{"hat_regeltypen":[a]})
-        self.assertIn("93_hamburger_regelung", now["namenslisten"])
+        self.assertIn("hamburger_regelung_paragraf_93", now["namenslisten"])
+
+    def test_namenslisten_migration_conserves_scope_and_proof(self):
+        proof = {"alle_titel_bekannt": True, "bekannt_seit": "2026-02-13", "quelle": "Test"}
+        old = {"namenslisten": {"dienstvereinbarungen": proof, "dienstvorschriften": app.UNBEKANNTE_LISTE}}
+        result = app.namenslisten_normalisieren(old)
+        self.assertEqual(result["dienstvereinbarungen"]["nachweise"], {"dienstvereinbarung": proof})
+        self.assertEqual(result["dienstvorschriften"], {"regeltypen": ["dienstvorschrift"], "nachweise": {}})
+        self.assertEqual(app.namenslisten_normalisieren({"namenslisten": result}), result)
+
+    def test_namenslisten_checks_explicit_members(self):
+        for v in ({"regeltypen": []}, {"regeltypen": "dienstvereinbarung"},
+                  {"regeltypen": ["dienstvereinbarung", "dienstvereinbarungen"]},
+                  {"regeltypen": ["dienstvereinbarung"], "nachweise": {"erlass": {}}}):
+            with self.assertRaises(app.Formatfehler):
+                app.namenslisten_normalisieren({"namenslisten": {"dienstvereinbarungen": v}})
+
 
     def test_art_and_json_only_generated_by_the_normalizer(self):
         self.rule()

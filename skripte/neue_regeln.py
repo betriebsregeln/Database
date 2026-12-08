@@ -283,6 +283,21 @@ def schluessel(wert):
     return key
 
 
+STANDARD_BUENDEL = {
+    "dienstvereinbarungen": ("dienstvereinbarung", "rahmendienstvereinbarung", "einzelrahmendienstvereinbarung"),
+    "betriebsvereinbarungen": ("betriebsvereinbarung", "gesamtbetriebsvereinbarung", "konzernbetriebsvereinbarung"),
+    "dienstanweisungen": ("dienstanweisung", "organisationsverfuegung"),
+}
+STANDARD_FUER_TYP = {typ: key for key, typen in STANDARD_BUENDEL.items() for typ in typen}
+
+
+def regeltyp_id(wert):
+    k = schluessel(wert)
+    if k in {"hamburger_regelungen_paragraf_93", "93_hamburger_regelung"}:
+        return "hamburger_regelung_paragraf_93"
+    return NAMENSLISTEN_TYPEN.get(k, k)
+
+
 def typen_index(meta):
     typen = meta.get("hat_regeltypen", [])
     if not isinstance(typen, list):
@@ -291,70 +306,108 @@ def typen_index(meta):
     for entry in typen:
         if not isinstance(entry, dict):
             raise Formatfehler("Jeder Eintrag unter hat_regeltypen braucht ein Feld regeltyp.")
-        k = schluessel(entry.get("regeltyp"))
-        k = NAMENSLISTEN_TYPEN.get(k, k)
+        k = regeltyp_id(entry.get("regeltyp"))
         if k in result:
             raise Formatfehler(f"Doppelter Regeltyp: {k}")
         result[k] = entry
     return result
 
 
-def listen_index(meta):
+def namenslisten_normalisieren(meta):
+    """Überführe Altlisten je Regeltyp; Nachweise gelten nie für weitere Bündelmitglieder."""
     listen = meta.get("namenslisten")
     if listen is None:
-        return {}, {}
+        return {}
     if not isinstance(listen, dict):
-        raise Formatfehler("namenslisten muss ein Objekt mit einem Eintrag je Regeltyp sein.")
+        raise Formatfehler("namenslisten muss ein Objekt mit einem Eintrag je Namensliste sein.")
+    result, alt = {}, []
+    normalized_keys = set()
+    for raw, entry in listen.items():
+        key = schluessel(raw)
+        if key in normalized_keys:
+            raise Formatfehler(f"Mehrdeutige Namenslistenschlüssel: {raw}.")
+        normalized_keys.add(key)
+        if entry is not None and not isinstance(entry, dict):
+            raise Formatfehler(f"namenslisten.{raw} muss ein Objekt sein.")
+        if entry is None or ("regeltypen" not in entry and "nachweise" not in entry):
+            alt.append((raw, regeltyp_id(raw), entry))
+            continue
+        members = entry.get("regeltypen")
+        if not isinstance(members, list) or not members:
+            raise Formatfehler(f"namenslisten.{raw}.regeltypen braucht mindestens einen Regeltyp.")
+        ids = [regeltyp_id(v) for v in members]
+        if len(set(ids)) != len(ids):
+            raise Formatfehler(f"namenslisten.{raw}.regeltypen enthält Duplikate.")
+        proofs = entry.get("nachweise", {})
+        if not isinstance(proofs, dict):
+            raise Formatfehler(f"namenslisten.{raw}.nachweise muss ein Objekt sein.")
+        by_type = {}
+        for typ, proof in proofs.items():
+            ident = regeltyp_id(typ)
+            if ident not in ids or ident in by_type or not isinstance(proof, dict):
+                raise Formatfehler(f"namenslisten.{raw}.nachweise.{typ} ist nicht eindeutig einem Regeltyp zugeordnet.")
+            by_type[ident] = proof
+        result[raw] = {**entry, "regeltypen": ids, "nachweise": by_type}
+    for raw, typ, source in alt:
+        if raw in result:
+            raise Formatfehler(f"Doppelte Namensliste: {raw}.")
+        key = STANDARD_FUER_TYP.get(typ, raw)
+        existing = [k for k, row in result.items() if typ in row["regeltypen"]]
+        key = existing[0] if existing else key
+        row = result.setdefault(key, {"regeltypen": list(STANDARD_BUENDEL.get(key, (typ,))), "nachweise": {}})
+        if typ not in row["regeltypen"]:
+            row["regeltypen"].append(typ)
+        if source and any(v is not None for v in source.values()):
+            if typ in row["nachweise"] and row["nachweise"][typ] != source:
+                raise Formatfehler(f"Widersprüchliche Nachweise für {typ}.")
+            row["nachweise"][typ] = source
+    listen_nach_typ(result)
+    return result
+
+
+def listen_nach_typ(listen):
     index = {}
-    for raw in listen:
-        k = schluessel(raw)
-        if k in index:
-            raise Formatfehler(f"Mehrdeutige Namenslistenschlüssel: {index[k]} und {raw}.")
-        index[k] = raw
-    return listen, index
-
-
-def zugehoerige_liste(typ, index):
-    standard = NAMENSLISTEN_KEYS.get(typ, typ)
-    kandidaten = {index[k] for k in (typ, standard) if k in index}
-    if len(kandidaten) > 1:
-        raise Formatfehler(f"Zu {typ} gibt es zwei mögliche Namenslisten. Bitte eindeutig zuordnen.")
-    return next(iter(kandidaten), None)
+    for key, row in listen.items():
+        for typ in row["regeltypen"]:
+            if typ in index:
+                raise Formatfehler(f"Zu {typ} gibt es zwei mögliche Namenslisten: {index[typ]} und {key}.")
+            index[typ] = key
+    return index
 
 
 def stelle_synchronisieren(vorher, jetzt):
     alt_typen, typen = typen_index(vorher), typen_index(jetzt)
-    alte_listen, alt_index = listen_index(vorher)
-    listen, index = listen_index(jetzt)
-    listen = listen.copy()
-    # Eine frühere Zuordnung ist der Beleg für eine beabsichtigte Löschung.
-    # Altlisten ohne zugehörigen Regeltyp werden nie nebenbei gelöscht.
-    for typ in alt_typen:
-        alt_key = zugehoerige_liste(typ, alt_index)
-        akt_key = zugehoerige_liste(typ, index)
-        if typ not in typen and akt_key is not None:
-            if alt_key is None or listen[akt_key] != alte_listen[alt_key]:
-                raise Formatfehler(f"{akt_key} wurde bearbeitet und zugleich der Regeltyp entfernt. Bitte eine Änderung auswählen.")
-            listen.pop(akt_key)
-        elif typ in typen and alt_key is not None and akt_key is None:
-            if typen[typ] != alt_typen[typ]:
-                raise Formatfehler(f"{typ} wurde bearbeitet und zugleich die Namensliste entfernt. Bitte eine Änderung auswählen.")
+    alte_listen = namenslisten_normalisieren(vorher)
+    listen = namenslisten_normalisieren(jetzt)
+    alt_index, index = listen_nach_typ(alte_listen), listen_nach_typ(listen)
+    for typ, alt_typ in alt_typen.items():
+        alt_key, key = alt_index.get(typ), index.get(typ)
+        if typ not in typen and key is not None:
+            row = listen[key]
+            if alt_key is None or row["nachweise"].get(typ) != alte_listen[alt_key]["nachweise"].get(typ):
+                raise Formatfehler(f"{key} wurde bearbeitet und zugleich der Regeltyp entfernt.")
+            row["regeltypen"].remove(typ)
+            row["nachweise"].pop(typ, None)
+            if not row["regeltypen"]:
+                del listen[key]
+        elif typ in typen and alt_key is not None and key is None:
+            if typen[typ] != alt_typ:
+                raise Formatfehler(f"{typ} wurde bearbeitet und zugleich aus der Namensliste entfernt.")
             typen.pop(typ)
-
     if not typen:
         raise Formatfehler("hat_regeltypen braucht mindestens einen Eintrag. Der letzte Regeltyp kann nicht allein entfernt werden.")
 
-    _, index = listen_index({"namenslisten": listen})
+    index = listen_nach_typ(listen)
     for typ in typen:
-        k = zugehoerige_liste(typ, index)
-        if k is None:
-            k = NAMENSLISTEN_KEYS.get(typ, typ)
-            listen[k] = UNBEKANNTE_LISTE.copy()
-            index[k] = k
-        elif listen[k] is None:
-            listen[k] = UNBEKANNTE_LISTE.copy()
-        elif not isinstance(listen[k], dict):
-            raise Formatfehler(f"namenslisten.{k} muss ein Objekt sein.")
+        if typ in index:
+            continue
+        key = STANDARD_FUER_TYP.get(typ, NAMENSLISTEN_KEYS.get(typ, typ))
+        if key not in listen:
+            members = [x for x in STANDARD_BUENDEL.get(key, (typ,)) if x not in index]
+            listen[key] = {"regeltypen": members, "nachweise": {}}
+        elif typ not in listen[key]["regeltypen"]:
+            listen[key]["regeltypen"].append(typ)
+        index = listen_nach_typ(listen)
     return {"hat_regeltypen": list(typen.values()), "namenslisten": listen}
 
 
@@ -368,7 +421,7 @@ def yaml_abschnitte_setzen(raw, before, mark, updates):
     newline = "\r\n" if raw.startswith("---\r\n") else "\n"
     edits = []
     for key, value in changes.items():
-        rendered = yaml.safe_dump({key: value}, allow_unicode=True, sort_keys=False).rstrip("\n").replace("\n", newline)
+        rendered = yaml.safe_dump({key: value}, allow_unicode=True, sort_keys=False, width=1000000).rstrip("\n").replace("\n", newline)
         if key in nodes:
             start, end = nodes[key]
             left, right = start.start_mark.index, end.end_mark.index
