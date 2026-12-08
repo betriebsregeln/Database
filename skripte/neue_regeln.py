@@ -251,9 +251,38 @@ def neue_dateien(root, folder, members, mapping, generated_ok, stellen, generate
     if not has_art:
         line = "\r\n" if source.startswith("---\r\n") else "\n"
         pos = marker.end(1)
-        result[md] = source[:pos] + line + f"art: {art}" + source[pos:]
+        candidate = source[:pos] + line + f"art: {art}" + source[pos:]
+        try:
+            checked, repaired_marker = lesen_md(candidate)
+        except (Formatfehler, yaml.YAMLError):
+            header = yaml.safe_dump({**meta, "art": art}, sort_keys=False, allow_unicode=True,
+                                    width=1000000).rstrip("\n").replace("\n", line)
+            candidate = "---" + line + header + source[marker.end(1):]
+            checked, repaired_marker = lesen_md(candidate)
+        if checked != {**meta, "art": art} or repaired_marker[2] != marker[2]:
+            raise Formatfehler("art konnte nicht verlustfrei ergänzt werden.")
+        result[md] = candidate
     json_datei(result, js, existing, expected)
     return result
+
+
+def reparatur_alter_import(raw, previous, meta, marker, folder):
+    """Erlaubt nur die reine YAML-Formatreparatur eines alten Bot-Imports."""
+    old = FRONTMATTER.fullmatch(raw)
+    if old is None:
+        raise Formatfehler("Alter Markdown-Kopf ist beschädigt.")
+    shape = re.fullmatch(r"(\{[^\r\n]+\})\r?\nart: (weisung|vereinbarung)", old[1])
+    if not shape or shape[2] != KATEGORIEN.get(folder.parts[0]):
+        raise Formatfehler("Alter Markdown-Kopf hat nicht das bekannte Importformat.")
+    recovered, _ = lesen_md("---\n" + shape[1] + "\n---\n")
+    if "art" in recovered:
+        raise Formatfehler("Doppeltes art im alten Import.")
+    recovered["art"] = shape[2]
+    if (recovered != previous["metadaten"] or recovered != meta
+            or previous.get("text_markdown") != body_markdown(old)
+            or old[2] != marker[2]):
+        raise Formatfehler("Formatreparatur und inhaltliche Änderungen getrennt prüfen.")
+    return recovered, old
 
 
 def vorhandene_dateien(root, base, folder, members, prior_members):
@@ -264,7 +293,15 @@ def vorhandene_dateien(root, base, folder, members, prior_members):
     if meta.get("dokument_id") != folder.name:
         raise Formatfehler("dokument.md: dokument_id darf nicht geändert werden.")
     previous = json_lesen(git_blob(root, base, js)) if js in prior_members else None
-    old_meta, mark = lesen_md(git_blob(root, base, md)) if md in prior_members else ({}, None)
+    old_meta, mark = {}, None
+    if md in prior_members:
+        old_source = git_blob(root, base, md)
+        try:
+            old_meta, mark = lesen_md(old_source)
+        except (Formatfehler, yaml.YAMLError):
+            if previous is None:
+                raise
+            old_meta, mark = reparatur_alter_import(old_source, previous, meta, marker, folder)
     regeltyp_nachweis_pruefen(meta, old_meta)
     if previous is not None:
         if md not in prior_members:
