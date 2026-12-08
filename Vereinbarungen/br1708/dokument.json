@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "metadaten": {
+    "dokument_id": "br1708",
+    "art": "vereinbarung",
+    "titel": "§ 94 HmbPersVG-Vereinbarung über die Gestaltung der alternierenden Telearbeit in der hamburgischen Verwaltung vom 16.12.2005",
+    "sprache": "de",
+    "haupttext_status": "nur_original",
+    "bereitgestellt_von": 3989,
+    "titelquelle": {
+      "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
+      "art": "namensliste",
+      "stelle": "Behörde für Wissenschaft, Forschung und Gleichstellung",
+      "fragdenstaat_id": 3989,
+      "stand": "2026-12-08",
+      "listenposition": 39,
+      "bezeichnung": "Telearbeit"
+    },
+    "heutige_geltung": "ungeprüft",
+    "original": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/dbd01aa2-f7b3-46ed-ae31-bb71be5f895a/Akte_FB6a.800.00-11.pdf",
+    "original_status": "nur_verlinkt",
+    "original_abrufdatum": "2026-12-08"
+  },
+  "text_markdown": "",
+  "bilder": []
+}

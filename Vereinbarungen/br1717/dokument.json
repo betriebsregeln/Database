@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "metadaten": {
+    "dokument_id": "br1717",
+    "art": "vereinbarung",
+    "titel": "2. Ergänzungsvereinbarung NGN und einzelne Leistungsmerkmale UC",
+    "sprache": "de",
+    "haupttext_status": "nur_titel",
+    "bereitgestellt_von": 3989,
+    "titelquelle": {
+      "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
+      "art": "namensliste",
+      "stelle": "Behörde für Wissenschaft, Forschung und Gleichstellung",
+      "fragdenstaat_id": 3989,
+      "stand": "2026-12-08",
+      "listenposition": 48,
+      "bezeichnung": "2. Ergänzungsvereinbarung NGN und einzelne Leistungsmerkmale UC"
+    },
+    "heutige_geltung": "ungeprüft",
+    "online_recherche_am": "2026-12-08"
+  },
+  "text_markdown": "",
+  "bilder": []
+}
