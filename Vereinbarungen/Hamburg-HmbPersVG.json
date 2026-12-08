@@ -1,0 +1,1127 @@
+{
+  "schema_version": 1,
+  "quelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
+  "bereitgestellt_von_fragdenstaat_id": 3989,
+  "stand": "2026-12-08",
+  "portalabgleich": "Amtliche Treffer im Transparenzportal Hamburg zur Suchabfrage HmbPersVG; Auswahl nach Titel, keine Vollständigkeitsbehauptung.",
+  "lokale_bwfg_dokumente": [
+    "https://fragdenstaat.de/dokumente/274877-dvsucht_geschwaerzt/",
+    "https://fragdenstaat.de/dokumente/274876-dvstellungfrauenbeauftragte/",
+    "https://fragdenstaat.de/dokumente/274871-dvdienstaneinemanderenortfrbeschftigtederbwfgb/",
+    "https://fragdenstaat.de/dokumente/274872-dv-funktionszeit-bwfg/",
+    "https://fragdenstaat.de/dokumente/274875-dvpartnerschaftlichesverhaltenamarbeitsplatz/",
+    "https://fragdenstaat.de/dokumente/274873-dvinez/",
+    "https://fragdenstaat.de/dokumente/274874-dviuk/",
+    "https://fragdenstaat.de/dokumente/274878-dvzusammenarbeithoapersonalrat/"
+  ],
+  "eintraege": [
+    {
+      "nr": 1,
+      "bereich": "Zusammenarbeitsvereinbarung",
+      "titel_laut_liste": "Zusammenarbeitsvereinbarung",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung über die Gestaltung des gemeinsamen Verfahrens zur Verhandlung und zum Abschluss von Vereinbarungen nach § 93 HmbPersVG",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-ueber-die-gestaltung-des-gemeinsamen-verfahrens-zur-verhandlung-und-zum-abschluss-"
+        }
+      ],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Zuordnung zur amtlichen Verfahrensvereinbarung naheliegend, aber die Kurzform allein belegt die Fassung nicht."
+    },
+    {
+      "nr": 2,
+      "bereich": "Zusammenarbeitsvereinbarung",
+      "titel_laut_liste": "Säule 1 (Digitale Unterstützungsmittel am Bildschirmarbeitsplatz)",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 3,
+      "bereich": "IT-Rahmenvereinbarung",
+      "titel_laut_liste": "IT-Rahmenvereinbarung",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "IT - Rahmenvereinbarung",
+          "url": "https://suche.transparenz.hamburg.de/dataset/it-rahmenvereinbarung"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 4,
+      "bereich": "IT-Rahmenvereinbarung",
+      "titel_laut_liste": "IT-Rahmenvereinbarung Teil 1 (Grundsätze für die Einführung von IT-Verfahren)",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 5,
+      "bereich": "IT-Rahmenvereinbarung",
+      "titel_laut_liste": "IT-Rahmenvereinbarung Teil 2 (Standardformulierungen)",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 6,
+      "bereich": "IT-Rahmenvereinbarung",
+      "titel_laut_liste": "IT-Rahmenvereinbarung Absichtserklärung",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 7,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung ePob",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über die Einführung des IT-Verfahrens elektronische Postbearbeitung (ePob)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-einfuehrung-des-it-verfahrens-elektronische-postbearbe"
+        },
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über die Pilotierung des IT-Verfahrens elektronische Postbearbeitung (ePob)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-pilotierung-des-it-verfahrens-elektronische-postbearbe"
+        }
+      ],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Pilotierung, Ergänzung und Einführung nicht zusammenführen. Der verlinkte Einführungsdatensatz enthält auch die Pilotfassung.",
+      "pilot_geltungsbereich": {
+        "fragdenstaat_ids": [
+          14719,
+          3991,
+          4022,
+          3987
+        ],
+        "beleg": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/624fc5d8-b1b2-4ba0-89eb-e3af81e60db5/Akte__102.70-10.0082.pdf#page=2"
+      }
+    },
+    {
+      "nr": 8,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung SurvNet",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 9,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Rahmenvereinbarung AFM",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 10,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung OctoWare",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 des Hamburgischen Personalvertretungsgesetzes (HmbPersVG) über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens OctoWare®TN",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-des-hamburgischen-personalvertretungsgesetzes-hmbpersvg-ueber-den-laufende"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 11,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung d.velop documents",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 12,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung OWi21",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 13,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung Fiete",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "§93 HmbPersVG Vereinbarung über die Einführung, den laufenden Betrieb, die Nutzung und Weiterentwicklung des IT-Verfahrens FIETE – Wiki der hamburgischen Ausländerverwaltung",
+          "url": "https://suche.transparenz.hamburg.de/dataset/93-hmbpersvg-vereinbarung-ueber-die-einfuehrung-den-laufenden-betrieb-die-nutzung-und-weiterent"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 14,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung kommweb",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "§93 HmbPersVG Vereinbarung über die befristete Verlängerung des laufenden Betriebes, die Nutzung und Weiterentwicklung des IT-Verfahrens Beteiligungsmanagementsoftware „kommweb“",
+          "url": "https://suche.transparenz.hamburg.de/dataset/93-hmbpersvg-vereinbarung-ueber-die-befristete-verlaengerung-des-laufenden-betriebes-die-nutzun1"
+        }
+      ],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Der gefundene Datensatz ist eine befristete Verlängerung; die in der Namensliste gemeinte Fassung ist offen."
+    },
+    {
+      "nr": 15,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung DigiPA",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über die Einführung des IT-Verfahrens \"Digitale Personalakte\" (DigiPA)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-einfuehrung-des-it-verfahrens-digitale-personalakte-di"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 16,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung Cupola",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über die im Rahmen des Programms Cupola einzuführenden IT-Verfahren",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-im-rahmen-des-programms-cupola-einzufuehrenden-it-verf"
+        },
+        {
+          "titel": "Vereinbarung nach §93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung der IT-Systeme Hunderegister und OKTAGON (Cupola)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun8"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 17,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung DiVA",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 18,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Betriebsvereinbarung DiWA",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG zum laufenden Betrieb, zur Nutzung und Weiterentwicklung des IT-Verfahrens DiWA (Digitale Wohnraum Akte)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zum-laufenden-betrieb-zur-nutzung-und-weiterentwicklung-des-it-v"
+        },
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG zum laufenden Betrieb, zur Nutzung und Weiterentwicklung des IT-Fachverfahrens DiWA (Digitale Wohnraum Akte)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zum-laufenden-betrieb-zur-nutzung-und-weiterentwicklung-des-it-f"
+        }
+      ],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Die amtlichen Datensätze nennen eine Vereinbarung nach § 93, nicht eine Betriebsvereinbarung. Ob dieselbe Fassung gemeint ist, bleibt offen."
+    },
+    {
+      "nr": 19,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung DIPAS",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens Digitales Partizipationssystem (DIPAS)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun2"
+        },
+        {
+          "titel": "§93-Vereinbarung über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens Digitales Partizipationsprinzip (DIPAS)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklung-des-it-verfah"
+        }
+      ],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Der amtliche Datensatz verwendet einmal „Partizipationssystem“ und einmal „Partizipationsprinzip“. Fassungen getrennt prüfen."
+    },
+    {
+      "nr": 20,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung DiPlanung",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 21,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung CoSi",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens Cockpit Städtische Infrastrukturen (CoSi)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 22,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung PROSOZ",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach 93 HmbPersVG zur Einführung der neuen Fachanwendung OPEN/PROSOZ für Grundsicherungs- und Sozialhilfe im Rahmen des \"Projektes Einführung PROSOZ\"",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-einfuehrung-der-neuen-fachanwendung-open-prosoz-fuer-grundsi"
+        },
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG zum Betrieb, zur Nutzung und zur Weiterentwicklung des neuen IT-Verfahrens OPEN/PROSOZ für Grundsicherungs- und Sozialhilfe (PROSOZ) - Unterschriftsfassung",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zum-betrieb-zur-nutzung-und-zur-weiterentwicklung-des-neuen-it-v"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 23,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung DAW-IT",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens DAW-IT (Digitale Akte Wohngeld-IT)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun4"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 24,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Fraud Management",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 25,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 E-Vergabe",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über die Einführung, den Betrieb und die Weiterentwicklung des elektronisches Vergabemanagementsystems",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-einfuehrung-den-betrieb-und-die-weiterentwicklung-des-"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 26,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Einführung des elektronischen Bestellwesens in der FHH",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach §94 HmbPersVG über die Einführung des elektronischen Bestellwesens in der FHH",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-94-hmbpersvg-ueber-die-einfuehrung-des-elektronischen-bestellwesens-in-der-fh"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 27,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Einführung der elektronischen Dokumentenverwaltung",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 28,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Ergänzungsvereinbarung zur \"Vereinbarung über die Einführung der elektronischen Dokumentenverwaltung",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 29,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "2. Ergänzungsvereinbarung zur \"Vereinbarung über die Einführung des elektronischen Dokumentenverwaltung\"",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Tippfehler in der Liste: „des elektronischen Dokumentenverwaltung“. Keine stille Titelkorrektur ohne Original."
+    },
+    {
+      "nr": 30,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung EiVer",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "§93 HmbPersVG Vereinbarung über die Einführung, den laufenden Betrieb, die Nutzung und Weiterentwicklung des IT-Verfahrens elektronisches Eingabeverfahren (EiVer 2.0)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/93-hmbpersvg-vereinbarung-ueber-die-einfuehrung-den-laufenden-betrieb-die-nutzung-und-weiterent1"
+        }
+      ],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "EiVer 2.0 ist online; offen, ob die Namensliste diese oder eine frühere Fassung meint."
+    },
+    {
+      "nr": 31,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Elektra Endfassung 27-05-2010",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 32,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "§ 93 Vereinbarung JUS-IT",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens JUS-IT",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun5"
+        },
+        {
+          "titel": "§ 93 HmbPersVG Vereinbarung über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens JUS-IT - inklusive Anlagen",
+          "url": "https://suche.transparenz.hamburg.de/dataset/93-hmbpersvg-vereinbarung-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklung-des"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 33,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Betrieb und die Weiterentwicklung des telefonischen HamburgService",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 34,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Einführung und Nutzung moderner Bürokommunikation und E-Government",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 35,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Allgemeine Regeln der Bürokommunikation",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 36,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Automatisierte Unterstützung der Systemverwaltung - SMS",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 37,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "PaulaGO",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "§ 94 Vereinbarung HmbPersVG zur Einführung von PaulaGO",
+          "url": "https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-hmbpersvg-zur-einfuehrung-von-paulago"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 38,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Betriebliches Vorschlagwesen",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 94 HmbPersVG über das Betriebliche Vorschlagwesen (BVW) in der hamburgischen Verwaltung mit der Richtlinie über das BVW vom 12.07.2000",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-94-hmbpersvg-ueber-das-betriebliche-vorschlagwesen-bvw-in-der-hamburg-07-2000"
+        }
+      ],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Amtlicher Titel: „Betriebliches Vorschlagwesen (BVW)“."
+    },
+    {
+      "nr": 39,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Telearbeit",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "§ 94 HmbPersVG-Vereinbarung über die Gestaltung der alternierenden Telearbeit in der hamburgischen Verwaltung vom 16.12.2005",
+          "url": "https://suche.transparenz.hamburg.de/dataset/94-hmbpersvg-vereinbarung-ueber-die-gestaltung-der-alternierenden-telearbeit-in-der-ham-12-2005"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 40,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "BACOM II",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "§ 94 Vereinbarung BACOM II",
+          "url": "https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-bacom-ii"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 41,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Ergänzungsvereinbarung zu BACom II Fachverfahren „DigiBau mit DigEPlan\"",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG zur Ergänzung der Vereinbarung nach § 94 HmbPersVG (a.F.) für den laufenden Betrieb von BACom II sowie die Einführung und den laufenden Betrieb von BACom II Fachverfahren vom 26.10.2005",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-ergaenzung-der-vereinbarung-nach-94-hmbpersvg-a-f-fu-10-2005"
+        }
+      ],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "BACom II mit amtlicher Benennung vereinheitlichen; Zuordnung der ausdrücklich genannten DigiBau/DigEPlan-Fassung prüfen."
+    },
+    {
+      "nr": 42,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Verwaltungsmodernisierung",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Rahmenvereinbarung nach § 94 über Verwaltungsmodernisierung",
+          "url": "https://suche.transparenz.hamburg.de/dataset/rahmenvereinbarung-nach-94-ueber-verwaltungsmodernisierung"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 43,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Digitale Stadtgrundkarte",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 44,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Übertragung tarifvertraglicher Regelungen über Arbeitsbedingungen an Bildschirmarbeitsplätzen auf Beamte",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 45,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Arbeitsbedingungen an Bildschirmarbeitsplätzen",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 46,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Telekommunikation",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "§ 94 Vereinbarung Telekommunikation",
+          "url": "https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-telekommunikation"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 47,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "NGN und einzelne Leistungsmerkmale UC",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 48,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "2. Ergänzungsvereinbarung NGN und einzelne Leistungsmerkmale UC",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 49,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "3. Ergänzungsvereinbarung NGN und einzelne Leistungsmerkmale Videokonferenz",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "3. Ergänzungsvereinbarung zur §93-Vereinbarung Telekommunikation - NGN - Videokonferenzen - Änderung",
+          "url": "https://suche.transparenz.hamburg.de/dataset/3-ergaenzungsvereinbarung-zur-93-vereinbarung-telekommunikation-ngn-videokonferenzen-aenderung"
+        },
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG - 3. Ergänzung NGN - Videokonferenzen - Neufassung 25.02.2021",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-3-ergaenzung-ngn-videokonferenzen-neufassung-25-02-2021"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 50,
+      "bereich": "Vereinbarungen zu Themen aus den Bereichen IT/E-Government und Verwaltungsmodernisierung",
+      "titel_laut_liste": "Einführung des HIM-Workflows",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 51,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "§ 93 Vereinbarung DRiVe-IT",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach §93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung bestehender sowie der Einführung neuer IT-Verfahren auf Basis der Plattform \"Digitales Rechnungswesen in der Verwaltung\" (DRiVe-IT)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun6"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 52,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "§ 93 Vereinbarung SAP",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach §93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung der SAP-Landschaft der Freien und Hansestadt Hamburg (SAP)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun7"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 53,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "§94 IT-Herakles",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "§ 94-Vereinbarung IT-Herakles - Neufassung vom 15.6.2018",
+          "url": "https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-it-herakles-neufassung-vom-15-6-2018"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 54,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "Änderungsvereinbarung IT-Herakles",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Änderungsvereinbarung zur Vereinbarung IT-Verfahren Herakles",
+          "url": "https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 55,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "Neues Haushaltswesen Hamburg NHH",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 56,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "Integrierte Ressourcensteuerung - SAP",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 57,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "Integrierte Ressourcensteuerung - SAP - Berechtigungsvergabe",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 58,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "Kosten- und Leistungsrechnung",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 59,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "Prokura - 3. Ergänzung",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 60,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "Prokura - 2. Ergänzung",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 61,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "Prokura - 1. Ergänzung",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 62,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "Prokura",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 63,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Haushalts- und Rechnungswesen",
+      "titel_laut_liste": "Integrierte Ressourcensteuerung – SAP (SNH)",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 64,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "§ 93 Vereinbarung Dienst an einem anderen Ort",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über Dienst an einem anderen Ort",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-dienst-an-einem-anderen-ort"
+        }
+      ],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Nicht mit dem örtlichen BWFG-Dokument zur mobilen Arbeit verwechseln.",
+      "geltungsbereich": {
+        "typ": "oberste_dienstbehoerde_senat",
+        "beleg": "https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3",
+        "ausnahmen": "Pädagogisches Personal an Schulen und Lehrkräfte der Jugendmusikschule; Tätigkeiten nach § 1 Satz 2 ausgenommen."
+      }
+    },
+    {
+      "nr": 65,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "§ 93 Dienst an einem anderen Ort - FAQs für die Beschäftigten",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "FAQ ist Begleitmaterial, keine eigenständige Vereinbarung.",
+      "dokumentart": "begleitmaterial"
+    },
+    {
+      "nr": 66,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "§ 93 Bewerbungsmanagementsystem (BMS)",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens Bewerbungsmanagementsystem (BMS)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun3"
+        },
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über die Einführung, den Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens Bewerbungsmanagementsystem (BMS)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-einfuehrung-den-betrieb-die-nutzung-und-die-weiterentw"
+        },
+        {
+          "titel": "Verlängerung der §93-Vereinbarung zur Einführung, Betrieb, Nutzung und Weiterentwicklung des IT-Verfahrens Bewerbungsmanagementsystems (BMS)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/verlaengerung-der-93-vereinbarung-zur-einfuehrung-betrieb-nutzung-und-weiterentwicklung-des-it-"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 67,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Ergänzungsvereinbarung BMS",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach §93 HmbPersVG zur Ergänzung der Vereinbarung nach § 93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens Bewerbungsmanagementsystem (BMS) vom 16. März 2022",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-ergaenzung-der-vereinbarung-nach-93-hmbpersvg-ueber-den-2022"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 68,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "§ 93 Vereinbarung Ausbildungsmanagement-System (AMS)",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 69,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Einführung und Nutzung des integrierten Personalmanagementverfahrens (KoPers)",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung über die Einführung und Nutzung des integrierten neuen Personalmanagementverfahrens (KoPers) vom 09.04.2018",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-ueber-die-einfuehrung-und-nutzung-des-integrierten-neuen-personalmanagemen-04-2018"
+        },
+        {
+          "titel": "Vereinbarung über die Einführung und Nutzung des integrierten Personalmanagementverfahrens (KoPers)",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-ueber-die-einfuehrung-und-nutzung-des-integrierten-personalmanagementverfahrens-ko"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 70,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Vereinbarung zur E Zeit",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Produktname eZeit. Örtliche eZeit-Dienstvereinbarungen sind kein Beleg für die zentrale Fassung."
+    },
+    {
+      "nr": 71,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "§ 93 Vereinbarung Neuorganisation Kundenzentren",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG zur Einführung der Neuorganisation der Kundenzentren",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-einfuehrung-der-neuorganisation-der-kundenzentren"
+        },
+        {
+          "titel": "Vereinbarung zur Verlängerung der Einführungsvereinbarung zur Neuorganisation der Kundenzentren - Unterschriftsfassung",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-zur-verlaengerung-der-einfuehrungsvereinbarung-zur-neuorganisation-der-kundenzentr"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 72,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Weiterbildungs-Master-Studiengang: Auswahlverfahren und die Einführung 17.05.2017 – Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Einführungs-/Auswahlregelung nicht mit der Zulassungsvereinbarung zusammenführen."
+    },
+    {
+      "nr": 73,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Weiterbildungs-Master-Studiengang: Auswahlverfahren für die Zulassung 17.05.2017 – Personalamt",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über die Zulassung zum Weiterbildungs-Master-Studiengang (PUMA) vom 17.5.2017",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-zulassung-zum-weiterbildungs-master-studiengang-p-2017"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 74,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Beurteilungswesen 22.03.2013 inkl. Richtlinien – Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 75,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Beurteilungswesen Ergänzung Datenerhebung 28.04.2016 – Personalamt",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Ergänzungsvereinbarung nach § 93 HmbPersVG zur Vereinbarung zum Beurteilungswesen",
+          "url": "https://suche.transparenz.hamburg.de/dataset/ergaenzungsvereinbarung-nach-93-hmbpersvg-zur-vereinbarung-zum-beurteilungswesen"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 76,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Dienstpostenbewertung",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 77,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "IT-Verfahren CLIX zur Seminarplanung u. –verwaltung 04.02.2013 – Personalamt/ ZAF",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 78,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "IT-Verfahren CLIX zur Seminarplanung u. –verwaltung 04.02.2013 -  Anlagen ab 01.11.2023",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft",
+      "dokumentart": "begleitmaterial"
+    },
+    {
+      "nr": 79,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Verfahren zur Bewertung von Dienstposten für Beamtinnen und Beamte 06.01.2003 Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 80,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Verfahren zur Bewertung von Dienstposten für Beamtinnen und Beamte - Verlängerung 20.06.2005 - Personalamt",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarungen nach § 94 HmbPersVG zur Bewertung von Dienstposten; hier: Verlängerung",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarungen-nach-94-hmbpersvg-zur-bewertung-von-dienstposten-hier-verlaengerung"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 81,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Vereinbarung zur Neuregelung der Gleitzeit 23.03.2010 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 82,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Gleitende Arbeitszeit 18.12.1996 – Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 83,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Vereinbarung zur Betrieblichen Gesundheitsförderung + Prozessvereinbarung 17.08.2008 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 84,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Vereinbarung zur Betrieblichen Gesundheitsförderung - Regelung Gefährdungsbeurteilung der physischen und psychischen Belastungen am Arbeitsplatz - 25.09.2014 – Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 85,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Vereinbarung zum betrieblichen Eingliederungsmanagement (BEM) 30.06.2025 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Ältere amtliche BEM-Fassung von 2022 ist online, belegt aber nicht den in der Liste genannten Stand vom 30.06.2025."
+    },
+    {
+      "nr": 86,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Verstärkte zentrale Führungskräfteentwicklung (obligatorischer Planstellenwechsel im höheren Dienst) 10.07.2006 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 87,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Entwicklungs-Assessment-Center (EAC) für die Nachwuchsführungskräfte im höheren allgemeinen Verwaltungsdienst 10.01.2006 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 88,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Steuerung des internen Arbeitsmarktes (PIA) 04.08.2003 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 89,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Mentoring als Instrument zur Führungskräfteentwicklung 12.10.2009 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 90,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Präambel zur Strategischen Personalentwicklung 28.03.1994 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 91,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "IT-gestützte Zeitwirtschaft (EZeit) / Einführung und Betrieb 16.12.2010 Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 92,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Ausbilder-Eignungsverordnung Neufassung 22.10.2010 - Personalamt",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung nach § 93 HmbPersVG über die Durchführung von Fortbildungskursen nach der Ausbilder-Eignungsverordnung vom 21.01.2009 (BGBI, S.88) in der jeweils geltenden Fassung",
+          "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-durchfuehrung-von-fortbildungskursen-nach-der-ausbilde"
+        }
+      ],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Der amtliche Treffer ist eine Vereinbarung über Fortbildungen nach der AEVO, nicht die Verordnung selbst. Fassung offen."
+    },
+    {
+      "nr": 93,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Einführung und Nutzung von E-Learning 23.01.2015 Personalamt",
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "§ 93 Vereinbarung zur Einführung und Nutzung von E-Learning in der hamburgischen Verwaltung",
+          "url": "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-zur-einfuehrung-und-nutzung-von-e-learning-in-der-hamburgischen-verwaltung"
+        },
+        {
+          "titel": "§ 93-Vereinbarung zu E-Learning",
+          "url": "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-zu-e-learning"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 94,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Einführung und Nutzung von E-Learning 23.01.2015 Personalamt Anl. 1 Rahmenkonzept",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Anlage zum E-Learning, keine eigenständige Vereinbarung.",
+      "dokumentart": "begleitmaterial"
+    },
+    {
+      "nr": 95,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Einführung und Nutzung von E-Learning 23.01.2015 Personalamt Anl. 1 Rahmenkonzept/Anl. 1 Kriterienkatalog",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Kriterienkatalog als Teil der Anlage zum E-Learning prüfen; keine eigenständige Vereinbarung.",
+      "dokumentart": "begleitmaterial"
+    },
+    {
+      "nr": 96,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Vereinbarung Aufstieg HmbPersVG",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 97,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Qualifizierungslehrgang „Hamburger Bilanzbuchhalter/in“ und „Hamburger Finanzbuchhalter/in“ 25.07.2011 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 98,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Qualifizierungslehrgang Hamburger Bilanzbuchhalter/in und Hamburger Finanzbuchhalter-in Ergänzung 09.01.2014 – Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 99,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "Qualifizierungslehrgang Hamburger Bilanzbuchhalter/in und Hamburger Finanzbuchhalter-in- Ergänzung 16.09.2015 – Personalamt",
+      "online_status": "online_fassungsabgleich_offen",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "§ 93-Vereinbarung 2. Ergänzung Buchhalterqualifizierung",
+          "url": "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-2-ergaenzung-buchhalterqualifizierung"
+        }
+      ],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 100,
+      "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
+      "titel_laut_liste": "360-Grad-Feedback Erprobung 20.05.2018 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 101,
+      "bereich": "Vereinbarungen zu Themen aus sonstigen Bereichen",
+      "titel_laut_liste": "Weiterbildungs-Master-Studiengang zur Qualifizierung für höherwertige Ämter ab der BesGr. A 13 bzw. EGr. 13 (allgemeine Verwaltung) 03.09.2008 - Personalamt",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    },
+    {
+      "nr": 102,
+      "bereich": "Vereinbarungen zu Themen aus sonstigen Bereichen",
+      "titel_laut_liste": "\"Hartz IV\"",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft",
+      "hinweis": "Kurzbezeichnung mehrdeutig; kein Originaltitel daraus ableiten."
+    },
+    {
+      "nr": 103,
+      "bereich": "Vereinbarungen zu Themen aus sonstigen Bereichen",
+      "titel_laut_liste": "Korruptionsbekämpfung",
+      "online_status": "kein_bestaetigter_treffer",
+      "oeffentliche_fundstellen": [],
+      "heutige_geltung": "ungeprueft"
+    }
+  ]
+}
