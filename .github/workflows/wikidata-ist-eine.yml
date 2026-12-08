@@ -1,0 +1,55 @@
+name: Wikidata-Klassen abgleichen
+
+on:
+  schedule:
+    - cron: '23 3 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/wikidata-ist-eine.yml
+      - skripte/wikidata_ist_eine.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wikidata-ist-eine
+  cancel-in-progress: false
+
+jobs:
+  abgleich:
+    if: github.repository == 'betriebsregeln/Database' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: P31 lesen und nur den Datenzweig aktualisieren
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m pip install --disable-pip-version-check PyYAML==6.0.3
+          branch=refs/heads/wikidata-klassen
+          target="$(mktemp -d)"
+          trap 'rm -rf "$target"' EXIT
+          parent=()
+          remote="$(git ls-remote --heads origin "$branch")"
+          if [[ -n "$remote" ]]; then
+            git fetch --no-tags --depth=1 origin "$branch"
+            parent=(-p FETCH_HEAD)
+            git show FETCH_HEAD:ist-eine.json > "$target/previous.json"
+          fi
+          python3 skripte/wikidata_ist_eine.py --previous "$target/previous.json" --out "$target/ist-eine.json"
+          if [[ -f "$target/previous.json" ]] && cmp -s "$target/previous.json" "$target/ist-eine.json"; then
+            exit 0
+          fi
+          export GIT_INDEX_FILE="$target/index"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          blob="$(git hash-object -w "$target/ist-eine.json")"
+          git update-index --add --cacheinfo "100644,$blob,ist-eine.json"
+          tree="$(git write-tree)"
+          commit="$(git commit-tree "$tree" "${parent[@]}" -m 'Wikidata-Klassen aktualisieren')"
+          git push origin "$commit:$branch"
