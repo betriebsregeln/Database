@@ -1,4 +1,4 @@
-"""Prüft neue Betriebsregeln und ergänzt auf main die abgeleitete Ablagekategorie."""
+"""Prüft neue Betriebsregeln und erzeugt die abgeleitete Ablagekategorie."""
 import argparse
 import json
 import re
@@ -175,8 +175,9 @@ def neue_dateien(root, folder, members, mapping, generated_ok, stellen):
     return result
 
 
-def pruefen(root, base, generated_ok=False):
-    mapping = typen_aus_tabelle((root / "DATENFELDER.md").read_text(encoding="utf-8"))
+def pruefen(root, base, generated_ok=False, mapping=None):
+    if mapping is None:
+        mapping = typen_aus_tabelle((root / "DATENFELDER.md").read_text(encoding="utf-8"))
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
     prior = regel_ordner(git_paths(root, "ls-tree", "-r", "--name-only", "-z", base, "--", *KATEGORIEN))
     changed = set(git_paths(root, "diff", "--name-only", "--no-renames", "-z", base, "--", *KATEGORIEN))
@@ -217,7 +218,7 @@ def pruefen(root, base, generated_ok=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--basis", required=True, help="Git-Commit vor der Einführung oder PR-Basis")
-    parser.add_argument("--schreiben", action="store_true", help="nur im vertrauenswürdigen main-Workflow")
+    parser.add_argument("--schreiben", action="store_true", help="abgeleitete Dateien in den lokalen Checkout schreiben")
     args = parser.parse_args()
     root = Path.cwd()
     try:

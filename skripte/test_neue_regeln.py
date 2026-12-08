@@ -38,7 +38,7 @@ class NeueRegelnTest(unittest.TestCase):
                  f"bereitgestellt_von: {provider}\n{extra}---\n\n## Text\n")
         self.git("add", ".")
 
-    def test_art_and_json_only_generated_after_merge(self):
+    def test_art_and_json_only_generated_by_the_normalizer(self):
         self.rule()
         generated = app.pruefen(self.root, self.base)
         md, js = (Path(f"Weisungen/br2/dokument.{e}") for e in ("md", "json"))

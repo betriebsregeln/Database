@@ -1,0 +1,146 @@
+"""Vertrauenswürdiger PR-Workflow: prüft PR-Daten, führt aber keinen PR-Code aus."""
+import base64
+import json
+import os
+import re
+import subprocess
+import tempfile
+import time
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+from neue_regeln import Formatfehler, pruefen, typen_aus_tabelle
+
+REPO = "betriebsregeln/Database"
+CHECK = "Neue Regeln prüfen"
+SHA = re.compile(r"[0-9a-f]{40}")
+RULE_PATH = re.compile(r"(Vereinbarungen|Weisungen)/br[1-9][0-9]*/dokument\.(md|json)")
+MUTATION = """
+mutation($input: CreateCommitOnBranchInput!) {
+  createCommitOnBranch(input: $input) { commit { oid } }
+}
+"""
+
+
+def api(path, payload=None):
+    url = f"https://api.github.com/{path}"
+    body = None if payload is None else json.dumps(payload).encode("utf-8")
+    headers = {"Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+               "Content-Type": "application/json",
+               "Accept": "application/vnd.github+json"}
+    with urlopen(Request(url, data=body, headers=headers), timeout=45) as response:
+        return json.load(response)
+
+
+def status(commit, state, description):
+    api(f"repos/{REPO}/statuses/{commit}", {
+        "context": CHECK,
+        "state": state,
+        "description": description,
+        "target_url": f"https://github.com/{REPO}/actions/runs/{int(os.environ['GITHUB_RUN_ID'])}",
+    })
+
+
+def pr_state(number):
+    pr = api(f"repos/{REPO}/pulls/{number}")
+    if pr["state"] != "open" or pr["base"]["ref"] != "main":
+        return None
+    if not SHA.fullmatch(pr["head"]["sha"]) or not SHA.fullmatch(pr["base"]["sha"]):
+        raise Formatfehler("Ungültige Git-Referenz.")
+    return pr
+
+
+def git(*args):
+    out = subprocess.check_output(["git", "-c", "core.hooksPath=/dev/null", "-c", "filter.lfs.process=",
+                                   "-c", "filter.lfs.smudge=", "-c", "filter.lfs.required=false", *args], text=True)
+    return out.strip()
+
+
+def already_normalized(head):
+    # Nur der eigene Commit-Status des GitHub-Actions-Bots gilt als Herkunftsnachweis.
+    payload = api(f"repos/{REPO}/commits/{head}/status")
+    return any(s["context"] == CHECK and s["state"] == "success"
+               and (s.get("creator") or {}).get("login") == "github-actions[bot]"
+               and s.get("description") == "Regeldateien automatisch erzeugt und geprüft."
+               and (s.get("target_url") or "").startswith(f"https://github.com/{REPO}/actions/runs/")
+               for s in payload["statuses"])
+
+
+def commit_rule_files(branch, head, changes):
+    additions = []
+    for path, data in changes.items():
+        name = path.as_posix()
+        if not RULE_PATH.fullmatch(name):
+            raise Formatfehler("Unerwarteter Ausgabepfad.")
+        additions.append({"path": name, "contents": base64.b64encode(data.encode("utf-8")).decode("ascii")})
+    response = api("graphql", {"query": MUTATION, "variables": {"input": {
+        "branch": {"repositoryNameWithOwner": REPO, "branchName": branch},
+        "expectedHeadOid": head,
+        "message": {"headline": "Ablagekategorie neuer Betriebsregeln ergänzen"},
+        "fileChanges": {"additions": additions},
+    }}})
+    if response.get("errors"):
+        raise Formatfehler("GitHub hat den generierten Commit nicht angenommen. PR-Branch und Schreibrechte prüfen.")
+    oid = response["data"]["createCommitOnBranch"]["commit"]["oid"]
+    if not SHA.fullmatch(oid):
+        raise Formatfehler("GitHub hat keinen gültigen Commit zurückgegeben.")
+    return oid
+
+
+def process(event):
+    number = int(event["number"])
+    event_head = event["pull_request"]["head"]["sha"]
+    pr = pr_state(number)
+    if pr is None or pr["head"]["sha"] != event_head:
+        print("Veralteter PR-Lauf; keine Änderungen.")
+        return
+    head, base = pr["head"]["sha"], pr["base"]["sha"]
+    # Vertrautes Schema verwenden, auch wenn der PR DATENFELDER.md ändert.
+    mapping = typen_aus_tabelle(Path("DATENFELDER.md").read_text(encoding="utf-8"))
+    generated = already_normalized(head)
+    if not generated:
+        status(head, "pending", "Regeldateien werden geprüft.")
+    try:
+        # Der Merge-Baum enthält auch neue IDs, die inzwischen auf main liegen.
+        # Es werden keine Programme, Workflows oder Hooks aus diesem Baum ausgeführt.
+        for attempt in range(5):
+            try:
+                git("fetch", "--no-tags", "origin", f"refs/pull/{number}/merge")
+                merged = git("rev-parse", "FETCH_HEAD")
+                if git("show", "-s", "--format=%P", merged).split() == [base, head]:
+                    break
+            except subprocess.CalledProcessError:
+                pass
+            if attempt < 4:
+                time.sleep(2)
+        else:
+            raise Formatfehler("Kein aktueller Merge-Baum. Konflikte beheben oder Branch aktualisieren.")
+        with tempfile.TemporaryDirectory() as work:
+            checkout = Path(work) / "daten"
+            git("worktree", "add", "--detach", str(checkout), merged)
+            try:
+                changes = pruefen(checkout, base, generated_ok=generated, mapping=mapping)
+            finally:
+                git("worktree", "remove", "--force", str(checkout))
+        if generated and changes:
+            raise Formatfehler("Bereits erzeugte Dateien sind nicht mehr vollständig.")
+        if changes:
+            if (pr["head"].get("repo") or {}).get("full_name") != REPO or pr["head"]["ref"] == "main":
+                raise Formatfehler("Neue Regeln bitte auf einem eigenen Branch in diesem Repository anlegen, nicht im Fork oder auf main.")
+            commit = commit_rule_files(pr["head"]["ref"], head, changes)
+        else:
+            commit = head
+        latest = pr_state(number)
+        if latest is None or latest["head"]["sha"] != commit or latest["base"]["sha"] != base:
+            raise Formatfehler("PR oder main hat sich geändert. Prüfung auf dem aktuellen Stand erneut starten.")
+        status(commit, "success", "Regeldateien automatisch erzeugt und geprüft."
+               if changes or generated else "Regeldateien geprüft.")
+    except Exception as exc:
+        status(head, "failure", "Regelprüfung fehlgeschlagen. Details stehen im Actions-Log.")
+        # Validierungsfehler können Eingabetext enthalten, nie als Workflow-Befehl ausgeben.
+        raise SystemExit(f"Regelprüfung fehlgeschlagen: {str(exc)!r}") from None
+
+
+if __name__ == "__main__":
+    with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as file:
+        process(json.load(file))

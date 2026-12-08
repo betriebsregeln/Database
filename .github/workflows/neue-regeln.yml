@@ -1,52 +1,33 @@
 name: Betriebsregeln
 
 on:
-  pull_request:
+  pull_request_target:
     branches: [main]
-  push:
-    branches: [main]
-  workflow_dispatch:
+    types: [opened, synchronize, reopened, ready_for_review]
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
-  pruefen:
-    name: Neue Regeln prüfen
-    if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
-        with:
-          fetch-depth: 0
-          persist-credentials: false
-      - run: python3 -m pip install --no-deps PyYAML==6.0.2
-      - run: python3 skripte/neue_regeln.py --basis "$BASE_SHA"
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-
-  ableiten:
-    name: Ablagekategorie erzeugen
-    if: github.repository == 'betriebsregeln/Database' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+  verarbeiten:
+    name: Regeldateien im Pull Request verarbeiten
+    if: github.repository == 'betriebsregeln/Database'
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pull-requests: read
+      statuses: write
     concurrency:
-      group: regel-art-main
+      group: regel-pr-${{ github.event.pull_request.number }}
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
-          ref: main
+          # Ausschließlich Code aus dem geschützten Zielbranch ausführen.
+          ref: ${{ github.event.pull_request.base.sha }}
           fetch-depth: 0
+          persist-credentials: false
       - run: python3 -m pip install --no-deps PyYAML==6.0.2
-      - name: Kategorien seit Einführung der Action ergänzen
-        run: python3 skripte/neue_regeln.py --basis 8f0797cf24d73159c9d3d1ec92e37b7c0204a565 --schreiben
-      - name: Nur Regeldateien übernehmen
-        run: |
-          git add -- Vereinbarungen Weisungen
-          if git diff --cached --quiet; then exit 0; fi
-          git -c user.name='github-actions[bot]' \
-              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              -c core.hooksPath=/dev/null commit -m 'Ablagekategorie neuer Betriebsregeln ergänzen'
-          git push origin HEAD:refs/heads/main
+      - name: Prüfen, ergänzen und Ergebnis am PR-Commit melden
+        run: python3 skripte/regeln_im_pr.py
+        env:
+          GH_TOKEN: ${{ github.token }}
