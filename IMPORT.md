@@ -71,5 +71,3 @@ anfragen:
 ## Geltung je Stelle belegen
 
 Jeder Eintrag unter `gilt_fuer` braucht mindestens eine konkrete Fundstelle. Wenn z. B. das Original den Geltungsbereich beschreibt und eine zweite Quelle die Nutzung durch die Stelle belegt, beide URLs an derselben Zuordnung hinterlegen. Ohne ausreichenden Beleg keine Zuordnung eintragen. Das Format steht in [DATENFELDER.md](DATENFELDER.md).
-
-Bei aktivem Branchschutz empfiehlt sich ein aktueller PR-Branch, damit die ID-Prüfung auch neue Regeln auf `main` berücksichtigt.

@@ -1,29 +1,29 @@
 name: Betriebsregeln
 
 on:
-  pull_request_target:
-    branches: [main]
-    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_run:
+    workflows: ["Regelprüfung anstoßen"]
+    types: [completed]
 
 permissions: {}
 
 jobs:
   verarbeiten:
     name: Regeldateien im Pull Request verarbeiten
-    if: github.repository == 'betriebsregeln/Database'
+    if: github.repository == 'betriebsregeln/Database' && github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     permissions:
       contents: write
       pull-requests: read
       statuses: write
     concurrency:
-      group: regel-pr-${{ github.event.pull_request.number }}
+      group: regel-pr-${{ github.event.workflow_run.head_branch }}
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
           # Ausschließlich Code aus dem geschützten Zielbranch ausführen.
-          ref: ${{ github.event.pull_request.base.sha }}
+          ref: main
           fetch-depth: 0
           persist-credentials: false
       - run: python3 -m pip install --no-deps PyYAML==6.0.2
