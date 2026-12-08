@@ -30,4 +30,4 @@ Unter `namenslisten` gibt es getrennte Einträge für Dienstvorschriften, Dienst
 
 ## Regeltypen in der Anzeige
 
-„Hat Regeltypen“ wird nicht in den Stellendateien gespeichert. Das Frontend soll diese Anzeige später aus den vorhandenen Betriebsregeln ableiten: Die FragDenStaat-ID der Stelle wird mit den Einträgen unter `gilt_fuer` abgeglichen. Die Regeltypen stammen aus den zugeordneten Regeln. Die Angaben unter `namenslisten` bleiben davon getrennt.
+`hat_regeltypen` erfasst Typen, die sich für eine Stelle aus einer Quelle ergeben, auch wenn noch keine einzelne Regel zugeordnet ist. Die Einstufung kann `unsicher` sein. Das Frontend kann diese Typen mit den belegten Typen aus `gilt_fuer` zusammenführen, ohne sie doppelt anzuzeigen. Der Geltungsbereich einzelner Regeln und die Angaben unter `namenslisten` bleiben getrennt. Siehe [Test bei der Hamburger Wissenschaftsbehörde](02001-02400/bs2137.md).
