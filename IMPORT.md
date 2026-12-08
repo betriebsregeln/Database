@@ -25,6 +25,7 @@ Das YAML steht zwischen zwei Zeilen mit `---` am Dateianfang. Danach kommt der w
 | `bereitgestellt_von` | Optional: positive numerische FragDenStaat-ID der Stelle, die diese Fassung bereitgestellt hat. Es dokumentiert die Herkunft der Fassung, nicht den persönlichen Geltungsbereich oder die heutige Geltung. |
 | `gilt_fuer` | Mindestens die Stelle eintragen, von der die Betriebsregel oder ihre bestätigte Namenslistennennung stammt. Je Stelle `fragdenstaat_id`, `begruendung` und `fundstelle` angeben. Ist nur die Herkunft belegt, diese als Grundlage nennen und den ungeprüften Geltungsumfang in `hinweis` festhalten. Weitere Stellen nur mit ausdrücklichem Beleg ergänzen; keine Vererbung aus dem Organisationsbaum. |
 | `original`, optional `freigabequelle` | Öffentlicher Link zur exakten Originalfassung. Bei FragDenStaat-PDFs ausschließlich die Dokumentvorschau verwenden, z. B. `https://fragdenstaat.de/dokumente/…/`, bei einer Fundstelle mit `?page=…`. `freigabequelle` kann separat auf den Vorgang verweisen; das belegt die Herausgabe, nicht automatisch eine Lizenz. |
+| 'titelquelle' |
 | `originaldatei` | Separater Eintrag mit `status` (`abgelegt` oder `nur_verlinkt`) und `abrufdatum` (ISO-Datum des tatsächlichen Abrufs). Bei `abgelegt` auch `datei` (relativ zum Dokumentordner) und `sha256` angeben; bei `nur_verlinkt` stattdessen den Grund als `hinweis` festhalten. `original` bleibt der öffentliche Quellenlink. |
 | `anlagen` | Jede ins Dokument übernommene oder verlinkte Anlage hat einen Eintrag: `nummer` (als Zeichenkette, z. B. `'2a'`), `name`, `quelle`, `abrufdatum`, `art`, `status` und den relativen Pfad `datei` im Ordner `Originaldokumente/`. `abrufdatum` ist das Datum des tatsächlichen Abrufs, nicht das Datum des Originals. |
 | `transkription.status` | Für den Pilot: `haupttext_vollständig` oder `teilweise`. Im Hinweis kenntlich machen, welche Teile fehlen oder nur verlinkt sind. Ein bekannter Titel oder ein PDF-Link allein ist kein Transkript. |
@@ -48,19 +49,3 @@ Die Markdown-Datei besteht nur aus dem YAML-Block. Titel, Status, Quellen und ge
 5. **JSON aus Markdown erzeugen.** Der vorhandene Pilot nutzt `schema_version`, `metadaten`, `text_markdown` und `bilder`. `metadaten` spiegelt das YAML, `text_markdown` den Text nach dem YAML, `bilder` enthält die relativen Pfade. Beide Dateien zusammen ändern, nie getrennt von Hand pflegen.
 6. **Vor der Übernahme prüfen.** Eindeutige ID, gültiges YAML, gleiche Daten in Markdown und JSON, bekannte FragDenStaat-IDs, bereitstellende bzw. titelbestätigende Stelle in `gilt_fuer`, belegte Begründung und Fundstelle je Zuordnung, funktionierende Original- und Bilderlinks sowie vorhandene relative Dateipfade und passende SHA-256-Werte für abgelegte Originale. Zuerst eine Vorschau prüfen. Die Website soll das Dokument einmal über seine ID verwalten und bei jeder belegten Stelle aus `gilt_fuer` anzeigen, ohne zusätzliche Kopien. Bestehende URLs erhalten; fehlgeschlagene Prüfungen dürfen den letzten gültigen Stand nicht überschreiben.
 
-
-### Sichtbare Unterschriften in Originaldateien
-
-Den Hinweis in der Verweisdatei direkt in `Originaldokumente/` setzen, bei der Hauptdatei in `original.md`, bei einer separaten Anlage in ihrer eigenen Markdown-Datei. Fundstelle oder PDF-Seite nennen, keine Unterschriftenbilder oder Namen für den Hinweis übernehmen. Leere Unterschriftsfelder und vollständig geschwärzte Unterschriften lösen keinen Hinweis aus.
-
-**Offizielle Stelle:**
-
-> [!NOTE]
-> Die offiziell veröffentlichte PDF enthält sichtbare Unterschriften auf PDF-Seite … . Sie sind nicht Teil der Transkription.
-
-**FragDenStaat:**
-
-> [!WARNING]
-> Die öffentlich freigegebene FragDenStaat-Fassung enthält sichtbare Unterschriften auf PDF-Seite … . Vor der Ablage eine geschwärzte öffentliche Fassung suchen und prüfen, ob eine unveränderte Kopie weiterveröffentlicht werden kann.
-
-Ein Hinweis ersetzt weder die Prüfung des Schutzbedarfs noch die Prüfung der Nachnutzungsgrundlage. Ist die öffentliche Weiterveröffentlichung der konkreten Datei nicht ausreichend geklärt, nur die geprüfte Quelle verlinken.
