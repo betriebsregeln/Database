@@ -236,8 +236,9 @@
       "import": {
         "status": "importiert",
         "dokument_id": "br1682",
-        "haupttext_status": "nur_titel"
-      }
+        "haupttext_status": "nur_original"
+      },
+      "hinweis": "Amtliches Original gefunden. Nr. 2 und Anlage 1 belegen die Zuordnung zum Amt für Migration als fachlicher Leitstelle."
     },
     {
       "nr": 14,
