@@ -1,51 +1,70 @@
 # Betriebsregeln importieren
 
-Dieser Leitfaden beschreibt das Format und den vorgesehenen Ablauf. Er aktiviert noch keinen Import und ändert keine bestehenden Dokument-IDs.
+Dieser Leitfaden beschreibt das Format im Repository. Die Website importiert daraus noch nicht automatisch.
 
-## Wo kommt was hin?
+## 1. Was liegt vor?
 
-| Inhalt | Ablage |
+Suche zuerst auf offiziellen Seiten und bei FragDenStaat nach dem Volltext und bereits gestellten Anfragen. Prüfe, ob Quelle, Stelle und Fassung zusammenpassen.
+
+| Was du hast | Was du einträgst | Beispiel |
+| --- | --- | --- |
+| Nur den Titel | `dokumentstatus: nur_titel`, `titelquelle` und `online_recherche_am`. Markdown enthält nur YAML, `text_markdown` in JSON bleibt leer. Kein Originalordner und keine erfundene Transkription. | [br3: Protokollkleidung](Vereinbarungen/br3/dokument.md) |
+| Das Original, aber keinen abgeglichenen Text | `original` und `originaldatei` erfassen. Den Textbereich leer lassen und keinen Transkriptionsstatus setzen. | Eine verlinkte PDF ist kein Transkript. |
+| Einen geprüften Lesetext | Wortgetreuen Text unter dem YAML eintragen. Im Transkriptionsstatus angeben, welche Teile geprüft sind und welche fehlen. | [br1: Ortsflexibles Arbeiten](Vereinbarungen/br1/dokument.md) |
+
+## 2. Wo kommt es hin?
+
+- **Ein Ordner pro Regel:** `Vereinbarungen/br1/` oder `Weisungen/br4/`. Die `dokument_id` entspricht dem Ordnernamen, ist repo-weit eindeutig und bleibt gleich, wenn ein Volltext oder eine neue Fassung hinzukommt. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen. Tarifverträge haben noch keinen eigenen Import.
+- **Zwei Dateien:** In `dokument.md` steht oben YAML zwischen zwei Zeilen mit `---`. `dokument.json` daraus erzeugen: `schema_version`, `metadaten` (das YAML), `text_markdown` (der Text unter dem YAML) und `bilder` (Liste relativer Bildpfade). Nicht unabhängig voneinander pflegen. Die [Dokumentvorlage](Vorlagen/dokument.md) zeigt die Grundstruktur.
+- **Originale und Anlagen:** In `Originaldokumente/` gehören öffentliche Originaldateien von offiziellen Stellen oder FragDenStaat, sofern ihre Nachnutzung vertretbar ist. Andernfalls eine Markdown-Verweisdatei anlegen. Ein PDF bytegleich ablegen und per SHA-256 prüfen. Eine bearbeitete Datei nicht als unverändertes Original bezeichnen. Externe FragDenStaat-Dateilinks führen nur zur **Dokumentvorschau**, nie zum Direktdownload. Fehlt eine verifizierte Vorschau, den öffentlichen Vorgang separat verlinken.
+- **Anlagen im Text:** Nach dem Haupttext in Originalreihenfolge, jeweils etwa als `## Anlage 2`. Vordrucke nur mit ihrem Namen zur Datei oder Verweisdatei in `Originaldokumente/` verlinken. Leseanlagen und Glossar wortgetreu im selben Markdown und JSON übernehmen. Anlagen im Haupt-PDF über die PDF-Seiten referenzieren statt die Datei zu kopieren. [Beispiel mit Anlagen: br2](Vereinbarungen/br2/dokument.md).
+- **Text und Bilder:** Wortlaut, Überschriften, Nummerierung und Reihenfolge erhalten; Inhaltsverzeichnisse auslassen, auch bei Anlagen. GitHub erzeugt die Gliederung aus den Überschriften. Logos und Unterschriften nicht transkribieren oder als einzelne Bilder ablegen. Freigegebene Abbildungen mit Beleg und Alternativtext relativ aus `bilder/` verlinken. Keine Daten unter Schwärzungen oder privaten Sicherungen übernehmen. Bei sichtbaren Unterschriften im Original einen Markdown-Hinweis in der Verweisdatei setzen: amtliche Quelle `[!NOTE]`, FragDenStaat `[!WARNING]`. Bei FragDenStaat zuerst eine öffentlich geschwärzte Fassung suchen. Ein Hinweis ersetzt keine Prüfung für die Weiterveröffentlichung.
+
+### YAML-Felder zum Nachschlagen
+
+| Feld | Inhalt |
 | --- | --- |
-| Dienst-, Rahmen- und Betriebsvereinbarungen | `Vereinbarungen/<dokument_id>/` |
-| Dienstanweisungen und andere Weisungen | `Weisungen/<dokument_id>/` |
-| Tarifverträge | Eigener Typ `tarifvertrag` vorgesehen; Ordner und Import dafür sind noch nicht eingerichtet. |
-| Vorlage und Doku | Außerhalb der Dokumentordner; werden nicht importiert. |
+| `dokument_id`, `art`, `titel`, `sprache` | Ordner-ID, `vereinbarung` oder `weisung`, Originaltitel und Sprachcode (z. B. `de`). |
+| `gilt_fuer` | Mindestens die Stelle, von der die Regel oder ihre Namenslistennennung stammt. Je Stelle: `fragdenstaat_id`, `begruendung`, `fundstelle`, ggf. `hinweis` zum ungeprüften Geltungsumfang. Weitere Stellen nur mit ausdrücklichem Beleg; keine Vererbung aus dem Organisationsbaum. |
+| `bereitgestellt_von` | Optional: FragDenStaat-ID der Stelle, die diese Fassung bereitgestellt hat. Kein Nachweis der heutigen Geltung. |
+| `titelquelle` | Bei einem bloßen Titel: `url`, `art`, `stelle`, `fragdenstaat_id`, ggf. `stand`. |
+| `original`, `originaldatei` | Quellenlink zur exakten Fassung. Der Dateieintrag enthält `status: abgelegt` oder `nur_verlinkt` sowie das tatsächliche `abrufdatum`. Bei Ablage kommen `datei` (relativ) und `sha256` hinzu, sonst `hinweis` zum Grund. `freigabequelle` kann die Herausgabe belegen, ist aber keine automatische Lizenz. |
+| `anlagen` | Je Anlage: `nummer` als Zeichenkette, `name`, `quelle`, `abrufdatum`, `art`, `status`, relativer Pfad `datei`. Fehlt eine Anlage, die Lücke nennen und keinen Abruf erfinden. |
+| `transkription` | Nur bei abgeglichenem Text: `status: haupttext_vollständig` oder `teilweise` und Hinweis zum Umfang. |
+| Weitere Felder | `website_dokument_id` erhält eine alte Website-Zuordnung. Unterzeichnung, Inkrafttreten, Fundstelle und Evaluationen nur mit Beleg eintragen; Planung und Durchführung trennen. `heutige_geltung` sonst `ungeprüft`. Datumswerte als Zeichenketten im Format `'JJJJ-MM-TT'`. |
 
-Jeder Dokumentordner enthält **eine** `dokument.md`, **eine** daraus erzeugte `dokument.json` sowie die nachnutzbare Originaldatei, sofern vorhanden (`Originaldokumente/original.pdf` bei PDF-Quellen). Im Unterordner `Originaldokumente/` liegen das Hauptdokument und seine Anlagen oder deren Verweisdateien. Bei Bedarf kommt `bilder/` hinzu. Der Ordnername entspricht exakt `dokument_id`, zum Beispiel `br1`. Diese ID wird repo-weit nur einmal vergeben (`br1`, `br2`, …), unabhängig von der Dokumentart. Für eine neue Fassung desselben Dokuments bleibt sie unverändert. Die bereitstellende Stelle ändert den Pfad nicht und ist die Mindestzuordnung in `gilt_fuer`. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen.
+## 3. Wie verlinke ich Anfragen?
 
-## YAML: Was muss rein?
+**Eine Anfrage einmal erfassen, Ergebnisse je Ziel.** Unter `anfragen` steht jede öffentliche FragDenStaat-Anfrage mit Vorgangslink und, wenn bekannt, `gestellt_am`. `ziele` nennt das `hauptdokument` und/oder einzelne Anlagen, z. B. `anlage-2` oder `anlage-2a`. Die Nummer entspricht der Anlage in `anlagen` oder einer eindeutig belegten, fehlenden Anlage.
 
-Das YAML steht zwischen zwei Zeilen mit `---` am Dateianfang. Danach kommt der wortgetreue Text. Die [Vorlage](Vorlagen/dokument.md) zeigt lauffähige Beispieldaten zur [BMJ-Vereinbarung](Vereinbarungen/br1/dokument.md).
+- Pro Ziel das Ergebnis festhalten: `offen`, `geliefert`, `teilweise_geliefert`, `nicht_mitgeliefert`, `abgelehnt` oder `ungeklaert`. Bei einer Antwort erst prüfen, welche Teile wirklich enthalten sind. Eine reine Empfangsbestätigung lässt das Ziel offen. Ohne klare Zuordnung nichts raten.
+- `geprueft_am` dokumentiert den letzten Abgleich; `fundstelle` kann zur konkreten Antwort oder Dokumentvorschau führen. Gekürzte Vorgangslinks und Weiterleitungen nicht doppelt erfassen. Eine Namensliste bleibt `titelquelle`, nicht Volltextanfrage.
+- **Verfügbarkeit und Antwort sind getrennt.** Eine Ablehnung oder eine laufende Anfrage nimmt einem anderswo öffentlich verfügbaren Original nicht seinen Status. Eine Lieferung allein ist noch kein öffentlich lesbarer Volltext: Erst die verifizierte, öffentlich zugängliche Fassung als Original verlinken. Keine private Anfrage oder nichtöffentliche Antwort importieren. Beim Import nichts absenden.
 
-| Feld | Regel |
-| --- | --- |
-| `dokument_id` | Muss vorhanden, repo-weit eindeutig und stabil sein, etwa `br1`. Sie muss dem Ordnernamen entsprechen. Nicht umnummerieren oder wiederverwenden. |
-| `website_dokument_id` | Optionaler Verweis auf eine bereits vorhandene Website-ID. So kann der spätere Import bestehende Website-URLs erhalten. Nicht als neue Repo-ID verwenden. |
-| `art`, `titel`, `sprache` | `vereinbarung` oder `weisung`; Titel aus der Vorlage; Sprachcode wie `de`. |
-| `bereitgestellt_von` | Optional: positive numerische FragDenStaat-ID der Stelle, die diese Fassung bereitgestellt hat. Es dokumentiert die Herkunft der Fassung, nicht den persönlichen Geltungsbereich oder die heutige Geltung. |
-| `gilt_fuer` | Mindestens die Stelle eintragen, von der die Betriebsregel oder ihre bestätigte Namenslistennennung stammt. Je Stelle `fragdenstaat_id`, `begruendung` und `fundstelle` angeben. Ist nur die Herkunft belegt, diese als Grundlage nennen und den ungeprüften Geltungsumfang in `hinweis` festhalten. Weitere Stellen nur mit ausdrücklichem Beleg ergänzen; keine Vererbung aus dem Organisationsbaum. |
-| `original`, optional `freigabequelle` | Öffentlicher Link zur exakten Originalfassung. Bei FragDenStaat-PDFs ausschließlich die Dokumentvorschau verwenden, z. B. `https://fragdenstaat.de/dokumente/…/`, bei einer Fundstelle mit `?page=…`. `freigabequelle` kann separat auf den Vorgang verweisen; das belegt die Herausgabe, nicht automatisch eine Lizenz. |
-| 'titelquelle' |
-| `originaldatei` | Separater Eintrag mit `status` (`abgelegt` oder `nur_verlinkt`) und `abrufdatum` (ISO-Datum des tatsächlichen Abrufs). Bei `abgelegt` auch `datei` (relativ zum Dokumentordner) und `sha256` angeben; bei `nur_verlinkt` stattdessen den Grund als `hinweis` festhalten. `original` bleibt der öffentliche Quellenlink. |
-| `anlagen` | Jede ins Dokument übernommene oder verlinkte Anlage hat einen Eintrag: `nummer` (als Zeichenkette, z. B. `'2a'`), `name`, `quelle`, `abrufdatum`, `art`, `status` und den relativen Pfad `datei` im Ordner `Originaldokumente/`. `abrufdatum` ist das Datum des tatsächlichen Abrufs, nicht das Datum des Originals. |
-| `transkription.status` | Für den Pilot: `haupttext_vollständig` oder `teilweise`. Im Hinweis kenntlich machen, welche Teile fehlen oder nur verlinkt sind. Ein bekannter Titel oder ein PDF-Link allein ist kein Transkript. |
+### Beispiel: Zwei Anfragen, unterschiedliche Ergebnisse
 
-**FragDenStaat: ein Dokumentlink, kein Download.** Diese Regel gilt für externe Quellenlinks zu Hauptdokumenten und Anlagen, für Markdown und JSON sowie für die spätere Website-Anzeige. Die zulässige Kopie im Repository wird separat über `originaldatei` erfasst, nicht als zusätzlicher Downloadlink für die Website. Keine direkten Links auf `.pdf`-Anhänge, `media.frag-den-staat.de` oder Download-Endpunkte ergänzen. Führt ein Link direkt zum Download oder lässt sich für die genaue Fassung keine öffentliche Vorschau verifizieren, den Vorschau-Link offenlassen und den Vorgang separat kennzeichnen; keinen Datei-Link als Ersatz eintragen.
+Fiktive Vorgänge: Erst wird nur das Hauptdokument mitgeschickt, später auch Anlage 2.
 
-**Wenn belegt, ergänzen:** Fassung, `unterzeichnet_am`, `inkrafttreten`, `fundstelle_inkrafttreten`, `heutige_geltung` (sonst `ungeprüft`) und `evaluationen`. Kalenderdaten als Zeichenketten im Format `'JJJJ-MM-TT'`. Bei einer geplanten Evaluation Gegenstand, Fundstelle und belegte Frist erfassen; wenn der Fristbeginn nicht ausdrücklich belegt ist, kein Datum errechnen. Planung und tatsächliche Durchführung getrennt halten.
+```yaml
+anfragen:
+- url: https://example.invalid/anfrage/1/
+  gestellt_am: '2026-01-10'
+  ziele:
+  - ziel: hauptdokument
+    ergebnis: geliefert
+  - ziel: anlage-2
+    ergebnis: nicht_mitgeliefert
+- url: https://example.invalid/anfrage/2/
+  gestellt_am: '2026-02-10'
+  ziele:
+  - ziel: anlage-2
+    ergebnis: geliefert
+```
 
-## Wenn nur der Titel bekannt ist
+[Realer Eintrag mit offener Anfrage: br3](Vereinbarungen/br3/dokument.md). Das alte Feld `volltext_anfrage` durch einen Eintrag unter `anfragen` mit Ziel `hauptdokument` ersetzen. Unbekannte Ergebnisse als `ungeklaert` behandeln.
 
-Nach der Onlinesuche in offiziellen Quellen und auf FragDenStaat einen normalen Ordner mit stabiler `dokument_id` anlegen, aber `dokumentstatus: nur_titel` setzen. Unter `titelquelle` den Beleg für den Titel (`url`, `art`, `stelle`, `fragdenstaat_id`, optional `stand`) und separat das Prüfdatum als `online_recherche_am` angeben. Eine vorhandene Volltextanfrage unter `volltext_anfrage` verlinken; keine zweite Anfrage anstoßen. Die Stelle, die den Titel in ihrer eigenen Namensliste bestätigt hat, mindestens unter `gilt_fuer` eintragen. Dazu die Namensliste als Fundstelle und die nicht geprüften Geltungsdetails im Hinweis festhalten.
+## Vor dem Import prüfen
 
-Die Markdown-Datei besteht nur aus dem YAML-Block. Titel, Status, Quellen und gegebenenfalls die Volltextanfrage stehen ausschließlich in den Metadaten. Unterhalb des YAML-Blocks stehen weder Überschrift noch Hinweis oder Linkliste. In JSON bleibt `text_markdown` leer (`""`). Ohne Original und ohne bekannte Anlagen entfallen `original`, `originaldatei`, `transkription`, `anlagen` und der Ordner `Originaldokumente/`. Ein künftiger Website-Import darf so einen Eintrag nicht als öffentlich lesbare Betriebsregel oder als Transkription mitzählen. Wenn der Volltext später vorliegt, dieselbe ID weiterverwenden. [Pilot: br3](Vereinbarungen/br3/dokument.md).
-
-## Vom Original zur Website
-
-1. **Quelle prüfen.** In `Originaldokumente/` nur öffentlich abrufbare Dateien einer offiziellen Stelle oder öffentlich freigegebene Anhänge auf FragDenStaat ablegen. Exakte Fassung, Herausgeber, Anlagen und Abruf prüfen. Nur Material mit nachvollziehbarer Nachnutzungsgrundlage ins öffentliche Repo übernehmen. Die exakt geprüfte veröffentlichte Fassung bytegleich speichern und per SHA-256 prüfen. Keine privaten Sicherungen, Zugangsdaten oder Daten unter Schwärzungen übernehmen. Sichtbare Unterschriften im Original wie unten beschrieben prüfen und kennzeichnen. Logos und Unterschriften werden weder transkribiert noch als separate Bilder gespeichert. Wenn die unveränderte Datei nicht öffentlich abgelegt werden kann, einen Originalverweis als `Originaldokumente/original.md` hinterlegen; eine bearbeitete PDF niemals als unverändertes Original kennzeichnen. Anlagen, die bereits im Original-PDF enthalten sind, über ihren Seitenbereich referenzieren statt das gesamte PDF je Anlage zu duplizieren. Separat veröffentlichte, nachnutzbare Originalanlagen unter `Originaldokumente/` ablegen.
-2. **Datei anlegen.** Vorlage kopieren, Beispieldaten ersetzen, Originalwortlaut abgleichen. Layout kann sich ändern, Wortlaut und Gliederung nicht. Inhaltsverzeichnisse aus der Vorlage weglassen, auch in Leseanlagen und auch, wenn sie sich über mehrere Seiten erstrecken. Die eigentlichen Kapitel- und Abschnittsüberschriften, ihre Nummern und Reihenfolge bleiben erhalten. GitHub erzeugt daraus die klickbare Gliederung. Abgleichhinweise getrennt vom Originaltext lassen.
-3. **Anlagen ans Textende.** Für jede übernommene Anlage einen eigenen Abschnitt `## Anlage 1`, `## Anlage 2` usw. und eine Datei in `Originaldokumente/` neben der Originaldatei bzw. dem Originalverweis anlegen. Unter einem Vordruck steht nur der verlinkte Name der Anlage; das Ziel ist die Datei in `Originaldokumente/`. Wenn das Original nicht ins öffentliche Repo übernommen werden kann, ist diese Datei ein Verweis zur amtlichen Fundstelle, keine Kopie. Bei FragDenStaat führt der Verweis nur zur Vorschau. Leseanlagen und Glossare stehen wortgetreu im Abschnitt der gemeinsamen Markdown-Datei und im daraus erzeugten JSON. Ihr Eintrag in `Originaldokumente/` verweist auf diesen Abschnitt, ohne den Volltext zu duplizieren. Fehlende Anlagen getrennt kennzeichnen; keinen Abruf erfinden. Vor einem vorausgefüllten Anfragelink nach einem öffentlichen Original oder einer laufenden Anfrage suchen. Beim Import wird nichts abgesendet.
-4. **Bilder relativ verlinken.** Nur freigegebene Bilder in `bilder/` ablegen, z. B. `![Beschreibung](bilder/ablauf.png)`. Originalfundstelle und Nachnutzungsbeleg festhalten. Keine neu gezeichnete Grafik als Original ausgeben.
-5. **JSON aus Markdown erzeugen.** Der vorhandene Pilot nutzt `schema_version`, `metadaten`, `text_markdown` und `bilder`. `metadaten` spiegelt das YAML, `text_markdown` den Text nach dem YAML, `bilder` enthält die relativen Pfade. Beide Dateien zusammen ändern, nie getrennt von Hand pflegen.
-6. **Vor der Übernahme prüfen.** Eindeutige ID, gültiges YAML, gleiche Daten in Markdown und JSON, bekannte FragDenStaat-IDs, bereitstellende bzw. titelbestätigende Stelle in `gilt_fuer`, belegte Begründung und Fundstelle je Zuordnung, funktionierende Original- und Bilderlinks sowie vorhandene relative Dateipfade und passende SHA-256-Werte für abgelegte Originale. Zuerst eine Vorschau prüfen. Die Website soll das Dokument einmal über seine ID verwalten und bei jeder belegten Stelle aus `gilt_fuer` anzeigen, ohne zusätzliche Kopien. Bestehende URLs erhalten; fehlgeschlagene Prüfungen dürfen den letzten gültigen Stand nicht überschreiben.
-
+- ID, YAML und JSON stimmen überein; alle relativen Pfade und Quellenlinks funktionieren.
+- Titel ohne Volltext zählen nicht als öffentlich lesbare Betriebsregeln oder Transkriptionen.
+- Für die spätere Website gilt: Originalvorschau zuerst, Anfragen je Hauptdokument oder Anlage standardmäßig eingeklappt. Bestehende URLs erhalten. Bei einem Fehler den letzten gültigen Stand nicht überschreiben.
