@@ -6,20 +6,22 @@ titel: Dienstvereinbarung zum Schutz der Nichtraucherinnen und Nichtraucher und 
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 4020
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 4020
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
 original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
 fassung: 18. Dezember 2007
 transkription:
-  hinweis: Transkription der historischen Fassung vom 18. Dezember 2007. Logo, Stempel, Unterschriftsblöcke und wiederkehrende
-    Fußzeilen sind weggelassen; Zeilenumbrüche wurden angepasst. Das Original enthält keine Anlagen. Es gibt eine neuere Fassung
-    von 2018; welche Fassung heute gilt, wurde nicht geprüft.
+  hinweis: Transkription der historischen Fassung vom 18. Dezember 2007. Logo, Stempel, Unterschriftsblöcke und wiederkehrende Fußzeilen sind weggelassen; Zeilenumbrüche wurden angepasst. Das Original enthält keine Anlagen. Es gibt eine neuere Fassung von 2018; welche Fassung heute gilt, wurde nicht geprüft.
 anlagen: []
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
 ---
 
 [Fundstelle anzeigen](https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf)

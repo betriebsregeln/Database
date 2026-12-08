@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/dienstanweisunganweisung-sda1010/612106/anhang/SDA1010.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstanweisunganweisung-sda1010/#nachricht-612106",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "geschaeftsanweisung",
+    "regeltyp_sicherheit": "sicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstanweisunganweisung-sda1010/"
+    }
   },
   "text_markdown": "",
   "bilder": []

@@ -23,4 +23,8 @@ anfragen:
     ziele:
       - ziel: "hauptdokument"
         ergebnis: "ungeklaert"
+regeltyp: rahmendienstvereinbarung
+regeltyp_sicherheit: sicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-24/
 ---

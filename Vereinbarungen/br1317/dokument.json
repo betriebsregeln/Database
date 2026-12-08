@@ -19,7 +19,12 @@
     "original": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/Dienstvereinbarung_Videou%CC%88berwachung_zw._Charite%CC%81_und_GPR_der_Charite%CC%81.pdf",
     "original_status": "nur_verlinkt",
     "original_abrufdatum": "2026-12-08",
-    "fassung": "2016"
+    "fassung": "2016",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/Dienstvereinbarung_Videou%CC%88berwachung_zw._Charite%CC%81_und_GPR_der_Charite%CC%81.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

@@ -6,10 +6,10 @@ titel: Dienstvereinbarung zur Suchtkrankenhilfe und Suchtprävention in der Dien
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 3989
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://fragdenstaat.de/dokumente/274877-dvsucht_geschwaerzt/
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 3989
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://fragdenstaat.de/dokumente/274877-dvsucht_geschwaerzt/
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://fragdenstaat.de/dokumente/274877-dvsucht_geschwaerzt/
 original_status: nur_verlinkt
@@ -17,16 +17,18 @@ original_abrufdatum: '2026-12-08'
 fassung: 24. Februar 1999
 freigabequelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/
 transkription:
-  hinweis: Transkription der öffentlich zugänglichen, geschwärzten Fassung vom 24. Februar 1999. Unterschriftsblöcke sind
-    weggelassen; Zeilenumbrüche wurden angepasst. Das Inhaltsverzeichnis wurde ausgelassen; die Nummern im Haupttext bleiben
-    unverändert. Die heutige Geltung wurde nicht geprüft.
+  hinweis: Transkription der öffentlich zugänglichen, geschwärzten Fassung vom 24. Februar 1999. Unterschriftsblöcke sind weggelassen; Zeilenumbrüche wurden angepasst. Das Inhaltsverzeichnis wurde ausgelassen; die Nummern im Haupttext bleiben unverändert. Die heutige Geltung wurde nicht geprüft.
 anlagen:
-- nummer: ''
-  name: Interventionskette
-  quelle: https://fragdenstaat.de/dokumente/274877-dvsucht_geschwaerzt/?page=9
-  abrufdatum: '2026-12-08'
-  art: lesetext
-  status: transkribiert
+  - nummer: ''
+    name: Interventionskette
+    quelle: https://fragdenstaat.de/dokumente/274877-dvsucht_geschwaerzt/?page=9
+    abrufdatum: '2026-12-08'
+    art: lesetext
+    status: transkribiert
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/dokumente/274877-dvsucht_geschwaerzt/
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/dokumente/274877-dvsucht_geschwaerzt/)

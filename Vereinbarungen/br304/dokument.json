@@ -34,7 +34,12 @@
           }
         ]
       }
-    ]
+    ],
+    "regeltyp": "rahmendienstvereinbarung",
+    "regeltyp_sicherheit": "sicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-24/"
+    }
   },
   "text_markdown": "",
   "bilder": []

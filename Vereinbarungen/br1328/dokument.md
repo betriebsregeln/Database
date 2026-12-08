@@ -6,19 +6,21 @@ titel: Dienstvereinbarung zum Umgang mit Konflikten
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 4020
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 4020
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
 original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
 transkription:
-  hinweis: Transkription der unterschriebenen Fassung vom 28. April 2023. Logo und Unterschriftsblöcke sind weggelassen; auf
-    der Unterschriftsseite ist nur das Datum übernommen. Zeilenumbrüche wurden angepasst. Das Original enthält keine Anlagen.
-    Die heutige Geltung wurde nicht geprüft.
+  hinweis: Transkription der unterschriebenen Fassung vom 28. April 2023. Logo und Unterschriftsblöcke sind weggelassen; auf der Unterschriftsseite ist nur das Datum übernommen. Zeilenumbrüche wurden angepasst. Das Original enthält keine Anlagen. Die heutige Geltung wurde nicht geprüft.
 anlagen: []
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
 ---
 
 [Fundstelle anzeigen](https://www.fid.uni-hamburg.de/dv-konflikte.pdf)

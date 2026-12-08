@@ -19,7 +19,12 @@
     "original": "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulrecht/Downloads/Rechtsquellen/Dienstvereinbarung_Endgeraete_LK.pdf?__blob=publicationFile&v=1",
     "original_status": "nur_verlinkt",
     "original_abrufdatum": "2026-12-08",
-    "fassung": "4. April 2025"
+    "fassung": "4. April 2025",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulrecht/Downloads/Rechtsquellen/Dienstvereinbarung_Endgeraete_LK.pdf?__blob=publicationFile&v=1"
+    }
   },
   "text_markdown": "",
   "bilder": []
