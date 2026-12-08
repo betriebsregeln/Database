@@ -6,10 +6,10 @@ titel: Dienstvereinbarung zur Fort- und Weiterbildung der Beschäftigten des Tec
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 4020
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 4020
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
 original_status: nur_verlinkt
@@ -17,13 +17,15 @@ original_abrufdatum: '2026-12-08'
 fassung: 09.02.2016
 freigabequelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/
 transkription:
-  hinweis: Transkription der geschwärzten Fassung. Logo, Siegel, wiederkehrende Kopfzeilen und Unterschriftsblöcke sind weggelassen;
-    Zeilenumbrüche wurden angepasst. Fußnote 1 und das im Text genannte Antragsformular fehlen in der Vorlage. Die heutige
-    Geltung wurde nicht geprüft.
+  hinweis: Transkription der geschwärzten Fassung. Logo, Siegel, wiederkehrende Kopfzeilen und Unterschriftsblöcke sind weggelassen; Zeilenumbrüche wurden angepasst. Fußnote 1 und das im Text genannte Antragsformular fehlen in der Vorlage. Die heutige Geltung wurde nicht geprüft.
 anlagen:
-- nummer: '1'
-  name: Antrag auf Genehmigung einer Fortbildung/Weiterbildung
-  status: fehlt
+  - nummer: '1'
+    name: Antrag auf Genehmigung einer Fortbildung/Weiterbildung
+    status: fehlt
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf)

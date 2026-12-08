@@ -6,34 +6,36 @@ titel: Dienstvereinbarung über den Betrieb der Software „CampusNET“
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 4020
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-campusnet.pdf
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 4020
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-campusnet.pdf
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://www.tvpr.uni-hamburg.de/dokumente/dv-campusnet.pdf
 original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
 transkription:
-  hinweis: Alle sieben Seiten des Haupttexts sind transkribiert. Die in § 2 genannten Anlagen 1 bis 5 sind im veröffentlichten
-    PDF nicht enthalten. Der Unterschriftsblock ist weggelassen; Zeilenumbrüche wurden angepasst. Die heutige Geltung wurde
-    nicht geprüft.
+  hinweis: Alle sieben Seiten des Haupttexts sind transkribiert. Die in § 2 genannten Anlagen 1 bis 5 sind im veröffentlichten PDF nicht enthalten. Der Unterschriftsblock ist weggelassen; Zeilenumbrüche wurden angepasst. Die heutige Geltung wurde nicht geprüft.
 anlagen:
-- nummer: '1'
-  name: Produktbeschreibung
-  status: fehlt
-- nummer: '2'
-  name: Datenschutzkonzept
-  status: fehlt
-- nummer: '3'
-  name: Positivkatalog
-  status: fehlt
-- nummer: '4'
-  name: Rollen und Rechte
-  status: fehlt
-- nummer: '5'
-  name: Darstellung der Schnittstellen
-  status: fehlt
+  - nummer: '1'
+    name: Produktbeschreibung
+    status: fehlt
+  - nummer: '2'
+    name: Datenschutzkonzept
+    status: fehlt
+  - nummer: '3'
+    name: Positivkatalog
+    status: fehlt
+  - nummer: '4'
+    name: Rollen und Rechte
+    status: fehlt
+  - nummer: '5'
+    name: Darstellung der Schnittstellen
+    status: fehlt
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-campusnet.pdf
 ---
 
 [Fundstelle anzeigen](https://www.tvpr.uni-hamburg.de/dokumente/dv-campusnet.pdf)

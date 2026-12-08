@@ -6,26 +6,29 @@ titel: Dienstvereinbarung über die Pilotierung der KI-Plattform ITZBund im BMDS
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 51919
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 51919
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
 original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
 transkription:
-  hinweis: Transkription des veröffentlichten, geschwärzten Haupttexts. Seiten- und Zeilenlayout wurden angepasst. Die Unterschriftsblöcke
-    sind nicht übernommen. Die beiden im Text genannten Anlagen sind im verlinkten Original nicht enthalten.
+  hinweis: Transkription des veröffentlichten, geschwärzten Haupttexts. Seiten- und Zeilenlayout wurden angepasst. Die Unterschriftsblöcke sind nicht übernommen. Die beiden im Text genannten Anlagen sind im verlinkten Original nicht enthalten.
 anlagen:
-- nummer: ''
-  name: Barrierefreiheitserklärung
-  status: fehlt
-  kennung: benannte-anlage-1
-- nummer: ''
-  name: Datenschutzkonzept
-  status: fehlt
-  kennung: benannte-anlage-2
+  - nummer: ''
+    name: Barrierefreiheitserklärung
+    status: fehlt
+    kennung: benannte-anlage-1
+  - nummer: ''
+    name: Datenschutzkonzept
+    status: fehlt
+    kennung: benannte-anlage-2
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/)
