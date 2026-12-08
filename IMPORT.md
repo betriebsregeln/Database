@@ -1,0 +1,38 @@
+# Betriebsregeln importieren
+
+Dieser Leitfaden beschreibt das Format und den vorgesehenen Ablauf. Er aktiviert noch keinen Import und ändert keine bestehenden Dokument-IDs.
+
+## Wo kommt was hin?
+
+| Inhalt | Ablage |
+| --- | --- |
+| Dienst-, Rahmen- und Betriebsvereinbarungen | `Vereinbarungen/<Quellstellen-ID>-<Kurztitel>/` |
+| Dienstanweisungen und andere Weisungen | `Weisungen/<Quellstellen-ID>-<Kurztitel>/` |
+| Tarifverträge | Eigener Typ `tarifvertrag` vorgesehen; Ordner und Import dafür sind noch nicht eingerichtet. |
+| Vorlage und Doku | Außerhalb der Dokumentordner; werden nicht importiert. |
+
+Jeder Dokumentordner enthält **eine** `dokument.md`, **eine** daraus erzeugte `dokument.json` und bei Bedarf `bilder/`. Der Kurztitel ist lesbar und eindeutig je Quellstelle. Bestehende Ordnerpfade nicht für spätere Fassungen umbenennen. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen.
+
+## YAML: Was muss rein?
+
+Das YAML steht zwischen zwei Zeilen mit `---` am Dateianfang. Danach kommt der wortgetreue Text. Die [Vorlage](Vorlagen/dokument.md) zeigt lauffähige Beispieldaten zur [BMJ-Vereinbarung](Vereinbarungen/85-ortsflexibles-arbeiten/dokument.md).
+
+| Feld | Regel |
+| --- | --- |
+| `dokument_id` | Muss vorhanden, eindeutig und stabil sein. Vorhandene IDs wie `fds-public-bmj-ortsflexibles-arbeiten` beibehalten, auch wenn Titel oder Pfad sich ändern. Eine fortlaufende Katalognummer wäre ein eigenes Feld; sie ersetzt keine bestehende ID. |
+| `art`, `titel`, `sprache` | `vereinbarung` oder `weisung`; Titel aus der Vorlage; Sprachcode wie `de`. |
+| `quellstelle` | Positive numerische FragDenStaat-ID. Das ist die Stelle, von der die konkrete Fassung zuerst importiert oder erhalten wurde. |
+| `gilt_fuer` | Liste aus `fragdenstaat_id`, `fundstelle` und optional `hinweis`. Jede Zuordnung einzeln belegen. `[]` heißt: noch nicht zugeordnet. Quellstelle und Geltung sind nicht dasselbe. Kein Ableiten aus dem Organisationsbaum. |
+| `original`, optional `freigabequelle` | Öffentlicher Link zur exakten Originalfassung, wenn möglich zur passenden FragDenStaat-Vorschau. `freigabequelle` belegt die Herausgabe, nicht automatisch eine Lizenz. |
+| `transkription.status` | Für den Pilot: `haupttext_vollständig` oder `teilweise`. Im Hinweis kenntlich machen, welche Teile fehlen oder nur verlinkt sind. Ein bekannter Titel oder ein PDF-Link allein ist kein Transkript. |
+
+**Wenn belegt, ergänzen:** Fassung, `unterzeichnet_am`, `inkrafttreten`, `fundstelle_inkrafttreten`, `heutige_geltung` (sonst `ungeprüft`) und `evaluationen`. Kalenderdaten als Zeichenketten im Format `'JJJJ-MM-TT'`. Bei einer geplanten Evaluation Gegenstand, Fundstelle und belegte Frist erfassen; wenn der Fristbeginn nicht ausdrücklich belegt ist, kein Datum errechnen. Planung und tatsächliche Durchführung getrennt halten.
+
+## Vom Original zur Website
+
+1. **Quelle prüfen.** Exakte Fassung, Aussteller, Anlagen und öffentliche Abrufbarkeit prüfen. Nur Material mit nachvollziehbarer Nachnutzungsgrundlage ins öffentliche Repo übernehmen. Keine privaten Sicherungen, Zugangsdaten, ungeschwärzten Namen unter Schwärzungen, Logos oder Unterschriftsblöcke übernehmen.
+2. **Datei anlegen.** Vorlage kopieren, Beispieldaten ersetzen, Originalwortlaut abgleichen. Layout kann sich ändern, Wortlaut und Gliederung nicht. Abgleichhinweise getrennt vom Originaltext lassen.
+3. **Anlagen ans Textende.** Leseanlagen und Glossare in dieselbe Markdown-Datei, nach dem letzten Abschnitt. Vordrucke nur in der Originalfassung verlinken; fehlende Anlagen getrennt kennzeichnen. Vor einem vorausgefüllten Anfragelink nach einem öffentlichen Original oder einer laufenden Anfrage suchen. Beim Import wird nichts abgesendet.
+4. **Bilder relativ verlinken.** Nur freigegebene Bilder in `bilder/` ablegen, z. B. `![Beschreibung](bilder/ablauf.png)`. Originalfundstelle und Nachnutzungsbeleg festhalten. Keine neu gezeichnete Grafik als Original ausgeben.
+5. **JSON aus Markdown erzeugen.** Der vorhandene Pilot nutzt `schema_version`, `metadaten`, `text_markdown` und `bilder`. `metadaten` spiegelt das YAML, `text_markdown` den Text nach dem YAML, `bilder` enthält die relativen Pfade. Beide Dateien zusammen ändern, nie getrennt von Hand pflegen.
+6. **Vor der Übernahme prüfen.** Eindeutige ID, gültiges YAML, gleiche Daten in Markdown und JSON, bekannte FragDenStaat-IDs, funktionierende Original- und Bilderlinks. Zuerst eine Vorschau prüfen. Die Website soll das Dokument einmal über seine ID verwalten und bei jeder belegten Stelle aus `gilt_fuer` anzeigen, ohne zusätzliche Kopien. Bestehende URLs erhalten; fehlgeschlagene Prüfungen dürfen den letzten gültigen Stand nicht überschreiben.
