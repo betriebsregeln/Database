@@ -19,7 +19,12 @@
     "original": "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulrecht/Downloads/Rechtsquellen/Dienstvereinbarung_Digitale_Dienste.pdf?__blob=publicationFile&v=1",
     "original_status": "nur_verlinkt",
     "original_abrufdatum": "2026-12-08",
-    "fassung": "November 2020"
+    "fassung": "November 2020",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulrecht/Downloads/Rechtsquellen/Dienstvereinbarung_Digitale_Dienste.pdf?__blob=publicationFile&v=1"
+    }
   },
   "text_markdown": "",
   "bilder": []

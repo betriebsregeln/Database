@@ -18,7 +18,12 @@
     "heutige_geltung": "ungeprüft",
     "original": "https://www.tuhh.de/t3resources/pr/PR_Dokumente/03_Dienstvereinbarungen/Gebuehrenpflicht_fuer_die_oeffentlichen_Parkflaechen_der_TUHH.pdf",
     "original_status": "nur_verlinkt",
-    "original_abrufdatum": "2026-12-08"
+    "original_abrufdatum": "2026-12-08",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://www.tuhh.de/t3resources/pr/PR_Dokumente/03_Dienstvereinbarungen/Gebuehrenpflicht_fuer_die_oeffentlichen_Parkflaechen_der_TUHH.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

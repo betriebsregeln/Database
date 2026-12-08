@@ -22,7 +22,12 @@
     "original_abrufdatum": "2026-12-08",
     "themen": [
       "arbeitsfoerderung"
-    ]
+    ],
+    "regeltyp": "geschaeftsanweisung",
+    "regeltyp_sicherheit": "sicher",
+    "regeltyp_beleg": {
+      "quelle": "https://www.arbeitsagentur.de/datei/dok_ba025720.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

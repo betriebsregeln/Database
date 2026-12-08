@@ -19,7 +19,12 @@
     "original": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/20201125_DV-Parken_zur_Vero%CC%88ffentlichung.pdf",
     "original_status": "nur_verlinkt",
     "original_abrufdatum": "2026-12-08",
-    "fassung": "Stand: 9. November 2020"
+    "fassung": "Stand: 9. November 2020",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/20201125_DV-Parken_zur_Vero%CC%88ffentlichung.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []
