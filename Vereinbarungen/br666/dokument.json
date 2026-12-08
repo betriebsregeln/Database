@@ -22,7 +22,10 @@
       }
     ],
     "heutige_geltung": "ungeprüft",
-    "online_recherche_am": "2026-12-08"
+    "online_recherche_am": "2026-12-08",
+    "themen": [
+      "mobiles-arbeiten"
+    ]
   },
   "text_markdown": "",
   "bilder": []

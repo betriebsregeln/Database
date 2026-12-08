@@ -5,7 +5,7 @@
     "art": "vereinbarung",
     "titel": "Ergänzungsvereinbarung zu BACom II Fachverfahren „DigiBau mit DigEPlan\"",
     "sprache": "de",
-    "haupttext_status": "nur_titel",
+    "haupttext_status": "nur_original",
     "bereitgestellt_von": 3989,
     "titelquelle": {
       "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
@@ -26,7 +26,8 @@
         "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-ergaenzung-der-vereinbarung-nach-94-hmbpersvg-a-f-fu-10-2005"
       }
     ],
-    "hinweis_zur_quelle": "BACom II mit amtlicher Benennung vereinheitlichen; Zuordnung der ausdrücklich genannten DigiBau/DigEPlan-Fassung prüfen."
+    "hinweis_zur_quelle": "BACom II mit amtlicher Benennung vereinheitlichen; Zuordnung der ausdrücklich genannten DigiBau/DigEPlan-Fassung prüfen.",
+    "original": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-ergaenzung-der-vereinbarung-nach-94-hmbpersvg-a-f-fu-10-2005"
   },
   "text_markdown": "",
   "bilder": []
