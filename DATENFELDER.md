@@ -53,6 +53,7 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `transparenzvorschriften.quelle` | Öffentliches FragDenStaat-Behördenprofil als Beleg für die Zuordnung; technisch gelesen aus `laws` in der [Behörden-API](https://fragdenstaat.de/api/v1/publicbody/). |
 | `transparenzvorschriften.abgerufen_am` | Datum des Datenabrufs (`JJJJ-MM-TT`), kein Inkrafttretensdatum. |
 | `transparenzvorschriften.vorschriften` | Liste der konkreten Vorschriften. Je Eintrag: numerische `fragdenstaat_gesetz_id`, `tag` als Bezeichnung bei FragDenStaat, optional `art` (z. B. `IFG`, `UIG`, `Satzung`) und `quelle` als verlinkte FragDenStaat-Gesetzesseite. Eine leere Liste heißt: Beim Abruf war keine konkrete Vorschrift hinterlegt. Reine Sammelvorlagen, Kontaktangaben und Brieftexte werden nicht übernommen. |
+| `regeltyp_hinweise` | Optionaler Hinweis aus einer Quelle: `regeltyp`, `regeltyp_sicherheit`, `quelle`, bei Bedarf `bemerkung`. Der Hinweis belegt keine Geltung einzelner Regeln und zählt nicht zu „Hat Regeltypen“. |
 | „Hat Regeltypen“ | Kein gespeichertes Feld. Das Frontend soll die Anzeige später aus den zugeordneten Regeln (`gilt_fuer`) und ihrem belegten Typ ableiten. |
 
 Mehr zum [Stellenverzeichnis](Stellen/README.md).
