@@ -11,7 +11,7 @@ Dieser Leitfaden beschreibt das Format und den vorgesehenen Ablauf. Er aktiviert
 | Tarifverträge | Eigener Typ `tarifvertrag` vorgesehen; Ordner und Import dafür sind noch nicht eingerichtet. |
 | Vorlage und Doku | Außerhalb der Dokumentordner; werden nicht importiert. |
 
-Jeder Dokumentordner enthält **eine** `dokument.md`, **eine** daraus erzeugte `dokument.json` sowie die nachnutzbare Originaldatei (`Originaldokumente/original.pdf` bei PDF-Quellen). Im Unterordner `Originaldokumente/` liegen das Hauptdokument und seine Anlagen oder deren Verweisdateien. Bei Bedarf kommt `bilder/` hinzu. Der Ordnername entspricht exakt `dokument_id`, zum Beispiel `br1`. Diese ID wird repo-weit nur einmal vergeben (`br1`, `br2`, …), unabhängig von der Dokumentart. Für eine neue Fassung desselben Dokuments bleibt sie unverändert. Die bereitstellende Stelle kann optional im YAML stehen; sie beeinflusst weder Pfad noch Geltungsbereich. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen.
+Jeder Dokumentordner enthält **eine** `dokument.md`, **eine** daraus erzeugte `dokument.json` sowie die nachnutzbare Originaldatei, sofern vorhanden (`Originaldokumente/original.pdf` bei PDF-Quellen). Im Unterordner `Originaldokumente/` liegen das Hauptdokument und seine Anlagen oder deren Verweisdateien. Bei Bedarf kommt `bilder/` hinzu. Der Ordnername entspricht exakt `dokument_id`, zum Beispiel `br1`. Diese ID wird repo-weit nur einmal vergeben (`br1`, `br2`, …), unabhängig von der Dokumentart. Für eine neue Fassung desselben Dokuments bleibt sie unverändert. Die bereitstellende Stelle kann optional im YAML stehen; sie beeinflusst weder Pfad noch Geltungsbereich. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen.
 
 ## YAML: Was muss rein?
 
@@ -32,6 +32,12 @@ Das YAML steht zwischen zwei Zeilen mit `---` am Dateianfang. Danach kommt der w
 **FragDenStaat: ein Dokumentlink, kein Download.** Diese Regel gilt für externe Quellenlinks zu Hauptdokumenten und Anlagen, für Markdown und JSON sowie für die spätere Website-Anzeige. Die zulässige Kopie im Repository wird separat über `originaldatei` erfasst, nicht als zusätzlicher Downloadlink für die Website. Keine direkten Links auf `.pdf`-Anhänge, `media.frag-den-staat.de` oder Download-Endpunkte ergänzen. Führt ein Link direkt zum Download oder lässt sich für die genaue Fassung keine öffentliche Vorschau verifizieren, den Vorschau-Link offenlassen und den Vorgang separat kennzeichnen; keinen Datei-Link als Ersatz eintragen.
 
 **Wenn belegt, ergänzen:** Fassung, `unterzeichnet_am`, `inkrafttreten`, `fundstelle_inkrafttreten`, `heutige_geltung` (sonst `ungeprüft`) und `evaluationen`. Kalenderdaten als Zeichenketten im Format `'JJJJ-MM-TT'`. Bei einer geplanten Evaluation Gegenstand, Fundstelle und belegte Frist erfassen; wenn der Fristbeginn nicht ausdrücklich belegt ist, kein Datum errechnen. Planung und tatsächliche Durchführung getrennt halten.
+
+## Wenn nur der Titel bekannt ist
+
+Nach der Onlinesuche in offiziellen Quellen und auf FragDenStaat einen normalen Ordner mit stabiler `dokument_id` anlegen, aber `dokumentstatus: nur_titel` setzen. Unter `titelquelle` den Beleg für den Titel (`url`, `art`, `stelle`, `fragdenstaat_id`, optional `stand`) und separat das Prüfdatum als `online_recherche_am` angeben. Eine vorhandene Volltextanfrage unter `volltext_anfrage` verlinken; keine zweite Anfrage anstoßen. Die Namensliste belegt den Titel, aber nicht die heutigen Geltungsdetails; ohne Beleg für den Geltungsbereich bleibt `gilt_fuer: []`.
+
+Die Markdown-Datei enthält nur den Titel, den Hinweis „Name bekannt, Inhalt nicht“ und die Belege. JSON spiegelt diesen redaktionellen Inhalt, keinen Originalwortlaut. Ohne Original und ohne bekannte Anlagen entfallen `original`, `originaldatei`, `transkription`, `anlagen` und der Ordner `Originaldokumente/`. Ein künftiger Website-Import darf so einen Eintrag nicht als öffentlich lesbare Betriebsregel oder als Transkription mitzählen. Wenn der Volltext später vorliegt, dieselbe ID weiterverwenden. [Pilot: br3](Vereinbarungen/br3/dokument.md).
 
 ## Vom Original zur Website
 
