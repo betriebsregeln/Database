@@ -4,10 +4,11 @@ website_dokument_id: fds-public-bmj-ortsflexibles-arbeiten
 art: vereinbarung
 titel: Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
 sprache: de
-quellstelle: 85
+bereitgestellt_von: 85
 gilt_fuer:
 - fragdenstaat_id: 85
   fundstelle: § 1 Abs. 1
+  begruendung: § 1 Abs. 1 erfasst ausdrücklich die Beschäftigten des BMJV.
   hinweis: Alle Beschäftigten des BMJ; für Auszubildende gelten die in § 1 Abs. 1 genannten Voraussetzungen.
 unterzeichnet_am: '2021-11-01'
 inkrafttreten: '2021-11-15'

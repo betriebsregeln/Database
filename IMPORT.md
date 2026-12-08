@@ -11,7 +11,7 @@ Dieser Leitfaden beschreibt das Format und den vorgesehenen Ablauf. Er aktiviert
 | Tarifverträge | Eigener Typ `tarifvertrag` vorgesehen; Ordner und Import dafür sind noch nicht eingerichtet. |
 | Vorlage und Doku | Außerhalb der Dokumentordner; werden nicht importiert. |
 
-Jeder Dokumentordner enthält **eine** `dokument.md`, **eine** daraus erzeugte `dokument.json` und bei Bedarf `bilder/`. Der Ordnername entspricht exakt `dokument_id`, zum Beispiel `br1`. Diese ID wird repo-weit nur einmal vergeben (`br1`, `br2`, …), unabhängig von der Dokumentart. Für eine neue Fassung desselben Dokuments bleibt sie unverändert. Die Quellstelle steht im YAML, nicht im Pfad. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen.
+Jeder Dokumentordner enthält **eine** `dokument.md`, **eine** daraus erzeugte `dokument.json` und bei Bedarf `bilder/`. Der Ordnername entspricht exakt `dokument_id`, zum Beispiel `br1`. Diese ID wird repo-weit nur einmal vergeben (`br1`, `br2`, …), unabhängig von der Dokumentart. Für eine neue Fassung desselben Dokuments bleibt sie unverändert. Die bereitstellende Stelle kann optional im YAML stehen; sie beeinflusst weder Pfad noch Geltungsbereich. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen.
 
 ## YAML: Was muss rein?
 
@@ -22,8 +22,8 @@ Das YAML steht zwischen zwei Zeilen mit `---` am Dateianfang. Danach kommt der w
 | `dokument_id` | Muss vorhanden, repo-weit eindeutig und stabil sein, etwa `br1`. Sie muss dem Ordnernamen entsprechen. Nicht umnummerieren oder wiederverwenden. |
 | `website_dokument_id` | Optionaler Verweis auf eine bereits vorhandene Website-ID. So kann der spätere Import bestehende Website-URLs erhalten. Nicht als neue Repo-ID verwenden. |
 | `art`, `titel`, `sprache` | `vereinbarung` oder `weisung`; Titel aus der Vorlage; Sprachcode wie `de`. |
-| `quellstelle` | Positive numerische FragDenStaat-ID. Das ist die Stelle, von der die konkrete Fassung zuerst importiert oder erhalten wurde. |
-| `gilt_fuer` | Liste aus `fragdenstaat_id`, `fundstelle` und optional `hinweis`. Jede Zuordnung einzeln belegen. `[]` heißt: noch nicht zugeordnet. Quellstelle und Geltung sind nicht dasselbe. Kein Ableiten aus dem Organisationsbaum. |
+| `bereitgestellt_von` | Optional: positive numerische FragDenStaat-ID der Stelle, die diese Fassung bereitgestellt hat. Das Feld sagt nichts darüber aus, für wen die Regel gilt. |
+| `gilt_fuer` | Je Stelle `fragdenstaat_id`, `begruendung` und `fundstelle` angeben; `hinweis` ist optional. Die Begründung erklärt, warum die Regel für diese Stelle gilt. `[]` heißt: Geltungsbereich noch nicht belegt; dann keine Zuordnung auf der Website. Weder aus der bereitstellenden Stelle noch aus dem Organisationsbaum ableiten. |
 | `original`, optional `freigabequelle` | Öffentlicher Link zur exakten Originalfassung, wenn möglich zur passenden FragDenStaat-Vorschau. `freigabequelle` belegt die Herausgabe, nicht automatisch eine Lizenz. |
 | `transkription.status` | Für den Pilot: `haupttext_vollständig` oder `teilweise`. Im Hinweis kenntlich machen, welche Teile fehlen oder nur verlinkt sind. Ein bekannter Titel oder ein PDF-Link allein ist kein Transkript. |
 
@@ -36,4 +36,4 @@ Das YAML steht zwischen zwei Zeilen mit `---` am Dateianfang. Danach kommt der w
 3. **Anlagen ans Textende.** Leseanlagen und Glossare in dieselbe Markdown-Datei, nach dem letzten Abschnitt. Vordrucke nur in der Originalfassung verlinken; fehlende Anlagen getrennt kennzeichnen. Vor einem vorausgefüllten Anfragelink nach einem öffentlichen Original oder einer laufenden Anfrage suchen. Beim Import wird nichts abgesendet.
 4. **Bilder relativ verlinken.** Nur freigegebene Bilder in `bilder/` ablegen, z. B. `![Beschreibung](bilder/ablauf.png)`. Originalfundstelle und Nachnutzungsbeleg festhalten. Keine neu gezeichnete Grafik als Original ausgeben.
 5. **JSON aus Markdown erzeugen.** Der vorhandene Pilot nutzt `schema_version`, `metadaten`, `text_markdown` und `bilder`. `metadaten` spiegelt das YAML, `text_markdown` den Text nach dem YAML, `bilder` enthält die relativen Pfade. Beide Dateien zusammen ändern, nie getrennt von Hand pflegen.
-6. **Vor der Übernahme prüfen.** Eindeutige ID, gültiges YAML, gleiche Daten in Markdown und JSON, bekannte FragDenStaat-IDs, funktionierende Original- und Bilderlinks. Zuerst eine Vorschau prüfen. Die Website soll das Dokument einmal über seine ID verwalten und bei jeder belegten Stelle aus `gilt_fuer` anzeigen, ohne zusätzliche Kopien. Bestehende URLs erhalten; fehlgeschlagene Prüfungen dürfen den letzten gültigen Stand nicht überschreiben.
+6. **Vor der Übernahme prüfen.** Eindeutige ID, gültiges YAML, gleiche Daten in Markdown und JSON, bekannte FragDenStaat-IDs, belegte Begründung und Fundstelle je Geltungszuordnung, funktionierende Original- und Bilderlinks. Zuerst eine Vorschau prüfen. Die Website soll das Dokument einmal über seine ID verwalten und bei jeder belegten Stelle aus `gilt_fuer` anzeigen, ohne zusätzliche Kopien. Bestehende URLs erhalten; fehlgeschlagene Prüfungen dürfen den letzten gültigen Stand nicht überschreiben.
