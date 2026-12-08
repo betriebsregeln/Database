@@ -25,3 +25,7 @@ Unter `namenslisten` gibt es getrennte Einträge für Dienstvorschriften, Dienst
 - `bekannt_seit`: Datum der Auskunft bzw. der dokumentierten Veröffentlichung, nicht das Inkrafttreten.
 - `quelle`: Link zur Auskunft oder Liste.
 - `bemerkung`: Umfang, Begründung und Einschränkungen. Einzelne Titel bleiben außerhalb der Stellendatei.
+
+## Bekannte Regeltypen
+
+`hat_regeltypen` enthält nur belegte Typen (z. B. `dienstvereinbarungen` oder `rahmendienstvereinbarungen`), keine Titel und keine Dokument-IDs. Ein fehlender Typ bedeutet nicht, dass die Stelle keine solchen Regeln hat. Ob alle Titel eines Typs bekannt sind, steht getrennt unter `namenslisten`.
