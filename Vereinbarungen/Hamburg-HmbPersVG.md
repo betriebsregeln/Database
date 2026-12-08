@@ -15,7 +15,7 @@ Keine pauschale Zuordnung zum gesamten Hamburger Stellenverzeichnis. Eine amtlic
 | Nr. | Titel laut BWFG | Amtliche Fundstellen | Hinweis | Regeltyp | Sicherheit der Einstufung | Import |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Zusammenarbeitsvereinbarung | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarung-ueber-die-gestaltung-des-gemeinsamen-verfahrens-zur-verhandlung-und-zum-abschluss-) | Zuordnung zur amtlichen Verfahrensvereinbarung naheliegend, aber die Kurzform allein belegt die Fassung nicht. | | | [br1674](br1674/dokument.md) |
-| 2 | Säule 1 (Digitale Unterstützungsmittel am Bildschirmarbeitsplatz) | Offen |  | | | In der veröffentlichten Zusammenarbeitsvereinbarung ist Säule 1 als eigenes Vorhaben beschrieben. Die gemeinte Fassung ist noch nicht identifiziert. [br1674](br1674/dokument.md) |
+| 2 | Säule 1 (Digitale Unterstützungsmittel am Bildschirmarbeitsplatz) | Offen |  | | | Als Vorhaben bei [br1674](br1674/dokument.md) erfasst. Keine abgeschlossene Fassung bestätigt. |
 | 3 | IT-Rahmenvereinbarung | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/it-rahmenvereinbarung) |  | | | [br1675](br1675/dokument.md) |
 | 4 | IT-Rahmenvereinbarung Teil 1 (Grundsätze für die Einführung von IT-Verfahren) | Offen |  | | | Teil 1 der IT-Rahmenvereinbarung, keine eigene Regel. [br1675](br1675/dokument.md) |
 | 5 | IT-Rahmenvereinbarung Teil 2 (Standardformulierungen) | Offen |  | | | Teil 2 der IT-Rahmenvereinbarung, keine eigene Regel. [br1675](br1675/dokument.md) |

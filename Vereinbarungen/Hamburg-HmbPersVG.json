@@ -42,9 +42,10 @@
       "oeffentliche_fundstellen": [],
       "heutige_geltung": "ungeprueft",
       "import": {
-        "status": "pruefen",
-        "hinweis": "In der veröffentlichten Zusammenarbeitsvereinbarung ist Säule 1 als eigenes Vorhaben beschrieben. Die gemeinte Fassung ist noch nicht identifiziert.",
-        "bezugsregel_id": "br1674"
+        "status": "vorhaben",
+        "hinweis": "Als vorgesehenes Vorhaben direkt bei br1674 erfasst. Eine abgeschlossene Fassung ist nicht bestätigt.",
+        "bezugsregel_id": "br1674",
+        "bezugsfeld": "begleitmaterial"
       }
     },
     {
