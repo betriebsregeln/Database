@@ -45,7 +45,7 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `name`, `zustaendigkeit` | Name der Stelle und Zuständigkeit laut Behördenverzeichnis. |
 | `fragdenstaat_id`, `wikidata_id` | Numerische FragDenStaat-ID und eindeutige Wikidata-Q-ID. Fehlt ein eindeutiger Treffer, bleibt die Wikidata-ID leer. |
 | `zuordnung`, `zuletzt_abgeglichen` | Ergebnis und Datum des Wikidata-Abgleichs. |
-| `namenslisten` | Je Dokumentart getrennt: `alle_titel_bekannt`, `bekannt_seit`, `quelle`, `bemerkung`. `true` heißt Vollständigkeit belegt, `false` nachweislich unvollständig, `null` unbekannt. Das Datum bezeichnet die Auskunft oder dokumentierte Veröffentlichung, nicht das Inkrafttreten. Keine einzelnen Titel speichern. |
+| `namenslisten` | Je Regelart getrennt: `alle_titel_bekannt`, `bekannt_seit`, `quelle`, `bemerkung`. `true` heißt Vollständigkeit belegt, `false` nachweislich unvollständig, `null` unbekannt. Das Datum bezeichnet die Auskunft oder dokumentierte Veröffentlichung, nicht das Inkrafttreten. Keine einzelnen Titel speichern. |
 | „Hat Regeltypen“ | Kein gespeichertes Feld. Das Frontend soll die Anzeige später aus den zugeordneten Regeln (`gilt_fuer`) und ihrem belegten Typ ableiten. |
 
 Mehr zum [Stellenverzeichnis](Stellen/README.md).
