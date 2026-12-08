@@ -117,3 +117,26 @@ anfrage_reaktionen:
 ```
 
 Die Tags sind in der GitHub-Markdown-Datei öffentlich lesbar, aber kein Teil der öffentlichen Anzeige auf Betriebsregeln.org. Browserlokale Redaktionsnotizen werden nicht automatisch veröffentlicht.
+
+### Frühere Anfragen einer Namensliste
+
+`namenslisten.<liste>.anfrage_url` enthält optional den Link zur aktuell geführten öffentlichen Anfrage. `namenslisten.<liste>.alte_anfragen` enthält **nur eine Liste früherer öffentlicher Anfragelinks, ohne Datum und ohne Objekte**. Wird eine neue Anfrage als aktuell gesetzt, bleibt der bisherige Link in `alte_anfragen` erhalten. Derselbe Link soll pro Namensliste nur einmal vorkommen. Die FragDenStaat-Quelle unter einem Nachweis bleibt davon unberührt.
+
+Reaktions-Tags stehen weiterhin einmal pro Stelle und Anfrage unter `anfrage_reaktionen`, verknüpft über dieselbe kanonische URL. Eine Anfrage, eine Ablehnung oder eine Gebührenforderung belegt nicht, dass die Namensliste vollständig ist. Dafür sind ausschließlich die typbezogenen `nachweise` da. Anfragelisten und Reaktions-Tags sind im Markdown sichtbar, werden aber auf Betriebsregeln.org nicht angezeigt.
+
+```yaml
+namenslisten:
+  dienstvereinbarungen:
+    regeltypen:
+      - dienstvereinbarung
+      - rahmendienstvereinbarung
+      - einzelrahmendienstvereinbarung
+    anfrage_url: https://fragdenstaat.de/anfrage/beispiel-aktuell/
+    alte_anfragen:
+      - https://fragdenstaat.de/anfrage/beispiel-zuerst/
+      - https://fragdenstaat.de/anfrage/beispiel-frueher/
+    nachweise: {}
+anfrage_reaktionen:
+  - anfrage_url: https://fragdenstaat.de/anfrage/beispiel-zuerst/
+    reaktionen: [kosten]
+```
