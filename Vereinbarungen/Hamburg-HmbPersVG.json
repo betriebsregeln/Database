@@ -597,7 +597,7 @@
       "import": {
         "status": "importiert",
         "dokument_id": "br1701",
-        "haupttext_status": "nur_titel"
+        "haupttext_status": "nur_original"
       }
     },
     {
@@ -1445,13 +1445,22 @@
       "nr": 81,
       "bereich": "Vereinbarungen zu Themen aus dem Bereich Personal",
       "titel_laut_liste": "Vereinbarung zur Neuregelung der Gleitzeit 23.03.2010 - Personalamt",
-      "online_status": "kein_bestaetigter_treffer",
-      "oeffentliche_fundstellen": [],
+      "online_status": "online_fundstelle",
+      "oeffentliche_fundstellen": [
+        {
+          "titel": "Vereinbarung zur Neuregelung der Gleitzeit (Vertragstext)",
+          "url": "https://personalrat-bsb.hamburg.de/wp-content/uploads/sites/228/2015/12/Vereinbarung-zur-Neurregelung-der-Gleitzeit.pdf"
+        },
+        {
+          "titel": "Mitteilungsblatt mit Fassungshinweis vom 23.03.2010",
+          "url": "https://www.hamburg.de/resource/blob/128016/1e88209fc934db69fa330d6d9e802a28/mbl-03-2015-data.pdf#page=5"
+        }
+      ],
       "heutige_geltung": "ungeprueft",
       "import": {
         "status": "importiert",
         "dokument_id": "br1748",
-        "haupttext_status": "nur_titel"
+        "haupttext_status": "nur_original"
       },
       "regeltyp": "hamburger_regelung_paragraf_93",
       "regeltyp_sicherheit": "unsicher",
