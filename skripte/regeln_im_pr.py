@@ -14,6 +14,7 @@ from neue_regeln import Formatfehler, pruefen, typen_aus_tabelle
 REPO = "betriebsregeln/Database"
 CHECK = "Neue Regeln prüfen"
 SHA = re.compile(r"[0-9a-f]{40}")
+STELLE_PATH = re.compile(r"Stellen/(?:[0-9]{5,}-[0-9]{5,}/)?bs[1-9][0-9]*\.md")
 RULE_PATH = re.compile(r"(Vereinbarungen|Weisungen)/br[1-9][0-9]*/dokument\.(md|json)")
 MUTATION = """
 mutation($input: CreateCommitOnBranchInput!) {
@@ -89,7 +90,7 @@ def commit_rule_files(branch, head, changes):
     additions = []
     for path, data in changes.items():
         name = path.as_posix()
-        if not RULE_PATH.fullmatch(name):
+        if not (RULE_PATH.fullmatch(name) or STELLE_PATH.fullmatch(name)):
             raise Formatfehler("Unerwarteter Ausgabepfad.")
         additions.append({"path": name, "contents": base64.b64encode(data.encode("utf-8")).decode("ascii")})
     response = api("graphql", {"query": MUTATION, "variables": {"input": {
@@ -147,7 +148,7 @@ def process(event):
             raise Formatfehler("Bereits erzeugte Dateien sind nicht mehr vollständig.")
         if changes:
             if (pr["head"].get("repo") or {}).get("full_name") != REPO or pr["head"]["ref"] == "main":
-                raise Formatfehler("Neue Regeln bitte auf einem eigenen Branch in diesem Repository anlegen, nicht im Fork oder auf main.")
+                raise Formatfehler("Automatisch ergänzte Stellen und Regeln bitte auf einem eigenen Branch in diesem Repository bearbeiten, nicht im Fork oder auf main.")
             commit = commit_rule_files(pr["head"]["ref"], head, changes)
         else:
             commit = head

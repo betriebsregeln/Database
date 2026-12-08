@@ -30,6 +30,6 @@ Unter `namenslisten` gibt es getrennte Einträge für Dienstvorschriften, Dienst
 
 ## Regeltypen in der Anzeige
 
-Bei einer **neuen Stelle** prüft GitHub im Pull Request, ob `hat_regeltypen` als Liste gesetzt ist. Ist noch kein Regeltyp erfasst, trage `hat_regeltypen: []` ein. Vorhandene Stellen müssen nicht nachträglich geändert werden.
+Bei **neuen oder bearbeiteten Stellen** verlangt der PR-Check mindestens einen Eintrag in `hat_regeltypen`. Nicht bearbeitete Stellen bleiben unverändert. Fehlt für einen erfassten Typ eine Namensliste, legt die Action sie im PR mit unbekanntem Status an. Wird ein bestehender Regeltyp oder seine zugehörige Namensliste entfernt, entfernt die Action das passende Gegenstück. Nicht zugeordnete alte Namenslisten bleiben erhalten; der letzte Typ darf nicht ersatzlos wegfallen.
 
 `hat_regeltypen` erfasst Typen, die sich für eine Stelle aus einer Quelle ergeben, auch wenn noch keine einzelne Regel zugeordnet ist. Die Einstufung kann `unsicher` sein. Das Frontend kann diese Typen mit den belegten Typen aus `gilt_fuer` zusammenführen, ohne sie doppelt anzuzeigen. Der Geltungsbereich einzelner Regeln und die Angaben unter `namenslisten` bleiben getrennt. Siehe [Test bei der Hamburger Wissenschaftsbehörde](02001-02400/bs2137.md).

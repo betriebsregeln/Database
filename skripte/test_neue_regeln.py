@@ -42,22 +42,70 @@ class NeueRegelnTest(unittest.TestCase):
                  f"bereitgestellt_von: {provider}\n{extra}---\n\n## Text\n")
         self.git("add", ".")
 
-    def test_new_stelle_requires_explicit_hat_regeltypen_list(self):
+    def test_new_stelle_requires_at_least_one_regeltyp(self):
         path = "Stellen/00001-00400/bs63.md"
-        for value in ("", "hat_regeltypen: null\n", "hat_regeltypen: dienstvereinbarung\n"):
+        for value in ("", "hat_regeltypen: null\n", "hat_regeltypen: dienstvereinbarung\n", "hat_regeltypen: []\n"):
             self.put(path, f"---\nstellen_id: bs63\n{value}---\n")
             self.git("add", ".")
             with self.assertRaisesRegex(app.Formatfehler, r"bs63.md: hat_regeltypen"):
                 app.pruefen(self.root, self.base)
-        for value in ("[]", "[{regeltyp: dienstvereinbarung}]"):
-            self.put(path, f"---\nstellen_id: bs63\nhat_regeltypen: {value}\n---\n")
-            self.git("add", ".")
-            self.assertEqual(app.pruefen(self.root, self.base), {})
 
-    def test_existing_stelle_is_not_retroactively_required(self):
-        self.put("Stellen/00001-00400/bs62.md", "---\nstellen_id: bs62\nname: Neu\n---\n")
+    def test_list_added_for_new_stelle_and_unrelated_data_preserved(self):
+        path = Path("Stellen/00001-00400/bs63.md")
+        self.put(path, "---\nstellen_id: bs63\n# bleibt erhalten\nname: Beispiel\nhat_regeltypen:\n  - regeltyp: dienstvereinbarung\ntransparenz: Test\n---\nText\n")
+        self.git("add", ".")
+        output = app.pruefen(self.root, self.base)[path]
+        self.assertIn("# bleibt erhalten", output)
+        self.assertIn("transparenz: Test", output)
+        meta, mark = app.lesen_md(output)
+        self.assertEqual(mark[2], "Text\n")
+        self.assertEqual(meta["namenslisten"]["dienstvereinbarungen"], app.UNBEKANNTE_LISTE)
+        self.put(path, output)
         self.git("add", ".")
         self.assertEqual(app.pruefen(self.root, self.base), {})
+
+    def test_edited_stelle_requires_regeltyp_but_untouched_stelle_does_not(self):
+        self.assertEqual(app.pruefen(self.root, self.base), {})
+        self.put("Stellen/00001-00400/bs62.md", "---\nstellen_id: bs62\nname: Neu\n---\n")
+        self.git("add", ".")
+        with self.assertRaisesRegex(app.Formatfehler, "mindestens"):
+            app.pruefen(self.root, self.base)
+
+    def test_removed_rule_type_removes_its_list_only(self):
+        a,b = ({"regeltyp": t} for t in ("dienstvereinbarung","betriebsvereinbarung"))
+        lists = {"dienstvereinbarungen": {"alle_titel_bekannt": True},
+                 "betriebsvereinbarungen": {"quelle": "belegt"},
+                 "dienstvorschriften": {"bemerkung": "unverbundene Altliste"}}
+        previous = {"hat_regeltypen": [a,b], "namenslisten": lists}
+        result = app.stelle_synchronisieren(previous,{**previous,"hat_regeltypen":[b]})
+        self.assertEqual(result["hat_regeltypen"], [b])
+        self.assertEqual(result["namenslisten"], {k:v for k,v in lists.items() if k != "dienstvereinbarungen"})
+
+    def test_removed_list_removes_its_type_and_keeps_remaining_list(self):
+        path = Path("Stellen/00001-00400/bs62.md")
+        old = ("---\nstellen_id: bs62\nnamenslisten:\n  dienstvereinbarungen: {alle_titel_bekannt: true}\n"
+               "  betriebsvereinbarungen: {quelle: Test}\nhat_regeltypen:\n"
+               " - regeltyp: dienstvereinbarung\n - regeltyp: betriebsvereinbarung\nname: Beispiel\n---\nText\n")
+        self.put(path,old)
+        self.git("add", ".")
+        self.git("commit", "-qm", "Bestand mit Namenslisten")
+        base = self.git("rev-parse","HEAD").strip()
+        self.put(path,old.replace("  dienstvereinbarungen: {alle_titel_bekannt: true}\n",""))
+        self.git("add", ".")
+        out = app.pruefen(self.root,base)[path]
+        meta,mark = app.lesen_md(out)
+        self.assertEqual(meta["hat_regeltypen"], [{"regeltyp":"betriebsvereinbarung"}])
+        self.assertEqual(meta["namenslisten"], {"betriebsvereinbarungen":{"quelle":"Test"}})
+        self.assertEqual(meta["name"], "Beispiel")
+        self.assertEqual(mark[2], "Text\n")
+
+    def test_last_type_cannot_be_removed_and_custom_type_can_get_list(self):
+        a = {"regeltyp":"§ 93 Hamburger Regelung"}
+        old = {"hat_regeltypen":[a], "namenslisten":{"93_hamburger_regelung":{"quelle":"Test"}}}
+        with self.assertRaisesRegex(app.Formatfehler, "mindestens"):
+            app.stelle_synchronisieren(old,{"hat_regeltypen":[a],"namenslisten":{}})
+        now = app.stelle_synchronisieren({},{"hat_regeltypen":[a]})
+        self.assertIn("93_hamburger_regelung", now["namenslisten"])
 
     def test_art_and_json_only_generated_by_the_normalizer(self):
         self.rule()

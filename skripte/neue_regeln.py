@@ -254,27 +254,165 @@ def ist_stellendatei(path):
             and path.suffix == ".md" and STELLEN_ID.fullmatch(path.stem))
 
 
-def neue_stellen_fehler(root, base):
-    added = [p for p in git_paths(root, "diff", "--diff-filter=A", "--name-only",
-                                 "--no-renames", "-z", base, "--", "Stellen")
-             if ist_stellendatei(p)]
-    if not added:
-        return []
-    known_ids = {p.stem for p in git_paths(root, "ls-tree", "-r", "--name-only", "-z",
-                                          base, "--", "Stellen") if ist_stellendatei(p)}
-    errors = []
-    for path in sorted(added):
-        if path.stem in known_ids:
-            continue  # Alte Stellen werden nicht allein durch Verschieben prüfpflichtig.
+NAMENSLISTEN_KEYS = {
+    "dienstvereinbarung": "dienstvereinbarungen",
+    "rahmendienstvereinbarung": "rahmendienstvereinbarungen",
+    "einzelrahmendienstvereinbarung": "einzelrahmendienstvereinbarungen",
+    "betriebsvereinbarung": "betriebsvereinbarungen",
+    "gesamtbetriebsvereinbarung": "gesamtbetriebsvereinbarungen",
+    "konzernbetriebsvereinbarung": "konzernbetriebsvereinbarungen",
+    "integrationsvereinbarung": "integrationsvereinbarungen",
+    "inklusionsvereinbarung": "inklusionsvereinbarungen",
+    "dienstanweisung": "dienstanweisungen", "dienstvorschrift": "dienstvorschriften",
+    "organisationsverfuegung": "organisationsverfuegungen",
+    "richtlinie": "richtlinien", "leitlinie": "leitlinien", "erlass": "erlasse",
+    "verwaltungsvorschrift": "verwaltungsvorschriften", "tarifvertrag": "tarifvertraege",
+}
+NAMENSLISTEN_TYPEN = {wert: typ for typ, wert in NAMENSLISTEN_KEYS.items()}
+UNBEKANNTE_LISTE = {"alle_titel_bekannt": None, "bekannt_seit": None,
+                    "quelle": None, "bemerkung": None}
+
+
+def schluessel(wert):
+    if not isinstance(wert, str):
+        raise Formatfehler("Regeltyp und Namenslistenschlüssel müssen Text sein.")
+    wert = wert.strip().lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+    key = re.sub(r"[^a-z0-9]+", "_", wert).strip("_")
+    if not key:
+        raise Formatfehler("Ein Regeltyp darf nicht leer sein.")
+    return key
+
+
+def typen_index(meta):
+    typen = meta.get("hat_regeltypen", [])
+    if not isinstance(typen, list):
+        raise Formatfehler("hat_regeltypen muss eine Liste von Regeltypen sein.")
+    result = {}
+    for entry in typen:
+        if not isinstance(entry, dict):
+            raise Formatfehler("Jeder Eintrag unter hat_regeltypen braucht ein Feld regeltyp.")
+        k = schluessel(entry.get("regeltyp"))
+        k = NAMENSLISTEN_TYPEN.get(k, k)
+        if k in result:
+            raise Formatfehler(f"Doppelter Regeltyp: {k}")
+        result[k] = entry
+    return result
+
+
+def listen_index(meta):
+    listen = meta.get("namenslisten")
+    if listen is None:
+        return {}, {}
+    if not isinstance(listen, dict):
+        raise Formatfehler("namenslisten muss ein Objekt mit einem Eintrag je Regeltyp sein.")
+    index = {}
+    for raw in listen:
+        k = schluessel(raw)
+        if k in index:
+            raise Formatfehler(f"Mehrdeutige Namenslistenschlüssel: {index[k]} und {raw}.")
+        index[k] = raw
+    return listen, index
+
+
+def zugehoerige_liste(typ, index):
+    standard = NAMENSLISTEN_KEYS.get(typ, typ)
+    kandidaten = {index[k] for k in (typ, standard) if k in index}
+    if len(kandidaten) > 1:
+        raise Formatfehler(f"Zu {typ} gibt es zwei mögliche Namenslisten. Bitte eindeutig zuordnen.")
+    return next(iter(kandidaten), None)
+
+
+def stelle_synchronisieren(vorher, jetzt):
+    alt_typen, typen = typen_index(vorher), typen_index(jetzt)
+    alte_listen, alt_index = listen_index(vorher)
+    listen, index = listen_index(jetzt)
+    listen = listen.copy()
+    # Eine frühere Zuordnung ist der Beleg für eine beabsichtigte Löschung.
+    # Altlisten ohne zugehörigen Regeltyp werden nie nebenbei gelöscht.
+    for typ in alt_typen:
+        alt_key = zugehoerige_liste(typ, alt_index)
+        akt_key = zugehoerige_liste(typ, index)
+        if typ not in typen and akt_key is not None:
+            if alt_key is None or listen[akt_key] != alte_listen[alt_key]:
+                raise Formatfehler(f"{akt_key} wurde bearbeitet und zugleich der Regeltyp entfernt. Bitte eine Änderung auswählen.")
+            listen.pop(akt_key)
+        elif typ in typen and alt_key is not None and akt_key is None:
+            if typen[typ] != alt_typen[typ]:
+                raise Formatfehler(f"{typ} wurde bearbeitet und zugleich die Namensliste entfernt. Bitte eine Änderung auswählen.")
+            typen.pop(typ)
+
+    if not typen:
+        raise Formatfehler("hat_regeltypen braucht mindestens einen Eintrag. Der letzte Regeltyp kann nicht allein entfernt werden.")
+
+    _, index = listen_index({"namenslisten": listen})
+    for typ in typen:
+        k = zugehoerige_liste(typ, index)
+        if k is None:
+            k = NAMENSLISTEN_KEYS.get(typ, typ)
+            listen[k] = UNBEKANNTE_LISTE.copy()
+            index[k] = k
+        elif listen[k] is None:
+            listen[k] = UNBEKANNTE_LISTE.copy()
+        elif not isinstance(listen[k], dict):
+            raise Formatfehler(f"namenslisten.{k} muss ein Objekt sein.")
+    return {"hat_regeltypen": list(typen.values()), "namenslisten": listen}
+
+
+def yaml_abschnitte_setzen(raw, before, mark, updates):
+    changes = {k: v for k, v in updates.items() if before.get(k) != v}
+    if not changes:
+        return raw
+    header = mark[1]
+    mapping = yaml.compose(header, Loader=yaml.SafeLoader)
+    nodes = {key.value: (key, value) for key, value in mapping.value}
+    newline = "\r\n" if raw.startswith("---\r\n") else "\n"
+    edits = []
+    for key, value in changes.items():
+        rendered = yaml.safe_dump({key: value}, allow_unicode=True, sort_keys=False).rstrip("\n").replace("\n", newline)
+        if key in nodes:
+            start, end = nodes[key]
+            left, right = start.start_mark.index, end.end_mark.index
+            # Blockwerte können genau am nächsten Top-Level-Feld enden.
+            if right < len(header) and header[:right].endswith("\n"):
+                rendered += newline
+            edits.append((left, right, rendered))
+        else:
+            edits.append((len(header), len(header), newline + rendered))
+    for left, right, rendered in sorted(edits, key=lambda x: (x[0], x[1]), reverse=True):
+        header = header[:left] + rendered + header[right:]
+    text = "---" + newline + header + raw[mark.end(1):]
+    actual, new_mark = lesen_md(text)
+    if actual != {**before, **changes} or new_mark[2] != mark[2]:
+        raise Formatfehler("Namenslisten konnten nicht sicher ergänzt werden; keine Datei wurde geschrieben.")
+    return text
+
+
+def stellen_aenderungen(root, base):
+    changed = [p for p in git_paths(root, "diff", "--diff-filter=AM", "--name-only",
+                                   "--no-renames", "-z", base, "--", "Stellen")
+               if ist_stellendatei(p)]
+    output, errors = {}, []
+    if not changed:
+        return output, errors
+    known = {p.stem: p for p in git_paths(root, "ls-tree", "-r", "--name-only", "-z",
+                                         base, "--", "Stellen") if ist_stellendatei(p)}
+    for path in sorted(changed):
         try:
-            meta, _ = lesen_md(lesen(root, path))
-            if "hat_regeltypen" not in meta:
-                raise Formatfehler("hat_regeltypen fehlt. Wenn noch kein Typ erfasst ist: hat_regeltypen: []")
-            if not isinstance(meta["hat_regeltypen"], list):
-                raise Formatfehler("hat_regeltypen muss eine Liste sein (auch [] ist erlaubt).")
+            raw = lesen(root, path)
+            now, marker = lesen_md(raw)
+            if now.get("stellen_id") != path.stem:
+                raise Formatfehler("stellen_id muss zum Dateinamen passen.")
+            old_path = known.get(path.stem)
+            previous_raw = git_blob(root, base, old_path) if old_path else ""
+            if previous_raw == raw:
+                continue  # Nur umgezogen: keine neue inhaltliche Anforderung.
+            old = lesen_md(previous_raw)[0] if previous_raw else {}
+            updated = yaml_abschnitte_setzen(raw, now, marker, stelle_synchronisieren(old, now))
+            if updated != raw:
+                output[path] = updated
         except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as exc:
             errors.append(f"{path}: {exc}")
-    return errors
+    return output, errors
 
 
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
@@ -288,7 +426,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
     for folder in folders.keys() | prior.keys():
         owners[folder.name].add(folder)
     stellen = stellen_index(root) if folders.keys() - prior.keys() else {}
-    result, errors = {}, neue_stellen_fehler(root, base)
+    result, errors = stellen_aenderungen(root, base)
     for folder, members in sorted(folders.items()):
         is_new = folder not in prior
         if not is_new and not (changed & (members | prior[folder])):

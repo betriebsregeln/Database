@@ -75,5 +75,18 @@ class PrTest(unittest.TestCase):
         self.assertTrue(self.validate.call_args.kwargs["generated_ok"])
 
 
+class AusgabePfadTest(unittest.TestCase):
+    def test_graphql_allows_stellen_markdown_but_not_other_files(self):
+        path = PurePosixPath("Stellen/02001-02400/bs2137.md")
+        sha = "a" * 40
+        result = {"data": {"createCommitOnBranch": {"commit": {"oid": sha}}}}
+        with patch.object(app, "api", return_value=result) as api:
+            self.assertEqual(app.commit_rule_files("entwurf", sha, {path: "namenslisten:"}), sha)
+            additions = api.call_args.args[1]["variables"]["input"]["fileChanges"]["additions"]
+            self.assertEqual(additions[0]["path"], path.as_posix())
+            with self.assertRaisesRegex(app.Formatfehler, "Unerwarteter Ausgabepfad"):
+                app.commit_rule_files("entwurf", sha, {PurePosixPath("Stellen/README.md"): "kein Datensatz"})
+
+
 if __name__ == "__main__":
     unittest.main()
