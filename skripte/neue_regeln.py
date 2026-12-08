@@ -249,6 +249,34 @@ def vorhandene_dateien(root, base, folder, members, prior_members):
     return result
 
 
+def ist_stellendatei(path):
+    return (len(path.parts) in (2, 3) and path.parts[0] == "Stellen"
+            and path.suffix == ".md" and STELLEN_ID.fullmatch(path.stem))
+
+
+def neue_stellen_fehler(root, base):
+    added = [p for p in git_paths(root, "diff", "--diff-filter=A", "--name-only",
+                                 "--no-renames", "-z", base, "--", "Stellen")
+             if ist_stellendatei(p)]
+    if not added:
+        return []
+    known_ids = {p.stem for p in git_paths(root, "ls-tree", "-r", "--name-only", "-z",
+                                          base, "--", "Stellen") if ist_stellendatei(p)}
+    errors = []
+    for path in sorted(added):
+        if path.stem in known_ids:
+            continue  # Alte Stellen werden nicht allein durch Verschieben prüfpflichtig.
+        try:
+            meta, _ = lesen_md(lesen(root, path))
+            if "hat_regeltypen" not in meta:
+                raise Formatfehler("hat_regeltypen fehlt. Wenn noch kein Typ erfasst ist: hat_regeltypen: []")
+            if not isinstance(meta["hat_regeltypen"], list):
+                raise Formatfehler("hat_regeltypen muss eine Liste sein (auch [] ist erlaubt).")
+        except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as exc:
+            errors.append(f"{path}: {exc}")
+    return errors
+
+
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
     if mapping is None:
         mapping = typen_aus_tabelle((root / "DATENFELDER.md").read_text(encoding="utf-8"))
@@ -260,7 +288,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
     for folder in folders.keys() | prior.keys():
         owners[folder.name].add(folder)
     stellen = stellen_index(root) if folders.keys() - prior.keys() else {}
-    result, errors = {}, []
+    result, errors = {}, neue_stellen_fehler(root, base)
     for folder, members in sorted(folders.items()):
         is_new = folder not in prior
         if not is_new and not (changed & (members | prior[folder])):

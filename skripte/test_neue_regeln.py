@@ -42,6 +42,23 @@ class NeueRegelnTest(unittest.TestCase):
                  f"bereitgestellt_von: {provider}\n{extra}---\n\n## Text\n")
         self.git("add", ".")
 
+    def test_new_stelle_requires_explicit_hat_regeltypen_list(self):
+        path = "Stellen/00001-00400/bs63.md"
+        for value in ("", "hat_regeltypen: null\n", "hat_regeltypen: dienstvereinbarung\n"):
+            self.put(path, f"---\nstellen_id: bs63\n{value}---\n")
+            self.git("add", ".")
+            with self.assertRaisesRegex(app.Formatfehler, r"bs63.md: hat_regeltypen"):
+                app.pruefen(self.root, self.base)
+        for value in ("[]", "[{regeltyp: dienstvereinbarung}]"):
+            self.put(path, f"---\nstellen_id: bs63\nhat_regeltypen: {value}\n---\n")
+            self.git("add", ".")
+            self.assertEqual(app.pruefen(self.root, self.base), {})
+
+    def test_existing_stelle_is_not_retroactively_required(self):
+        self.put("Stellen/00001-00400/bs62.md", "---\nstellen_id: bs62\nname: Neu\n---\n")
+        self.git("add", ".")
+        self.assertEqual(app.pruefen(self.root, self.base), {})
+
     def test_art_and_json_only_generated_by_the_normalizer(self):
         self.rule()
         generated = app.pruefen(self.root, self.base)
