@@ -26,6 +26,6 @@ Unter `namenslisten` gibt es getrennte Einträge für Dienstvorschriften, Dienst
 - `quelle`: Link zur Auskunft oder Liste.
 - `bemerkung`: Umfang, Begründung und Einschränkungen. Einzelne Titel bleiben außerhalb der Stellendatei.
 
-## Bekannte Regeltypen
+## Regeltypen in der Anzeige
 
-`hat_regeltypen` enthält nur belegte Typen (z. B. `dienstvereinbarungen` oder `rahmendienstvereinbarungen`), keine Titel und keine Dokument-IDs. Ein fehlender Typ bedeutet nicht, dass die Stelle keine solchen Regeln hat. Ob alle Titel eines Typs bekannt sind, steht getrennt unter `namenslisten`.
+„Hat Regeltypen“ wird nicht in den Stellendateien gespeichert. Das Frontend soll diese Anzeige später aus den vorhandenen Betriebsregeln ableiten: Die FragDenStaat-ID der Stelle wird mit den Einträgen unter `gilt_fuer` abgeglichen. Die Regeltypen stammen aus den zugeordneten Regeln. Die Angaben unter `namenslisten` bleiben davon getrennt.
