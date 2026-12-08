@@ -53,7 +53,7 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `fragdenstaat_id`, `wikidata_id` | Numerische FragDenStaat-ID und eindeutige Wikidata-Q-ID. Fehlt ein eindeutiger Treffer, bleibt die Wikidata-ID leer. |
 | `ist_eine` | Optionale redaktionelle Liste eindeutiger Wikidata-Q-IDs für die Art der Stelle, z. B. `Q99935030` (Oberste Bundesbehörde). Sie wird nicht nach Wikidata zurückgeschrieben. Die Redaktion zeigt direkt aus Wikidata gelesene P31-Klassen getrennt an; der wöchentliche Abgleich speichert sie nur im Datenzweig `wikidata-klassen`. Weder manuelle noch synchronisierte Klassen belegen einen Regeltyp, eine Namensliste oder die Geltung einer Regel. |
 | `zuordnung`, `zuletzt_abgeglichen` | Ergebnis und Datum des Wikidata-Abgleichs. |
-| `namenslisten` | Je Regelart getrennt: `alle_titel_bekannt`, `bekannt_seit`, `quelle`, `bemerkung`. `true` heißt Vollständigkeit belegt, `false` nachweislich unvollständig, `null` unbekannt. Das Datum bezeichnet die Auskunft oder dokumentierte Veröffentlichung, nicht das Inkrafttreten. Der PR-Check ergänzt fehlende Namenslisten zu erfassten Regeltypen mit unbekannten Werten. Wird eine bestehende Zuordnung auf einer Seite gelöscht, entfernt er das passende Gegenstück. Keine einzelnen Titel speichern. |
+| `namenslisten` | Objekt mit einer Zeile pro Namensliste. Jede Liste braucht `regeltypen` mit mindestens einem Regeltyp. `nachweise` ordnet Quellen und Stand einzelnen erfassten Regeltypen zu. Keine einzelnen Dokumenttitel speichern. |
 | `transparenzvorschriften` | Von FragDenStaat für diese Stelle hinterlegte Rechtsgrundlagen für Informationsanfragen. Keine Zuordnung nur nach Bund oder Bundesland und keine Aussage dazu, ob im Einzelfall ein Anspruch besteht. Fehlt der Block, wurde die Stelle noch nicht abgeglichen. |
 | `transparenzvorschriften.quelle` | Öffentliches FragDenStaat-Behördenprofil als Beleg für die Zuordnung; technisch gelesen aus `laws` in der [Behörden-API](https://fragdenstaat.de/api/v1/publicbody/). |
 | `transparenzvorschriften.abgerufen_am` | Datum des Datenabrufs (`JJJJ-MM-TT`), kein Inkrafttretensdatum. |
@@ -61,3 +61,28 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `hat_regeltypen` | **Hat Regeltypen**: Liste der für die Stelle belegten oder vorläufig erfassten Regeltypen. Bei neu angelegten oder inhaltlich bearbeiteten Stellen ist mindestens ein Eintrag Pflicht. `hat_regeltypen: []` im nicht bearbeiteten Altbestand heißt, dass noch kein Typ erfasst ist. Je Eintrag `regeltyp`, `regeltyp_sicherheit` (`sicher` oder `unsicher`), `quelle` und optional `bemerkung`. Pro Regeltyp nur einen Eintrag. Bei bestehenden Stellen kann das Feld fehlen. Weder ein fehlendes Feld noch eine leere Liste ist eine Negativaussage. Nicht aus `gilt_fuer` abschreiben: Daraus kann das Frontend bereits belegte Typen ergänzen und doppelte Typen zusammenführen. `hat_regeltypen` sagt nicht, dass eine konkrete Regel für die Stelle gilt. |
 
 Mehr zum [Stellenverzeichnis](Stellen/README.md).
+
+## Namenslisten bündeln
+
+Standardbündel sind Dienst-, Rahmendienst- und Einzelrahmendienstvereinbarungen; Betriebs-, Gesamtbetriebs- und Konzernbetriebsvereinbarungen; sowie Dienstanweisungen und Organisationsverfügungen. Andere erfasste Typen behalten eigene Namenslisten und werden keinem Standardbündel hinzugerechnet.
+
+```yaml
+namenslisten:
+  dienstvereinbarungen:
+    regeltypen:
+      - dienstvereinbarung
+      - rahmendienstvereinbarung
+      - einzelrahmendienstvereinbarung
+    nachweise:
+      dienstvereinbarung:
+        alle_titel_bekannt: true
+        bekannt_seit: "2026-02-13"
+        quelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/#nachricht-1089446"
+        bemerkung: "Die Quelle betrifft nur Dienstvereinbarungen."
+```
+
+Jeder Regeltyp steht höchstens in einer Namensliste. `nachweise` ist ohne Eintrag (`{}`) erlaubt; dadurch bleiben die Typen unbestätigt. `alle_titel_bekannt`: `true` heißt Vollständigkeit des betreffenden Typs belegt, `false` nachweislich unvollständig, `null` unbekannt. Das Datum bezeichnet die Auskunft oder dokumentierte Veröffentlichung, nicht das Inkrafttreten. Erst wenn die Nachweise alle Typen im Bündel abdecken, ist das Bündel vollständig. Ein Typ im Anfragebündel beweist nicht, dass die Stelle diesen Typ hat oder eine konkrete Regel für sie gilt.
+
+Der PR-Check überträgt alte Nachweise auf ihren ursprünglichen Typ und ergänzt fehlende Namenslisten für `hat_regeltypen`. Beim Entfernen eines Regeltyps wird nur sein Mitgliedseintrag mit zugehörigem Nachweis entfernt, nicht das restliche Bündel. Wird eine Namensliste oder ein Mitglied daraus entfernt, entfernt der Check die entsprechenden bisher zugeordneten Regeltypen, solange sie nicht einer anderen Liste zugeordnet wurden. Der letzte erfasste Regeltyp darf dabei nicht versehentlich verschwinden.
+
+Bestand prüfen: `python skripte/namenslisten_migrieren.py` (ohne Schreiben); mit `--schreiben` anwenden.
