@@ -11,6 +11,7 @@ import yaml
 
 KATEGORIEN = {"Vereinbarungen": "vereinbarung", "Weisungen": "weisung"}
 ID = re.compile(r"br[1-9][0-9]*")
+STELLEN_ID = re.compile(r"bs[1-9][0-9]*")
 FRONTMATTER = re.compile(r"\A---\r?\n(.*?)\r?\n---(?:\r?\n|\Z)(.*)\Z", re.S)
 BILDER = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif"}
 
@@ -118,13 +119,34 @@ def feldformat(meta, folder, mapping):
     return art
 
 
-def neue_dateien(root, folder, members, mapping, generated_ok):
+def stellen_index(root):
+    index = defaultdict(list)
+    for path in git_paths(root, "ls-files", "-z", "--", "Stellen"):
+        if (len(path.parts) == 3 and path.suffix == ".md"
+                and STELLEN_ID.fullmatch(path.stem)):
+            index[path.stem].append(path)
+    return index
+
+
+def bereitstellung_pruefen(root, meta, stellen):
+    bs = meta.get("bereitgestellt_von")
+    if not isinstance(bs, str) or not STELLEN_ID.fullmatch(bs):
+        raise Formatfehler("bereitgestellt_von braucht eine BS-ID (z. B. bs62), keine FragDenStaat-ID.")
+    matches = stellen.get(bs, [])
+    if len(matches) != 1:
+        raise Formatfehler(f"bereitgestellt_von: {bs} ist unter Stellen/ nicht eindeutig vorhanden.")
+    if lesen_md(lesen(root, matches[0]))[0].get("stellen_id") != bs:
+        raise Formatfehler(f"bereitgestellt_von: stellen_id in {matches[0]} passt nicht zu {bs}.")
+
+
+def neue_dateien(root, folder, members, mapping, generated_ok, stellen):
     md, js = (folder / f"dokument.{ext}" for ext in ("md", "json"))
     if md not in members:
         raise Formatfehler("dokument.md fehlt; sie ist die Quelle für dokument.json.")
     source = lesen(root, md)
     meta, marker = lesen_md(source)
     art = feldformat(meta, folder, mapping)
+    bereitstellung_pruefen(root, meta, stellen)
     has_art = "art" in meta
     if has_art and (not generated_ok or meta["art"] != art):
         raise Formatfehler("art nicht eintragen; GitHub Actions leitet es aus regeltyp ab.")
@@ -162,6 +184,7 @@ def pruefen(root, base, generated_ok=False):
     # IDs bestehender Ordner bleiben reserviert, auch wenn ein PR den Altordner löscht.
     for folder in folders.keys() | prior.keys():
         owners[folder.name].add(folder)
+    stellen = stellen_index(root) if folders.keys() - prior.keys() else {}
     result, errors = {}, []
     for folder, members in sorted(folders.items()):
         is_new = folder not in prior
@@ -172,7 +195,7 @@ def pruefen(root, base, generated_ok=False):
                 matches = ", ".join(str(p) for p in sorted(owners[folder.name]))
                 raise Formatfehler(f"dokument_id {folder.name} ist doppelt: {matches}.")
             if is_new:
-                result.update(neue_dateien(root, folder, members, mapping, generated_ok))
+                result.update(neue_dateien(root, folder, members, mapping, generated_ok, stellen))
             else:
                 # Keine neue Pflicht für Altdaten, aber geänderte Dateien dürfen
                 # keine fremde ID aufnehmen und damit ein Duplikat erzeugen.

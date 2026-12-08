@@ -6,7 +6,7 @@ regeltyp_sicherheit: sicher
 titel: Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
 sprache: de
 haupttext_status: transkribiert
-bereitgestellt_von: 85
+bereitgestellt_von: bs62
 gilt_fuer:
 - fragdenstaat_id: 85
   fundstelle: § 1 Abs. 1

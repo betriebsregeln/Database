@@ -22,7 +22,7 @@ Suche zuerst auf offiziellen Seiten und bei FragDenStaat nach dem Volltext und b
 
 ### GitHub-Prüfung für neue Regeln
 
-In einer neuen Regel müssen `dokument_id`, `titel`, `regeltyp` und `regeltyp_sicherheit` stehen. Die br-ID darf nur einmal im Repository vorkommen und muss zum Ordnernamen passen. `art` im Pull Request in **beiden** Formaten weglassen; die Action erzeugt das Feld nach dem Merge anhand der Regeltyp-Tabelle in [DATENFELDER.md](DATENFELDER.md#werte-für-den-regeltyp). Bestehende Regeln werden nicht nachträglich umgeschrieben.
+In einer neuen Regel müssen `dokument_id`, `titel`, `regeltyp`, `regeltyp_sicherheit` und `bereitgestellt_von` stehen. Für `bereitgestellt_von` die interne BS-ID einer vorhandenen Stelle verwenden, z. B. `bs62`, nicht ihre FragDenStaat-ID. Die br-ID darf nur einmal im Repository vorkommen und muss zum Ordnernamen passen. `art` im Pull Request in **beiden** Formaten weglassen; die Action erzeugt das Feld nach dem Merge anhand der Regeltyp-Tabelle in [DATENFELDER.md](DATENFELDER.md#werte-für-den-regeltyp). Bestehende Regeln werden nicht nachträglich umgeschrieben.
 
 Ein fehlgeschlagener Check blockiert einen Merge erst, wenn in GitHub **Neue Regeln prüfen** als erforderlicher Statuscheck für `main` eingerichtet ist. Direkte Pushes können nicht im Nachhinein blockiert werden; wenn `main` sie unterbindet, braucht der Erzeugungsschritt einen zulässigen Weg zum Zurückschreiben. PRs aus Forks erhalten keine Schreibrechte.
 
