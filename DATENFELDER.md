@@ -17,7 +17,7 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `art` | Zulässige Werte für `regeltyp` (wenn belegt) |
 | --- | --- |
 | `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung` |
-| `weisung` | `dienstanweisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie` |
+| `weisung` | `dienstanweisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift` |
 
 - [BMJV, br1](Vereinbarungen/br1/dokument.md): `art` ist **Vereinbarung**, der genaue Typ **Dienstvereinbarung**.
 - [Deutsche Bahn, br1283](Vereinbarungen/br1283/dokument.md): ebenfalls `art` **Vereinbarung**, aber der genaue Typ ist **Konzernbetriebsvereinbarung**.
@@ -36,6 +36,7 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `anlagen` | Je Anlage: `nummer` als Zeichenkette und `name`. Erlaubte Statuswerte: `transkribiert`, `teilweise_transkribiert`, `nur_verlinkt`, `fehlt`. Bei vorliegenden Anlagen auch `quelle` als direkten Link, `abrufdatum` und `art` erfassen. Bei `fehlt` keinen Quellenlink oder Abruf erfinden. Eine leere oder fehlende Liste bedeutet nur, dass keine Anlagen erfasst sind. |
 | `haupttext_status` | Immer setzen: `nur_titel`, `nur_original`, `teilweise_transkribiert` oder `transkribiert`. Gilt nur für den Haupttext. Unter `transkription` stehen bei Bedarf Hinweise zum Abgleich, kein zweiter Status. |
 | Weitere Felder | `website_dokument_id` erhält eine alte Website-Zuordnung. Unterzeichnung, Inkrafttreten, Fundstelle und Evaluationen nur mit Beleg eintragen; Planung und Durchführung trennen. `heutige_geltung` sonst `ungeprüft`. Datumswerte als Zeichenketten im Format `'JJJJ-MM-TT'`. |
+| `quellenmetadaten` | Optionale Angaben zur amtlichen Fundstelle: `portal`, `externe_dokument_id`, `normgeber`, `aktenzeichen`, `fundstelle`, `fassung_vom`, `fassung_gueltig_ab` und ggf. `fassung_gueltig_bis`. Die Fassungsdaten beschreiben die konkrete verlinkte Fassung, nicht automatisch das ursprüngliche Inkrafttreten. |
 
 ## Stellen und Namenslisten
 
