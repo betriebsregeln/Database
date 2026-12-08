@@ -19,6 +19,10 @@ class NeueRegelnTest(unittest.TestCase):
         self.put("DATENFELDER.md", schema.read_text())
         self.put("Stellen/00001-00400/bs62.md", "---\nstellen_id: bs62\nfragdenstaat_id: 85\n---\n")
         self.put("Vereinbarungen/br1/dokument.md", "---\ndokument_id: br1\nart: vereinbarung\n---\n")
+        self.put("Vereinbarungen/br1/dokument.json", json.dumps({
+            "schema_version": 1, "metadaten": {"dokument_id": "br1", "art": "vereinbarung"},
+            "text_markdown": "", "bilder": []
+        }))
         self.git("add", ".")
         self.git("commit", "-qm", "Ausgangsbestand")
         self.base = self.git("rev-parse", "HEAD").strip()
@@ -57,7 +61,52 @@ class NeueRegelnTest(unittest.TestCase):
     def test_old_rule_does_not_need_new_fields(self):
         self.put("Vereinbarungen/br1/dokument.md", "---\ndokument_id: br1\nart: vereinbarung\n---\n\nAlte Regel.\n")
         self.git("add", ".")
-        self.assertEqual(app.pruefen(self.root, self.base), {})
+        changes = app.pruefen(self.root, self.base)
+        self.assertEqual(set(map(str, changes)), {"Vereinbarungen/br1/dokument.json"})
+        self.assertEqual(json.loads(next(iter(changes.values())))["text_markdown"], "Alte Regel.\n")
+
+    def test_markdown_metadata_and_images_are_regenerated(self):
+        self.put("Vereinbarungen/br1/dokument.md", "---\ndokument_id: br1\nart: vereinbarung\ntitel: Titel neu\n---\n\nText\n")
+        self.put("Vereinbarungen/br1/bilder/abb.svg", "<svg/>")
+        self.git("add", ".")
+        d = json.loads(app.pruefen(self.root, self.base)[Path("Vereinbarungen/br1/dokument.json")])
+        self.assertEqual(d["metadaten"]["titel"], "Titel neu")
+        self.assertEqual(d["bilder"], ["bilder/abb.svg"])
+
+    def test_json_only_manual_edit_rejected(self):
+        self.put("Vereinbarungen/br1/dokument.json",
+                 '{"metadaten":{"dokument_id":"br1","art":"vereinbarung"},"text_markdown":"Handarbeit"}')
+        self.git("add", ".")
+        with self.assertRaisesRegex(app.Formatfehler, "manuell verändert"):
+            app.pruefen(self.root, self.base)
+
+    def test_legacy_difference_does_not_get_overwritten(self):
+        path = "Vereinbarungen/br1/dokument.json"
+        j = json.loads((self.root / path).read_text())
+        j["metadaten"]["alte_notiz"] = "Nur in JSON"
+        self.put(path, json.dumps(j))
+        self.git("add", ".")
+        self.git("commit", "-qm", "Legacy-Abweichung")
+        base = self.git("rev-parse", "HEAD").strip()
+        self.put("Vereinbarungen/br1/dokument.md", "---\ndokument_id: br1\nart: vereinbarung\n---\nNeuer Text")
+        self.git("add", ".")
+        with self.assertRaisesRegex(app.Formatfehler, "alte_notiz"):
+            app.pruefen(self.root, base)
+
+    def test_new_rule_can_be_edited_after_trusted_bot_commit(self):
+        self.rule()
+        generated = app.pruefen(self.root, self.base)
+        for path, data in generated.items():
+            self.put(path, data)
+        self.git("add", ".")
+        self.git("commit", "-qm", "Bot-Stand")
+        bot_commit = self.git("rev-parse", "HEAD").strip()
+        p = Path("Weisungen/br2/dokument.md")
+        self.put(p, (self.root / p).read_text().replace("## Text", "## Aktualisiert"))
+        self.git("add", ".")
+        result = app.pruefen(self.root, self.base, generated_from=bot_commit)
+        self.assertEqual(set(map(str, result)), {"Weisungen/br2/dokument.json"})
+        self.assertEqual(json.loads(next(iter(result.values())))["text_markdown"], "## Aktualisiert\n")
 
     def test_invalid_missing_fields_and_wrong_folder(self):
         path = "Weisungen/br2/dokument.md"

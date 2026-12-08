@@ -139,7 +139,47 @@ def bereitstellung_pruefen(root, meta, stellen):
         raise Formatfehler(f"bereitgestellt_von: stellen_id in {matches[0]} passt nicht zu {bs}.")
 
 
-def neue_dateien(root, folder, members, mapping, generated_ok, stellen):
+def json_lesen(raw):
+    obj = json.loads(raw, object_pairs_hook=json_mapping)
+    if not isinstance(obj, dict) or not isinstance(obj.get("metadaten"), dict):
+        raise Formatfehler("dokument.json braucht ein metadaten-Objekt.")
+    if "bilder" in obj and not isinstance(obj["bilder"], list):
+        raise Formatfehler("dokument.json: bilder muss eine Liste sein.")
+    return obj
+
+
+def git_blob(root, ref, path):
+    return subprocess.check_output(
+        ["git", "-C", str(root), "show", f"{ref}:{path}"],
+        stderr=subprocess.DEVNULL,
+    ).decode("utf-8")
+
+
+def body_markdown(marker):
+    return marker[2].replace("\r\n", "\n").lstrip("\n")
+
+
+def bildpfade(folder, members):
+    return {p.relative_to(folder).as_posix() for p in members
+            if len(p.parts) >= 4 and p.parts[2] == "bilder"
+            and p.suffix.lower() in BILDER}
+
+
+def json_erzeugen(meta, body, folder, members, previous=None, prior_members=()):
+    # Legacy-Informationen außerhalb der aus Markdown abgeleiteten Felder erhalten.
+    previous = previous or {}
+    tracked, removed = bildpfade(folder, members), bildpfade(folder, prior_members) - bildpfade(folder, members)
+    old_images = [x for x in previous.get("bilder", []) if not isinstance(x, str) or x not in removed]
+    return {"schema_version": 1, **previous, "metadaten": meta, "text_markdown": body,
+            "bilder": old_images + [x for x in sorted(tracked) if x not in old_images]}
+
+
+def json_datei(result, path, current, expected):
+    if current != expected:
+        result[path] = json.dumps(expected, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
+
+
+def neue_dateien(root, folder, members, mapping, generated_ok, stellen, generated_from):
     md, js = (folder / f"dokument.{ext}" for ext in ("md", "json"))
     if md not in members:
         raise Formatfehler("dokument.md fehlt; sie ist die Quelle für dokument.json.")
@@ -148,34 +188,68 @@ def neue_dateien(root, folder, members, mapping, generated_ok, stellen):
     art = feldformat(meta, folder, mapping)
     bereitstellung_pruefen(root, meta, stellen)
     has_art = "art" in meta
-    if has_art and (not generated_ok or meta["art"] != art):
+    prior_json = None
+    if generated_from:
+        try:
+            prior_json = json_lesen(git_blob(root, generated_from, js))
+        except subprocess.CalledProcessError:
+            pass  # Diese Regel kam erst nach dem letzten Bot-Commit hinzu.
+    if has_art and (meta["art"] != art or not (generated_ok or (prior_json and prior_json["metadaten"].get("art") == art))):
         raise Formatfehler("art nicht eintragen; GitHub Actions leitet es aus regeltyp ab.")
-    body = marker[2].replace("\r\n", "\n").lstrip("\n")
-    if js in members:
-        existing = json.loads(lesen(root, js), object_pairs_hook=json_mapping)
-        if not isinstance(existing, dict) or not isinstance(existing.get("metadaten"), dict):
-            raise Formatfehler("dokument.json braucht ein metadaten-Objekt.")
-        if "art" in existing["metadaten"] and not generated_ok:
-            raise Formatfehler("art auch in dokument.json nicht eintragen.")
-        if existing["metadaten"] != meta or existing.get("text_markdown") != body:
-            raise Formatfehler("dokument.json und dokument.md stimmen nicht überein; JSON entfernen oder aus Markdown neu erzeugen.")
-    else:
-        existing = {"schema_version": 1, "metadaten": meta, "text_markdown": body,
-                    "bilder": sorted(p.relative_to(folder).as_posix() for p in members
-                                    if len(p.parts) >= 4 and p.parts[2] == "bilder"
-                                    and p.suffix.lower() in BILDER)}
+    body = body_markdown(marker)
+    existing = json_lesen(lesen(root, js)) if js in members else None
+    prior_members = git_paths(root, "ls-tree", "-r", "--name-only", "-z", generated_from,
+                              "--", folder.as_posix()) if prior_json is not None else ()
+    expected = json_erzeugen({**meta, "art": art}, body, folder, members,
+                             prior_json or existing, prior_members)
+    if existing is not None and not generated_ok:
+        if prior_json is None:
+            if "art" in existing["metadaten"]:
+                raise Formatfehler("art auch in dokument.json nicht eintragen.")
+            if existing["metadaten"] != meta or existing.get("text_markdown") != body:
+                raise Formatfehler("Nur dokument.md bearbeiten. Die von Hand angelegte JSON stimmt nicht überein.")
+        elif existing not in (prior_json, expected):
+            raise Formatfehler("Nur dokument.md bearbeiten. Die JSON wurde zusätzlich manuell verändert.")
     result = {}
     if not has_art:
         line = "\r\n" if source.startswith("---\r\n") else "\n"
         pos = marker.end(1)
         result[md] = source[:pos] + line + f"art: {art}" + source[pos:]
-    if not has_art or js not in members:
-        result[js] = json.dumps({**existing, "metadaten": {**meta, "art": art}},
-                                ensure_ascii=False, indent=2, allow_nan=False) + "\n"
+    json_datei(result, js, existing, expected)
     return result
 
 
-def pruefen(root, base, generated_ok=False, mapping=None):
+def vorhandene_dateien(root, base, folder, members, prior_members):
+    md, js = (folder / f"dokument.{ext}" for ext in ("md", "json"))
+    if md not in members:
+        raise Formatfehler("dokument.md fehlt; die JSON kann nicht ohne sie geführt werden.")
+    meta, marker = lesen_md(lesen(root, md))
+    if meta.get("dokument_id") != folder.name:
+        raise Formatfehler("dokument.md: dokument_id darf nicht geändert werden.")
+    previous = json_lesen(git_blob(root, base, js)) if js in prior_members else None
+    if previous is not None:
+        if md not in prior_members:
+            raise Formatfehler("Der Altbestand hat nur JSON. Altdaten vor der Umstellung in Markdown prüfen.")
+        old_meta, mark = lesen_md(git_blob(root, base, md))
+        differences = [k for k in old_meta.keys() | previous["metadaten"].keys()
+                       if k not in old_meta or k not in previous["metadaten"]
+                       or old_meta[k] != previous["metadaten"][k]]
+        unresolved = sorted(k for k in differences if k not in meta
+                            or k not in previous["metadaten"] or meta[k] != previous["metadaten"][k])
+        if unresolved or (previous.get("text_markdown") != body_markdown(mark)
+                          and previous.get("text_markdown") != body_markdown(marker)):
+            raise Formatfehler("Altbestand weicht ab; vor der Synchronisierung abgleichen: "
+                               + ", ".join(unresolved or ["text_markdown"]))
+    expected = json_erzeugen(meta, body_markdown(marker), folder, members, previous, prior_members)
+    existing = json_lesen(lesen(root, js)) if js in members else None
+    if existing is not None and existing not in (previous, expected):
+        raise Formatfehler("Nur dokument.md bearbeiten. Die JSON wurde zusätzlich manuell verändert.")
+    result = {}
+    json_datei(result, js, existing, expected)
+    return result
+
+
+def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
     if mapping is None:
         mapping = typen_aus_tabelle((root / "DATENFELDER.md").read_text(encoding="utf-8"))
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
@@ -189,25 +263,17 @@ def pruefen(root, base, generated_ok=False, mapping=None):
     result, errors = {}, []
     for folder, members in sorted(folders.items()):
         is_new = folder not in prior
-        if not is_new and not (changed & members):
+        if not is_new and not (changed & (members | prior[folder])):
             continue
         try:
             if len(owners[folder.name]) > 1:
                 matches = ", ".join(str(p) for p in sorted(owners[folder.name]))
                 raise Formatfehler(f"dokument_id {folder.name} ist doppelt: {matches}.")
             if is_new:
-                result.update(neue_dateien(root, folder, members, mapping, generated_ok, stellen))
+                result.update(neue_dateien(root, folder, members, mapping, generated_ok, stellen,
+                                           generated_from))
             else:
-                # Keine neue Pflicht für Altdaten, aber geänderte Dateien dürfen
-                # keine fremde ID aufnehmen und damit ein Duplikat erzeugen.
-                for path in sorted(changed & members):
-                    if path not in {folder / "dokument.md", folder / "dokument.json"}:
-                        continue
-                    raw = lesen(root, path)
-                    data = lesen_md(raw)[0] if path.suffix == ".md" else json.loads(raw)["metadaten"]
-                    identifier = data.get("dokument_id")
-                    if identifier != folder.name:
-                        raise Formatfehler(f"{path.name}: dokument_id darf nicht geändert werden.")
+                result.update(vorhandene_dateien(root, base, folder, members, prior[folder]))
         except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
             errors.append(f"{folder}: {ex}")
     if errors:

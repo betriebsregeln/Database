@@ -73,6 +73,18 @@ def already_normalized(head):
             and (stamp.get("target_url") or "").startswith(f"https://github.com/{REPO}/actions/runs/"))
 
 
+def letzter_bot_commit(base, head):
+    # Der Git-Autor allein ist nicht vertrauenswürdig; der GitHub-Status muss
+    # vom Actions-Bot stammen. Nur direkte Vorfahren des aktuellen PRs zählen.
+    lines = git("log", "--first-parent", "-n", "30", "--format=%H %ae", f"{base}..{head}").splitlines()
+    for line in lines[1:]:
+        oid, _, email = line.partition(" ")
+        if (SHA.fullmatch(oid) and email == "41898282+github-actions[bot]@users.noreply.github.com"
+                and already_normalized(oid)):
+            return oid
+    return None
+
+
 def commit_rule_files(branch, head, changes):
     additions = []
     for path, data in changes.items():
@@ -126,7 +138,9 @@ def process(event):
             checkout = Path(work) / "daten"
             git("worktree", "add", "--detach", str(checkout), merged)
             try:
-                changes = pruefen(checkout, base, generated_ok=generated, mapping=mapping)
+                anchor = None if generated else letzter_bot_commit(base, head)
+                changes = pruefen(checkout, base, generated_ok=generated, mapping=mapping,
+                                   generated_from=anchor)
             finally:
                 git("worktree", "remove", "--force", str(checkout))
         if generated and changes:

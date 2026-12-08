@@ -25,6 +25,7 @@ class PrTest(unittest.TestCase):
         self.git = patch.object(app, "git", side_effect=["", "d"*40, f"{self.base} {self.head}", "", ""]).start()
         patch.object(app.Path, "read_text", return_value="Vertrauenswürdige Tabelle").start()
         self.mapping = patch.object(app, "typen_aus_tabelle", return_value={"dienstvereinbarung": "vereinbarung"}).start()
+        self.anchor = patch.object(app, "letzter_bot_commit", return_value=None).start()
 
     def test_write_only_to_pr_head_and_mark_new_tip(self):
         app.process(self.event)
