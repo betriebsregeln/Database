@@ -22,8 +22,20 @@
       }
     ],
     "heutige_geltung": "ungeprüft",
-    "volltext_anfrage": "https://fragdenstaat.de/anfrage/dienstvereinbarung-zum-tragen-von-protokollkleidung/",
-    "online_recherche_am": "2026-12-08"
+    "online_recherche_am": "2026-12-08",
+    "anfragen": [
+      {
+        "url": "https://fragdenstaat.de/anfrage/dienstvereinbarung-zum-tragen-von-protokollkleidung/",
+        "gestellt_am": "2026-12-05",
+        "ziele": [
+          {
+            "ziel": "hauptdokument",
+            "ergebnis": "offen",
+            "geprueft_am": "2026-12-08"
+          }
+        ]
+      }
+    ]
   },
   "text_markdown": "",
   "bilder": []
