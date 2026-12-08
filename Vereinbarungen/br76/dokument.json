@@ -19,7 +19,12 @@
     "fassung": "Ältere Fassung, mit Hinweis des Personalservice vom Mai 2013",
     "original": "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1",
     "original_abrufdatum": "2026-12-08",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1"
+    }
   },
   "text_markdown": "",
   "bilder": []

@@ -20,7 +20,12 @@
     "original_hinweis": "Die veröffentlichte Fassung ist fast vollständig geschwärzt; sie ist kein lesbarer Volltext.",
     "original": "https://fragdenstaat.de/dokumente/253443-2024-10-26-bmf-anhang4/?page=1",
     "original_abrufdatum": "2026-12-08",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/dokumente/253443-2024-10-26-bmf-anhang4/?page=1"
+    }
   },
   "text_markdown": "",
   "bilder": []

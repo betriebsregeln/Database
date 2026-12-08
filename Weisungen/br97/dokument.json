@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/umgang-mit-anfragen-der-oeffentlichkeit/752308/anhang/20-11-2019-dienstanweisunginformationszugang-dienstanweisung.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/umgang-mit-anfragen-der-oeffentlichkeit/#nachricht-752308",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstanweisung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/umgang-mit-anfragen-der-oeffentlichkeit/752308/anhang/20-11-2019-dienstanweisunginformationszugang-dienstanweisung.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

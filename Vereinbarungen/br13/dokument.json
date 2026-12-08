@@ -33,7 +33,12 @@
         ],
         "gestellt_am": "2026-08-15"
       }
-    ]
+    ],
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbem_geschwaerzt.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

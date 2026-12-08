@@ -19,7 +19,12 @@
     "fassung": "Juni 2023",
     "original": "https://fragdenstaat.de/dokumente/240632-da-p/?page=1",
     "original_abrufdatum": "2026-12-08",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstanweisung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/dokumente/240632-da-p/?page=1"
+    }
   },
   "text_markdown": "",
   "bilder": []

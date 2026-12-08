@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-zur-nutzung-dienstlicher-it-gerate-heimarbeit-und-schutz-der-beschaftigten-vor-sars-cov-2-4/605921/anhang/DienstrechtNr.1.10-DienstanweisungberdieGestaltungvonHome-OfficeundmobilemArbeiten_geschwaerzt.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-zur-nutzung-dienstlicher-it-gerate-heimarbeit-und-schutz-der-beschaftigten-vor-sars-cov-2-4/#nachricht-605921",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstanweisung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-zur-nutzung-dienstlicher-it-gerate-heimarbeit-und-schutz-der-beschaftigten-vor-sars-cov-2-4/605921/anhang/DienstrechtNr.1.10-DienstanweisungberdieGestaltungvonHome-OfficeundmobilemArbeiten_geschwaerzt.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/dokumente/279567-2025-dv-gb-vorabzustimmung_geschwaerzt/?page=1",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/volltext-dienstvereinbarung-zur-vorweggenommenen-beteiligung-der-gleichstellungsbeauftragten-bei-personalmassnahmen/",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/dokumente/279567-2025-dv-gb-vorabzustimmung_geschwaerzt/?page=1"
+    }
   },
   "text_markdown": "",
   "bilder": []

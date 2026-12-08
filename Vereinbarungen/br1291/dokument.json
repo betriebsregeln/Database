@@ -19,7 +19,12 @@
     "original": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/DV-Stabilit%C3%A4tsdienste.pdf",
     "original_status": "nur_verlinkt",
     "original_abrufdatum": "2026-12-08",
-    "fassung": "2022, mit Änderungen 2025 und 2026"
+    "fassung": "2022, mit Änderungen 2025 und 2026",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/DV-Stabilit%C3%A4tsdienste.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

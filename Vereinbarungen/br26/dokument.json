@@ -33,7 +33,12 @@
         ],
         "gestellt_am": "2026-01-26"
       }
-    ]
+    ],
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-bundespraesidialamt/1094358/anhang/dv-leistung-2017_geschwaerzt.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

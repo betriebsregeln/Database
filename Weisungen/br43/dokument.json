@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/compliance-anti-korruptions-verhaltenskodex-interessenskonflikte-vorschriften-handreichungen-dienstanweisungen-fur-mitarbeitende-der-bafin/571386/anhang/8DienstanweisungzurKorruptionsprvention.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/compliance-anti-korruptions-verhaltenskodex-interessenskonflikte-vorschriften-handreichungen-dienstanweisungen-fur-mitarbeitende-der-bafin/#nachricht-571386",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstanweisung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/compliance-anti-korruptions-verhaltenskodex-interessenskonflikte-vorschriften-handreichungen-dienstanweisungen-fur-mitarbeitende-der-bafin/571386/anhang/8DienstanweisungzurKorruptionsprvention.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

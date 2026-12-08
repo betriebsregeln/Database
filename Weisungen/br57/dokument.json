@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/dienstanweisung-klimacheck/942457/anhang/dienstanweisung-klimacheck-unterschrieben2_geschwaerzt.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstanweisung-klimacheck/#nachricht-942457",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstanweisung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstanweisung-klimacheck/942457/anhang/dienstanweisung-klimacheck-unterschrieben2_geschwaerzt.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

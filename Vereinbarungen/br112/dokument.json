@@ -33,7 +33,12 @@
         ],
         "gestellt_am": "2026-02-05"
       }
-    ]
+    ],
+    "regeltyp": "rahmendienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-wirtschaft-arbeit-und-tourismus-baden-wuerttemberg/1091034/anhang/20260217103421181.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

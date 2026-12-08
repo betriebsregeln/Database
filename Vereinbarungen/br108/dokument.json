@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-erlasse-1-10/815306/anhang/anlage5rahmendienstvereinbarungberlastung.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-erlasse-1-10/#nachricht-815306",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "rahmendienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-erlasse-1-10/815306/anhang/anlage5rahmendienstvereinbarungberlastung.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

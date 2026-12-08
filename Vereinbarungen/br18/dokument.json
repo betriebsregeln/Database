@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat-1/1141284/anhang/rdv-lob.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat-1/#nachricht-1141284",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "rahmendienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat-1/1141284/anhang/rdv-lob.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

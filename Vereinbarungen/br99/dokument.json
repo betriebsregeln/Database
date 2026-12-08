@@ -22,7 +22,12 @@
     "original_status": "nur_verlinkt",
     "themen": [
       "mobiles-arbeiten"
-    ]
+    ],
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/dokumente/274470-dienstvereinbarung-mobile-arbeit/?page=1"
+    }
   },
   "text_markdown": "",
   "bilder": []

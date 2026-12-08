@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/dienstanweisungen-stadt-hurth/29627/anhang/01.01_DA_Allgemeine_Geschftsordnung.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-stadt-hurth/#nachricht-29627",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstanweisung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-stadt-hurth/29627/anhang/01.01_DA_Allgemeine_Geschftsordnung.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []
