@@ -18,6 +18,10 @@ evaluationen:
   fundstelle: § 13
   durchführung: ungeprüft
 original: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
+originaldatei:
+  status: nur_verlinkt
+  abrufdatum: "2026-12-08"
+  hinweis: "Die PDF enthält sichtbare Unterschriften. Für die unveränderte Weiterveröffentlichung liegt kein eindeutiger Nachnutzungsbeleg vor."
 transkription:
   status: haupttext_vollständig
   hinweis: Transkription von ChatGPT. Bei Zweifeln mit dem Original vergleichen.
