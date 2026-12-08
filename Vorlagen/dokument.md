@@ -26,6 +26,9 @@ evaluationen:
   durchführung: ungeprüft
 original: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/
 freigabequelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/#nachricht-1095476
+# Falls Anlagen vorhanden sind, anlagen: [] durch Einträge mit nummer, name,
+# quelle, abrufdatum, art, status und datei ersetzen (siehe IMPORT.md und br2).
+anlagen: []
 transkription:
   status: haupttext_vollständig
   hinweis: Transkription von ChatGPT. Bei Zweifeln mit dem Original vergleichen.
