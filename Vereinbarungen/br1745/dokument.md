@@ -19,4 +19,8 @@ anlagen:
 - nummer: Stand 2023-11-01
   name: Anlagen zum IT-Verfahren CLIX (ab 01.11.2023)
   status: fehlt
+  titelquelle:
+    url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361"
+    listenposition: 78
+    bezeichnung: "IT-Verfahren CLIX zur Seminarplanung u. –verwaltung 04.02.2013 -  Anlagen ab 01.11.2023"
 ---

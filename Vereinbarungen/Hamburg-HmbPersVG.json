@@ -1344,8 +1344,9 @@
       "dokumentart": "begleitmaterial",
       "import": {
         "status": "anlage",
-        "hinweis": "Genannte Anlagen zum CLIX-Verfahren, nicht als eigene Regel importiert.",
-        "bezugsregel_id": "br1745"
+        "hinweis": "Direkt als Anlagen-Eintrag bei br1745 erfasst; öffentlicher Volltext nicht bestätigt.",
+        "bezugsregel_id": "br1745",
+        "bezugsfeld": "anlagen"
       }
     },
     {
