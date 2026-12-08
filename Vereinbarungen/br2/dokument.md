@@ -18,17 +18,18 @@ evaluationen:
   fundstelle: § 13
   durchführung: ungeprüft
 original: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
-originaldatei:
-  status: nur_verlinkt
-  abrufdatum: "2026-12-08"
-  hinweis: "Die PDF enthält sichtbare Unterschriften. Für die unveränderte Weiterveröffentlichung liegt kein eindeutiger Nachnutzungsbeleg vor."
 transkription:
   status: haupttext_vollständig
   hinweis: Transkription von ChatGPT. Bei Zweifeln mit dem Original vergleichen.
   redaktionelle_hinweise:
   - Das Inhaltsverzeichnis, das Logo und der Unterschriftsblock sind ausgelassen.
-  - Anlage 8 ist als Lesetext übernommen. Die Verweise im Anlagenordner führen bei Vordrucken auf die amtlichen Originalseiten.
+  - Anlage 8 ist als Lesetext übernommen. Die Verweise unter Originaldokumente führen bei Vordrucken auf die offiziellen PDF-Seiten.
   - Die in Musterschreiben zusätzlich erwähnte Liste der BEM-Beratenden ist im veröffentlichten PDF nicht enthalten.
+originaldatei:
+  status: nur_verlinkt
+  abrufdatum: '2026-12-08'
+  hinweis: Die PDF enthält sichtbare Unterschriften. Für die unveränderte Weiterveröffentlichung liegt kein eindeutiger Nachnutzungsbeleg
+    vor.
 anlagen:
 - nummer: '1'
   name: Einladung zum BEM-Gespräch
