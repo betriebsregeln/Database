@@ -5,7 +5,7 @@
     "art": "vereinbarung",
     "titel": "Einführung und Nutzung von E-Learning 23.01.2015 Personalamt",
     "sprache": "de",
-    "haupttext_status": "nur_titel",
+    "haupttext_status": "nur_original",
     "bereitgestellt_von": 3989,
     "titelquelle": {
       "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
@@ -41,7 +41,8 @@
         "name": "Kriterienkatalog (Anlage 1 zum Rahmenkonzept)",
         "status": "fehlt"
       }
-    ]
+    ],
+    "original": "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-zur-einfuehrung-und-nutzung-von-e-learning-in-der-hamburgischen-verwaltung"
   },
   "text_markdown": "",
   "bilder": []
