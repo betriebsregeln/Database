@@ -1,71 +1,47 @@
 ---
 dokument_id: br1
-website_dokument_id: fds-public-bmj-ortsflexibles-arbeiten
+website_dokument_id: null
 art: vereinbarung
 titel: Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
 sprache: de
 haupttext_status: transkribiert
 bereitgestellt_von: 85
 gilt_fuer:
-- fragdenstaat_id: 85
-  fundstelle: § 1 Abs. 1
-  begruendung: § 1 Abs. 1 erfasst ausdrücklich die Beschäftigten des BMJV.
-  hinweis: Alle Beschäftigten des BMJ; für Auszubildende gelten die in § 1 Abs. 1 genannten Voraussetzungen.
+  - fragdenstaat_id: 85
+    fundstelle: § 1 Abs. 1
+    begruendung: § 1 Abs. 1 erfasst ausdrücklich die Beschäftigten des BMJV.
+    hinweis: Alle Beschäftigten des BMJ; für Auszubildende gelten die in § 1 Abs. 1 genannten Voraussetzungen.
 unterzeichnet_am: '2021-11-01'
 inkrafttreten: '2021-11-15'
 fundstelle_inkrafttreten: § 19 Abs. 1
 heutige_geltung: ungeprüft
 evaluationen:
-- gegenstand: Umfang des ortsflexiblen Arbeitens
-  nach_monaten: 18
-  fundstelle: § 18 Abs. 1 Satz 1
-  durchführung: ungeprüft
-- gegenstand: Übrige Regelungen
-  nach_monaten: 36
-  fristbeginn: Inkrafttreten
-  fundstelle: § 18 Abs. 1 Satz 2
-  durchführung: ungeprüft
+  - gegenstand: Umfang des ortsflexiblen Arbeitens
+    nach_monaten: 18
+    fundstelle: § 18 Abs. 1 Satz 1
+    durchführung: unbekannt
+  - gegenstand: Übrige Regelungen
+    nach_monaten: 36
+    fristbeginn: Inkrafttreten
+    fundstelle: § 18 Abs. 1 Satz 2
+    durchführung: unbekannt
 original: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
-original_status: nur_verlinkt
+original_status: verlinkt
 original_abrufdatum: '2026-12-08'
-freigabequelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/#nachricht-1095476
+freigabequelle: null
 transkription:
-  hinweis: Transkription von ChatGPT. Bei Zweifeln mit dem Original vergleichen.
+  hinweis: Transkription von ChatGPT. Immer mit dem Original vergleichen.
   redaktionelle_hinweise:
-  - Die Unterschriftsblöcke auf PDF-Seite 13 und die Seitenzahlen im Inhaltsverzeichnis wurden nicht übernommen.
-  - Das in § 16 genannte Belehrungs- und Hinweisblatt ist im veröffentlichten PDF nicht enthalten.
-anlagen: []
+    - null
+    - Das in § 16 genannte Belehrungs- und Hinweisblatt ist im veröffentlichten PDF nicht enthalten.
+anlagen: null
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: sicher
 ---
 
 <!-- Original: Seite 1 von 13 -->
 
 # Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
-
-[Fundstelle anzeigen](https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1)
-
-## Inhaltsverzeichnis
-
-- Präambel
-- § 1 Anwendbarkeit der Dienstvereinbarung
-- § 2 Begriffsbestimmung
-- § 3 Voraussetzungen für ortsflexibles Arbeiten
-- § 4 Umfang des ortsflexiblen Arbeitens
-- § 5 Einschränkung und Beendigung des ortsflexiblen Arbeitens
-- § 6 Einarbeitung von neuen Beschäftigten
-- § 7 Verfahren und Zuständigkeiten
-- § 8 Teamgespräche
-- § 9 Clearingstelle ortsflexibles Arbeiten
-- § 10 Zeiterfassung; Anrechnung von Arbeitszeit bei technischen Störungen
-- § 11 Informationspflichten und Aufsuchen der Dienststelle bei technischen Störungen
-- § 12 Benachteiligungsverbot, Fürsorge und Fortbildung
-- § 13 Arbeits- und Gesundheitsschutz
-- § 14 IKT-Ausstattung
-- § 15 Kostentragung und Haftung
-- § 16 Geheimschutz, Datenschutz und Informationssicherheit
-- § 17 Übergangsregelung
-- § 18 Evaluation
-- § 19 Schlussbestimmungen
-
 <!-- Original: Seite 2 von 13 -->
 
 ## Präambel
