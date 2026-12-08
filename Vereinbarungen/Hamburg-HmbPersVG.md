@@ -90,7 +90,7 @@ Keine pauschale Zuordnung zum gesamten Hamburger Stellenverzeichnis. Eine amtlic
 | 74 | Beurteilungswesen 22.03.2013 inkl. Richtlinien – Personalamt | Offen |  | | | [br1742](br1742/dokument.md) |
 | 75 | Beurteilungswesen Ergänzung Datenerhebung 28.04.2016 – Personalamt | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/ergaenzungsvereinbarung-nach-93-hmbpersvg-zur-vereinbarung-zum-beurteilungswesen) |  | § 93 Hamburger Regelung | unsicher | [br1743](br1743/dokument.md) |
 | 76 | Dienstpostenbewertung | Offen |  | | | [br1744](br1744/dokument.md) |
-| 77 | IT-Verfahren CLIX zur Seminarplanung u. –verwaltung 04.02.2013 – Personalamt/ ZAF | Offen |  | | | [br1745](br1745/dokument.md) |
+| 77 | IT-Verfahren CLIX zur Seminarplanung u. –verwaltung 04.02.2013 – Personalamt/ ZAF | Offen | [Regeltyp-Beleg: § 94 HmbPersVG a. F.](https://www.hamburg.de/resource/blob/295896/0459db784f918f83909c6794d798d714/datenschutzerklaerung-zaf-lernportal-data.pdf#page=1) | § 93 Hamburger Regelung | unsicher | [br1745](br1745/dokument.md) |
 | 78 | IT-Verfahren CLIX zur Seminarplanung u. –verwaltung 04.02.2013 -  Anlagen ab 01.11.2023 | Offen |  | | | Direkt als Anlagen-Eintrag bei br1745 erfasst; öffentlicher Volltext nicht bestätigt. [br1745](br1745/dokument.md) |
 | 79 | Verfahren zur Bewertung von Dienstposten für Beamtinnen und Beamte 06.01.2003 Personalamt | Offen |  | | | [br1746](br1746/dokument.md) |
 | 80 | Verfahren zur Bewertung von Dienstposten für Beamtinnen und Beamte - Verlängerung 20.06.2005 - Personalamt | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarungen-nach-94-hmbpersvg-zur-bewertung-von-dienstposten-hier-verlaengerung) |  | | | [br1747](br1747/dokument.md) |

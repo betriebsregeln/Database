@@ -1332,6 +1332,12 @@
         "status": "importiert",
         "dokument_id": "br1745",
         "haupttext_status": "nur_titel"
+      },
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher",
+      "regeltyp_beleg": {
+        "rechtsgrundlage": "§ 94 HmbPersVG a. F. (04.02.2013)",
+        "quelle": "https://www.hamburg.de/resource/blob/295896/0459db784f918f83909c6794d798d714/datenschutzerklaerung-zaf-lernportal-data.pdf#page=1"
       }
     },
     {
