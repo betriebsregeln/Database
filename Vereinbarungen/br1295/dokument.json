@@ -19,7 +19,10 @@
     "original": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/20260319_DV_Mobiles_Arbeiten_gez.pdf",
     "original_status": "nur_verlinkt",
     "original_abrufdatum": "2026-12-08",
-    "fassung": "2026"
+    "fassung": "2026",
+    "themen": [
+      "mobiles-arbeiten"
+    ]
   },
   "text_markdown": "",
   "bilder": []

@@ -19,4 +19,11 @@ regeltyp_sicherheit: unsicher
 original: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/b085f248-4ff1-48bb-8c20-b3bb28fb6f77/Akte__102.70-10.0068.pdf
 original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
+gilt_fuer:
+  - fragdenstaat_id: 3994
+    begruendung: Nr. 2 der Einführungsvereinbarung erfasst Dienststellen, für die der Hamburger Senat oberste Dienstbehörde ist. Die Anlage zum Rollout nennt das Bezirksamt Nord zudem ausdrücklich als geplante Pilotdienststelle. Der Vorschlag betrifft den Geltungsbereich dieser Einführungsfassung, nicht ihre heutige Fortgeltung.
+    fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/b085f248-4ff1-48bb-8c20-b3bb28fb6f77/Akte__102.70-10.0068.pdf#page=3
+    weitere_fundstellen:
+      - https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/b085f248-4ff1-48bb-8c20-b3bb28fb6f77/Akte__102.70-10.0068.pdf#page=49
+      - https://fragdenstaat.de/behoerde/3994/bezirksamt-nord/
 ---

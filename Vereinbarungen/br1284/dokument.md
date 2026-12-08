@@ -6,10 +6,10 @@ titel: Dienstvereinbarung über das mobile Arbeiten II im Bundesministerium der 
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 86
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 86
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
 original_status: nur_verlinkt
@@ -17,9 +17,10 @@ original_abrufdatum: '2026-12-08'
 fassung: Mai 2023
 freigabequelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/
 transkription:
-  hinweis: Transkription der geschwärzten Fassung vom Mai 2023. Logo, Unterschriftsblock und wiederkehrende Kopf- und Fußzeilen
-    sind weggelassen; Zeilenumbrüche wurden für die Darstellung angepasst. Die heutige Geltung ist nicht geprüft.
+  hinweis: Transkription der geschwärzten Fassung vom Mai 2023. Logo, Unterschriftsblock und wiederkehrende Kopf- und Fußzeilen sind weggelassen; Zeilenumbrüche wurden für die Darstellung angepasst. Die heutige Geltung ist nicht geprüft.
 anlagen: []
+themen:
+  - mobiles-arbeiten
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf)
