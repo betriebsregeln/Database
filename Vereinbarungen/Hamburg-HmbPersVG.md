@@ -4,7 +4,7 @@ Die [BWFG-Auskunft vom 8. Dezember 2026](https://fragdenstaat.de/anfrage/namen-d
 
 Keine pauschale Zuordnung zum gesamten Hamburger Stellenverzeichnis. Eine amtliche Fundstelle belegt die dort veröffentlichte Fassung, nicht automatisch heutige Geltung. „Offen“ heißt: Im Abgleich mit dem Transparenzportal noch keine passende Fundstelle bestätigt.
 
-**Import:** 92 Einträge haben eine eigene br-ID. **Ohne Stellenzuordnung:** Das Feld gilt_fuer bleibt für diesen Import bis zum späteren Skriptlauf ungesetzt. Bestandteile, Begleitmaterial, Rechtsgrundlagen und unklare Kurzbezeichnungen sind im Importstatus ausgewiesen.
+**Import:** 93 Einträge haben eine eigene br-ID. **Ohne Stellenzuordnung:** Das Feld gilt_fuer bleibt für diesen Import bis zum späteren Skriptlauf ungesetzt. Bestandteile, Begleitmaterial, Rechtsgrundlagen und unklare Kurzbezeichnungen sind im Importstatus ausgewiesen.
 
 [Maschinenlesbare Namensliste](Hamburg-HmbPersVG.json)
 
@@ -103,7 +103,7 @@ Keine pauschale Zuordnung zum gesamten Hamburger Stellenverzeichnis. Eine amtlic
 | 87 | Entwicklungs-Assessment-Center (EAC) für die Nachwuchsführungskräfte im höheren allgemeinen Verwaltungsdienst 10.01.2006 - Personalamt | Offen |  | | | [br1754](br1754/dokument.md) |
 | 88 | Steuerung des internen Arbeitsmarktes (PIA) 04.08.2003 - Personalamt | Offen |  | | | [br1755](br1755/dokument.md) |
 | 89 | Mentoring als Instrument zur Führungskräfteentwicklung 12.10.2009 - Personalamt | Offen |  | | | [br1756](br1756/dokument.md) |
-| 90 | Präambel zur Strategischen Personalentwicklung 28.03.1994 - Personalamt | Offen |  | | | Eine Präambel ist ohne weiteres Dokument kein sicher identifizierbarer eigenständiger Regeleintrag. |
+| 90 | Präambel zur Strategischen Personalentwicklung 28.03.1994 - Personalamt | Offen; [Querverweis](https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Propers.pdf#page=4) | Die BWFG-Liste nennt den 28.03.1994. Eine veröffentlichte Vereinbarung zur Personalorganisation verweist auf eine gleichnamige Präambel vom 24.03.1995. Ob dieselbe Fassung gemeint ist, ist ungeklärt. |  |  | [br1766](br1766/dokument.md) |
 | 91 | IT-gestützte Zeitwirtschaft (EZeit) / Einführung und Betrieb 16.12.2010 Personalamt | Offen |  | | | [br1757](br1757/dokument.md) |
 | 92 | Ausbilder-Eignungsverordnung Neufassung 22.10.2010 - Personalamt | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-durchfuehrung-von-fortbildungskursen-nach-der-ausbilde) | Der amtliche Treffer ist eine Vereinbarung über Fortbildungen nach der AEVO, nicht die Verordnung selbst. Fassung offen. | | | Die so bezeichnete Verordnung ist keine Betriebsregel; der Portal-Treffer zu Fortbildungen nach der AEVO ist nicht dasselbe Dokument. |
 | 93 | Einführung und Nutzung von E-Learning 23.01.2015 Personalamt | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-zur-einfuehrung-und-nutzung-von-e-learning-in-der-hamburgischen-verwaltung) · [Fundstelle 2](https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-zu-e-learning) |  | § 93 Hamburger Regelung | unsicher | [br1758](br1758/dokument.md) |

@@ -1503,9 +1503,11 @@
       "oeffentliche_fundstellen": [],
       "heutige_geltung": "ungeprueft",
       "import": {
-        "status": "pruefen",
-        "hinweis": "Eine Präambel ist ohne weiteres Dokument kein sicher identifizierbarer eigenständiger Regeleintrag."
-      }
+        "status": "importiert",
+        "dokument_id": "br1766",
+        "haupttext_status": "nur_titel"
+      },
+      "hinweis": "Die BWFG-Liste nennt den 28.03.1994. Eine veröffentlichte Vereinbarung zur Personalorganisation verweist auf eine gleichnamige Präambel vom 24.03.1995. Ob dieselbe Fassung gemeint ist, ist ungeklärt."
     },
     {
       "nr": 91,
