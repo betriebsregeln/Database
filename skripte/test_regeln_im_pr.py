@@ -18,6 +18,7 @@ class PrTest(unittest.TestCase):
         self.addCleanup(patch.stopall)
         self.state = patch.object(app, "pr_state", side_effect=[self.pr, self.latest]).start()
         self.status = patch.object(app, "status").start()
+        patch.object(app, "main_tip", return_value=self.base).start()
         self.normalized = patch.object(app, "already_normalized", return_value=False).start()
         self.write = patch.object(app, "commit_rule_files", return_value=self.generated).start()
         self.validate = patch.object(app, "pruefen", return_value={self.md: "art: vereinbarung"}).start()
