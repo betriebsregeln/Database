@@ -17,4 +17,6 @@ gilt_fuer:
     hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
 heutige_geltung: "ungeprüft"
 online_recherche_am: "2026-12-08"
+themen:
+  - mobiles-arbeiten
 ---
