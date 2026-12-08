@@ -19,7 +19,12 @@
     "original": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2019DV-PEP.pdf",
     "original_status": "nur_verlinkt",
     "original_abrufdatum": "2026-12-08",
-    "fassung": "Stand: 30. Oktober 2019"
+    "fassung": "Stand: 30. Oktober 2019",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2019DV-PEP.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

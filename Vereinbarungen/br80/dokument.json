@@ -33,7 +33,12 @@
         ],
         "gestellt_am": "2026-07-09"
       }
-    ]
+    ],
+    "regeltyp": "betriebsvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/1143228/anhang/bvgmharbeitszeitundezeit-2021-02-01.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

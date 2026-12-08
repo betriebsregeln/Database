@@ -20,7 +20,12 @@
     "original": "https://fragdenstaat.de/dokumente/277299-geas-da-avs/?page=40",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/neue-dienstanweisungen-asyl-und-dublin/",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstanweisung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/dokumente/277299-geas-da-avs/?page=40"
+    }
   },
   "text_markdown": "",
   "bilder": []

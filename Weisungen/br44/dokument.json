@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/702530/anhang/organisationsverfgungifg.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/#nachricht-702530",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "organisationsverfuegung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/702530/anhang/organisationsverfgungifg.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

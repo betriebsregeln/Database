@@ -19,7 +19,12 @@
     "original": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/gpr/Dienstvereinbarungen/20261014_DV_Verprobungsr%C3%A4ume_vom_28.09.2026_bds_unterz.pdf",
     "original_status": "nur_verlinkt",
     "original_abrufdatum": "2026-12-08",
-    "fassung": "28. September 2026"
+    "fassung": "28. September 2026",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/gpr/Dienstvereinbarungen/20261014_DV_Verprobungsr%C3%A4ume_vom_28.09.2026_bds_unterz.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

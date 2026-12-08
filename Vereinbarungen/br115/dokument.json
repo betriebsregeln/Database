@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/dokumente/274995-dv-arbeiten-ausserhalb-gleitzeitrahmen/?page=1",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-fernstrassen-bundesamt/",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/dokumente/274995-dv-arbeiten-ausserhalb-gleitzeitrahmen/?page=1"
+    }
   },
   "text_markdown": "",
   "bilder": []

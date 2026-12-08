@@ -19,7 +19,12 @@
     "original": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/DV_Pool_final_unterschrieben2024.pdf",
     "original_status": "nur_verlinkt",
     "original_abrufdatum": "2026-12-08",
-    "fassung": "25. Januar 2024"
+    "fassung": "25. Januar 2024",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/DV_Pool_final_unterschrieben2024.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

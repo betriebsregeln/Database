@@ -6,24 +6,26 @@ titel: Dienstvereinbarung zur Einführung der elektronischen Akte im Bundesminis
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 90
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://fragdenstaat.de/dokumente/236784-dienstvereinbarungzureinfhrunge-akte/
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 90
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://fragdenstaat.de/dokumente/236784-dienstvereinbarungzureinfhrunge-akte/
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://fragdenstaat.de/dokumente/236784-dienstvereinbarungzureinfhrunge-akte/
 original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
 fassung: 18.05.2020
 transkription:
-  hinweis: Transkription des veröffentlichten Haupttexts vom 18. Mai 2020. Seiten- und Zeilenlayout wurden angepasst; der
-    Unterschriftsblock ist weggelassen. Das in § 6 genannte Rollen- und Rechtekonzept ist im verlinkten Original nicht enthalten.
-    Ob die Vereinbarung heute noch gilt, ist nicht geprüft.
+  hinweis: Transkription des veröffentlichten Haupttexts vom 18. Mai 2020. Seiten- und Zeilenlayout wurden angepasst; der Unterschriftsblock ist weggelassen. Das in § 6 genannte Rollen- und Rechtekonzept ist im verlinkten Original nicht enthalten. Ob die Vereinbarung heute noch gilt, ist nicht geprüft.
 anlagen:
-- nummer: ''
-  name: Rollen- und Rechtekonzept
-  status: fehlt
-  kennung: benannte-anlage-1
+  - nummer: ''
+    name: Rollen- und Rechtekonzept
+    status: fehlt
+    kennung: benannte-anlage-1
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/dokumente/236784-dienstvereinbarungzureinfhrunge-akte/
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/dokumente/236784-dienstvereinbarungzureinfhrunge-akte/)

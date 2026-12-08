@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-2-12/822823/anhang/dienstvereinbarung-gleitende-arbeitszeit-2019-12-17-geschwaerzt.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-2-12/#nachricht-822823",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-2-12/822823/anhang/dienstvereinbarung-gleitende-arbeitszeit-2019-12-17-geschwaerzt.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

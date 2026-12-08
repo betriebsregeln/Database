@@ -7,85 +7,88 @@ sprache: de
 haupttext_status: transkribiert
 bereitgestellt_von: 89
 gilt_fuer:
-- fragdenstaat_id: 89
-  begruendung: Ziffer 1 nennt grundsätzlich alle Beschäftigten des BMBF. Das BMFTR hat die Fassung bereitgestellt.
-  fundstelle: Ziffer 1; https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
-  hinweis: Ausnahmen stehen in Anlage 1; heutige Geltung ungeprüft.
+  - fragdenstaat_id: 89
+    begruendung: Ziffer 1 nennt grundsätzlich alle Beschäftigten des BMBF. Das BMFTR hat die Fassung bereitgestellt.
+    fundstelle: Ziffer 1; https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
+    hinweis: Ausnahmen stehen in Anlage 1; heutige Geltung ungeprüft.
 fassung: Erste geänderte Fassung vom 12.09.2024
 inkrafttreten: '2023-12-01'
 fundstelle_inkrafttreten: Ziffer 35 Buchstabe a
 heutige_geltung: ungeprüft
 evaluationen:
-- fundstelle: Ziffer 33
-  rhythmus: bei Bedarf
-  durchführung: ungeprüft
+  - fundstelle: Ziffer 33
+    rhythmus: bei Bedarf
+    durchführung: ungeprüft
 freigabequelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
 original_status: nur_vorgang
 original_abrufdatum: '2026-12-08'
 anlagen:
-- nummer: '1'
-  name: Ausnahmeregelungen zur DV Arbeitszeit und Arbeitsort
-  quelle: https://fragdenstaat.de/dokumente/276710-anlage1-ausnahmeregelungen-20231113-final/?page=1
-  abrufdatum: '2026-12-08'
-  art: lesetext
-  status: transkribiert
-- nummer: '2'
-  name: Arbeitszeiten der Servicebereiche
-  quelle: https://fragdenstaat.de/dokumente/276711-anlage2-arbeitszeitundarbeitserfassung-20231010/?page=1
-  abrufdatum: '2026-12-08'
-  art: lesetext
-  status: transkribiert
-- nummer: '3'
-  name: Arbeitszeit und Arbeitszeiterfassung
-  quelle: https://fragdenstaat.de/dokumente/276712-anlage3-arbeitszeitundarbeitszeiterfassung-20231025/?page=1
-  abrufdatum: '2026-12-08'
-  art: lesetext
-  status: transkribiert
-- nummer: '4'
-  name: Ärztliche Bescheinigung zur Vorlage beim Arbeitgeber
-  quelle: https://fragdenstaat.de/dokumente/276713-anlage4-rztlichebescheinigungzurvorlagebeimarbeitgeber/?page=1
-  abrufdatum: '2026-12-08'
-  art: vordruck
-  status: nur_verlinkt
-- nummer: '5'
-  name: Langzeitkonten
-  status: fehlt
+  - nummer: '1'
+    name: Ausnahmeregelungen zur DV Arbeitszeit und Arbeitsort
+    quelle: https://fragdenstaat.de/dokumente/276710-anlage1-ausnahmeregelungen-20231113-final/?page=1
+    abrufdatum: '2026-12-08'
+    art: lesetext
+    status: transkribiert
+  - nummer: '2'
+    name: Arbeitszeiten der Servicebereiche
+    quelle: https://fragdenstaat.de/dokumente/276711-anlage2-arbeitszeitundarbeitserfassung-20231010/?page=1
+    abrufdatum: '2026-12-08'
+    art: lesetext
+    status: transkribiert
+  - nummer: '3'
+    name: Arbeitszeit und Arbeitszeiterfassung
+    quelle: https://fragdenstaat.de/dokumente/276712-anlage3-arbeitszeitundarbeitszeiterfassung-20231025/?page=1
+    abrufdatum: '2026-12-08'
+    art: lesetext
+    status: transkribiert
+  - nummer: '4'
+    name: Ärztliche Bescheinigung zur Vorlage beim Arbeitgeber
+    quelle: https://fragdenstaat.de/dokumente/276713-anlage4-rztlichebescheinigungzurvorlagebeimarbeitgeber/?page=1
+    abrufdatum: '2026-12-08'
+    art: vordruck
+    status: nur_verlinkt
+  - nummer: '5'
+    name: Langzeitkonten
+    status: fehlt
 transkription:
-  hinweis: Abgeglichener Haupttext und Leseanlagen 1–3. Anlage 4 ist ein Vordruck und nur verlinkt; Anlage 5 fehlt. Inhaltsverzeichnis
-    und Unterschriftsblock ausgelassen.
+  hinweis: Abgeglichener Haupttext und Leseanlagen 1–3. Anlage 4 ist ein Vordruck und nur verlinkt; Anlage 5 fehlt. Inhaltsverzeichnis und Unterschriftsblock ausgelassen.
 anfragen:
-- url: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/
-  gestellt_am: '2026-06-10'
-  ziele:
-  - ziel: hauptdokument
-    ergebnis: geliefert
-  - ziel: anlage-1
-    ergebnis: geliefert
-  - ziel: anlage-2
-    ergebnis: geliefert
-  - ziel: anlage-3
-    ergebnis: geliefert
-  - ziel: anlage-4
-    ergebnis: geliefert
-  geprueft_am: '2026-12-08'
-  fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/#nachricht-1131044
-- url: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/
-  gestellt_am: '2026-08-15'
-  ziele:
-  - ziel: hauptdokument
-    ergebnis: geliefert
-  - ziel: anlage-1
-    ergebnis: geliefert
-  - ziel: anlage-2
-    ergebnis: geliefert
-  - ziel: anlage-3
-    ergebnis: geliefert
-  - ziel: anlage-4
-    ergebnis: geliefert
-  - ziel: anlage-5
-    ergebnis: nicht_mitgeliefert
-  geprueft_am: '2026-12-08'
-  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
+  - url: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/
+    gestellt_am: '2026-06-10'
+    ziele:
+      - ziel: hauptdokument
+        ergebnis: geliefert
+      - ziel: anlage-1
+        ergebnis: geliefert
+      - ziel: anlage-2
+        ergebnis: geliefert
+      - ziel: anlage-3
+        ergebnis: geliefert
+      - ziel: anlage-4
+        ergebnis: geliefert
+    geprueft_am: '2026-12-08'
+    fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/#nachricht-1131044
+  - url: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/
+    gestellt_am: '2026-08-15'
+    ziele:
+      - ziel: hauptdokument
+        ergebnis: geliefert
+      - ziel: anlage-1
+        ergebnis: geliefert
+      - ziel: anlage-2
+        ergebnis: geliefert
+      - ziel: anlage-3
+        ergebnis: geliefert
+      - ziel: anlage-4
+        ergebnis: geliefert
+      - ziel: anlage-5
+        ergebnis: nicht_mitgeliefert
+    geprueft_am: '2026-12-08'
+    fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://github.com/betriebsregeln/Database/blob/5c0d41c6146665a80f88a337abb1170fd000a75f/Vereinbarungen/br4/dokument.md
 ---
 
 <!-- Original: Seite 1 von 19 -->

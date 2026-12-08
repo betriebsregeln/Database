@@ -17,4 +17,8 @@ original_abrufdatum: '2026-12-08'
 original_status: nur_verlinkt
 themen:
   - mobiles-arbeiten
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/dokumente/274470-dienstvereinbarung-mobile-arbeit/?page=1
 ---

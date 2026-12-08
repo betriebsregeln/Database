@@ -33,7 +33,12 @@
         ],
         "gestellt_am": "2026-02-17"
       }
-    ]
+    ],
+    "regeltyp": "rahmendienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/rahmendienstvereinbarung-bem-mulnv-nachg-bereich.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

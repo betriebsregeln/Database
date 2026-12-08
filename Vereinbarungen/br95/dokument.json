@@ -33,7 +33,12 @@
         ],
         "gestellt_am": "2026-02-04"
       }
-    ]
+    ],
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstvereinbarung-landtag-von-baden-wuerttemberg/1142831/anhang/brief2.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

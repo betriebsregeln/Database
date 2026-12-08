@@ -7,9 +7,9 @@ sprache: de
 haupttext_status: transkribiert
 bereitgestellt_von: 88
 gilt_fuer:
-- fragdenstaat_id: 88
-  fundstelle: § 1
-  begruendung: Die Dienstvereinbarung nennt grundsätzlich alle Beschäftigten des BMAS; § 1 nennt Ausnahmen.
+  - fragdenstaat_id: 88
+    fundstelle: § 1
+    begruendung: Die Dienstvereinbarung nennt grundsätzlich alle Beschäftigten des BMAS; § 1 nennt Ausnahmen.
 fassung: Fassung vom 11. Oktober 2018
 heutige_geltung: ungeprüft
 original: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
@@ -17,12 +17,15 @@ original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
 anlagen: []
 transkription:
-  hinweis: Lesefassung der Vereinbarung vom 11. Oktober 2018. Inhaltsverzeichnis und Unterschriftsblöcke sind nicht übernommen.
-    Die heutige Geltung ist nicht geprüft.
+  hinweis: Lesefassung der Vereinbarung vom 11. Oktober 2018. Inhaltsverzeichnis und Unterschriftsblöcke sind nicht übernommen. Die heutige Geltung ist nicht geprüft.
 freigabequelle: https://fragdenstaat.de/anfrage/interne-weisungen-dokumente-zum-umgang-mit-rassismus-110/
 unterzeichnet_am: '2018-10-11'
 inkrafttreten: '2018-10-12'
 fundstelle_inkrafttreten: § 24 und Unterzeichnungsdatum auf PDF-Seite 19
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
 ---
 
 <!-- Original: Seite 1 von 19 -->

@@ -20,7 +20,12 @@
     "original": "https://fragdenstaat.de/dokumente/7674-dienstvereinbarung20zum20flexiblen20arbeiten20vom203011201820fassung20vom2008072020/?page=1",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstanweisung-heimarbeit/#nachricht-530909",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/dokumente/7674-dienstvereinbarung20zum20flexiblen20arbeiten20vom203011201820fassung20vom2008072020/?page=1"
+    }
   },
   "text_markdown": "",
   "bilder": []

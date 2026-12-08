@@ -6,33 +6,34 @@ titel: Dienstvereinbarung zur Konfliktbewältigung am Arbeitsplatz
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 88
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://fragdenstaat.de/dokumente/142669-dv-konfliktbewltigung/
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 88
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://fragdenstaat.de/dokumente/142669-dv-konfliktbewltigung/
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://fragdenstaat.de/dokumente/142669-dv-konfliktbewltigung/
 original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
 fassung: 'Stand: 8. Dezember 2010'
 transkription:
-  hinweis: 'Transkription des veröffentlichten Haupttexts (Stand: 8. Dezember 2010). Zeilenumbrüche wurden angepasst; der
-    Unterschriftsblock ist weggelassen. Die Anlagen 1 und 2 sind am Textende im Original verlinkt. Sie enthalten Abbildungen
-    nach Friedrich Glasl und eine auf Heinz Leymann zurückgeführte Liste. Die Nachnutzung dieser Inhalte ist hier nicht geklärt.
-    Ob die Fassung noch gilt, ist nicht geprüft.'
+  hinweis: 'Transkription des veröffentlichten Haupttexts (Stand: 8. Dezember 2010). Zeilenumbrüche wurden angepasst; der Unterschriftsblock ist weggelassen. Die Anlagen 1 und 2 sind am Textende im Original verlinkt. Sie enthalten Abbildungen nach Friedrich Glasl und eine auf Heinz Leymann zurückgeführte Liste. Die Nachnutzung dieser Inhalte ist hier nicht geklärt. Ob die Fassung noch gilt, ist nicht geprüft.'
 anlagen:
-- nummer: '1'
-  name: Wie können Konflikte verlaufen? / Welche Interventionsmöglichkeiten gibt es?
-  quelle: https://fragdenstaat.de/dokumente/142669-dv-konfliktbewltigung/?page=8
-  abrufdatum: '2026-12-08'
-  art: lesetext
-  status: nur_verlinkt
-- nummer: '2'
-  name: Beispiele für Mobbinghandlungen
-  quelle: https://fragdenstaat.de/dokumente/142669-dv-konfliktbewltigung/?page=9
-  abrufdatum: '2026-12-08'
-  art: lesetext
-  status: nur_verlinkt
+  - nummer: '1'
+    name: Wie können Konflikte verlaufen? / Welche Interventionsmöglichkeiten gibt es?
+    quelle: https://fragdenstaat.de/dokumente/142669-dv-konfliktbewltigung/?page=8
+    abrufdatum: '2026-12-08'
+    art: lesetext
+    status: nur_verlinkt
+  - nummer: '2'
+    name: Beispiele für Mobbinghandlungen
+    quelle: https://fragdenstaat.de/dokumente/142669-dv-konfliktbewltigung/?page=9
+    abrufdatum: '2026-12-08'
+    art: lesetext
+    status: nur_verlinkt
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/dokumente/142669-dv-konfliktbewltigung/
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/dokumente/142669-dv-konfliktbewltigung/)

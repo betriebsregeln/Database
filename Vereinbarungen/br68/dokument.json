@@ -33,7 +33,12 @@
         ],
         "gestellt_am": "2026-02-12"
       }
-    ]
+    ],
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/dokumente/274873-dvinez/?page=1"
+    }
   },
   "text_markdown": "",
   "bilder": []

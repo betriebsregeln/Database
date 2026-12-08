@@ -19,7 +19,12 @@
     "original": "https://azubi.deutschebahn.com/resource/blob/5137188/356a9ce86f4aef662b0ce0d690a7ffd3/KBV-Nachwuchskraefte-data.pdf",
     "original_status": "nur_verlinkt",
     "original_abrufdatum": "2026-12-08",
-    "fassung": "22. Juli 2021"
+    "fassung": "22. Juli 2021",
+    "regeltyp": "konzernbetriebsvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://azubi.deutschebahn.com/resource/blob/5137188/356a9ce86f4aef662b0ce0d690a7ffd3/KBV-Nachwuchskraefte-data.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

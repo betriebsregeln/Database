@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-2-2/818329/anhang/dienstvereinbarungarbeitszeit.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-2-2/#nachricht-818329",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-2-2/818329/anhang/dienstvereinbarungarbeitszeit.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

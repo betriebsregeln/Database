@@ -19,7 +19,12 @@
     "original": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-erlasse-1/831546/anhang/dienstanweisung-arbeitszeit.pdf",
     "original_abrufdatum": "2026-12-08",
     "freigabequelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-erlasse-1/#nachricht-831546",
-    "original_status": "nur_verlinkt"
+    "original_status": "nur_verlinkt",
+    "regeltyp": "dienstanweisung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-vereinbarungen-erlasse-1/831546/anhang/dienstanweisung-arbeitszeit.pdf"
+    }
   },
   "text_markdown": "",
   "bilder": []

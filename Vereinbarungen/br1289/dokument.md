@@ -6,10 +6,10 @@ titel: DV zur Vorgehensweise bei vermuteter Suchtmittelgefährdung oder Suchtmit
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 3008
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dv-umgang-sucht.pdf
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 3008
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dv-umgang-sucht.pdf
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dv-umgang-sucht.pdf
 original_status: nur_verlinkt
@@ -17,19 +17,21 @@ original_abrufdatum: '2026-12-08'
 fassung: 24. März 2017 (Version 1.3)
 freigabequelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/
 transkription:
-  hinweis: Transkription des geschwärzten Haupttexts, unterzeichnet am 24. März 2017 (Version 1.3). Logo und Unterschriftsblöcke
-    sind weggelassen; Zeilenumbrüche wurden angepasst. Das Inhaltsverzeichnis wurde ausgelassen; die Nummern im Haupttext
-    bleiben unverändert. Die heutige Geltung wurde nicht geprüft.
+  hinweis: Transkription des geschwärzten Haupttexts, unterzeichnet am 24. März 2017 (Version 1.3). Logo und Unterschriftsblöcke sind weggelassen; Zeilenumbrüche wurden angepasst. Das Inhaltsverzeichnis wurde ausgelassen; die Nummern im Haupttext bleiben unverändert. Die heutige Geltung wurde nicht geprüft.
 anlagen:
-- nummer: '1'
-  name: Interventionskette/Übersicht
-  status: fehlt
-- nummer: '2'
-  name: Formular zur Gesprächsdokumentation
-  status: fehlt
-- nummer: '3'
-  name: Auszug aus der Unfallverhütungsvorschrift BGV A1
-  status: fehlt
+  - nummer: '1'
+    name: Interventionskette/Übersicht
+    status: fehlt
+  - nummer: '2'
+    name: Formular zur Gesprächsdokumentation
+    status: fehlt
+  - nummer: '3'
+    name: Auszug aus der Unfallverhütungsvorschrift BGV A1
+    status: fehlt
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dv-umgang-sucht.pdf
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dv-umgang-sucht.pdf)
