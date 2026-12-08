@@ -36,119 +36,119 @@ anlagen:
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-1.md
+  datei: Originaldokumente/anlage-1.md
 - nummer: 2a
   name: BEM-Rückmeldebogen
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=29
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-2a.md
+  datei: Originaldokumente/anlage-2a.md
 - nummer: 2b
   name: 'Erweiterter Rückmeldebogen: BEM-Annahme'
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=31
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-2b.md
+  datei: Originaldokumente/anlage-2b.md
 - nummer: 2c
   name: 'Erweiterter Rückmeldebogen: BEM-Ablehnung'
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=33
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-2c.md
+  datei: Originaldokumente/anlage-2c.md
 - nummer: '3'
   name: Kontaktbogen
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=34
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-3.md
+  datei: Originaldokumente/anlage-3.md
 - nummer: '4'
   name: Erinnerungsschreiben
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=35
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-4.md
+  datei: Originaldokumente/anlage-4.md
 - nummer: '5'
   name: Protokoll über das BEM-Erstgespräch
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=38
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-5.md
+  datei: Originaldokumente/anlage-5.md
 - nummer: 6a
   name: Maßnahmenplan A
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=39
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-6a.md
+  datei: Originaldokumente/anlage-6a.md
 - nummer: 6b
   name: Maßnahmenplan B
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=41
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-6b.md
+  datei: Originaldokumente/anlage-6b.md
 - nummer: 6c
   name: Maßnahmenplan C
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=44
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-6c.md
+  datei: Originaldokumente/anlage-6c.md
 - nummer: 7a
   name: Verlaufsdokumentation fürs Erstgespräch
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=48
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-7a.md
+  datei: Originaldokumente/anlage-7a.md
 - nummer: 7b
   name: Verlaufsdokumentation für Folgegespräche
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=49
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-7b.md
+  datei: Originaldokumente/anlage-7b.md
 - nummer: '8'
   name: Datenschutzerklärung zum BEM
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=50
   abrufdatum: '2026-12-08'
   art: lesetext
   status: transkribiert
-  datei: anlagen/anlage-8.md
+  datei: Originaldokumente/anlage-8.md
 - nummer: '9'
   name: Verschwiegenheitserklärung
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=56
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-9.md
+  datei: Originaldokumente/anlage-9.md
 - nummer: '10'
   name: Einwilligung zur Weitergabe von Daten an Dritte
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=58
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-10.md
+  datei: Originaldokumente/anlage-10.md
 - nummer: '11'
   name: BEM-Abschlussprotokoll
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=59
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-11.md
+  datei: Originaldokumente/anlage-11.md
 - nummer: '12'
   name: Feedbackbogen
   quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=60
   abrufdatum: '2026-12-08'
   art: vordruck
   status: nur_verlinkt
-  datei: anlagen/anlage-12.md
+  datei: Originaldokumente/anlage-12.md
 ---
 
 <!-- Original: Seite 1 von 61 -->
@@ -731,51 +731,51 @@ treffen.
 
 ## Anlage 1
 
-[Einladung zum BEM-Gespräch](anlagen/anlage-1.md)
+[Einladung zum BEM-Gespräch](Originaldokumente/anlage-1.md)
 
 ## Anlage 2a
 
-[BEM-Rückmeldebogen](anlagen/anlage-2a.md)
+[BEM-Rückmeldebogen](Originaldokumente/anlage-2a.md)
 
 ## Anlage 2b
 
-[Erweiterter Rückmeldebogen: BEM-Annahme](anlagen/anlage-2b.md)
+[Erweiterter Rückmeldebogen: BEM-Annahme](Originaldokumente/anlage-2b.md)
 
 ## Anlage 2c
 
-[Erweiterter Rückmeldebogen: BEM-Ablehnung](anlagen/anlage-2c.md)
+[Erweiterter Rückmeldebogen: BEM-Ablehnung](Originaldokumente/anlage-2c.md)
 
 ## Anlage 3
 
-[Kontaktbogen](anlagen/anlage-3.md)
+[Kontaktbogen](Originaldokumente/anlage-3.md)
 
 ## Anlage 4
 
-[Erinnerungsschreiben](anlagen/anlage-4.md)
+[Erinnerungsschreiben](Originaldokumente/anlage-4.md)
 
 ## Anlage 5
 
-[Protokoll über das BEM-Erstgespräch](anlagen/anlage-5.md)
+[Protokoll über das BEM-Erstgespräch](Originaldokumente/anlage-5.md)
 
 ## Anlage 6a
 
-[Maßnahmenplan A](anlagen/anlage-6a.md)
+[Maßnahmenplan A](Originaldokumente/anlage-6a.md)
 
 ## Anlage 6b
 
-[Maßnahmenplan B](anlagen/anlage-6b.md)
+[Maßnahmenplan B](Originaldokumente/anlage-6b.md)
 
 ## Anlage 6c
 
-[Maßnahmenplan C](anlagen/anlage-6c.md)
+[Maßnahmenplan C](Originaldokumente/anlage-6c.md)
 
 ## Anlage 7a
 
-[Verlaufsdokumentation fürs Erstgespräch](anlagen/anlage-7a.md)
+[Verlaufsdokumentation fürs Erstgespräch](Originaldokumente/anlage-7a.md)
 
 ## Anlage 7b
 
-[Verlaufsdokumentation für Folgegespräche](anlagen/anlage-7b.md)
+[Verlaufsdokumentation für Folgegespräche](Originaldokumente/anlage-7b.md)
 
 ## Anlage 8
 
@@ -915,16 +915,16 @@ Mir ist der Inhalt dieser Datenschutzaufklärung erläutert worden. Ich habe ein
 
 ## Anlage 9
 
-[Verschwiegenheitserklärung](anlagen/anlage-9.md)
+[Verschwiegenheitserklärung](Originaldokumente/anlage-9.md)
 
 ## Anlage 10
 
-[Einwilligung zur Weitergabe von Daten an Dritte](anlagen/anlage-10.md)
+[Einwilligung zur Weitergabe von Daten an Dritte](Originaldokumente/anlage-10.md)
 
 ## Anlage 11
 
-[BEM-Abschlussprotokoll](anlagen/anlage-11.md)
+[BEM-Abschlussprotokoll](Originaldokumente/anlage-11.md)
 
 ## Anlage 12
 
-[Feedbackbogen](anlagen/anlage-12.md)
+[Feedbackbogen](Originaldokumente/anlage-12.md)
