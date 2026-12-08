@@ -54,6 +54,7 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `ist_eine` | Optionale redaktionelle Liste eindeutiger Wikidata-Q-IDs für die Art der Stelle, z. B. `Q99935030` (Oberste Bundesbehörde). Sie wird nicht nach Wikidata zurückgeschrieben. Die Redaktion zeigt direkt aus Wikidata gelesene P31-Klassen getrennt an; der wöchentliche Abgleich speichert sie nur im Datenzweig `wikidata-klassen`. Weder manuelle noch synchronisierte Klassen belegen einen Regeltyp, eine Namensliste oder die Geltung einer Regel. |
 | `zuordnung`, `zuletzt_abgeglichen` | Ergebnis und Datum des Wikidata-Abgleichs. |
 | `namenslisten` | Objekt mit einer Zeile pro Namensliste. Jede Liste braucht `regeltypen` mit mindestens einem Regeltyp. `nachweise` ordnet Quellen und Stand einzelnen erfassten Regeltypen zu. Keine einzelnen Dokumenttitel speichern. |
+| `anfrage_reaktionen` | Optional. Liste öffentlicher FragDenStaat-Anfragen mit `anfrage_url` und festen `reaktionen`. Im öffentlichen Markdown lesbar, auf Betriebsregeln.org nicht angezeigt. Nur ohne Anmeldung belegte Reaktionen aufnehmen. |
 | `transparenzvorschriften` | Von FragDenStaat für diese Stelle hinterlegte Rechtsgrundlagen für Informationsanfragen. Keine Zuordnung nur nach Bund oder Bundesland und keine Aussage dazu, ob im Einzelfall ein Anspruch besteht. Fehlt der Block, wurde die Stelle noch nicht abgeglichen. |
 | `transparenzvorschriften.quelle` | Öffentliches FragDenStaat-Behördenprofil als Beleg für die Zuordnung; technisch gelesen aus `laws` in der [Behörden-API](https://fragdenstaat.de/api/v1/publicbody/). |
 | `transparenzvorschriften.abgerufen_am` | Datum des Datenabrufs (`JJJJ-MM-TT`), kein Inkrafttretensdatum. |
@@ -86,3 +87,33 @@ Jeder Regeltyp steht höchstens in einer Namensliste. `nachweise` ist ohne Eintr
 Der PR-Check überträgt alte Nachweise auf ihren ursprünglichen Typ und ergänzt fehlende Namenslisten für `hat_regeltypen`. Beim Entfernen eines Regeltyps wird nur sein Mitgliedseintrag mit zugehörigem Nachweis entfernt, nicht das restliche Bündel. Wird eine Namensliste oder ein Mitglied daraus entfernt, entfernt der Check die entsprechenden bisher zugeordneten Regeltypen, solange sie nicht einer anderen Liste zugeordnet wurden. Der letzte erfasste Regeltyp darf dabei nicht versehentlich verschwinden.
 
 Bestand prüfen: `python skripte/namenslisten_migrieren.py` (ohne Schreiben); mit `--schreiben` anwenden.
+
+## Reaktionen auf FragDenStaat-Anfragen
+
+`anfrage_reaktionen` ist optional und gehört zur **Stelle**. Eine Anfrage kann mehrere Tags haben und steht pro Stelle nur einmal in dieser Liste. `anfrage_url` ist die öffentliche FragDenStaat-Anfrageseite ohne Suchparameter oder Sprungmarke. Als Reaktion zählt nur, was dort ohne Anmeldung nachvollziehbar ist. Keine Nachrichtentexte, persönlichen Kontaktdaten oder privaten Hinweise erfassen. Ein fehlender Eintrag sagt nichts darüber aus, ob die Stelle geantwortet hat.
+
+| Wert | Bedeutung |
+| --- | --- |
+| `abgelehnt` | Abgelehnt |
+| `eingegrenzt` | Um Eingrenzung gebeten |
+| `kosten` | Kosten verlangt |
+| `rueckfrage` | Rückfrage gestellt |
+| `verlaengert` | Frist verlängert |
+| `weitergeleitet` | Weitergeleitet |
+| `empfang` | Eingang bestätigt |
+| `teilauskunft` | Teilweise beantwortet |
+| `auskunft` | Auskunft erteilt |
+| `dokumente` | Dokumente bereitgestellt |
+| `sonstiges` | Sonstige öffentlich belegte Reaktion |
+
+Beispiel mit einem Platzhalter für die Anfrage:
+
+```yaml
+anfrage_reaktionen:
+  - anfrage_url: https://fragdenstaat.de/anfrage/beispiel/
+    reaktionen:
+      - eingegrenzt
+      - kosten
+```
+
+Die Tags sind in der GitHub-Markdown-Datei öffentlich lesbar, aber kein Teil der öffentlichen Anzeige auf Betriebsregeln.org. Browserlokale Redaktionsnotizen werden nicht automatisch veröffentlicht.
