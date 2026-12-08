@@ -50,6 +50,13 @@ def pr_state(number):
     return pr
 
 
+def main_tip():
+    oid = api(f"repos/{REPO}/git/ref/heads/main")["object"]["sha"]
+    if not SHA.fullmatch(oid):
+        raise Formatfehler("Keine gültige Referenz für main.")
+    return oid
+
+
 def git(*args):
     out = subprocess.check_output(["git", "-c", "core.hooksPath=/dev/null", "-c", "filter.lfs.process=",
                                    "-c", "filter.lfs.smudge=", "-c", "filter.lfs.required=false", *args], text=True)
@@ -94,7 +101,7 @@ def process(event):
     if pr is None or pr["head"]["sha"] != event_head:
         print("Veralteter PR-Lauf; keine Änderungen.")
         return
-    head, base = pr["head"]["sha"], pr["base"]["sha"]
+    head, base = pr["head"]["sha"], main_tip()
     # Vertrautes Schema verwenden, auch wenn der PR DATENFELDER.md ändert.
     mapping = typen_aus_tabelle(Path("DATENFELDER.md").read_text(encoding="utf-8"))
     generated = already_normalized(head)
@@ -130,9 +137,18 @@ def process(event):
             commit = commit_rule_files(pr["head"]["ref"], head, changes)
         else:
             commit = head
-        latest = pr_state(number)
-        if latest is None or latest["head"]["sha"] != commit or latest["base"]["sha"] != base:
-            raise Formatfehler("PR oder main hat sich geändert. Prüfung auf dem aktuellen Stand erneut starten.")
+        # Der REST-Pull-Request kann nach dem GraphQL-Commit kurz den alten
+        # Branch-Stand liefern. Nur auf den eindeutigen eigenen Commit warten.
+        for attempt in range(8):
+            latest = pr_state(number)
+            if latest is None or main_tip() != base:
+                raise Formatfehler("PR oder main hat sich geändert. Prüfung erneut starten.")
+            tip = latest["head"]["sha"]
+            if tip == commit:
+                break
+            if tip != head or attempt == 7:
+                raise Formatfehler("Aktuelle PR-Spitze konnte nicht bestätigt werden. Prüfung erneut starten.")
+            time.sleep(2)
         status(commit, "success", "Regeldateien automatisch erzeugt und geprüft."
                if changes or generated else "Regeldateien geprüft.")
     except Exception as exc:

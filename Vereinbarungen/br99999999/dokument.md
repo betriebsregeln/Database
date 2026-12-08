@@ -6,4 +6,4 @@ regeltyp_sicherheit: unsicher
 bereitgestellt_von: bs62
 ---
 
-Diese Datei existiert ausschließlich im nicht zu mergenden Test-Pull-Request.
+Nur für diesen Entwurfs-PR. Nicht übernehmen.

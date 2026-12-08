@@ -18,6 +18,7 @@ class PrTest(unittest.TestCase):
         self.addCleanup(patch.stopall)
         self.state = patch.object(app, "pr_state", side_effect=[self.pr, self.latest]).start()
         self.status = patch.object(app, "status").start()
+        patch.object(app, "main_tip", return_value=self.base).start()
         self.normalized = patch.object(app, "already_normalized", return_value=False).start()
         self.write = patch.object(app, "commit_rule_files", return_value=self.generated).start()
         self.validate = patch.object(app, "pruefen", return_value={self.md: "art: vereinbarung"}).start()
@@ -34,6 +35,13 @@ class PrTest(unittest.TestCase):
         ])
         self.assertEqual(self.validate.call_args.kwargs["mapping"], self.mapping.return_value)
         self.assertFalse(self.validate.call_args.kwargs["generated_ok"])
+
+    def test_waits_until_commit_is_visible_in_pr_api(self):
+        self.state.side_effect = [self.pr, self.pr, self.latest]
+        with patch.object(app.time, "sleep") as pause:
+            app.process(self.event)
+        pause.assert_called_once_with(2)
+        self.assertEqual(self.status.call_args.args[:2], (self.generated, "success"))
 
     def test_fork_with_new_rule_cannot_get_write(self):
         self.pr["head"]["repo"]["full_name"] = "fork/Database"
