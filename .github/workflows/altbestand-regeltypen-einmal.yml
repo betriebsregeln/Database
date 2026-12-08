@@ -1,0 +1,26 @@
+name: Altbestand einmalig abgleichen
+on:
+  push:
+    branches: [pflege/altbestand-regeltypen]
+    paths: [.github/workflows/altbestand-regeltypen-einmal.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  altbestand:
+    if: github.repository == 'betriebsregeln/Database'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          set -euo pipefail
+          python3 -m pip install --disable-pip-version-check PyYAML==6.0.3
+          python3 skripte/altbestand_regeltypen.py --apply
+          git add -- Stellen
+          git rm -- .github/workflows/altbestand-regeltypen-einmal.yml skripte/altbestand_regeltypen.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Regeltypen und Namenslisten im Stellenbestand ergänzen'
+          git push origin HEAD:refs/heads/pflege/altbestand-regeltypen
