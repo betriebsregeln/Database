@@ -15,4 +15,7 @@ titelquelle:
   bezeichnung: Verfahren zur Bewertung von Dienstposten für Beamtinnen und Beamte 06.01.2003 Personalamt
 heutige_geltung: ungeprüft
 online_recherche_am: '2026-12-08'
+regeltyp: "hamburger_regelung_paragraf_93"
+regeltyp_sicherheit: "unsicher"
+regeltyp_beleg: {"rechtsgrundlage":"§ 94 HmbPersVG a. F.","quelle":"https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Dienstpostenbewertung_-_Zustaendigkeitswechsel.pdf#page=5"}
 ---

@@ -18,4 +18,7 @@ online_recherche_am: '2026-12-08'
 quellenkandidaten:
 - titel: § 94 Vereinbarung HmbPersVG zur Einführung von PaulaGO
   url: https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-hmbpersvg-zur-einfuehrung-von-paulago
+regeltyp: "hamburger_regelung_paragraf_93"
+regeltyp_sicherheit: "unsicher"
+regeltyp_beleg: {"rechtsgrundlage":"§ 94 HmbPersVG a. F.","quelle":"https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/PaulaGO.pdf#page=1"}
 ---

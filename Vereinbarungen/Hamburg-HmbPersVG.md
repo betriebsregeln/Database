@@ -50,23 +50,23 @@ Keine pauschale Zuordnung zum gesamten Hamburger Stellenverzeichnis. Eine amtlic
 | 34 | Einführung und Nutzung moderner Bürokommunikation und E-Government | Offen |  | | | [br1703](br1703/dokument.md) |
 | 35 | Allgemeine Regeln der Bürokommunikation | Offen |  | | | [br1704](br1704/dokument.md) |
 | 36 | Automatisierte Unterstützung der Systemverwaltung - SMS | Offen |  | | | [br1705](br1705/dokument.md) |
-| 37 | PaulaGO | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-hmbpersvg-zur-einfuehrung-von-paulago) |  | | | [br1706](br1706/dokument.md) |
-| 38 | Betriebliches Vorschlagwesen | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-94-hmbpersvg-ueber-das-betriebliche-vorschlagwesen-bvw-in-der-hamburg-07-2000) | Amtlicher Titel: „Betriebliches Vorschlagwesen (BVW)“. | | | [br1707](br1707/dokument.md) |
-| 39 | Telearbeit | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/94-hmbpersvg-vereinbarung-ueber-die-gestaltung-der-alternierenden-telearbeit-in-der-ham-12-2005) |  | | | [br1708](br1708/dokument.md) |
-| 40 | BACOM II | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-bacom-ii) |  | | | [br1709](br1709/dokument.md) |
+| 37 | PaulaGO | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-hmbpersvg-zur-einfuehrung-von-paulago) |  | § 93 Hamburger Regelung | unsicher | [br1706](br1706/dokument.md) |
+| 38 | Betriebliches Vorschlagwesen | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-94-hmbpersvg-ueber-das-betriebliche-vorschlagwesen-bvw-in-der-hamburg-07-2000) | Amtlicher Titel: „Betriebliches Vorschlagwesen (BVW)“. | § 93 Hamburger Regelung | unsicher | [br1707](br1707/dokument.md) |
+| 39 | Telearbeit | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/94-hmbpersvg-vereinbarung-ueber-die-gestaltung-der-alternierenden-telearbeit-in-der-ham-12-2005) |  | § 93 Hamburger Regelung | unsicher | [br1708](br1708/dokument.md) |
+| 40 | BACOM II | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-bacom-ii) |  | § 93 Hamburger Regelung | unsicher | [br1709](br1709/dokument.md) |
 | 41 | Ergänzungsvereinbarung zu BACom II Fachverfahren „DigiBau mit DigEPlan" | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-ergaenzung-der-vereinbarung-nach-94-hmbpersvg-a-f-fu-10-2005) | BACom II mit amtlicher Benennung vereinheitlichen; Zuordnung der ausdrücklich genannten DigiBau/DigEPlan-Fassung prüfen. | § 93 Hamburger Regelung | unsicher | [br1710](br1710/dokument.md) |
-| 42 | Verwaltungsmodernisierung | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/rahmenvereinbarung-nach-94-ueber-verwaltungsmodernisierung) |  | | | [br1711](br1711/dokument.md) |
+| 42 | Verwaltungsmodernisierung | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/rahmenvereinbarung-nach-94-ueber-verwaltungsmodernisierung) |  | § 93 Hamburger Regelung | unsicher | [br1711](br1711/dokument.md) |
 | 43 | Digitale Stadtgrundkarte | Offen |  | | | [br1712](br1712/dokument.md) |
 | 44 | Übertragung tarifvertraglicher Regelungen über Arbeitsbedingungen an Bildschirmarbeitsplätzen auf Beamte | Offen |  | | | [br1713](br1713/dokument.md) |
 | 45 | Arbeitsbedingungen an Bildschirmarbeitsplätzen | Offen |  | | | [br1714](br1714/dokument.md) |
-| 46 | Telekommunikation | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-telekommunikation) |  | | | [br1715](br1715/dokument.md) |
+| 46 | Telekommunikation | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-telekommunikation) |  | § 93 Hamburger Regelung | unsicher | [br1715](br1715/dokument.md) |
 | 47 | NGN und einzelne Leistungsmerkmale UC | Offen |  | | | [br1716](br1716/dokument.md) |
 | 48 | 2. Ergänzungsvereinbarung NGN und einzelne Leistungsmerkmale UC | Offen |  | | | [br1717](br1717/dokument.md) |
 | 49 | 3. Ergänzungsvereinbarung NGN und einzelne Leistungsmerkmale Videokonferenz | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/3-ergaenzungsvereinbarung-zur-93-vereinbarung-telekommunikation-ngn-videokonferenzen-aenderung) · [Fundstelle 2](https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-3-ergaenzung-ngn-videokonferenzen-neufassung-25-02-2021) |  | § 93 Hamburger Regelung | unsicher | [br1718](br1718/dokument.md) |
 | 50 | Einführung des HIM-Workflows | Offen |  | | | [br1719](br1719/dokument.md) |
 | 51 | § 93 Vereinbarung DRiVe-IT | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun6) |  | § 93 Hamburger Regelung | unsicher | [br1720](br1720/dokument.md) |
 | 52 | § 93 Vereinbarung SAP | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun7) |  | § 93 Hamburger Regelung | unsicher | [br1721](br1721/dokument.md) |
-| 53 | §94 IT-Herakles | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-it-herakles-neufassung-vom-15-6-2018) |  | | | [br1722](br1722/dokument.md) |
+| 53 | §94 IT-Herakles | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-it-herakles-neufassung-vom-15-6-2018) |  | § 93 Hamburger Regelung | unsicher | [br1722](br1722/dokument.md) |
 | 54 | Änderungsvereinbarung IT-Herakles | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles) |  | | | [br1723](br1723/dokument.md) |
 | 55 | Neues Haushaltswesen Hamburg NHH | Offen |  | | | [br1724](br1724/dokument.md) |
 | 56 | Integrierte Ressourcensteuerung - SAP | Offen |  | | | [br1725](br1725/dokument.md) |
@@ -87,14 +87,14 @@ Keine pauschale Zuordnung zum gesamten Hamburger Stellenverzeichnis. Eine amtlic
 | 71 | § 93 Vereinbarung Neuorganisation Kundenzentren | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-einfuehrung-der-neuorganisation-der-kundenzentren) · [Fundstelle 2](https://suche.transparenz.hamburg.de/dataset/vereinbarung-zur-verlaengerung-der-einfuehrungsvereinbarung-zur-neuorganisation-der-kundenzentr) |  | § 93 Hamburger Regelung | unsicher | [br1739](br1739/dokument.md) |
 | 72 | Weiterbildungs-Master-Studiengang: Auswahlverfahren und die Einführung 17.05.2017 – Personalamt | Offen | Einführungs-/Auswahlregelung nicht mit der Zulassungsvereinbarung zusammenführen. | | | [br1740](br1740/dokument.md) |
 | 73 | Weiterbildungs-Master-Studiengang: Auswahlverfahren für die Zulassung 17.05.2017 – Personalamt | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-zulassung-zum-weiterbildungs-master-studiengang-p-2017) |  | § 93 Hamburger Regelung | unsicher | [br1741](br1741/dokument.md) |
-| 74 | Beurteilungswesen 22.03.2013 inkl. Richtlinien – Personalamt | Offen |  | | | [br1742](br1742/dokument.md) |
+| 74 | Beurteilungswesen 22.03.2013 inkl. Richtlinien – Personalamt | Offen |  | § 93 Hamburger Regelung | unsicher | [br1742](br1742/dokument.md) |
 | 75 | Beurteilungswesen Ergänzung Datenerhebung 28.04.2016 – Personalamt | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/ergaenzungsvereinbarung-nach-93-hmbpersvg-zur-vereinbarung-zum-beurteilungswesen) |  | § 93 Hamburger Regelung | unsicher | [br1743](br1743/dokument.md) |
 | 76 | Dienstpostenbewertung | Offen |  | | | [br1744](br1744/dokument.md) |
 | 77 | IT-Verfahren CLIX zur Seminarplanung u. –verwaltung 04.02.2013 – Personalamt/ ZAF | Offen | [Regeltyp-Beleg: § 94 HmbPersVG a. F.](https://www.hamburg.de/resource/blob/295896/0459db784f918f83909c6794d798d714/datenschutzerklaerung-zaf-lernportal-data.pdf#page=1) | § 93 Hamburger Regelung | unsicher | [br1745](br1745/dokument.md) |
 | 78 | IT-Verfahren CLIX zur Seminarplanung u. –verwaltung 04.02.2013 -  Anlagen ab 01.11.2023 | Offen |  | | | Direkt als Anlagen-Eintrag bei br1745 erfasst; öffentlicher Volltext nicht bestätigt. [br1745](br1745/dokument.md) |
-| 79 | Verfahren zur Bewertung von Dienstposten für Beamtinnen und Beamte 06.01.2003 Personalamt | Offen |  | | | [br1746](br1746/dokument.md) |
+| 79 | Verfahren zur Bewertung von Dienstposten für Beamtinnen und Beamte 06.01.2003 Personalamt | Offen |  | § 93 Hamburger Regelung | unsicher | [br1746](br1746/dokument.md) |
 | 80 | Verfahren zur Bewertung von Dienstposten für Beamtinnen und Beamte - Verlängerung 20.06.2005 - Personalamt | [Fundstelle 1](https://suche.transparenz.hamburg.de/dataset/vereinbarungen-nach-94-hmbpersvg-zur-bewertung-von-dienstposten-hier-verlaengerung) |  | | | [br1747](br1747/dokument.md) |
-| 81 | Vereinbarung zur Neuregelung der Gleitzeit 23.03.2010 - Personalamt | Offen |  | | | [br1748](br1748/dokument.md) |
+| 81 | Vereinbarung zur Neuregelung der Gleitzeit 23.03.2010 - Personalamt | Offen |  | § 93 Hamburger Regelung | unsicher | [br1748](br1748/dokument.md) |
 | 82 | Gleitende Arbeitszeit 18.12.1996 – Personalamt | Offen |  | | | [br1749](br1749/dokument.md) |
 | 83 | Vereinbarung zur Betrieblichen Gesundheitsförderung + Prozessvereinbarung 17.08.2008 - Personalamt | Offen |  | | | [br1750](br1750/dokument.md) |
 | 84 | Vereinbarung zur Betrieblichen Gesundheitsförderung - Regelung Gefährdungsbeurteilung der physischen und psychischen Belastungen am Arbeitsplatz - 25.09.2014 – Personalamt | Offen |  | | | [br1751](br1751/dokument.md) |

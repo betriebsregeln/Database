@@ -15,4 +15,7 @@ titelquelle:
   bezeichnung: Vereinbarung zur Neuregelung der Gleitzeit 23.03.2010 - Personalamt
 heutige_geltung: ungeprüft
 online_recherche_am: '2026-12-08'
+regeltyp: "hamburger_regelung_paragraf_93"
+regeltyp_sicherheit: "unsicher"
+regeltyp_beleg: {"rechtsgrundlage":"§ 94 HmbPersVG a. F.","quelle":"https://www.hamburg.de/resource/blob/128016/1e88209fc934db69fa330d6d9e802a28/mbl-03-2015-data.pdf#page=5"}
 ---
