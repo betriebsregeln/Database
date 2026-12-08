@@ -21,10 +21,145 @@ original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
 hinweis_zur_quelle: Nicht mit dem örtlichen BWFG-Dokument zur mobilen Arbeit verwechseln.
 begleitmaterial:
-- titel: "§ 93 Dienst an einem anderen Ort - FAQs für die Beschäftigten"
-  art: "faq"
-  status: "fehlt"
-  titelquelle: {"url":"https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361","listenposition":65}
-  beleg_zur_einordnung: "https://dstg-hamburg.de/wp-content/uploads/2022/11/DSTG-Rundschreiben-2022-2.pdf#page=4"
-  hinweis: "Als ergänzendes FAQ veröffentlicht; kein formeller Anhang. Kein öffentlicher Volltext der FAQ bestätigt."
+- titel: § 93 Dienst an einem anderen Ort - FAQs für die Beschäftigten
+  art: faq
+  status: fehlt
+  titelquelle:
+    url: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361
+    listenposition: 65
+  beleg_zur_einordnung: https://dstg-hamburg.de/wp-content/uploads/2022/11/DSTG-Rundschreiben-2022-2.pdf#page=4
+  hinweis: Als ergänzendes FAQ veröffentlicht; kein formeller Anhang. Kein öffentlicher
+    Volltext der FAQ bestätigt.
+gilt_fuer:
+- fragdenstaat_id: 3982
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3984
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3985
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3986
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3987
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3988
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3989
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3990
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3991
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3992
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3993
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3994
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 3995
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 4014
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 4016
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 4022
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 4023
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 und die offizielle Information der Polizei Hamburg zur örtlichen
+    Dienstvereinbarung bestätigen die zentrale Vereinbarung als Grundlage. Quelle:
+    https://www.hamburg.de/resource/blob/1063360/45e175037c03014eaae3a2668b6c2a22/gb-persinformationen-daao-telearbeit-und-mobiles-arbeiten-do-data.pdf#page=1
+    . Die Regeln zur Eignung von Aufgaben bleiben maßgeblich.'
+- fragdenstaat_id: 7672
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: 'Der Personalrat der TUHH nennt diese zentrale Vereinbarung als Grundlage
+    der ergänzenden TUHH-Dienstvereinbarung: https://www.tuhh.de/pr/stichwortverzeichnis
+    . Die Ausnahmen der §§ 1–2 bleiben maßgeblich.'
+- fragdenstaat_id: 7806
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 14718
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 18238
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
+- fragdenstaat_id: 52437
+  fundstelle: https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3
+  begruendung: '§ 2 erfasst Dienststellen, für die der Senat oberste Dienstbehörde
+    ist. Die Stelle ist Teil der Hamburger Landesverwaltung (Hamburg: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310;
+    § 3 Abs. 1 HmbBG). § 1 und § 2 enthalten Ausnahmen; kein individueller Anspruch
+    auf mobiles Arbeiten.'
 ---
