@@ -7,9 +7,9 @@ sprache: de
 haupttext_status: transkribiert
 bereitgestellt_von: 137
 gilt_fuer:
-- fragdenstaat_id: 137
-  fundstelle: Ziffer 2 Abs. 1
-  begruendung: Die Dienstanweisung gilt für alle Angehörigen des Bundesverwaltungsgerichts.
+  - fragdenstaat_id: 137
+    fundstelle: Ziffer 2 Abs. 1
+    begruendung: Die Dienstanweisung gilt für alle Angehörigen des Bundesverwaltungsgerichts.
 fassung: Juli 2026
 heutige_geltung: ungeprüft
 original: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
@@ -17,18 +17,21 @@ original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
 anlagen: []
 transkription:
-  hinweis: Transkription der veröffentlichten, geschwärzten Fassung. Seiten- und Zeilenlayout wurden angepasst. Das Logo und
-    der geschwärzte Unterschriftsblock sind nicht übernommen.
+  hinweis: Transkription der veröffentlichten, geschwärzten Fassung. Seiten- und Zeilenlayout wurden angepasst. Das Logo und der geschwärzte Unterschriftsblock sind nicht übernommen.
 freigabequelle: https://fragdenstaat.de/anfrage/dienstanweisung-fuer-die-dienstliche-nutzung-von-ki-systemen/
 inkrafttreten: '2026-07-15'
 fundstelle_inkrafttreten: Ziffer 9
 anfragen:
-- url: https://fragdenstaat.de/anfrage/dienstanweisung-fuer-die-dienstliche-nutzung-von-ki-systemen/
-  geprueft_am: '2026-12-08'
-  fundstelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
-  ziele:
-  - ziel: hauptdokument
-    ergebnis: geliefert
+  - url: https://fragdenstaat.de/anfrage/dienstanweisung-fuer-die-dienstliche-nutzung-von-ki-systemen/
+    geprueft_am: '2026-12-08'
+    fundstelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
+    ziele:
+      - ziel: hauptdokument
+        ergebnis: geliefert
+regeltyp: dienstanweisung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
 ---
 
 <!-- Original: Seite 1 von 5 -->

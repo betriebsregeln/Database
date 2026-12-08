@@ -21,6 +21,10 @@ transkription:
 anlagen: []
 themen:
   - mobiles-arbeiten
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf)

@@ -6,10 +6,10 @@ titel: Dienstvereinbarung HKRweb (E-Rechnung) mit Anlagen
 sprache: de
 haupttext_status: transkribiert
 gilt_fuer:
-- fragdenstaat_id: 88
-  begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarunghkrwebe-rechnung.pdf
-  hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+  - fragdenstaat_id: 88
+    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
+    fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarunghkrwebe-rechnung.pdf
+    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
 heutige_geltung: ungeprüft
 original: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarunghkrwebe-rechnung.pdf
 original_status: nur_verlinkt
@@ -17,31 +17,33 @@ original_abrufdatum: '2026-12-08'
 fassung: 7. Juli 2020
 freigabequelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/
 transkription:
-  hinweis: 'Teiltranskription: Haupttext auf den Seiten 1–8 des veröffentlichten PDFs. Die drei Anlagen auf den Seiten 9–84
-    sind im Original verlinkt; ihr Text ist noch nicht abgeglichen. Inhaltsverzeichnis und Unterschriftsblöcke sind nicht
-    übernommen. Die heutige Geltung wurde nicht geprüft.'
+  hinweis: 'Teiltranskription: Haupttext auf den Seiten 1–8 des veröffentlichten PDFs. Die drei Anlagen auf den Seiten 9–84 sind im Original verlinkt; ihr Text ist noch nicht abgeglichen. Inhaltsverzeichnis und Unterschriftsblöcke sind nicht übernommen. Die heutige Geltung wurde nicht geprüft.'
 anlagen:
-- nummer: '1'
-  name: Datenschutzkonzept der Webanwendung HKRweb
+  - nummer: '1'
+    name: Datenschutzkonzept der Webanwendung HKRweb
+    quelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarunghkrwebe-rechnung.pdf
+    abrufdatum: '2026-12-08'
+    art: lesetext
+    status: nur_verlinkt
+    fundstelle: PDF-Seiten 9–32
+  - nummer: '2'
+    name: 'HKRweb: Entgegennahme und Verarbeitung elektronischer Rechnungen'
+    quelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarunghkrwebe-rechnung.pdf
+    abrufdatum: '2026-12-08'
+    art: lesetext
+    status: nur_verlinkt
+    fundstelle: PDF-Seiten 33–82
+  - nummer: '3'
+    name: Tabelle zum Rechtekonzept nach der BMAS-HKR-HAO
+    quelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarunghkrwebe-rechnung.pdf
+    abrufdatum: '2026-12-08'
+    art: lesetext
+    status: nur_verlinkt
+    fundstelle: PDF-Seiten 83–84
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
   quelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarunghkrwebe-rechnung.pdf
-  abrufdatum: '2026-12-08'
-  art: lesetext
-  status: nur_verlinkt
-  fundstelle: PDF-Seiten 9–32
-- nummer: '2'
-  name: 'HKRweb: Entgegennahme und Verarbeitung elektronischer Rechnungen'
-  quelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarunghkrwebe-rechnung.pdf
-  abrufdatum: '2026-12-08'
-  art: lesetext
-  status: nur_verlinkt
-  fundstelle: PDF-Seiten 33–82
-- nummer: '3'
-  name: Tabelle zum Rechtekonzept nach der BMAS-HKR-HAO
-  quelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarunghkrwebe-rechnung.pdf
-  abrufdatum: '2026-12-08'
-  art: lesetext
-  status: nur_verlinkt
-  fundstelle: PDF-Seiten 83–84
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarunghkrwebe-rechnung.pdf)

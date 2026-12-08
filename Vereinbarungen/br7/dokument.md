@@ -7,24 +7,27 @@ sprache: de
 haupttext_status: transkribiert
 bereitgestellt_von: 4020
 gilt_fuer:
-- fragdenstaat_id: 4020
-  fundstelle: Ziffer 2
-  begruendung: Die Vereinbarung erfasst die Beschäftigten der Universität Hamburg mit Ausnahme der Beschäftigten des UKE.
+  - fragdenstaat_id: 4020
+    fundstelle: Ziffer 2
+    begruendung: Die Vereinbarung erfasst die Beschäftigten der Universität Hamburg mit Ausnahme der Beschäftigten des UKE.
 fassung: Fassung vom 20. Dezember 2002
 heutige_geltung: ungeprüft
 original: https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf
 original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'
 anlagen:
-- nummer: ''
-  name: Verfahrensregelung für den Abschluss einer Anschlussvereinbarung
-  quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf#page=9
-  abrufdatum: '2026-12-08'
-  art: lesetext
-  status: transkribiert
+  - nummer: ''
+    name: Verfahrensregelung für den Abschluss einer Anschlussvereinbarung
+    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf#page=9
+    abrufdatum: '2026-12-08'
+    art: lesetext
+    status: transkribiert
 transkription:
-  hinweis: Haupttext und Verfahrensregelung sind wortgetreu transkribiert. Zeilenumbrüche wurden angepasst; dekorative Rahmung
-    und Trennzeichen sind weggelassen. Die heutige Geltung wurde nicht geprüft.
+  hinweis: Haupttext und Verfahrensregelung sind wortgetreu transkribiert. Zeilenumbrüche wurden angepasst; dekorative Rahmung und Trennzeichen sind weggelassen. Die heutige Geltung wurde nicht geprüft.
+regeltyp: rahmendienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf
 ---
 
 <!-- Original: Seite 1 von 10 -->

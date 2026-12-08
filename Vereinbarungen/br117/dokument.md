@@ -25,4 +25,8 @@ anfragen:
     gestellt_am: '2026-08-17'
 themen:
   - mobiles-arbeiten
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-88/1152467/anhang/dienstvereinbarung-mobiles-arbeiten-geschwrzt.pdf
 ---

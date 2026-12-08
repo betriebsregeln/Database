@@ -17,4 +17,8 @@ original_abrufdatum: '2026-12-08'
 fassung: '2026'
 themen:
   - mobiles-arbeiten
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/20260319_DV_Mobiles_Arbeiten_gez.pdf
 ---
