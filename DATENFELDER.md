@@ -8,9 +8,9 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | --- | --- | --- |
 | `dokument_id` | Dauerhafte, im Repository eindeutige ID. Sie entspricht dem Ordnernamen und bleibt bei einer Korrektur gleich. | `br1` |
 | `titel` | Der belegte Originaltitel, nicht der Titel der Anfrage oder des Begleitschreibens. | Dienstvereinbarung über „ortsflexibles Arbeiten“ |
-| `art` | Grobe **Ablagekategorie**: `vereinbarung` für `Vereinbarungen/`, `weisung` für `Weisungen/`. Nicht als konkreten Regeltyp anzeigen. | `vereinbarung` |
-| `regeltyp` | Vorgesehen für die **genaue Dokumentart**. Bei einer Einstufung das Original, eine amtliche Namensliste oder eine eindeutige Antwort als Beleg verwenden. Weist die Quelle nur auf einen möglichen Typ hin, die Einstufung ausdrücklich als `unsicher` markieren; ohne Anhaltspunkt bleibt das Feld offen. Im Altbestand ist dieses Feld noch nicht nachgetragen. | `dienstvereinbarung` |
-| `regeltyp_sicherheit` | **Sicherheit der Einstufung**: `sicher` bei eindeutig belegtem Typ, `unsicher` bei vorläufiger Einstufung; fehlt das Feld, wurde die Sicherheit nicht erfasst. Bewertet nur den Regeltyp, nicht Fassungsstand, heutige Geltung oder betroffene Stellen. | `unsicher` |
+| `art` | Grobe **Ablagekategorie**: `vereinbarung` für `Vereinbarungen/`, `weisung` für `Weisungen/`. Bei neuen Regeln **nicht eingeben**: Die GitHub Action setzt `art` aus `regeltyp`. Nicht als konkreten Typ anzeigen. | `vereinbarung` |
+| `regeltyp` | Vorgesehen für die **genaue Dokumentart**. Bei einer Einstufung das Original, eine amtliche Namensliste oder eine eindeutige Antwort als Beleg verwenden. Weist die Quelle nur auf einen möglichen Typ hin, die Einstufung ausdrücklich als `unsicher` markieren; für neue Regeln Pflicht. Ohne Anhaltspunkt nicht raten; den Import zurückstellen. Im Altbestand kann das Feld fehlen. | `dienstvereinbarung` |
+| `regeltyp_sicherheit` | **Sicherheit der Einstufung**: `sicher` bei eindeutig belegtem Typ, `unsicher` bei vorläufiger Einstufung; für neue Regeln Pflicht. Im Altbestand kann das Feld fehlen. Bewertet nur den Regeltyp, nicht Fassungsstand, heutige Geltung oder betroffene Stellen. | `unsicher` |
 | `regeltyp_beleg` | Optionaler Beleg zur Einstufung: `rechtsgrundlage` in der Fassung des Dokuments und `quelle` mit Fundstelle. Der Beleg ist nicht zwingend der Volltext des Dokuments. | § 94 HmbPersVG a. F. |
 | `sprache` | Sprachcode des Originaldokuments. | `de` |
 

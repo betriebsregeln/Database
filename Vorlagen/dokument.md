@@ -1,7 +1,8 @@
 ---
 dokument_id: br1
 website_dokument_id: fds-public-bmj-ortsflexibles-arbeiten
-art: vereinbarung
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: sicher
 titel: Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
 sprache: de
 haupttext_status: transkribiert
