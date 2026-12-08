@@ -46,6 +46,10 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `fragdenstaat_id`, `wikidata_id` | Numerische FragDenStaat-ID und eindeutige Wikidata-Q-ID. Fehlt ein eindeutiger Treffer, bleibt die Wikidata-ID leer. |
 | `zuordnung`, `zuletzt_abgeglichen` | Ergebnis und Datum des Wikidata-Abgleichs. |
 | `namenslisten` | Je Regelart getrennt: `alle_titel_bekannt`, `bekannt_seit`, `quelle`, `bemerkung`. `true` heißt Vollständigkeit belegt, `false` nachweislich unvollständig, `null` unbekannt. Das Datum bezeichnet die Auskunft oder dokumentierte Veröffentlichung, nicht das Inkrafttreten. Keine einzelnen Titel speichern. |
+| `transparenzvorschriften` | Von FragDenStaat für diese Stelle hinterlegte Rechtsgrundlagen für Informationsanfragen. Keine Zuordnung nur nach Bund oder Bundesland und keine Aussage dazu, ob im Einzelfall ein Anspruch besteht. Fehlt der Block, wurde die Stelle noch nicht abgeglichen. |
+| `transparenzvorschriften.quelle` | Öffentliches FragDenStaat-Behördenprofil als Beleg für die Zuordnung; technisch gelesen aus `laws` in der [Behörden-API](https://fragdenstaat.de/api/v1/publicbody/). |
+| `transparenzvorschriften.abgerufen_am` | Datum des Datenabrufs (`JJJJ-MM-TT`), kein Inkrafttretensdatum. |
+| `transparenzvorschriften.vorschriften` | Liste der konkreten Vorschriften. Je Eintrag: numerische `fragdenstaat_gesetz_id`, `tag` als Bezeichnung bei FragDenStaat, optional `art` (z. B. `IFG`, `UIG`, `Satzung`) und `quelle` als verlinkte FragDenStaat-Gesetzesseite. Eine leere Liste heißt: Beim Abruf war keine konkrete Vorschrift hinterlegt. Reine Sammelvorlagen, Kontaktangaben und Brieftexte werden nicht übernommen. |
 | „Hat Regeltypen“ | Kein gespeichertes Feld. Das Frontend soll die Anzeige später aus den zugeordneten Regeln (`gilt_fuer`) und ihrem belegten Typ ableiten. |
 
 Mehr zum [Stellenverzeichnis](Stellen/README.md).
