@@ -16,3 +16,12 @@ Eine Markdown-Datei pro Stelle, mit maschinenlesbaren YAML-Metadaten. Die **42.2
 - `zuletzt_abgeglichen` ist das Datum des automatischen Abgleichs mit Wikidata, keine manuelle Prüfung jeder Stelle.
 
 Vollständiger [FragDenStaat-Abruf](https://fragdenstaat.de/api/v1/publicbody/) am 7. Dezember 2026. Abgleich mit [Wikidata P6744](https://www.wikidata.org/wiki/Property:P6744) am 8. Dezember 2026: 3.405 eindeutige Treffer, 38.840 ohne direkten Treffer, zwei mehrdeutig.
+
+## Namenslisten
+
+Unter `namenslisten` gibt es getrennte Einträge für Dienstvorschriften, Dienstanweisungen, Dienstvereinbarungen und Betriebsvereinbarungen. Weitere Dokumentarten können dieselben Felder verwenden:
+
+- `alle_titel_bekannt`: `true` für eine belegte vollständige Liste zum angegebenen Stand und Umfang, `false` für eine nachweislich unvollständige Liste, `null` für unbekannt. Ein fehlender Abschnitt bedeutet ebenfalls unbekannt.
+- `bekannt_seit`: Datum der Auskunft bzw. der dokumentierten Veröffentlichung, nicht das Inkrafttreten.
+- `quelle`: Link zur Auskunft oder Liste.
+- `bemerkung`: Umfang, Begründung und Einschränkungen. Einzelne Titel bleiben außerhalb der Stellendatei.
