@@ -1,5 +1,6 @@
 ---
-dokument_id: fds-public-bmj-ortsflexibles-arbeiten
+dokument_id: br1
+website_dokument_id: fds-public-bmj-ortsflexibles-arbeiten
 art: vereinbarung
 titel: Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
 sprache: de
@@ -32,7 +33,7 @@ transkription:
   - Das in § 16 genannte Belehrungs- und Hinweisblatt ist im veröffentlichten PDF nicht enthalten.
 ---
 
-<!-- Kopiervorlage mit BMJ-Beispieldaten: Alle zutreffenden Angaben durch geprüfte Werte ersetzen. Nicht belegte optionale Felder weglassen. -->
+<!-- Kopiervorlage mit BMJ-Beispieldaten: Für ein neues Dokument die nächste freie br-ID vergeben. website_dokument_id nur angeben, wenn es bereits einen entsprechenden Website-Eintrag gibt. Alle weiteren zutreffenden Angaben durch geprüfte Werte ersetzen. Nicht belegte optionale Felder weglassen. -->
 
 # Titel der Betriebsregel
 

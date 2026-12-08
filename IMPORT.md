@@ -6,20 +6,21 @@ Dieser Leitfaden beschreibt das Format und den vorgesehenen Ablauf. Er aktiviert
 
 | Inhalt | Ablage |
 | --- | --- |
-| Dienst-, Rahmen- und Betriebsvereinbarungen | `Vereinbarungen/<Quellstellen-ID>-<Kurztitel>/` |
-| Dienstanweisungen und andere Weisungen | `Weisungen/<Quellstellen-ID>-<Kurztitel>/` |
+| Dienst-, Rahmen- und Betriebsvereinbarungen | `Vereinbarungen/<dokument_id>/` |
+| Dienstanweisungen und andere Weisungen | `Weisungen/<dokument_id>/` |
 | Tarifverträge | Eigener Typ `tarifvertrag` vorgesehen; Ordner und Import dafür sind noch nicht eingerichtet. |
 | Vorlage und Doku | Außerhalb der Dokumentordner; werden nicht importiert. |
 
-Jeder Dokumentordner enthält **eine** `dokument.md`, **eine** daraus erzeugte `dokument.json` und bei Bedarf `bilder/`. Der Kurztitel ist lesbar und eindeutig je Quellstelle. Bestehende Ordnerpfade nicht für spätere Fassungen umbenennen. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen.
+Jeder Dokumentordner enthält **eine** `dokument.md`, **eine** daraus erzeugte `dokument.json` und bei Bedarf `bilder/`. Der Ordnername entspricht exakt `dokument_id`, zum Beispiel `br1`. Diese ID wird repo-weit nur einmal vergeben (`br1`, `br2`, …), unabhängig von der Dokumentart. Für eine neue Fassung desselben Dokuments bleibt sie unverändert. Die Quellstelle steht im YAML, nicht im Pfad. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen.
 
 ## YAML: Was muss rein?
 
-Das YAML steht zwischen zwei Zeilen mit `---` am Dateianfang. Danach kommt der wortgetreue Text. Die [Vorlage](Vorlagen/dokument.md) zeigt lauffähige Beispieldaten zur [BMJ-Vereinbarung](Vereinbarungen/85-ortsflexibles-arbeiten/dokument.md).
+Das YAML steht zwischen zwei Zeilen mit `---` am Dateianfang. Danach kommt der wortgetreue Text. Die [Vorlage](Vorlagen/dokument.md) zeigt lauffähige Beispieldaten zur [BMJ-Vereinbarung](Vereinbarungen/br1/dokument.md).
 
 | Feld | Regel |
 | --- | --- |
-| `dokument_id` | Muss vorhanden, eindeutig und stabil sein. Vorhandene IDs wie `fds-public-bmj-ortsflexibles-arbeiten` beibehalten, auch wenn Titel oder Pfad sich ändern. Eine fortlaufende Katalognummer wäre ein eigenes Feld; sie ersetzt keine bestehende ID. |
+| `dokument_id` | Muss vorhanden, repo-weit eindeutig und stabil sein, etwa `br1`. Sie muss dem Ordnernamen entsprechen. Nicht umnummerieren oder wiederverwenden. |
+| `website_dokument_id` | Optionaler Verweis auf eine bereits vorhandene Website-ID. So kann der spätere Import bestehende Website-URLs erhalten. Nicht als neue Repo-ID verwenden. |
 | `art`, `titel`, `sprache` | `vereinbarung` oder `weisung`; Titel aus der Vorlage; Sprachcode wie `de`. |
 | `quellstelle` | Positive numerische FragDenStaat-ID. Das ist die Stelle, von der die konkrete Fassung zuerst importiert oder erhalten wurde. |
 | `gilt_fuer` | Liste aus `fragdenstaat_id`, `fundstelle` und optional `hinweis`. Jede Zuordnung einzeln belegen. `[]` heißt: noch nicht zugeordnet. Quellstelle und Geltung sind nicht dasselbe. Kein Ableiten aus dem Organisationsbaum. |

@@ -1,5 +1,6 @@
 ---
-dokument_id: fds-public-bmj-ortsflexibles-arbeiten
+dokument_id: br1
+website_dokument_id: fds-public-bmj-ortsflexibles-arbeiten
 art: vereinbarung
 titel: Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
 sprache: de
