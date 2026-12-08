@@ -130,9 +130,18 @@ def process(event):
             commit = commit_rule_files(pr["head"]["ref"], head, changes)
         else:
             commit = head
-        latest = pr_state(number)
-        if latest is None or latest["head"]["sha"] != commit or latest["base"]["sha"] != base:
-            raise Formatfehler("PR oder main hat sich geändert. Prüfung auf dem aktuellen Stand erneut starten.")
+        # Der REST-Pull-Request kann nach dem GraphQL-Commit kurz den alten
+        # Branch-Stand liefern. Nur auf den eindeutigen eigenen Commit warten.
+        for attempt in range(8):
+            latest = pr_state(number)
+            if latest is None or latest["base"]["sha"] != base:
+                raise Formatfehler("PR oder main hat sich geändert. Prüfung erneut starten.")
+            tip = latest["head"]["sha"]
+            if tip == commit:
+                break
+            if tip != head or attempt == 7:
+                raise Formatfehler("Aktuelle PR-Spitze konnte nicht bestätigt werden. Prüfung erneut starten.")
+            time.sleep(2)
         status(commit, "success", "Regeldateien automatisch erzeugt und geprüft."
                if changes or generated else "Regeldateien geprüft.")
     except Exception as exc:
