@@ -23,7 +23,7 @@ Ohne `--entwurf` wird nur gezählt. Wenn die virtuelle Umgebung nötig war, `pyt
 
 ## Belegte Zuordnungen exportieren
 
-Die Belege manuell aus dem Geltungsbereich der konkreten Fassung auswählen. Beispielstruktur mit Platzhaltern:
+Die Belege manuell aus dem Geltungsbereich der konkreten Fassung auswählen. Mindestens eine HTTPS-Fundstelle pro Stelle ist Pflicht. Weitere Quellen bei Bedarf in `weitere_fundstellen` als Liste ergänzen, etwa wenn Geltungsbereich und konkrete Anwendung aus verschiedenen Quellen hervorgehen. Beispiel mit Platzhaltern:
 
 ```json
 [
@@ -31,6 +31,7 @@ Die Belege manuell aus dem Geltungsbereich der konkreten Fassung auswählen. Bei
     "dokument_id": "br99999",
     "fragdenstaat_id": 99999,
     "fundstelle": "https://example.org/original.pdf#page=2",
+    "weitere_fundstellen": ["https://example.org/anwendung#abschnitt-2"],
     "begruendung": "Genaue Aussage des Originals zur Stelle und betroffenen Gruppe.",
     "geltung_geprueft": true
   }

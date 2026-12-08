@@ -35,6 +35,9 @@ gilt_fuer:
     unter dem Senat, die das BMS eingeführt haben. Nr. 1 der Ergänzung vom 14.10.2024
     bestätigt die Anwendung dieser konkreten Grundvereinbarung auch auf den Auswahlworkflow
     der Polizei Hamburg, soweit die Ergänzungsanlagen nichts anderes regeln.
+  weitere_fundstellen:
+  - https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/220407-Vereinbarung_BMS_-Gesamtfassung_1681_.pdf#page=2
+  - https://karriere-polizei.hamburg.de/bms/
 original: https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/220407-Vereinbarung_BMS_-Gesamtfassung_1681_.pdf
 original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'

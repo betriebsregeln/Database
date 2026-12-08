@@ -109,7 +109,7 @@ def export(root, target, proofs, stellen, regeln):
     required = {"dokument_id", "fragdenstaat_id", "fundstelle", "begruendung", "geltung_geprueft"}
     additions, seen = {}, set()
     for x in rows:
-        if not isinstance(x, dict) or set(x) != required or x["geltung_geprueft"] is not True:
+        if not isinstance(x, dict) or not required <= set(x) <= required | {"weitere_fundstellen"} or x["geltung_geprueft"] is not True:
             raise ValueError("Jede Zeile braucht eine ausdrückliche Geltungsprüfung und alle Belegfelder.")
         bid, fds = x["dokument_id"], x["fragdenstaat_id"]
         if not isinstance(bid, str) or bid not in regeln or not integer(fds) or fds not in stellen:
@@ -120,14 +120,29 @@ def export(root, target, proofs, stellen, regeln):
         for key in ("fundstelle", "begruendung"):
             if not isinstance(x[key], str) or not x[key].strip():
                 raise ValueError(f"Fehlender Beleg für {bid}, {fds}")
-        u = urlparse(x["fundstelle"])
         m = regeln[bid][1]["metadaten"]
-        if u.scheme != "https" or not u.hostname or x["fundstelle"] == stellen[fds][1].get("quelle") or x["fundstelle"] == (m.get("titelquelle") or {}).get("url"):
-            raise ValueError(f"{bid}, {fds}: Benötigt eine HTTPS-Fundstelle zum Geltungsbereich, nicht bloß die Titelliste.")
+        more = x.get("weitere_fundstellen", [])
+        if not isinstance(more, list):
+            raise ValueError(f"{bid}, {fds}: weitere_fundstellen muss eine Liste sein.")
+        urls = [x["fundstelle"], *more]
+        blocked = {stellen[fds][1].get("quelle"), (m.get("titelquelle") or {}).get("url")}
+        unique = set()
+        for url in urls:
+            if not isinstance(url, str) or not url or any(c.isspace() for c in url):
+                raise ValueError(f"{bid}, {fds}: Ungültige Fundstelle.")
+            u = urlparse(url)
+            if u.scheme != "https" or not u.hostname or u.username or u.password or url in blocked:
+                raise ValueError(f"{bid}, {fds}: Benötigt eine HTTPS-Fundstelle zum Geltungsbereich, nicht bloß die Titelliste.")
+            if url in unique:
+                raise ValueError(f"{bid}, {fds}: Doppelte Fundstelle.")
+            unique.add(url)
         if re.search(r"aufgehoben|au[ßs]er.?kraft|abgelaufen|historisch|ersetzt", str(m.get("heutige_geltung", "")), re.I):
             raise ValueError(f"{bid}: Historische Regel nicht als aktuell exportieren.")
         if fds not in {e["fragdenstaat_id"] for e in regeln[bid][2]}:
-            additions.setdefault(bid, []).append({k: x[k] for k in ("fragdenstaat_id", "fundstelle", "begruendung")})
+            entry = {k: x[k] for k in ("fragdenstaat_id", "fundstelle", "begruendung")}
+            if more:
+                entry["weitere_fundstellen"] = more
+            additions.setdefault(bid, []).append(entry)
 
     outputs = {}
     for bid, add in additions.items():

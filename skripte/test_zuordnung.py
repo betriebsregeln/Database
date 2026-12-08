@@ -59,6 +59,25 @@ class TestZuordnung(unittest.TestCase):
         with self.assertRaises(ValueError):
             app.local_output(self.root,self.root/"entwurf.json")
 
+    def test_multiple_sources(self):
+        proof=self.top/"belege.json"
+        out=self.top/"export"
+        first="https://example.org/regel#umfang"
+        more=["https://example.org/anlage#page=1", "https://example.org/stelle"]
+        e={"dokument_id":"br9","fragdenstaat_id":32,"fundstelle":first,
+           "begruendung":"Zusammen belegt", "geltung_geprueft":True}
+        for invalid in ("https://example.org/stelle", [first], ["http://example.org/stelle"],
+                        [None], ["https://example.org/namensliste"]):
+            proof.write_text(json.dumps([{**e, "weitere_fundstellen":invalid}]))
+            with self.assertRaises(ValueError):
+                app.export(self.root,out,proof,self.stellen,self.regeln)
+            self.assertFalse(out.exists())
+        proof.write_text(json.dumps([{**e, "weitere_fundstellen":more}]))
+        self.assertEqual(app.export(self.root,out,proof,self.stellen,self.regeln),1)
+        m,_=app.frontmatter(out/self.rel)
+        self.assertEqual(m["gilt_fuer"][1]["weitere_fundstellen"],more)
+        self.assertEqual(m,json.loads((out/self.json_rel).read_text())["metadaten"])
+
     def test_retired_rule_not_exported(self):
         self.regeln["br9"][1]["metadaten"]["heutige_geltung"]="außer Kraft"
         proof=self.top/"belege.json"

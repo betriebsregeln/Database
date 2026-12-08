@@ -27,16 +27,22 @@ gilt_fuer:
     die Gleitzeitvereinbarung vom 23.03.2010 und die örtliche Funktionszeitvereinbarung
     als Rahmen. Die Zuordnung betrifft die danach erfassten Beschäftigten der Behörde,
     nicht pauschal sämtliche Schulen.
+  weitere_fundstellen:
+  - https://personalrat-bsb.hamburg.de/wp-content/uploads/sites/228/2015/12/Vereinbarung-zur-Neurregelung-der-Gleitzeit.pdf#page=3
 - fragdenstaat_id: 4014
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/75524143-8ab0-4c70-be2f-1ec2940c53f5/Akte_109.90-20.0001.pdf#page=2
   begruendung: Die örtliche Dienstvereinbarung des Personalamts setzt ausdrücklich
     Ziele, Vorgaben und Begriffe der Gleitzeitvereinbarung vom 23.03.2010 um. Maßgeblich
     sind der örtlich festgelegte Personenkreis und etwaige Ausnahmen nach § 1.
+  weitere_fundstellen:
+  - https://personalrat-bsb.hamburg.de/wp-content/uploads/sites/228/2015/12/Vereinbarung-zur-Neurregelung-der-Gleitzeit.pdf#page=3
 - fragdenstaat_id: 7672
   fundstelle: https://www.tuhh.de/t3resources/tuhh/download/universitaet/verwaltung/personalreferat/Sonstiges/DV_Arbeitszeit_unterzeichnet.pdf#page=1
   begruendung: Die aktuelle öffentliche Arbeitszeit-Dienstvereinbarung der TU Hamburg
     gestaltet die Gleitzeitvereinbarung vom 23.03.2010 ausdrücklich aus. Zuordnung
     für den in § 1 der örtlichen Dienstvereinbarung bestimmten Personenkreis.
+  weitere_fundstellen:
+  - https://personalrat-bsb.hamburg.de/wp-content/uploads/sites/228/2015/12/Vereinbarung-zur-Neurregelung-der-Gleitzeit.pdf#page=3
 original: https://personalrat-bsb.hamburg.de/wp-content/uploads/sites/228/2015/12/Vereinbarung-zur-Neurregelung-der-Gleitzeit.pdf
 original_status: nur_verlinkt
 original_abrufdatum: '2026-12-08'

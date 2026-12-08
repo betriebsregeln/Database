@@ -61,3 +61,7 @@ anfragen:
 - ID, YAML und JSON stimmen überein; alle relativen Pfade und Quellenlinks funktionieren.
 - Titel ohne Volltext zählen nicht als öffentlich lesbare Betriebsregeln oder Transkriptionen. Haupttext- und Anlagenstatus getrennt auswerten. [br4](Vereinbarungen/br4/dokument.md) zeigt einen transkribierten Haupttext, drei transkribierte Anlagen, einen verlinkten Vordruck und eine fehlende Anlage.
 - Für die spätere Website gilt: Originalvorschau zuerst, Anfragen je Hauptdokument oder Anlage standardmäßig eingeklappt. Bestehende URLs erhalten. Bei einem Fehler den letzten gültigen Stand nicht überschreiben.
+
+## Geltung je Stelle belegen
+
+Jeder Eintrag unter `gilt_fuer` braucht mindestens eine konkrete Fundstelle. Wenn z. B. das Original den Geltungsbereich beschreibt und eine zweite Quelle die Nutzung durch die Stelle belegt, beide URLs an derselben Zuordnung hinterlegen. Ohne ausreichenden Beleg keine Zuordnung eintragen. Das Format steht in [DATENFELDER.md](DATENFELDER.md).
