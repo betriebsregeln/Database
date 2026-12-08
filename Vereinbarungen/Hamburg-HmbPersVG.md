@@ -4,7 +4,7 @@ Die [BWFG-Auskunft vom 8. Dezember 2026](https://fragdenstaat.de/anfrage/namen-d
 
 Keine pauschale Zuordnung zum gesamten Hamburger Stellenverzeichnis. Eine amtliche Fundstelle belegt die dort veröffentlichte Fassung, nicht automatisch heutige Geltung. „Offen“ heißt: Im Abgleich mit dem Transparenzportal noch keine passende Fundstelle bestätigt.
 
-[Hamburger Stellenindex](../Stellen/Hamburg.md) · [Maschinenlesbare Namensliste](Hamburg-HmbPersVG.json)
+[Maschinenlesbare Namensliste](Hamburg-HmbPersVG.json)
 
 **Zwei belegte Beispiele:** Die ePob-Pilotfassung nennt Kasse Hamburg, Bezirksamt Bergedorf, Bezirksamt Hamburg-Mitte und die Behörde für Stadtentwicklung und Wohnen. „Dienst an einem anderen Ort“ gilt nach § 2 für Dienststellen, für die der Senat oberste Dienstbehörde ist, mit ausdrücklich genannten Ausnahmen.
 
