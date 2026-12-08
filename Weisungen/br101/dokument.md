@@ -2,6 +2,8 @@
 dokument_id: br101
 website_dokument_id: fds-public-backfill-9930-33
 art: weisung
+regeltyp: geschaeftsanweisung
+regeltyp_sicherheit: sicher
 titel: Geschäftsanweisung 4/2018 zum Umgang mit Anträgen auf Zugang zu amtlichen Informationen nach dem HDSIG
 sprache: de
 haupttext_status: nur_original
