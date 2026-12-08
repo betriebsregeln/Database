@@ -65,12 +65,12 @@ def git(*args):
 
 def already_normalized(head):
     # Nur der eigene Commit-Status des GitHub-Actions-Bots gilt als Herkunftsnachweis.
-    payload = api(f"repos/{REPO}/commits/{head}/status")
-    return any(s["context"] == CHECK and s["state"] == "success"
-               and (s.get("creator") or {}).get("login") == "github-actions[bot]"
-               and s.get("description") == "Regeldateien automatisch erzeugt und geprüft."
-               and (s.get("target_url") or "").startswith(f"https://github.com/{REPO}/actions/runs/")
-               for s in payload["statuses"])
+    statuses = api(f"repos/{REPO}/statuses/{head}")
+    stamp = next((s for s in statuses if s.get("context") == CHECK), {})
+    return (stamp.get("state") == "success"
+            and (stamp.get("creator") or {}).get("login") == "github-actions[bot]"
+            and stamp.get("description") == "Regeldateien automatisch erzeugt und geprüft."
+            and (stamp.get("target_url") or "").startswith(f"https://github.com/{REPO}/actions/runs/"))
 
 
 def commit_rule_files(branch, head, changes):
