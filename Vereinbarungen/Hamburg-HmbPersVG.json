@@ -1112,8 +1112,9 @@
       "dokumentart": "begleitmaterial",
       "import": {
         "status": "begleitmaterial",
-        "hinweis": "FAQ für Beschäftigte, keine eigenständige Regel.",
-        "bezugsregel_id": "br1733"
+        "hinweis": "Als Begleitmaterial bei br1733 erfasst; kein öffentlich bestätigter Volltext.",
+        "bezugsregel_id": "br1733",
+        "bezugsfeld": "begleitmaterial"
       }
     },
     {
