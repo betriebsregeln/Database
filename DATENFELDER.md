@@ -11,7 +11,7 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `art` | Grobe **Ablagekategorie**: `vereinbarung` für `Vereinbarungen/`, `weisung` für `Weisungen/`. Bei neuen Regeln **nicht eingeben**: Die GitHub Action setzt `art` aus `regeltyp`. Nicht als konkreten Typ anzeigen. | `vereinbarung` |
 | `regeltyp` | Vorgesehen für die **genaue Dokumentart**. Bei einer Einstufung das Original, eine amtliche Namensliste oder eine eindeutige Antwort als Beleg verwenden. Weist die Quelle nur auf einen möglichen Typ hin, die Einstufung ausdrücklich als `unsicher` markieren; für neue Regeln Pflicht. Ohne Anhaltspunkt nicht raten; den Import zurückstellen. Im Altbestand kann das Feld fehlen. | `dienstvereinbarung` |
 | `regeltyp_sicherheit` | **Sicherheit der Einstufung**: `sicher` bei eindeutig belegtem Typ, `unsicher` bei vorläufiger Einstufung; für neue Regeln Pflicht. Im Altbestand kann das Feld fehlen. Bewertet nur den Regeltyp, nicht Fassungsstand, heutige Geltung oder betroffene Stellen. | `unsicher` |
-| `regeltyp_beleg` | Optionaler Beleg zur Einstufung: `rechtsgrundlage` in der Fassung des Dokuments und `quelle` mit Fundstelle. Der Beleg ist nicht zwingend der Volltext des Dokuments. | § 94 HmbPersVG a. F. |
+| `regeltyp_beleg` | Bei `sicher` ist ein Beleg Pflicht: `quelle` mit einem HTTP(S)-Link zur Fundstelle. Belegt das Original den Typ, `art: dokument` setzen und das PDF oder die Originalseite in `original` verlinken. `rechtsgrundlage` kann ergänzt werden, ersetzt aber keinen Quellenlink. | § 94 HmbPersVG a. F. |
 | `sprache` | Sprachcode des Originaldokuments. | `de` |
 
 ### Werte für den Regeltyp
@@ -28,6 +28,8 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 - Sagt die Quelle nur „Vereinbarung“ oder „Weisung“, reicht das für die grobe Ablage, nicht für den genauen Typ. Nicht vom Thema, Dateinamen oder Regeltyp eines zitierten Dokuments auf den Typ schließen.
 - Rechtsgrundlagen aus Gesetze im Internet, etwa die Arbeitsstättenverordnung, sind keine Weisungen im Katalog. Für Tarifverträge gibt es noch keinen Importpfad. Weitere Typen erst nach belegtem Bedarf ergänzen.
 - Passt der belegte Typ nicht zum Ordner oder zur Ablagekategorie, den Eintrag prüfen. Bei einer Korrektur Markdown und JSON gemeinsam ändern, die `br`-ID beibehalten und bestehende Links berücksichtigen.
+
+Die GitHub-Prüfung verlangt den Beleg für neue oder in ihrer Einstufung bzw. Belegquelle geänderte Einträge. Unveränderte Altbestände werden nicht rückwirkend blockiert. Die Prüfung kontrolliert das Linkformat; ob die Quelle die Einstufung tatsächlich belegt, bleibt Teil der redaktionellen Prüfung.
 
 ## Weitere Felder für Betriebsregeln
 
@@ -60,7 +62,7 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `transparenzvorschriften.quelle` | Öffentliches FragDenStaat-Behördenprofil als Beleg für die Zuordnung; technisch gelesen aus `laws` in der [Behörden-API](https://fragdenstaat.de/api/v1/publicbody/). |
 | `transparenzvorschriften.abgerufen_am` | Datum des Datenabrufs (`JJJJ-MM-TT`), kein Inkrafttretensdatum. |
 | `transparenzvorschriften.vorschriften` | Liste der konkreten Vorschriften. Je Eintrag: numerische `fragdenstaat_gesetz_id`, `tag` als Bezeichnung bei FragDenStaat, optional `art` (z. B. `IFG`, `UIG`, `Satzung`) und `quelle` als verlinkte FragDenStaat-Gesetzesseite. Eine leere Liste heißt: Beim Abruf war keine konkrete Vorschrift hinterlegt. Reine Sammelvorlagen, Kontaktangaben und Brieftexte werden nicht übernommen. |
-| `hat_regeltypen` | **Hat Regeltypen**: Liste der für die Stelle belegten oder vorläufig erfassten Regeltypen. Bei neu angelegten oder inhaltlich bearbeiteten Stellen ist mindestens ein Eintrag Pflicht. `hat_regeltypen: []` im nicht bearbeiteten Altbestand heißt, dass noch kein Typ erfasst ist. Je Eintrag `regeltyp`, `regeltyp_sicherheit` (`sicher` oder `unsicher`), `quelle` und optional `bemerkung`. Pro Regeltyp nur einen Eintrag. Bei bestehenden Stellen kann das Feld fehlen. Weder ein fehlendes Feld noch eine leere Liste ist eine Negativaussage. Nicht aus `gilt_fuer` abschreiben: Daraus kann das Frontend bereits belegte Typen ergänzen und doppelte Typen zusammenführen. `hat_regeltypen` sagt nicht, dass eine konkrete Regel für die Stelle gilt. |
+| `hat_regeltypen` | **Hat Regeltypen**: Liste der für die Stelle belegten oder vorläufig erfassten Regeltypen. Bei neu angelegten oder inhaltlich bearbeiteten Stellen ist mindestens ein Eintrag Pflicht. `hat_regeltypen: []` im nicht bearbeiteten Altbestand heißt, dass noch kein Typ erfasst ist. Je Eintrag `regeltyp`, `regeltyp_sicherheit` (`sicher` oder `unsicher`), `quelle` und optional `bemerkung`. Pro Regeltyp nur einen Eintrag. Bei `sicher` muss `quelle` einen HTTP(S)-Link zum Beleg enthalten. Ohne Beleg heißt der Status `unsicher`. Bei bestehenden Stellen kann das Feld fehlen. Weder ein fehlendes Feld noch eine leere Liste ist eine Negativaussage. Nicht aus `gilt_fuer` abschreiben: Daraus kann das Frontend bereits belegte Typen ergänzen und doppelte Typen zusammenführen. `hat_regeltypen` sagt nicht, dass eine konkrete Regel für die Stelle gilt. |
 
 Mehr zum [Stellenverzeichnis](Stellen/README.md).
 
