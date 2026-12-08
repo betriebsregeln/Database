@@ -33,8 +33,8 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | Feld | Inhalt |
 | --- | --- |
 | `gilt_fuer` | Nur belegte Regel-Stellen-Zuordnungen. Pro Stelle: `fragdenstaat_id`, `begruendung`, eine Pflicht-URL in `fundstelle` und bei Bedarf weitere eindeutige URLs als Liste `weitere_fundstellen`. Die Belege müssen zusammen zeigen, dass die konkrete Fassung für die Stelle (oder den in der Begründung genannten Teil) gilt. Bereitstellung, bloße Titelnennung, Regeltyp und Organisationsbaum reichen nicht. Ohne Geltungsbeleg bleibt die Zuordnung offen; die Quellstelle bleibt unter `bereitgestellt_von` und `titelquelle`. |
-| `bereitgestellt_von` | Optional: FragDenStaat-ID der Stelle, die diese Fassung bereitgestellt hat. Kein Nachweis der heutigen Geltung. |
-| `titelquelle` | Bei einem bloßen Titel: `url`, `art`, `stelle`, `fragdenstaat_id`, ggf. `stand`. Beim BWFG-Import zusätzlich `listenposition` (Nummer in der Liste) und `bezeichnung` (Wortlaut in der Namensliste). |
+| `bereitgestellt_von` | zwingend BS nummer |
+| `titelquelle` | url |
 | `original`, `original_status`, `original_abrufdatum` | `original` verlinkt die exakte öffentlich zugängliche Fassung. Status `nur_verlinkt` für einen direkten Quellenlink oder `nur_vorgang`, wenn nur der öffentliche Vorgang verlinkt werden kann. Im zweiten Fall `original` weglassen und `freigabequelle` als Beleg zum Vorgang verwenden. Das tatsächliche Abrufdatum unter `original_abrufdatum` angeben. |
 | `quellenkandidaten`, `hinweis_zur_quelle` | Mögliche öffentliche Fundstellen (`titel`, `url`) und ein Hinweis zur Identifizierung der Fassung. Quellkandidaten sind kein belegtes Original und ändern den Haupttextstatus nicht. |
 | `anlagen` | Je Anlage: `nummer` als Zeichenkette und `name`. Erlaubte Statuswerte: `transkribiert`, `teilweise_transkribiert`, `nur_verlinkt`, `fehlt`. Bei vorliegenden Anlagen auch `quelle` als direkten Link, `abrufdatum` und `art` erfassen. Bei `fehlt` keinen Quellenlink oder Abruf erfinden. Eine leere oder fehlende Liste bedeutet nur, dass keine Anlagen erfasst sind. |
