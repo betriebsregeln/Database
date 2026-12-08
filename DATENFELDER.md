@@ -9,18 +9,20 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 | `dokument_id` | Dauerhafte, im Repository eindeutige ID. Sie entspricht dem Ordnernamen und bleibt bei einer Korrektur gleich. | `br1` |
 | `titel` | Der belegte Originaltitel, nicht der Titel der Anfrage oder des Begleitschreibens. | Dienstvereinbarung über „ortsflexibles Arbeiten“ |
 | `art` | Grobe **Ablagekategorie**: `vereinbarung` für `Vereinbarungen/`, `weisung` für `Weisungen/`. Nicht als konkreten Regeltyp anzeigen. | `vereinbarung` |
-| `regeltyp` | Vorgesehen für die **genaue Dokumentart**. Nur setzen, wenn sie im Original, in einer amtlichen Namensliste oder einer eindeutigen Antwort belegt ist. Fehlt der Beleg, bleibt das Feld offen. Im Altbestand ist dieses Feld noch nicht nachgetragen. | `dienstvereinbarung` |
+| `regeltyp` | Vorgesehen für die **genaue Dokumentart**. Bei einer Einstufung das Original, eine amtliche Namensliste oder eine eindeutige Antwort als Beleg verwenden. Weist die Quelle nur auf einen möglichen Typ hin, die Einstufung ausdrücklich als `unsicher` markieren; ohne Anhaltspunkt bleibt das Feld offen. Im Altbestand ist dieses Feld noch nicht nachgetragen. | `dienstvereinbarung` |
+| `regeltyp_sicherheit` | **Sicherheit der Einstufung**: `sicher` bei eindeutig belegtem Typ, `unsicher` bei vorläufiger Einstufung; fehlt das Feld, wurde die Sicherheit nicht erfasst. Bewertet nur den Regeltyp, nicht Fassungsstand, heutige Geltung oder betroffene Stellen. | `unsicher` |
 | `sprache` | Sprachcode des Originaldokuments. | `de` |
 
 ### Werte für den Regeltyp
 
 | `art` | Zulässige Werte für `regeltyp` (wenn belegt) |
 | --- | --- |
-| `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung` |
+| `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93` |
 | `weisung` | `dienstanweisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift` |
 
 - [BMJV, br1](Vereinbarungen/br1/dokument.md): `art` ist **Vereinbarung**, der genaue Typ **Dienstvereinbarung**.
 - [Deutsche Bahn, br1283](Vereinbarungen/br1283/dokument.md): ebenfalls `art` **Vereinbarung**, aber der genaue Typ ist **Konzernbetriebsvereinbarung**.
+- `hamburger_regelung_paragraf_93` wird als **§ 93 Hamburger Regelung** angezeigt. Die Hamburger Namensliste führt die als §-93-Regelungen bezeichneten oder amtlich als solche naheliegenden Einträge vorläufig als `unsicher`. Ein FAQ, ein bloßer Verweis auf § 93 oder eine ausdrücklich als §-94-Vereinbarung bezeichnete Regel bekommen diesen Typ nicht automatisch.
 - Sagt die Quelle nur „Vereinbarung“ oder „Weisung“, reicht das für die grobe Ablage, nicht für den genauen Typ. Nicht vom Thema, Dateinamen oder Regeltyp eines zitierten Dokuments auf den Typ schließen.
 - Rechtsgrundlagen aus Gesetze im Internet, etwa die Arbeitsstättenverordnung, sind keine Weisungen im Katalog. Für Tarifverträge gibt es noch keinen Importpfad. Weitere Typen erst nach belegtem Bedarf ergänzen.
 - Passt der belegte Typ nicht zum Ordner oder zur Ablagekategorie, den Eintrag prüfen. Bei einer Korrektur Markdown und JSON gemeinsam ändern, die `br`-ID beibehalten und bestehende Links berücksichtigen.

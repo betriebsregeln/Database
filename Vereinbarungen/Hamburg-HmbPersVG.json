@@ -99,7 +99,9 @@
           3987
         ],
         "beleg": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/624fc5d8-b1b2-4ba0-89eb-e3af81e60db5/Akte__102.70-10.0082.pdf#page=2"
-      }
+      },
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 8,
@@ -107,7 +109,9 @@
       "titel_laut_liste": "§ 93 Vereinbarung SurvNet",
       "online_status": "kein_bestaetigter_treffer",
       "oeffentliche_fundstellen": [],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 9,
@@ -115,7 +119,9 @@
       "titel_laut_liste": "§ 93 Rahmenvereinbarung AFM",
       "online_status": "kein_bestaetigter_treffer",
       "oeffentliche_fundstellen": [],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 10,
@@ -128,7 +134,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-des-hamburgischen-personalvertretungsgesetzes-hmbpersvg-ueber-den-laufende"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 11,
@@ -136,7 +144,9 @@
       "titel_laut_liste": "§ 93 Vereinbarung d.velop documents",
       "online_status": "kein_bestaetigter_treffer",
       "oeffentliche_fundstellen": [],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 12,
@@ -144,7 +154,9 @@
       "titel_laut_liste": "§ 93 Vereinbarung OWi21",
       "online_status": "kein_bestaetigter_treffer",
       "oeffentliche_fundstellen": [],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 13,
@@ -157,7 +169,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/93-hmbpersvg-vereinbarung-ueber-die-einfuehrung-den-laufenden-betrieb-die-nutzung-und-weiterent"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 14,
@@ -171,7 +185,9 @@
         }
       ],
       "heutige_geltung": "ungeprueft",
-      "hinweis": "Der gefundene Datensatz ist eine befristete Verlängerung; die in der Namensliste gemeinte Fassung ist offen."
+      "hinweis": "Der gefundene Datensatz ist eine befristete Verlängerung; die in der Namensliste gemeinte Fassung ist offen.",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 15,
@@ -184,7 +200,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-einfuehrung-des-it-verfahrens-digitale-personalakte-di"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 16,
@@ -201,7 +219,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun8"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 17,
@@ -209,7 +229,9 @@
       "titel_laut_liste": "§ 93 Vereinbarung DiVA",
       "online_status": "kein_bestaetigter_treffer",
       "oeffentliche_fundstellen": [],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 18,
@@ -227,7 +249,9 @@
         }
       ],
       "heutige_geltung": "ungeprueft",
-      "hinweis": "Die amtlichen Datensätze nennen eine Vereinbarung nach § 93, nicht eine Betriebsvereinbarung. Ob dieselbe Fassung gemeint ist, bleibt offen."
+      "hinweis": "Die amtlichen Datensätze nennen eine Vereinbarung nach § 93, nicht eine Betriebsvereinbarung. Ob dieselbe Fassung gemeint ist, bleibt offen.",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 19,
@@ -245,7 +269,9 @@
         }
       ],
       "heutige_geltung": "ungeprueft",
-      "hinweis": "Der amtliche Datensatz verwendet einmal „Partizipationssystem“ und einmal „Partizipationsprinzip“. Fassungen getrennt prüfen."
+      "hinweis": "Der amtliche Datensatz verwendet einmal „Partizipationssystem“ und einmal „Partizipationsprinzip“. Fassungen getrennt prüfen.",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 20,
@@ -253,7 +279,9 @@
       "titel_laut_liste": "§ 93 Vereinbarung DiPlanung",
       "online_status": "kein_bestaetigter_treffer",
       "oeffentliche_fundstellen": [],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 21,
@@ -266,7 +294,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 22,
@@ -283,7 +313,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zum-betrieb-zur-nutzung-und-zur-weiterentwicklung-des-neuen-it-v"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 23,
@@ -296,7 +328,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun4"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 24,
@@ -304,7 +338,9 @@
       "titel_laut_liste": "§ 93 Fraud Management",
       "online_status": "kein_bestaetigter_treffer",
       "oeffentliche_fundstellen": [],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 25,
@@ -317,7 +353,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-einfuehrung-den-betrieb-und-die-weiterentwicklung-des-"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 26,
@@ -369,7 +407,9 @@
         }
       ],
       "heutige_geltung": "ungeprueft",
-      "hinweis": "EiVer 2.0 ist online; offen, ob die Namensliste diese oder eine frühere Fassung meint."
+      "hinweis": "EiVer 2.0 ist online; offen, ob die Namensliste diese oder eine frühere Fassung meint.",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 31,
@@ -394,7 +434,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/93-hmbpersvg-vereinbarung-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklung-des"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 33,
@@ -493,7 +535,9 @@
         }
       ],
       "heutige_geltung": "ungeprueft",
-      "hinweis": "BACom II mit amtlicher Benennung vereinheitlichen; Zuordnung der ausdrücklich genannten DigiBau/DigEPlan-Fassung prüfen."
+      "hinweis": "BACom II mit amtlicher Benennung vereinheitlichen; Zuordnung der ausdrücklich genannten DigiBau/DigEPlan-Fassung prüfen.",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 42,
@@ -576,7 +620,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-3-ergaenzung-ngn-videokonferenzen-neufassung-25-02-2021"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 50,
@@ -597,7 +643,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun6"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 52,
@@ -610,7 +658,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-den-laufenden-betrieb-die-nutzung-und-die-weiterentwicklun7"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 53,
@@ -727,7 +777,9 @@
         "typ": "oberste_dienstbehoerde_senat",
         "beleg": "https://www.hamburg.de/resource/blob/866402/2adfbddb448f3f44e7700c889b2e6187/do-verinbarung-dienst-an-einem-anderen-ort-data.pdf#page=3",
         "ausnahmen": "Pädagogisches Personal an Schulen und Lehrkräfte der Jugendmusikschule; Tätigkeiten nach § 1 Satz 2 ausgenommen."
-      }
+      },
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 65,
@@ -758,7 +810,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/verlaengerung-der-93-vereinbarung-zur-einfuehrung-betrieb-nutzung-und-weiterentwicklung-des-it-"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 67,
@@ -771,7 +825,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-ergaenzung-der-vereinbarung-nach-93-hmbpersvg-ueber-den-2022"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 68,
@@ -779,7 +835,9 @@
       "titel_laut_liste": "§ 93 Vereinbarung Ausbildungsmanagement-System (AMS)",
       "online_status": "kein_bestaetigter_treffer",
       "oeffentliche_fundstellen": [],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 69,
@@ -822,7 +880,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-zur-verlaengerung-der-einfuehrungsvereinbarung-zur-neuorganisation-der-kundenzentr"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 72,
@@ -844,7 +904,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-zulassung-zum-weiterbildungs-master-studiengang-p-2017"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 74,
@@ -865,7 +927,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/ergaenzungsvereinbarung-nach-93-hmbpersvg-zur-vereinbarung-zum-beurteilungswesen"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 76,
@@ -1031,7 +1095,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-zu-e-learning"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 94,
@@ -1088,7 +1154,9 @@
           "url": "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-2-ergaenzung-buchhalterqualifizierung"
         }
       ],
-      "heutige_geltung": "ungeprueft"
+      "heutige_geltung": "ungeprueft",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "regeltyp_sicherheit": "unsicher"
     },
     {
       "nr": 100,
