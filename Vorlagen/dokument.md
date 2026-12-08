@@ -4,6 +4,7 @@ website_dokument_id: fds-public-bmj-ortsflexibles-arbeiten
 art: vereinbarung
 titel: Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
 sprache: de
+haupttext_status: transkribiert
 bereitgestellt_von: 85
 gilt_fuer:
 - fragdenstaat_id: 85
@@ -35,14 +36,13 @@ freigabequelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesminis
 # quelle, abrufdatum, art, status und datei ersetzen (siehe IMPORT.md und br2).
 anlagen: []
 transkription:
-  status: haupttext_vollständig
   hinweis: Transkription von ChatGPT. Bei Zweifeln mit dem Original vergleichen.
   redaktionelle_hinweise:
   - Die Unterschriftsblöcke auf PDF-Seite 13 und die Seitenzahlen im Inhaltsverzeichnis wurden nicht übernommen.
   - Das in § 16 genannte Belehrungs- und Hinweisblatt ist im veröffentlichten PDF nicht enthalten.
 ---
 
-<!-- Kopiervorlage mit BMJ-Beispieldaten: Für ein neues Dokument die nächste freie br-ID vergeben. website_dokument_id nur angeben, wenn es bereits einen entsprechenden Website-Eintrag gibt. Alle weiteren zutreffenden Angaben durch geprüfte Werte ersetzen. Nicht belegte optionale Felder weglassen. -->
+<!-- Kopiervorlage mit BMJ-Beispieldaten: Für ein neues Dokument die nächste freie br-ID vergeben. website_dokument_id nur angeben, wenn es bereits einen entsprechenden Website-Eintrag gibt. Alle weiteren zutreffenden Angaben durch geprüfte Werte ersetzen. Nicht belegte optionale Felder weglassen. Haupttext- und Anlagenstatus getrennt setzen. -->
 
 # Titel der Betriebsregel
 

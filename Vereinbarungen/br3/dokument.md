@@ -3,7 +3,7 @@ dokument_id: br3
 art: vereinbarung
 titel: Dienstvereinbarung zum Tragen von Protokollkleidung
 sprache: de
-dokumentstatus: nur_titel
+haupttext_status: nur_titel
 titelquelle:
   url: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526
   art: namensliste

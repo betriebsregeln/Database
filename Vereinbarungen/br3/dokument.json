@@ -5,7 +5,7 @@
     "art": "vereinbarung",
     "titel": "Dienstvereinbarung zum Tragen von Protokollkleidung",
     "sprache": "de",
-    "dokumentstatus": "nur_titel",
+    "haupttext_status": "nur_titel",
     "titelquelle": {
       "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526",
       "art": "namensliste",
@@ -22,7 +22,6 @@
       }
     ],
     "heutige_geltung": "ungeprüft",
-    "online_recherche_am": "2026-12-08",
     "anfragen": [
       {
         "url": "https://fragdenstaat.de/anfrage/dienstvereinbarung-zum-tragen-von-protokollkleidung/",
@@ -35,7 +34,8 @@
           }
         ]
       }
-    ]
+    ],
+    "online_recherche_am": "2026-12-08"
   },
   "text_markdown": "",
   "bilder": []

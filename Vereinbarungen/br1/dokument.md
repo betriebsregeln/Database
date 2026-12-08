@@ -4,6 +4,7 @@ website_dokument_id: fds-public-bmj-ortsflexibles-arbeiten
 art: vereinbarung
 titel: Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
 sprache: de
+haupttext_status: transkribiert
 bereitgestellt_von: 85
 gilt_fuer:
 - fragdenstaat_id: 85
@@ -28,20 +29,22 @@ original: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwae
 originaldatei:
   status: abgelegt
   datei: Originaldokumente/original.pdf
-  abrufdatum: "2026-12-08"
+  abrufdatum: '2026-12-08'
   sha256: 6251e79199bdb261fc64f8a618c93cfaf0a91f6bac8231a9698cb588f4220357
 freigabequelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/#nachricht-1095476
 transkription:
-  status: haupttext_vollständig
   hinweis: Transkription von ChatGPT. Bei Zweifeln mit dem Original vergleichen.
   redaktionelle_hinweise:
   - Die Unterschriftsblöcke auf PDF-Seite 13 und die Seitenzahlen im Inhaltsverzeichnis wurden nicht übernommen.
   - Das in § 16 genannte Belehrungs- und Hinweisblatt ist im veröffentlichten PDF nicht enthalten.
+anlagen: []
 ---
 
 <!-- Original: Seite 1 von 13 -->
 
 # Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
+
+[Fundstelle anzeigen](https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/)
 
 ## Inhaltsverzeichnis
 

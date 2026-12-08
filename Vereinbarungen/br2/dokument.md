@@ -4,6 +4,7 @@ website_dokument_id: fds-public-namelist-uhh-bem
 art: vereinbarung
 titel: Dienstvereinbarung über das Betriebliche Eingliederungsmanagement (BEM) an der Universität Hamburg
 sprache: de
+haupttext_status: transkribiert
 bereitgestellt_von: 4020
 gilt_fuer:
 - fragdenstaat_id: 4020
@@ -19,7 +20,6 @@ evaluationen:
   durchführung: ungeprüft
 original: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
 transkription:
-  status: haupttext_vollständig
   hinweis: Transkription von ChatGPT. Bei Zweifeln mit dem Original vergleichen.
   redaktionelle_hinweise:
   - Das Inhaltsverzeichnis, das Logo und der Unterschriftsblock sind ausgelassen.
@@ -30,6 +30,7 @@ originaldatei:
   abrufdatum: '2026-12-08'
   hinweis: Die PDF enthält sichtbare Unterschriften. Für die unveränderte Weiterveröffentlichung liegt kein eindeutiger Nachnutzungsbeleg
     vor.
+  verweisdatei: Originaldokumente/original.md
 anlagen:
 - nummer: '1'
   name: Einladung zum BEM-Gespräch
@@ -155,6 +156,8 @@ anlagen:
 <!-- Original: Seite 1 von 61 -->
 
 # Dienstvereinbarung über das Betriebliche Eingliederungsmanagement (BEM) an der Universität Hamburg
+
+[Fundstelle anzeigen](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf)
 
 zwischen der Universität Hamburg (Dienststelle) und dem Personalrat für das Technische, Bibliotheks- und Verwaltungspersonal (TVPR) und dem Personalrat für das wissenschaftliche Personal (WIPR)
 
@@ -779,6 +782,8 @@ treffen.
 [Verlaufsdokumentation für Folgegespräche](Originaldokumente/anlage-7b.md)
 
 ## Anlage 8
+
+[Fundstelle anzeigen](https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=50)
 
 > Wortgetreue Lesefassung von Anlage 8 (Transkription von ChatGPT). Logo, Fußzeilen und die Felder für Datum und Unterschrift sind weggelassen. Für die Bestätigung bitte das Original-PDF verwenden.
 

@@ -1,8 +1,10 @@
 ---
 dokument_id: br4
+website_dokument_id: fds-public-bmbf-flexible-arbeit
 art: vereinbarung
 titel: Dienstvereinbarung Flexible Arbeit im BMBF
 sprache: de
+haupttext_status: transkribiert
 bereitgestellt_von: 89
 gilt_fuer:
 - fragdenstaat_id: 89
@@ -19,10 +21,10 @@ evaluationen:
   durchführung: ungeprüft
 freigabequelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
 originaldatei:
-  status: nur_verlinkt
+  status: nur_vorgang
   abrufdatum: '2026-12-08'
-  hinweis: Das öffentlich bereitgestellte Hauptdokument ist über den Vorgang in Originaldokumente/original.md belegt. Keine
-    verifizierte Dokumentvorschau des Hauptdokuments; keine ungeprüfte Kopie der Sammel-PDF.
+  hinweis: Keine eigenständige Vorschau des Hauptdokuments verifiziert.
+  verweisdatei: Originaldokumente/original.md
 anlagen:
 - nummer: '1'
   name: Ausnahmeregelungen zur DV Arbeitszeit und Arbeitsort
@@ -56,7 +58,6 @@ anlagen:
   name: Langzeitkonten
   status: fehlt
 transkription:
-  status: haupttext_vollständig
   hinweis: Abgeglichener Haupttext und Leseanlagen 1–3. Anlage 4 ist ein Vordruck und nur verlinkt; Anlage 5 fehlt. Inhaltsverzeichnis
     und Unterschriftsblock ausgelassen.
 anfragen:
@@ -65,56 +66,40 @@ anfragen:
   ziele:
   - ziel: hauptdokument
     ergebnis: geliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/#nachricht-1131044
   - ziel: anlage-1
     ergebnis: geliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/#nachricht-1131044
   - ziel: anlage-2
     ergebnis: geliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/#nachricht-1131044
   - ziel: anlage-3
     ergebnis: geliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/#nachricht-1131044
   - ziel: anlage-4
     ergebnis: geliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/#nachricht-1131044
+  geprueft_am: '2026-12-08'
+  fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/#nachricht-1131044
 - url: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/
   gestellt_am: '2026-08-15'
   ziele:
   - ziel: hauptdokument
     ergebnis: geliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
   - ziel: anlage-1
     ergebnis: geliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
   - ziel: anlage-2
     ergebnis: geliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
   - ziel: anlage-3
     ergebnis: geliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
   - ziel: anlage-4
     ergebnis: geliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
   - ziel: anlage-5
     ergebnis: nicht_mitgeliefert
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
+  geprueft_am: '2026-12-08'
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930
 ---
 
 <!-- Original: Seite 1 von 19 -->
 
 # Dienstvereinbarung Flexible Arbeit im BMBF
+
+[Öffentlichen FragDenStaat-Vorgang anzeigen](https://fragdenstaat.de/anfrage/dienstvereinbarung-81/#nachricht-1148930)
 
 zwischen dem Bundesministerium für Bildung und Forschung und dem Personalrat im Bundesministerium für Bildung und Forschung
 
@@ -423,6 +408,8 @@ Bonn, den 12.09.2024
 
 ## Anlage 1
 
+[Fundstelle anzeigen](https://fragdenstaat.de/dokumente/276710-anlage1-ausnahmeregelungen-20231113-final/?page=1)
+
 > Lesefassung der im Original enthaltenen Anlage.
 
 <!-- Original: Seite 13 von 19 -->
@@ -456,6 +443,8 @@ Die Aufgaben der Servicebereiche (insbesondere Pforte, Botendienst, Post- und Fa
 **2.** z.B. Mobile Arbeit der Ausbilderin/des Ausbilders
 
 ## Anlage 2
+
+[Fundstelle anzeigen](https://fragdenstaat.de/dokumente/276711-anlage2-arbeitszeitundarbeitserfassung-20231010/?page=1)
 
 > Lesefassung der Tabellen. Der im Original über beide Kraftfahrer-Zeilen verbundene Zeitrahmen ist unter der Tabelle angegeben.
 
@@ -513,6 +502,8 @@ Dienstplanmäßige Arbeitszeit innerhalb der Höchstarbeitszeit gemäß Tarifver
 | Presse und digitale Kommunikation | Rufbereitschaft:<br>Sa. – So. 9.00 Uhr – 19.00 Uhr<br>Feiertags 9.00 Uhr – 19.00 Uhr<br><br>Einsatzzeit: Innerhalb der Rufbereitschaft auf Abruf | Festlegung der konkreten Tage in referatsinternem Schichtplan |
 
 ## Anlage 3
+
+[Fundstelle anzeigen](https://fragdenstaat.de/dokumente/276712-anlage3-arbeitszeitundarbeitszeiterfassung-20231025/?page=1)
 
 > Lesefassung der im Original enthaltenen Anlage.
 
