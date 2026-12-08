@@ -143,4 +143,13 @@ def process(event):
 
 if __name__ == "__main__":
     with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as file:
-        process(json.load(file))
+        run = json.load(file)["workflow_run"]
+    tip = run["head_sha"]
+    if not SHA.fullmatch(tip):
+        raise SystemExit("Keine gültige PR-Commit-ID.")
+    candidates = run.get("pull_requests") or api(f"repos/{REPO}/commits/{tip}/pulls")
+    ids = {int(p["number"]) for p in candidates if p["base"]["ref"] == "main"}
+    for number in sorted(ids):
+        process({"number": number, "pull_request": {"head": {"sha": tip}}})
+    if not ids:
+        print("Kein offener Pull Request gegen main gefunden.")
