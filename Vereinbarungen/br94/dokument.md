@@ -1,0 +1,18 @@
+---
+dokument_id: br94
+website_dokument_id: fds-public-backfill-8808-35
+art: vereinbarung
+titel: Dienstvereinbarung über den Betrieb und die Nutzung eines WLANs an der Fachhochschule Karlsruhe
+sprache: de
+haupttext_status: nur_original
+gilt_fuer:
+- fragdenstaat_id: 8808
+  begruendung: Der öffentliche Betriebsregeln-Katalog ordnet dieses Dokument der Stelle Hochschule Karlsruhe - Technik und Wirtschaft zu; die verlinkte FragDenStaat-Quelle belegt die Fassung.
+  fundstelle: https://fragdenstaat.de/anfrage/geloschte-dienstanweisung-wlan/595165/anhang/DienstvereinbarungWLAN-20050112_geschwaerzt.pdf
+  hinweis: Persönlicher Geltungsbereich und heutige Geltung sind nicht geprüft.
+heutige_geltung: ungeprüft
+original: https://fragdenstaat.de/anfrage/geloschte-dienstanweisung-wlan/595165/anhang/DienstvereinbarungWLAN-20050112_geschwaerzt.pdf
+original_abrufdatum: '2026-12-08'
+freigabequelle: https://fragdenstaat.de/anfrage/geloschte-dienstanweisung-wlan/#nachricht-595165
+original_status: nur_verlinkt
+---
