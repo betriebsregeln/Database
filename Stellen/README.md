@@ -1,5 +1,7 @@
 # Stellen
 
+Die [Datenfelder](../DATENFELDER.md#stellen-und-namenslisten) definieren die Feldinhalte und Regeltypen.
+
 Eine Markdown-Datei pro Stelle, mit maschinenlesbaren YAML-Metadaten. Die **42.247** Stellen aus dem bisherigen Verzeichnis sind nach interner Stellen-ID abgelegt. Beispiel: [bs1](00001-00400/bs1.md).
 
 ## IDs und Ablage

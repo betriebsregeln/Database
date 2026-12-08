@@ -1,0 +1,51 @@
+# Datenfelder
+
+Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachschlagen; die Daten selbst bleiben in den bestehenden Markdown- und JSON-Dateien. Der Ablauf steht in [IMPORT.md](IMPORT.md).
+
+## Betriebsregeln: Ablage und Regeltyp
+
+| Feld | Was gehört hinein? | Beispiel |
+| --- | --- | --- |
+| `dokument_id` | Dauerhafte, im Repository eindeutige ID. Sie entspricht dem Ordnernamen und bleibt bei einer Korrektur gleich. | `br1` |
+| `titel` | Der belegte Originaltitel, nicht der Titel der Anfrage oder des Begleitschreibens. | Dienstvereinbarung über „ortsflexibles Arbeiten“ |
+| `art` | Grobe **Ablagekategorie**: `vereinbarung` für `Vereinbarungen/`, `weisung` für `Weisungen/`. Nicht als konkreten Regeltyp anzeigen. | `vereinbarung` |
+| `regeltyp` | Vorgesehen für die **genaue Dokumentart**. Nur setzen, wenn sie im Original, in einer amtlichen Namensliste oder einer eindeutigen Antwort belegt ist. Fehlt der Beleg, bleibt das Feld offen. Im Altbestand ist dieses Feld noch nicht nachgetragen. | `dienstvereinbarung` |
+| `sprache` | Sprachcode des Originaldokuments. | `de` |
+
+### Werte für den Regeltyp
+
+| `art` | Zulässige Werte für `regeltyp` (wenn belegt) |
+| --- | --- |
+| `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung` |
+| `weisung` | `dienstanweisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie` |
+
+- [BMJV, br1](Vereinbarungen/br1/dokument.md): `art` ist **Vereinbarung**, der genaue Typ **Dienstvereinbarung**.
+- [Deutsche Bahn, br1283](Vereinbarungen/br1283/dokument.md): ebenfalls `art` **Vereinbarung**, aber der genaue Typ ist **Konzernbetriebsvereinbarung**.
+- Sagt die Quelle nur „Vereinbarung“ oder „Weisung“, reicht das für die grobe Ablage, nicht für den genauen Typ. Nicht vom Thema, Dateinamen oder Regeltyp eines zitierten Dokuments auf den Typ schließen.
+- Rechtsgrundlagen aus Gesetze im Internet, etwa die Arbeitsstättenverordnung, sind keine Weisungen im Katalog. Für Tarifverträge gibt es noch keinen Importpfad. Weitere Typen erst nach belegtem Bedarf ergänzen.
+- Passt der belegte Typ nicht zum Ordner oder zur Ablagekategorie, den Eintrag prüfen. Bei einer Korrektur Markdown und JSON gemeinsam ändern, die `br`-ID beibehalten und bestehende Links berücksichtigen.
+
+## Weitere Felder für Betriebsregeln
+
+| Feld | Inhalt |
+| --- | --- |
+| `gilt_fuer` | Mindestens die Stelle, von der die Regel oder ihre Namenslistennennung stammt. Je Stelle: `fragdenstaat_id`, `begruendung`, `fundstelle`, ggf. `hinweis` zum ungeprüften Geltungsumfang. Weitere Stellen nur mit ausdrücklichem Beleg; keine Vererbung aus dem Organisationsbaum. |
+| `bereitgestellt_von` | Optional: FragDenStaat-ID der Stelle, die diese Fassung bereitgestellt hat. Kein Nachweis der heutigen Geltung. |
+| `titelquelle` | Bei einem bloßen Titel: `url`, `art`, `stelle`, `fragdenstaat_id`, ggf. `stand`. |
+| `original`, `original_status`, `original_abrufdatum` | `original` verlinkt die exakte öffentlich zugängliche Fassung. Status `nur_verlinkt` für einen direkten Quellenlink oder `nur_vorgang`, wenn nur der öffentliche Vorgang verlinkt werden kann. Im zweiten Fall `original` weglassen und `freigabequelle` als Beleg zum Vorgang verwenden. Das tatsächliche Abrufdatum unter `original_abrufdatum` angeben. |
+| `anlagen` | Je Anlage: `nummer` als Zeichenkette und `name`. Erlaubte Statuswerte: `transkribiert`, `teilweise_transkribiert`, `nur_verlinkt`, `fehlt`. Bei vorliegenden Anlagen auch `quelle` als direkten Link, `abrufdatum` und `art` erfassen. Bei `fehlt` keinen Quellenlink oder Abruf erfinden. Eine leere oder fehlende Liste bedeutet nur, dass keine Anlagen erfasst sind. |
+| `haupttext_status` | Immer setzen: `nur_titel`, `nur_original`, `teilweise_transkribiert` oder `transkribiert`. Gilt nur für den Haupttext. Unter `transkription` stehen bei Bedarf Hinweise zum Abgleich, kein zweiter Status. |
+| Weitere Felder | `website_dokument_id` erhält eine alte Website-Zuordnung. Unterzeichnung, Inkrafttreten, Fundstelle und Evaluationen nur mit Beleg eintragen; Planung und Durchführung trennen. `heutige_geltung` sonst `ungeprüft`. Datumswerte als Zeichenketten im Format `'JJJJ-MM-TT'`. |
+
+## Stellen und Namenslisten
+
+| Feld | Was gehört hinein? |
+| --- | --- |
+| `stellen_id` | Dauerhafte Projekt-ID, z. B. `bs62`. |
+| `name`, `zustaendigkeit` | Name der Stelle und Zuständigkeit laut Behördenverzeichnis. |
+| `fragdenstaat_id`, `wikidata_id` | Numerische FragDenStaat-ID und eindeutige Wikidata-Q-ID. Fehlt ein eindeutiger Treffer, bleibt die Wikidata-ID leer. |
+| `zuordnung`, `zuletzt_abgeglichen` | Ergebnis und Datum des Wikidata-Abgleichs. |
+| `namenslisten` | Je Dokumentart getrennt: `alle_titel_bekannt`, `bekannt_seit`, `quelle`, `bemerkung`. `true` heißt Vollständigkeit belegt, `false` nachweislich unvollständig, `null` unbekannt. Das Datum bezeichnet die Auskunft oder dokumentierte Veröffentlichung, nicht das Inkrafttreten. Keine einzelnen Titel speichern. |
+| „Hat Regeltypen“ | Kein gespeichertes Feld. Das Frontend soll die Anzeige später aus den zugeordneten Regeln (`gilt_fuer`) und ihrem belegten Typ ableiten. |
+
+Mehr zum [Stellenverzeichnis](Stellen/README.md).
