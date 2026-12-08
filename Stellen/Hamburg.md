@@ -2,7 +2,7 @@
 
 643 bestehende Profile mit FragDenStaat-Zuständigkeit Hamburg. Der Index ist keine Liste der Stellen, auf die eine Vereinbarung Anwendung findet.
 
-[Maschinenlesbarer Index](Hamburg.json) · [Hamburger Vereinbarungen](../Vereinbarungen/Hamburg-HmbPersVG.md)
+[§-93-Ausnahmen](Hamburg-Paragraf-93-Ausnahmen.md) · [Maschinenlesbarer Index](Hamburg.json) · [Hamburger Vereinbarungen](../Vereinbarungen/Hamburg-HmbPersVG.md)
 
 | Stelle | FragDenStaat |
 | --- | --- |
