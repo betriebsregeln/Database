@@ -2,6 +2,8 @@
 dokument_id: br98
 website_dokument_id: fds-public-backfill-9917-32
 art: weisung
+regeltyp: geschaeftsanweisung
+regeltyp_sicherheit: sicher
 titel: Geschlechtergerechte Schreibweise und Bezeichnung von Personen
 sprache: de
 haupttext_status: nur_original
