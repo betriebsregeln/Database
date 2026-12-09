@@ -526,10 +526,95 @@ def yaml_abschnitte_setzen(raw, before, mark, updates):
     return text
 
 
-def stellen_aenderungen(root, base):
-    changed = [p for p in git_paths(root, "diff", "--diff-filter=AM", "--name-only",
+def fragdenstaat_nummer(value):
+    if type(value) not in (str, int) or not re.fullmatch(r"[1-9][0-9]{0,11}", str(value)):
+        return None
+    return int(value)
+
+
+def zuordnungen(meta, strict=False):
+    """Lesbare Bestandslinks vergleichen, ohne ungeänderte Altlasten umzuschreiben."""
+    rows = meta.get("gilt_fuer")
+    if rows is None:
+        return {}
+    if not isinstance(rows, list):
+        if strict:
+            raise Formatfehler("gilt_fuer muss eine Liste von Zuordnungen sein.")
+        return {}
+    indexed = defaultdict(list)
+    for row in rows:
+        number = fragdenstaat_nummer(row.get("fragdenstaat_id")) if isinstance(row, dict) else None
+        if number is None:
+            if strict:
+                raise Formatfehler("gilt_fuer braucht je Zuordnung eine gültige fragdenstaat_id.")
+            continue
+        indexed[number].append(row)
+    return indexed
+
+
+def regeltyp_aus_geltung(meta, alt, folder, mapping):
+    if meta.get("regeltyp_sicherheit") != "sicher":
+        return []
+    typ = meta.get("regeltyp")
+    prev = alt.get("regeltyp_sicherheit") == "sicher" and alt.get("regeltyp") == typ
+    if prev and meta.get("gilt_fuer") == alt.get("gilt_fuer"):
+        return []
+    old_links = zuordnungen(alt)
+    links = zuordnungen(meta, strict=meta.get("gilt_fuer") != alt.get("gilt_fuer"))
+    candidates = []
+    for number, rows in links.items():
+        unchanged = rows == old_links.get(number)
+        if prev and unchanged:
+            continue
+        if len(rows) != 1:
+            raise Formatfehler(f"gilt_fuer: FragDenStaat-ID {number} ist mehrfach eingetragen.")
+        row = rows[0]
+        source, extra = row.get("fundstelle"), row.get("weitere_fundstellen", [])
+        if (not ist_beleg_url(source) or not isinstance(row.get("begruendung"), str)
+                or not row["begruendung"].strip() or not isinstance(extra, list)
+                or not all(ist_beleg_url(x) for x in extra)):
+            if unchanged:
+                continue  # Historische Zuordnung beim Ändern der Einstufung nicht als belegt behandeln.
+            raise Formatfehler(f"gilt_fuer: FragDenStaat-ID {number} braucht Begründung und gültige Fundstellen-Links.")
+        if not isinstance(typ, str) or mapping.get(typ) != KATEGORIEN[folder.parts[0]]:
+            raise Formatfehler("gilt_fuer: Regeltyp fehlt oder passt nicht zur Ablage.")
+        regeltyp_nachweis_pruefen(meta)  # Kein Bestandsschutz für neue Folgeänderungen.
+        candidates.append((number, typ, source, folder.name))
+    return candidates
+
+
+def stellen_nach_fragdenstaat(root, ids):
+    matches = defaultdict(list)
+    for path in git_paths(root, "ls-files", "-z", "--", "Stellen"):
+        if not ist_stellendatei(path) or not (root / path).exists():
+            continue
+        # Nur mögliche Ziele parsen. Unbeteiligte Altdateien werden nicht validiert.
+        raw = lesen(root, path)
+        marker = FRONTMATTER.fullmatch(raw)
+        header = marker[1] if marker else raw
+        if "fragdenstaat_id" not in header:
+            continue
+        if not ids.intersection(int(value) for value in re.findall(r"(?<![0-9])[1-9][0-9]{0,11}(?![0-9])", header)):
+            continue
+        try:
+            meta, _ = lesen_md(raw)
+        except (ValueError, KeyError, TypeError, yaml.YAMLError):
+            # Ein unlesbares mögliches Ziel darf nicht zu einer falschen Zuordnung führen.
+            if re.search(r"(?m)^[ \t]*fragdenstaat_id[ \t]*:[ \t]*['\"]?(?:" +
+                         "|".join(map(str, sorted(ids))) + r")(?![0-9])", header):
+                raise Formatfehler(f"{path}: Stellen-YAML für gilt_fuer ist nicht lesbar.")
+            continue
+        number = fragdenstaat_nummer(meta.get("fragdenstaat_id"))
+        if number in ids:
+            matches[number].append(path)
+    return matches
+
+
+def stellen_aenderungen(root, base, zu_ergaenzen=None):
+    zu_ergaenzen = zu_ergaenzen or {}
+    changed = {p for p in git_paths(root, "diff", "--diff-filter=AM", "--name-only",
                                    "--no-renames", "-z", base, "--", "Stellen")
-               if ist_stellendatei(p)]
+               if ist_stellendatei(p)} | zu_ergaenzen.keys()
     output, errors = {}, []
     if not changed:
         return output, errors
@@ -543,10 +628,31 @@ def stellen_aenderungen(root, base):
                 raise Formatfehler("stellen_id muss zum Dateinamen passen.")
             old_path = known.get(path.stem)
             previous_raw = git_blob(root, base, old_path) if old_path else ""
-            if previous_raw == raw:
+            inferred = zu_ergaenzen.get(path, {})
+            if previous_raw == raw and not inferred:
                 continue  # Nur umgezogen: keine neue inhaltliche Anforderung.
             old = lesen_md(previous_raw)[0] if previous_raw else {}
-            updated = yaml_abschnitte_setzen(raw, now, marker, stelle_synchronisieren(old, now))
+            combined = now
+            if inferred:
+                current_types, old_types = typen_index(now), typen_index(old)
+                current_lists = listen_nach_typ(namenslisten_normalisieren(now))
+                old_lists = listen_nach_typ(namenslisten_normalisieren(old))
+                for typ, entry in inferred.items():
+                    if ((typ in old_types and typ not in current_types)
+                            or (typ in old_lists and typ not in current_lists)):
+                        raise Formatfehler(f"{typ} wird im PR entfernt und zugleich durch eine belegte Zuordnung benötigt. Bitte auflösen.")
+                    current_types.setdefault(typ, entry)  # Explizite Einstufungen nicht überschreiben.
+                combined = {**now, "hat_regeltypen": list(current_types.values())}
+            updates = stelle_synchronisieren(old, combined)
+            updated = yaml_abschnitte_setzen(raw, now, marker, updates)
+            if inferred:
+                # Dieselbe Stellenprüfung auch gegen das tatsächlich erzeugte YAML ausführen.
+                generated, _ = lesen_md(updated)
+                if stelle_synchronisieren(old, generated) != updates:
+                    raise Formatfehler("Die erneut geprüfte Stelle ist nicht konsistent.")
+                listed = listen_nach_typ(namenslisten_normalisieren(generated))
+                if not inferred.keys() <= typen_index(generated).keys() or not inferred.keys() <= listed.keys():
+                    raise Formatfehler("Aus gilt_fuer abgeleitete Regeltypen oder Namenslisten fehlen.")
             if updated != raw:
                 output[path] = updated
         except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as exc:
@@ -565,7 +671,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
     for folder in folders.keys() | prior.keys():
         owners[folder.name].add(folder)
     stellen = stellen_index(root) if folders.keys() - prior.keys() else {}
-    result, errors = stellen_aenderungen(root, base)
+    result, errors, candidates = {}, [], []
     for folder, members in sorted(folders.items()):
         is_new = folder not in prior
         if not is_new and not (changed & (members | prior[folder])):
@@ -579,8 +685,35 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
                                            generated_from))
             else:
                 result.update(vorhandene_dateien(root, base, folder, members, prior[folder]))
+            md = folder / "dokument.md"
+            if md in changed:
+                meta = lesen_md(lesen(root, md))[0]
+                old = {}
+                if md in prior.get(folder, ()):
+                    try:
+                        old = lesen_md(git_blob(root, base, md))[0]
+                    except (Formatfehler, yaml.YAMLError):
+                        # vorhandene_dateien hat die reine Format-Reparatur bereits geprüft.
+                        old = meta
+                candidates.extend(regeltyp_aus_geltung(meta, old, folder, mapping))
         except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
             errors.append(f"{folder}: {ex}")
+    inferred = defaultdict(dict)
+    if candidates and not errors:
+        matches = stellen_nach_fragdenstaat(root, {x[0] for x in candidates})
+        for number, typ, source, rule in candidates:
+            targets = matches[number]
+            if len(targets) != 1:
+                errors.append(f"{rule}: Für FragDenStaat-ID {number} gibt es keine eindeutige Stelle unter Stellen/.")
+                continue
+            inferred[targets[0]].setdefault(typ, {
+                "regeltyp": typ, "regeltyp_sicherheit": "sicher", "quelle": source,
+                "bemerkung": f"Abgeleitet aus der belegten Geltung von {rule}.",
+            })
+    if not errors:
+        updates, place_errors = stellen_aenderungen(root, base, inferred)
+        result.update(updates)
+        errors.extend(place_errors)
     if errors:
         raise Formatfehler("\n".join(errors))
     return result
