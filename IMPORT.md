@@ -40,6 +40,18 @@ Technisch: [PR-Workflow](.github/workflows/neue-regeln.yml) → [PR-Verarbeitung
 
 Die [Datenfelder](DATENFELDER.md) erklären die Ablagekategorie, den konkreten Regeltyp und die übrigen Felder.
 
+Für neue oder geänderte Felder in Regeln und Stellen prüft der PR-Check die
+[Feldpfade in DATENFELDER.md](DATENFELDER.md#erlaubte-feldpfade-für-den-import).
+Unbekannte Felder blockieren den Check; Datei und Feld stehen im Actions-Log.
+Unveränderte unbekannte Altfelder werden nicht gelöscht und blockieren andere
+Korrekturen nicht. Der Check liest die Feldpfade aus der PR-Basis auf `main`:
+Ein neues Feld zuerst dort dokumentieren, dann in einem Daten-PR verwenden.
+Die Prüfung kontrolliert Feldnamen, nicht die fachliche Richtigkeit ihres Inhalts.
+
+Bestand nur prüfen: `python skripte/datenfelder_bestand.py --csv /tmp/datenfelder.csv`.
+Der Bericht enthält auch unveränderte Altfelder. Exitcode 1 bedeutet Befunde;
+die Prüfung ändert keine Datensätze.
+
 ## 3. Wie verlinke ich Anfragen?
 
 **Eine Anfrage einmal erfassen, Ergebnisse je Ziel.** Unter `anfragen` steht jede öffentliche FragDenStaat-Anfrage mit Vorgangslink und, wenn bekannt, `gestellt_am`. `ziele` nennt das `hauptdokument` und/oder einzelne Anlagen, z. B. `anlage-2` oder `anlage-2a`. Die Nummer entspricht der Anlage in `anlagen` oder einer eindeutig belegten, fehlenden Anlage.

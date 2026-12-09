@@ -9,6 +9,8 @@ from urllib.parse import urlsplit
 
 import yaml
 
+from datenfelder import feldschema, felder_pruefen
+
 
 KATEGORIEN = {"Vereinbarungen": "vereinbarung", "Weisungen": "weisung"}
 ID = re.compile(r"br[1-9][0-9]*")
@@ -610,8 +612,10 @@ def stellen_nach_fragdenstaat(root, ids):
     return matches
 
 
-def stellen_aenderungen(root, base, zu_ergaenzen=None):
+def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None):
     zu_ergaenzen = zu_ergaenzen or {}
+    if felder is None:
+        felder = feldschema((root / "DATENFELDER.md").read_text(encoding="utf-8"))["Stelle"]
     changed = {p for p in git_paths(root, "diff", "--diff-filter=AM", "--name-only",
                                    "--no-renames", "-z", base, "--", "Stellen")
                if ist_stellendatei(p)} | zu_ergaenzen.keys()
@@ -632,6 +636,7 @@ def stellen_aenderungen(root, base, zu_ergaenzen=None):
             if previous_raw == raw and not inferred:
                 continue  # Nur umgezogen: keine neue inhaltliche Anforderung.
             old = lesen_md(previous_raw)[0] if previous_raw else {}
+            felder_pruefen(now, old, felder)
             combined = now
             if inferred:
                 current_types, old_types = typen_index(now), typen_index(old)
@@ -645,6 +650,8 @@ def stellen_aenderungen(root, base, zu_ergaenzen=None):
                 combined = {**now, "hat_regeltypen": list(current_types.values())}
             updates = stelle_synchronisieren(old, combined)
             updated = yaml_abschnitte_setzen(raw, now, marker, updates)
+            if updated != raw:
+                felder_pruefen(lesen_md(updated)[0], old, felder)
             if inferred:
                 # Dieselbe Stellenprüfung auch gegen das tatsächlich erzeugte YAML ausführen.
                 generated, _ = lesen_md(updated)
@@ -661,8 +668,11 @@ def stellen_aenderungen(root, base, zu_ergaenzen=None):
 
 
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
+    # Auch beim lokalen Lauf gilt die Basis, nie eine im PR geänderte Erlaubnisliste.
+    doc = git_blob(root, base, PurePosixPath("DATENFELDER.md"))
+    schema = feldschema(doc)
     if mapping is None:
-        mapping = typen_aus_tabelle((root / "DATENFELDER.md").read_text(encoding="utf-8"))
+        mapping = typen_aus_tabelle(doc)
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
     prior = regel_ordner(git_paths(root, "ls-tree", "-r", "--name-only", "-z", base, "--", *KATEGORIEN))
     changed = set(git_paths(root, "diff", "--name-only", "--no-renames", "-z", base, "--", *KATEGORIEN))
@@ -688,14 +698,23 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
             md = folder / "dokument.md"
             if md in changed:
                 meta = lesen_md(lesen(root, md))[0]
-                old = {}
+                old = old_for_fields = {}
                 if md in prior.get(folder, ()):
                     try:
-                        old = lesen_md(git_blob(root, base, md))[0]
+                        old = old_for_fields = lesen_md(git_blob(root, base, md))[0]
                     except (Formatfehler, yaml.YAMLError):
                         # vorhandene_dateien hat die reine Format-Reparatur bereits geprüft.
                         old = meta
+                # Ein unlesbarer Altstand ist keine Erlaubnis für neue Felder.
+                felder_pruefen(meta, old_for_fields, schema["Betriebsregel"])
                 candidates.extend(regeltyp_aus_geltung(meta, old, folder, mapping))
+            js = folder / "dokument.json"
+            if js in members:
+                current_json = json_lesen(lesen(root, js))
+                previous_json = json_lesen(git_blob(root, base, js)) if js in prior.get(folder, ()) else {}
+                felder_pruefen(current_json, previous_json, schema["JSON-Hülle"], json_huelle=True)
+                felder_pruefen(current_json["metadaten"], previous_json.get("metadaten", {}),
+                               schema["Betriebsregel"])
         except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
             errors.append(f"{folder}: {ex}")
     inferred = defaultdict(dict)
@@ -711,7 +730,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
                 "bemerkung": f"Abgeleitet aus der belegten Geltung von {rule}.",
             })
     if not errors:
-        updates, place_errors = stellen_aenderungen(root, base, inferred)
+        updates, place_errors = stellen_aenderungen(root, base, inferred, schema["Stelle"])
         result.update(updates)
         errors.extend(place_errors)
     if errors:
