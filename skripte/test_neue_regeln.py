@@ -42,6 +42,74 @@ class NeueRegelnTest(unittest.TestCase):
                  f"bereitgestellt_von: {provider}\n{extra}---\n\n## Text\n")
         self.git("add", ".")
 
+    def zuordnung(self, number=85, fundstelle="https://example.org/regel.pdf#page=1", certainty="sicher"):
+        self.rule(certainty=certainty, extra=(
+            "regeltyp_beleg: {quelle: https://example.org/regel.pdf}\n"
+            f"gilt_fuer: [{{fragdenstaat_id: {number}, begruendung: Stelle ausdrücklich erfasst, "
+            f"fundstelle: '{fundstelle}', weitere_fundstellen: [https://example.org/behörde]}}]\n"
+        ))
+
+    def test_geltung_ergaenzt_unbearbeitete_stelle_und_namensliste(self):
+        path = Path("Stellen/00001-00400/bs62.md")
+        self.zuordnung()
+        out = app.pruefen(self.root, self.base)
+        meta, _ = app.lesen_md(out[path])
+        self.assertEqual(meta["hat_regeltypen"], [{
+            "regeltyp": "dienstanweisung", "regeltyp_sicherheit": "sicher",
+            "quelle": "https://example.org/regel.pdf#page=1",
+            "bemerkung": "Abgeleitet aus der belegten Geltung von br2.",
+        }])
+        self.assertEqual(meta["namenslisten"]["dienstanweisungen"], {
+            "regeltypen": ["dienstanweisung", "organisationsverfuegung"], "nachweise": {}
+        })
+        self.assertEqual(set(out), {path, Path("Weisungen/br2/dokument.md"), Path("Weisungen/br2/dokument.json")})
+        for dest, content in out.items():
+            self.put(dest, content)
+        self.git("add", ".")
+        self.assertEqual(app.pruefen(self.root, self.base, generated_ok=True), {})
+
+    def test_zuordnung_ergaenzt_liste_ohne_expliziten_typ_zu_ueberschreiben(self):
+        path = Path("Stellen/00001-00400/bs62.md")
+        self.put(path, "---\nstellen_id: bs62\nfragdenstaat_id: 85\n"
+                       "hat_regeltypen: [{regeltyp: dienstanweisung, regeltyp_sicherheit: unsicher}]\n---\n")
+        self.git("commit", "-qam", "Redaktionelle Einstufung")
+        self.zuordnung()
+        meta, _ = app.lesen_md(app.pruefen(self.root, "HEAD")[path])
+        self.assertEqual(meta["hat_regeltypen"], [{"regeltyp": "dienstanweisung", "regeltyp_sicherheit": "unsicher"}])
+        self.assertIn("dienstanweisung", meta["namenslisten"]["dienstanweisungen"]["regeltypen"])
+
+    def test_zuordnung_unsicher_oder_fehlender_beleg(self):
+        path = Path("Stellen/00001-00400/bs62.md")
+        self.zuordnung(certainty="unsicher")
+        self.assertNotIn(path, app.pruefen(self.root, self.base))
+        self.zuordnung(fundstelle="§ 2")
+        with self.assertRaisesRegex(app.Formatfehler, "Fundstellen-Links"):
+            app.pruefen(self.root, self.base)
+
+    def test_zuordnung_braucht_eindeutige_stelle(self):
+        self.zuordnung(number=86)
+        with self.assertRaisesRegex(app.Formatfehler, "86.*keine eindeutige Stelle"):
+            app.pruefen(self.root, self.base)
+        self.put("Stellen/00001-00400/bs63.md", "---\nstellen_id: bs63\nfragdenstaat_id: '85'\n---\n")
+        self.git("add", ".")
+        self.zuordnung()
+        with self.assertRaisesRegex(app.Formatfehler, "85.*keine eindeutige Stelle"):
+            app.pruefen(self.root, self.base)
+
+    def test_neue_belegte_zuordnung_einer_bestehenden_regel(self):
+        path = Path("Stellen/00001-00400/bs62.md")
+        self.rule(certainty="sicher", extra="regeltyp_beleg: {quelle: https://example.org/regel.pdf}\n")
+        for dest, content in app.pruefen(self.root, self.base).items():
+            self.put(dest, content)
+        self.git("add", ".")
+        self.git("commit", "-qm", "Regel im Bestand")
+        doc = self.root / "Weisungen/br2/dokument.md"
+        self.put("Weisungen/br2/dokument.md", doc.read_text().replace("Neue Anweisung", "Anderer Titel"))
+        self.assertNotIn(path, app.pruefen(self.root, "HEAD"))
+        self.put("Weisungen/br2/dokument.md", doc.read_text().replace("art: weisung", "art: weisung\n"
+                 "gilt_fuer: [{fragdenstaat_id: 85, begruendung: Geltung, fundstelle: https://example.org/a}]"))
+        self.assertIn(path, app.pruefen(self.root, "HEAD"))
+
     def test_sichere_neue_regel_braucht_expliziten_beleg(self):
         for extra in ("", "regeltyp_beleg: {rechtsgrundlage: Test}\n",
                       "regeltyp_beleg: {quelle: ftp://example.org/pdf}\n",
