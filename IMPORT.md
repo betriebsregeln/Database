@@ -26,6 +26,16 @@ In einer neuen Regel müssen `dokument_id`, `titel`, `regeltyp`, `regeltyp_siche
 
 Ein fehlgeschlagener Check blockiert einen Merge erst, wenn in GitHub **Neue Regeln prüfen** als erforderlicher Statuscheck für `main` eingerichtet ist. Die Action schreibt nicht auf `main`. Neue Regeln bitte auf einem separaten Branch in diesem Repository anlegen. PRs aus Forks werden nicht automatisch beschrieben. Bei weiteren Änderungen nach einem Bot-Commit nur die Markdown-Datei bearbeiten. Das vom Bot erzeugte `art` darf stehen bleiben.
 
+### Was der PR-Check bei einer belegten Zuordnung macht
+
+1. **Regel prüfen:** Bei einer neuen oder geänderten `gilt_fuer`-Zuordnung prüft die Action, ob der Regeltyp `sicher` und belegt ist. Die Zuordnung braucht eine FragDenStaat-ID, eine Begründung und mindestens einen HTTP(S)-Link in `fundstelle`. Weitere Belege gehören nach `weitere_fundstellen`. Wird ein Typ neu auf `sicher` gesetzt, werden auch seine schon belegten Zuordnungen berücksichtigt.
+2. **Stelle ergänzen:** Die FragDenStaat-ID muss zu genau einer Datei unter `Stellen/` passen. Fehlt der Regeltyp in `hat_regeltypen`, ergänzt die Action ihn als `sicher` mit der Fundstelle und einem Verweis auf die Betriebsregel. Eine vorhandene Einstufung oder Quelle wird nicht überschrieben. Fehlt der Namenslisten-Eintrag, ergänzt die Action den Typ im passenden Bündel bzw. legt die Liste an. Das ist **kein** Nachweis, dass alle Titel bekannt sind, und löst keine Anfrage aus.
+3. **Ergebnis erneut prüfen:** Die erzeugte Stellen-Datei durchläuft denselben Stellen-Check wie eine von Hand geänderte Datei. Erst danach schreibt der Bot die Änderungen zusammen mit den abgeleiteten Regeldateien auf den PR-Branch. Mehrdeutige Ziele oder ein gleichzeitiges Entfernen desselben Typs bzw. Namenslisten-Eintrags blockieren den Check. Der Bot schreibt nicht auf `main`.
+
+Der Check beurteilt das Datenformat, nicht den Inhalt eines Belegs. Die Redaktion prüft weiterhin, ob die Fundstellen die Geltung wirklich belegen. Unveränderte Altzuordnungen werden nicht nachträglich aufgefüllt; beim Entfernen einer Zuordnung werden keine Regeltypen automatisch gelöscht.
+
+Technisch: [PR-Workflow](.github/workflows/neue-regeln.yml) → [PR-Verarbeitung](skripte/regeln_im_pr.py) → [Regel- und Stellenprüfung](skripte/neue_regeln.py). Der schreibende Workflow verwendet nur den geprüften Code auf `main`, keine Skripte aus dem Pull Request. Diese Erweiterung greift deshalb erst, nachdem ihr eigener PR übernommen wurde.
+
 ### Datenfelder zum Nachschlagen
 
 Die [Datenfelder](DATENFELDER.md) erklären die Ablagekategorie, den konkreten Regeltyp und die übrigen Felder.
