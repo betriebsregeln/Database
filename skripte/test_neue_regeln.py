@@ -49,6 +49,60 @@ class NeueRegelnTest(unittest.TestCase):
             f"fundstelle: '{fundstelle}', weitere_fundstellen: [https://example.org/behörde]}}]\n"
         ))
 
+    def test_unbekannte_neue_felder_in_regel(self):
+        for contents, key in [
+            ("extra_feld: null\n", "extra_feld"),
+            ("regeltyp_beleg: {tipfehler: falsch}\n", r"regeltyp_beleg.tipfehler"),
+            ("anlagen: [{nummer: '1', testfeld: falsch}]\n", r"anlagen\[1\].testfeld"),
+            ("titel: {unbekannt: falsch}\n", "YAML-Schlüssel"),
+        ]:
+            with self.subTest(contents=contents):
+                self.rule(extra=contents)
+                with self.assertRaisesRegex(app.Formatfehler, key):
+                    app.pruefen(self.root, self.base)
+
+    def test_schema_nicht_im_selben_daten_pr_aufweichen(self):
+        path = self.root / "DATENFELDER.md"
+        self.put(path, path.read_text().replace("`dokument_id`,", "`dokument_id`, `neues_feld`,"))
+        self.rule(extra="neues_feld: test\n")
+        with self.assertRaisesRegex(app.Formatfehler, "neues_feld"):
+            app.pruefen(self.root, self.base)
+
+    def test_unbekanntes_feld_in_json_huelle(self):
+        self.rule()
+        self.put("Weisungen/br2/dokument.json", json.dumps({
+            "metadaten": app.lesen_md((self.root / "Weisungen/br2/dokument.md").read_text())[0],
+            "text_markdown": "## Text\n", "freies_feld": 42,
+        }))
+        self.git("add", ".")
+        with self.assertRaisesRegex(app.Formatfehler, "freies_feld"):
+            app.pruefen(self.root, self.base)
+
+    def test_unbekannte_altfelder_nur_unveraendert_erlaubt(self):
+        path = Path("Stellen/00001-00400/bs62.md")
+        stelle = ("---\nstellen_id: bs62\nname: Alt\n"
+                  "hat_regeltypen: [{regeltyp: dienstanweisung}]\n"
+                  "altdaten: Erstimport\n---\n")
+        self.put(path, stelle)
+        self.git("commit", "-qam", "Altdaten")
+        self.put(path, stelle.replace("name: Alt", "name: Neu"))
+        self.assertIn(path, app.pruefen(self.root, "HEAD"))
+        self.put(path, stelle.replace("altdaten: Erstimport", "altdaten: Geändert"))
+        with self.assertRaisesRegex(app.Formatfehler, "altdaten"):
+            app.pruefen(self.root, "HEAD")
+
+    def test_namenslisten_schluessel_dynamisch_felder_darunter_nicht(self):
+        path = Path("Stellen/00001-00400/bs63.md")
+        source = ("---\nstellen_id: bs63\nhat_regeltypen: [{regeltyp: dienstvorschrift}]\n"
+                  "namenslisten:\n  individuell:\n    regeltypen: [dienstvorschrift]\n"
+                  "    nachweise:\n      dienstvorschrift: {alle_titel_bekannt: false}\n---\n")
+        self.put(path, source)
+        self.git("add", ".")
+        self.assertEqual(app.pruefen(self.root, self.base), {})
+        self.put(path, source.replace("alle_titel_bekannt: false", "alle_titel_bekannt: false, extra: ja"))
+        with self.assertRaisesRegex(app.Formatfehler, r"namenslisten.individuell.nachweise.dienstvorschrift.extra"):
+            app.pruefen(self.root, self.base)
+
     def test_geltung_ergaenzt_unbearbeitete_stelle_und_namensliste(self):
         path = Path("Stellen/00001-00400/bs62.md")
         self.zuordnung()
@@ -150,11 +204,11 @@ class NeueRegelnTest(unittest.TestCase):
 
     def test_list_added_for_new_stelle_and_unrelated_data_preserved(self):
         path = Path("Stellen/00001-00400/bs63.md")
-        self.put(path, "---\nstellen_id: bs63\n# bleibt erhalten\nname: Beispiel\nhat_regeltypen:\n  - regeltyp: dienstvereinbarung\ntransparenz: Test\n---\nText\n")
+        self.put(path, "---\nstellen_id: bs63\n# bleibt erhalten\nname: Beispiel\nhat_regeltypen:\n  - regeltyp: dienstvereinbarung\ntransparenzvorschriften: {vorschriften: []}\n---\nText\n")
         self.git("add", ".")
         output = app.pruefen(self.root, self.base)[path]
         self.assertIn("# bleibt erhalten", output)
-        self.assertIn("transparenz: Test", output)
+        self.assertIn("transparenzvorschriften: {vorschriften: []}", output)
         meta, mark = app.lesen_md(output)
         self.assertEqual(mark[2], "Text\n")
         self.assertEqual(meta["namenslisten"]["dienstvereinbarungen"],

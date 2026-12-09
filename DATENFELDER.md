@@ -143,3 +143,46 @@ anfrage_reaktionen:
   - anfrage_url: https://fragdenstaat.de/anfrage/beispiel-zuerst/
     reaktionen: [kosten]
 ```
+
+## Erlaubte Feldpfade für den Import
+
+Diese Tabellen sind die maschinenlesbare Referenz für den PR-Check. Ein Punkt
+trennt verschachtelte Felder, auch innerhalb von Listen. `*` steht nur für
+einen Namenslisten-Schlüssel oder den Regeltyp unter `nachweise`, nicht für
+beliebige zusätzliche Felder. Ein neuer Feldpfad braucht zuerst eine Ergänzung
+in dieser Datei auf `main`.
+
+### Feldpfade: Betriebsregel
+
+| Feldpfade | Bedeutung |
+| --- | --- |
+| `dokument_id`, `titel`, `sprache`, `art`, `website_dokument_id` | Kennung, Anzeige und Ablage; `art` wird bei neuen Regeln erzeugt. |
+| `regeltyp`, `regeltyp_sicherheit`, `regeltyp_beleg.quelle`, `regeltyp_beleg.art`, `regeltyp_beleg.rechtsgrundlage` | Typ und Beleg. |
+| `bereitgestellt_von`, `titelquelle.url`, `titelquelle.art`, `titelquelle.bezeichnung`, `titelquelle.fragdenstaat_id`, `titelquelle.fundstelle`, `titelquelle.listenposition`, `titelquelle.stand`, `titelquelle.stelle` | Bereitstellende Stelle und Fundstelle zum Titel. |
+| `gilt_fuer.fragdenstaat_id`, `gilt_fuer.begruendung`, `gilt_fuer.fundstelle`, `gilt_fuer.weitere_fundstellen` | Belegte Zuordnung; Freitext zum belegten Umfang gehört in `begruendung`. |
+| `haupttext_status`, `original`, `original_status`, `original_abrufdatum`, `freigabequelle`, `online_recherche_am` | Verfügbarkeit, verlinktes Original und Recherchezeitpunkt. |
+| `quellenkandidaten.titel`, `quellenkandidaten.url`, `hinweis_zur_quelle` | Mögliche Fundstellen und Hinweise. |
+| `quellenmetadaten.portal`, `quellenmetadaten.externe_dokument_id`, `quellenmetadaten.normgeber`, `quellenmetadaten.aktenzeichen`, `quellenmetadaten.fundstelle`, `quellenmetadaten.fassung_vom`, `quellenmetadaten.fassung_gueltig_ab`, `quellenmetadaten.fassung_gueltig_bis` | Metadaten der amtlichen Fundstelle. |
+| `anlagen.nummer`, `anlagen.name`, `anlagen.status`, `anlagen.quelle`, `anlagen.abrufdatum`, `anlagen.art` | Formelle Anlagen. |
+| `bestandteile.titel`, `bestandteile.quelle`, `bestandteile.listenposition` | Abschnitte im selben Original. |
+| `begleitmaterial.titel`, `begleitmaterial.art`, `begleitmaterial.status`, `begleitmaterial.titelquelle.listenposition`, `begleitmaterial.titelquelle.url`, `begleitmaterial.beleg_zur_einordnung` | Zusätzliches Material und sein Beleg. |
+| `anfragen.url`, `anfragen.gestellt_am`, `anfragen.geprueft_am`, `anfragen.fundstelle`, `anfragen.ziele.ziel`, `anfragen.ziele.ergebnis`, `anfragen.ziele.geprueft_am`, `anfragen.ziele.fundstelle` | Anfrageverlauf je Hauptdokument oder Anlage; siehe [IMPORT.md](IMPORT.md#3-wie-verlinke-ich-anfragen). |
+| `fassung`, `unterzeichnet_am`, `inkrafttreten`, `fundstelle_inkrafttreten`, `heutige_geltung` | Belegte Fassung und zeitliche Geltung. |
+| `evaluationen.gegenstand`, `evaluationen.nach_monaten`, `evaluationen.fristbeginn`, `evaluationen.rhythmus`, `evaluationen.fundstelle`, `evaluationen.durchführung` | Geplante und durchgeführte Evaluationen getrennt erfassen. |
+| `transkription.hinweis`, `transkription.redaktionelle_hinweise`, `themen` | Hinweise zur Transkription und Schlagwörter für die Themensuche. |
+
+### Feldpfade: Stelle
+
+| Feldpfade | Bedeutung |
+| --- | --- |
+| `stellen_id`, `name`, `zustaendigkeit`, `fragdenstaat_id`, `wikidata_id`, `wikidata_kandidaten`, `ist_eine`, `zuordnung`, `zuletzt_abgeglichen` | Identität und Wikidata-Abgleich. |
+| `hat_regeltypen.regeltyp`, `hat_regeltypen.regeltyp_sicherheit`, `hat_regeltypen.quelle`, `hat_regeltypen.bemerkung` | Erfasste Regeltypen und ihre Belege. |
+| `namenslisten.*.regeltypen`, `namenslisten.*.anfrage_url`, `namenslisten.*.alte_anfragen`, `namenslisten.*.nachweise.*.alle_titel_bekannt`, `namenslisten.*.nachweise.*.bekannt_seit`, `namenslisten.*.nachweise.*.quelle`, `namenslisten.*.nachweise.*.bemerkung` | Namenslisten und Belege je Typ. |
+| `anfrage_reaktionen.anfrage_url`, `anfrage_reaktionen.reaktionen` | Öffentliche Reaktion zur jeweiligen Anfrage. |
+| `transparenzvorschriften.quelle`, `transparenzvorschriften.abgerufen_am`, `transparenzvorschriften.vorschriften.fragdenstaat_gesetz_id`, `transparenzvorschriften.vorschriften.tag`, `transparenzvorschriften.vorschriften.art`, `transparenzvorschriften.vorschriften.quelle` | Transparenzvorschriften laut FragDenStaat. |
+
+### Feldpfade: JSON-Hülle
+
+| Feldpfade | Bedeutung |
+| --- | --- |
+| `schema_version`, `metadaten`, `text_markdown`, `bilder` | Technische Hülle der erzeugten Regel-JSON. Unter `metadaten` gelten die Feldpfade der Betriebsregel. |
