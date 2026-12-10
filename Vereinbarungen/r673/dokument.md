@@ -1,0 +1,20 @@
+---
+dokument_id: "r673"
+website_dokument_id: "namen-dienstvereinbarungen-kommunalverwaltung-koeln-14-v"
+art: "vereinbarung"
+titel: "Dienstvereinbarung zur flexiblen Arbeitsplatznutzung (DV Desksharing)"
+sprache: "de"
+haupttext_status: "nur_titel"
+titelquelle:
+  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-kommunalverwaltung-koeln/"
+  art: "namensliste"
+  stelle: "Kommunalverwaltung Köln"
+  fragdenstaat_id: 3415
+gilt_fuer:
+  - fragdenstaat_id: 3415
+    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
+    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-kommunalverwaltung-koeln/"
+    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
+heutige_geltung: "ungeprüft"
+online_recherche_am: "2026-12-08"
+---

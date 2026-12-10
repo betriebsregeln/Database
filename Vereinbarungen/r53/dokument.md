@@ -1,0 +1,30 @@
+---
+dokument_id: r53
+website_dokument_id: namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen-7-v
+art: vereinbarung
+titel: DV zur Mobilen Arbeit
+sprache: de
+haupttext_status: nur_original
+gilt_fuer:
+  - fragdenstaat_id: 3008
+    begruendung: Der öffentliche Betriebsregeln-Katalog ordnet dieses Dokument der Stelle Ministerium für Umwelt, Naturschutz und Verkehr des Landes Nordrhein-Westfalen zu; die verlinkte FragDenStaat-Quelle belegt die Fassung.
+    fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dv-mobile-arbeit-ab-10-11-22.pdf
+    hinweis: Persönlicher Geltungsbereich und heutige Geltung sind nicht geprüft.
+heutige_geltung: ungeprüft
+original: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dv-mobile-arbeit-ab-10-11-22.pdf
+original_abrufdatum: '2026-12-08'
+freigabequelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/#nachricht-1098112
+original_status: nur_verlinkt
+anfragen:
+  - url: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/
+    geprueft_am: '2026-12-08'
+    fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/#nachricht-1098112
+    ziele:
+      - ziel: hauptdokument
+        ergebnis: geliefert
+    gestellt_am: '2026-02-17'
+regeltyp: dienstvereinbarung
+regeltyp_sicherheit: unsicher
+regeltyp_beleg:
+  quelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dv-mobile-arbeit-ab-10-11-22.pdf
+---

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "metadaten": {
+    "dokument_id": "r5",
+    "website_dokument_id": "fds-public-bverwg-ki-2026",
+    "art": "weisung",
+    "titel": "Dienstanweisung für die dienstliche Nutzung von KI-Systemen im Bundesverwaltungsgericht",
+    "sprache": "de",
+    "haupttext_status": "transkribiert",
+    "bereitgestellt_von": 137,
+    "gilt_fuer": [
+      {
+        "fragdenstaat_id": 137,
+        "fundstelle": "Ziffer 2 Abs. 1",
+        "begruendung": "Die Dienstanweisung gilt für alle Angehörigen des Bundesverwaltungsgerichts."
+      }
+    ],
+    "fassung": "Juli 2026",
+    "heutige_geltung": "ungeprüft",
+    "original": "https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1",
+    "original_status": "nur_verlinkt",
+    "original_abrufdatum": "2026-12-08",
+    "anlagen": [],
+    "transkription": {
+      "hinweis": "Transkription der veröffentlichten, geschwärzten Fassung. Seiten- und Zeilenlayout wurden angepasst. Das Logo und der geschwärzte Unterschriftsblock sind nicht übernommen."
+    },
+    "freigabequelle": "https://fragdenstaat.de/anfrage/dienstanweisung-fuer-die-dienstliche-nutzung-von-ki-systemen/",
+    "inkrafttreten": "2026-07-15",
+    "fundstelle_inkrafttreten": "Ziffer 9",
+    "anfragen": [
+      {
+        "url": "https://fragdenstaat.de/anfrage/dienstanweisung-fuer-die-dienstliche-nutzung-von-ki-systemen/",
+        "geprueft_am": "2026-12-08",
+        "fundstelle": "https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1",
+        "ziele": [
+          {
+            "ziel": "hauptdokument",
+            "ergebnis": "geliefert"
+          }
+        ]
+      }
+    ],
+    "regeltyp": "dienstanweisung",
+    "regeltyp_sicherheit": "unsicher",
+    "regeltyp_beleg": {
+      "quelle": "https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1"
+    }
+  },
+  "text_markdown": "<!-- Original: Seite 1 von 5 -->\n\nBundesverwaltungsgericht\n\n# Dienstanweisung für die dienstliche Nutzung von KI-Systemen im Bundesverwaltungsgericht\n\n[Fundstelle anzeigen](https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1)\n\nStand: Juli 2026\n\n<!-- Original: Seite 2 von 5 -->\n\n## 1. Zweck und Ziel der Dienstanweisung\n\n(1) Diese Dienstanweisung regelt die dienstliche Nutzung von Systemen Künstlicher Intelligenz (im Folgenden: KI-System) durch Angehörige des Gerichts im Zusammenhang mit der Erfüllung ihrer dienstlichen Aufgaben.\n\n(2) Die Dienstanweisung bezweckt,\n\n- einen rechtskonformen Einsatz von KI-Systemen sicherzustellen,\n- die Vorgaben der Verordnung (EU) 2024/1689 über Künstliche Intelligenz (im Folgenden: KI-VO) sowie der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten (im Folgenden: DSGVO) einzuhalten und\n- Risiken für Grundrechte, Datenschutz, Informationssicherheit und behördliche Entscheidungsprozesse zu vermeiden.\n\n## 2. Geltungsbereich\n\n(1) Diese Dienstanweisung gilt für alle Angehörigen des Gerichts.\n\n(2) Sie gilt für sämtliche dienstliche Nutzungen von KI-Systemen, unabhängig davon, ob diese\n\n- lokal (on-premises),\n- über private oder staatliche Cloud-Dienste oder\n- als Web-Anwendungen\n\nbereitgestellt werden.\n\n## 3. Grundsatz der Freigabe und Zweckbindung\n\n(1) Die Nutzung von KI-Systemen ist zulässig, wenn diese zuvor durch die Präsidentin bzw. den Präsidenten des Bundesverwaltungsgerichts ausdrücklich freigegeben wurde (im Folgenden \"Freigabe\").\n\n(2) Die Nutzung eines KI-Systems hat im Einklang mit den persönlichkeits-, datenschutz-, lizenz-, urheberrecht- und strafrechtlichen Bestimmungen zu erfolgen.\n\n(3) Die Nutzung darf nur\n\n- zu dienstlichen Zwecken,\n- nach Maßgabe der jeweiligen Freigabeentscheidung und\n- unter Beachtung dieser Dienstanweisung\n\nerfolgen. Mit ihr dürfen keine Zwecke verfolgt werden, die die Interessen, die Arbeitsweise oder das Ansehen des Gerichts beeinträchtigen könnten.\n\n<!-- Original: Seite 3 von 5 -->\n\n(4) Eine Registrierung bei frei zugänglichen KI-Systemen mit der dienstlichen E-Mail-Adresse ohne vorherige Freigabeentscheidung ist untersagt.\n\n## 4. Anwenderbezogene Pflichten nach der KI-Verordnung\n\n### 4.1 Menschliche Aufsicht\n\n(1) KI-Systeme sind unter wirksamer menschlicher Aufsicht zu nutzen. Der Einsatz von KI-Systemen darf die jeweilige Entscheidungsfindung nur unterstützen, niemals jedoch ersetzen. Die Entscheidungen treffen allein die jeweils zuständigen Angehörigen des Gerichts.\n\n(2) KI-generierte Ausgaben dürfen nicht ungeprüft übernommen werden. Sie sind vor ihrer Übernahme oder Weiterverarbeitung auf ihre inhaltliche Richtigkeit und Vollständigkeit zu überprüfen.\n\n### 4.2 Sachgerechte Nutzung und Kompetenz\n\n(1) Endnutzer dürfen KI-Systeme nur verwenden, wenn sie\n\n- über eine ausreichende Schulung verfügen und\n- die Funktionsweise sowie die bekannten Grenzen des jeweiligen Systems kennen.\n\n(2) Hinweise des Anbieters oder des Betreibers zur Funktionsweise, zu Einschränkungen und zu Risiken des KI-Systems sind zu beachten.\n\n## 5. Datenschutzrechtliche Pflichten nach der DSGVO und sonstige Geheimhaltungspflichten\n\n### 5.1 Grundsatz der Datenminimierung und Zweckbindung\n\n(1) In KI-Systeme dürfen nur die für den jeweiligen Zweck zwingend erforderlichen Daten eingegeben oder verarbeitet werden.\n\n(2) Die Eingabe von Daten zu anderen als den freigegebenen Zwecken ist unzulässig.\n\n### 5.2 Verbot der Eingabe sensibler und schutzwürdiger Daten\n\nEs ist untersagt, personenbezogene Daten, Daten mit Bezug zu einem konkreten gerichtlichen Verfahren oder andere sensible Daten, wie Dienst- oder Betriebsgeheimnisse,\n\n<!-- Original: Seite 4 von 5 -->\n\nin KI-Systeme einzugeben oder diesen in sonstiger Weise zugänglich zu machen, sofern hierfür keine ausdrückliche Freigabe der Präsidentin bzw. des Präsidenten besteht.\n\n### 5.3 Wahrung von Vertraulichkeit und Amtsverschwiegenheit\n\n(1) Die Nutzung von KI-Systemen entbindet nicht von der Pflicht zur Wahrung der Vertraulichkeit und Amtsverschwiegenheit sowie von sonstigen Geheimhaltungspflichten.\n\n(2) Inhalte, die in KI-Systeme eingegeben werden, sind so zu gestalten, dass keine Rückschlüsse auf eine identifizierte oder identifizierbare natürliche Person oder auf ein laufendes Verfahren möglich sind, sofern eine abweichende Eingabe nicht ausdrücklich zugelassen ist.\n\n## 6. Verbot eigenständiger Beschaffung, Registrierung und Nutzung nicht freigegebener KI-Dienste\n\nDie eigenständige Beschaffung, Registrierung oder Nutzung von KI-Systemen für dienstliche Zwecke ohne vorherige Freigabe nach Maßgabe von Nr. 3 Abs. 1 ist untersagt.\n\n## 7. Dokumentations- und Meldepflichten\n\nEndnutzer haben besondere Vorkommnisse, insbesondere\n\n- offensichtliche Fehlfunktionen, systematische Verzerrungen (Bias) oder sachlich unzutreffende Ergebnisse,\n- Datenschutzverletzungen,\n- sicherheitsrelevante Auffälligkeiten,\n\nunverzüglich dem IT-Sicherheitsbeauftragten zu melden.\n\n## 8. Rechtsfolgen bei Verstößen\n\n(1) Verstöße gegen diese Dienstanweisung können dienst-, arbeits- und disziplinarrechtliche Maßnahmen nach sich ziehen.\n\n(2) Unberührt bleiben mögliche Haftungs- und Bußgeldtatbestände nach der DSGVO und sonstigen einschlägigen Vorschriften.\n\n<!-- Original: Seite 5 von 5 -->\n\n## 9. Inkrafttreten\n\nDiese Dienstanweisung tritt am 15. Juli 2026 in Kraft. Gleichzeitig treten entgegenstehende frühere Regelungen außer Kraft.\n",
+  "bilder": []
+}

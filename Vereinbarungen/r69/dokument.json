@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "metadaten": {
+    "dokument_id": "r69",
+    "website_dokument_id": "namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung-3-v",
+    "art": "vereinbarung",
+    "titel": "Vereinbarung über die IuK-Unterstützung der Stellenplanung mit dem IuK-Verfahren HISSVA-GX",
+    "sprache": "de",
+    "haupttext_status": "nur_original",
+    "gilt_fuer": [
+      {
+        "fragdenstaat_id": 3989,
+        "begruendung": "Der öffentliche Betriebsregeln-Katalog ordnet dieses Dokument der Stelle Behörde für Wissenschaft, Forschung und Gleichstellung zu; die verlinkte FragDenStaat-Quelle belegt die Fassung.",
+        "fundstelle": "https://fragdenstaat.de/dokumente/274874-dviuk/?page=1",
+        "hinweis": "Persönlicher Geltungsbereich und heutige Geltung sind nicht geprüft."
+      }
+    ],
+    "heutige_geltung": "ungeprüft",
+    "original": "https://fragdenstaat.de/dokumente/274874-dviuk/?page=1",
+    "original_abrufdatum": "2026-12-08",
+    "freigabequelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1093152",
+    "original_status": "nur_verlinkt",
+    "anfragen": [
+      {
+        "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/",
+        "geprueft_am": "2026-12-08",
+        "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1093152",
+        "ziele": [
+          {
+            "ziel": "hauptdokument",
+            "ergebnis": "geliefert"
+          }
+        ],
+        "gestellt_am": "2026-02-12"
+      }
+    ]
+  },
+  "text_markdown": "",
+  "bilder": []
+}
