@@ -93,3 +93,5 @@ anfragen:
 ## Geltung je Stelle belegen
 
 Jeder Eintrag unter `gilt_fuer` braucht mindestens eine konkrete Fundstelle. Wenn z. B. das Original den Geltungsbereich beschreibt und eine zweite Quelle die Nutzung durch die Stelle belegt, beide URLs an derselben Zuordnung hinterlegen. Ohne ausreichenden Beleg keine Zuordnung eintragen. Das Format steht in [DATENFELDER.md](DATENFELDER.md).
+
+Wenn ein Commit `gilt_fuer` ergänzt oder korrigiert, sollen in der Commit-Nachricht die betroffenen Stellendateien auf GitHub verlinkt werden, soweit die Zuordnung zur `bs`-ID eindeutig ist. Bei mehreren Zuordnungen je Regel die Stellen gesammelt auflisten. Diese Links helfen bei der Prüfung, ersetzen aber keine Quellen im Datensatz.
