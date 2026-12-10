@@ -99,7 +99,8 @@ Bei `regeltyp_sicherheit: sicher` verlangt die GitHub-Prüfung für neue oder in
 
 | Feld | Inhalt |
 | --- | --- |
-| `gilt_fuer` | Ein Geltungsbereich mit einer oder mehreren belegten Gruppen (`gruppen`) und optional belegten Ausnahmen (`ausgenommen`). Nur `g…`-IDs. Quellen und Angaben zum Umfang stehen in `feldbelege`. Ohne nachvollziehbaren Geltungsbeleg bleibt die Regel ein redaktioneller Vorschlag. |
+| `gilt_fuer` | Pflicht: nicht leere Liste der belegten Gruppen-IDs (`g…`). Keine Stellen-IDs oder Unterfelder. |
+| `gilt_nicht_fuer` | Optional: Liste belegter Ausnahmen (`g…`). Jede Ausnahme muss eine echte Teilgruppe mindestens einer in `gilt_fuer` genannten Gruppe sein. |
 | `inkrafttreten`, `gueltig_bis` | Beginn und Ende der Geltung, wie im Dokument oder einer ausdrücklichen Aufhebungs-/Ablösungsregel angegeben. Datum im Format `JJJJ-MM-TT`. Ist kein genaues Datum belegt, Feld weglassen; ein leeres Ende bedeutet nicht „unbefristet“. Nicht aus Unterzeichnung, PDF-Stand oder Abrufdatum ableiten. |
 | `geltung_bestaetigt_am`, `geltung_bestaetigt_quelle` | Datum einer ausdrücklichen Bestätigung der Geltung dieser Fassung und öffentlicher Link zur konkreten Bestätigung. Beide Felder zusammen erfassen. Nicht mit Inkrafttreten, Abrufdatum oder Titelquelle verwechseln. |
 
@@ -248,7 +249,7 @@ anfrage_reaktionen:
 
 | Wo? | Was wird gespeichert und belegt? |
 | --- | --- |
-| Regel | `gilt_fuer.gruppen`: eine oder mehrere eingeschlossene Gruppen. `gilt_fuer.ausgenommen`: ausdrücklich ausgenommene Gruppen, falls vorhanden. Beide Listen enthalten nur `g…`-IDs. Beleg ist der Geltungssatz der konkreten Fassung. |
+| Regel | `gilt_fuer`: eine oder mehrere eingeschlossene Gruppen. `gilt_nicht_fuer`: ausdrücklich ausgenommene Gruppen, falls vorhanden. Beide Listen enthalten nur `g…`-IDs. Beleg ist der Geltungssatz der konkreten Fassung. |
 | Gruppe | `stellen_ids` für direkte Zuordnungen oder `teilgruppe_von` für eine belegte Obergruppe. Die Beziehung steht nur an der Gruppe. Eine Stelle kann mehrere Gruppen haben und eine Gruppe mehreren Stellen zugeordnet sein. |
 | Website | Zeigt die Regel je zugeordneter Stelle einmal. Eine Teilgruppe ohne eigene Stellenliste übernimmt eine eindeutige einzelne Stelle ihrer Obergruppe. Hat die Obergruppe mehrere Stellen, werden diese nicht pauschal übernommen; die Teilgruppe braucht dann eine eigene belegte Zuordnung. Die Anzeige nennt Umfang und Ausnahmen, ohne daraus Geltung für die ganze Stelle oder Tochterunternehmen abzuleiten. |
 
@@ -258,11 +259,10 @@ Die folgenden drei **Ausschnitte** zeigen das Format. Die kurzen Gruppennamen we
 
 ```yaml
 # In der Regel
-gilt_fuer:
-  gruppen: [g1]      # Beschäftigte bei BMW
-  ausgenommen: [g2]  # Auszubildende bei BMW
+gilt_fuer: [g1]        # Beschäftigte bei BMW
+gilt_nicht_fuer: [g2]  # Auszubildende bei BMW
 feldbelege:
-  - felder: ['gilt_fuer.gruppen[1]', 'gilt_fuer.ausgenommen[1]']
+  - felder: ['gilt_fuer[1]', 'gilt_nicht_fuer[1]']
     fundstelle: https://example.org/mobile-arbeit.pdf#page=2
     abrufdatum: '2026-12-10'
     bemerkung: "Der Geltungsabschnitt nennt Beschäftigte bei BMW und schließt Auszubildende aus."
@@ -292,7 +292,7 @@ feldbelege:
     bemerkung: "Der Geltungsabschnitt benennt Auszubildende als Teil der Beschäftigten bei BMW."
 ```
 
-`g2` bleibt Teil von `g1`. Erst der Eintrag unter `ausgenommen` schließt die Auszubildenden **bei dieser Regel** aus. Ohne diese Ausnahme gehören sie zum Umfang von `g1`. Eine Regel nur für Auszubildende kann direkt `g2` einschließen. Der Beleg zur Teilgruppe ersetzt nicht den Beleg für den Ausschluss in der Regel. Wikidata `ist_eine` klassifiziert die Stelle (z. B. „Unternehmen“), belegt aber weder diese Gruppenbeziehung noch die Regelgeltung.
+`g2` bleibt Teil von `g1`. Erst der Eintrag unter `gilt_nicht_fuer` schließt die Auszubildenden **bei dieser Regel** aus. Ohne diese Ausnahme gehören sie zum Umfang von `g1`. Eine Regel nur für Auszubildende kann direkt `g2` einschließen. Der Beleg zur Teilgruppe ersetzt nicht den Beleg für den Ausschluss in der Regel. Wikidata `ist_eine` klassifiziert die Stelle (z. B. „Unternehmen“), belegt aber weder diese Gruppenbeziehung noch die Regelgeltung.
 
 ## Gruppenregeln
 
@@ -348,8 +348,8 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `titelquelle.listenposition` | Position des Eintrags; die Nummer in der ursprünglichen Namensliste prüfen. |
 | `titelquelle.stand` | Stand der Titelquelle; aus der Liste oder Veröffentlichung, nicht vom Abrufdatum übernehmen. |
 | `titelquelle.stelle` | Stelle laut Titelquelle; den dort genannten Bezug prüfen. |
-| `gilt_fuer.gruppen` | Nicht leere Liste eindeutiger IDs vorhandener Gruppen (`g…`). Jede Aufnahme anhand des Geltungssatzes belegen. |
-| `gilt_fuer.ausgenommen` | Optionale Liste eindeutiger IDs vorhandener Teilgruppen (`g…`). Jede Ausnahme muss aus der Fassung hervorgehen und direkt oder über weitere Teilgruppen zu einer eingeschlossenen Gruppe gehören. |
+| `gilt_fuer` | Nicht leere Liste eindeutiger IDs vorhandener Gruppen (`g…`). Jede Aufnahme anhand des Geltungssatzes belegen. |
+| `gilt_nicht_fuer` | Optionale Liste eindeutiger IDs vorhandener Teilgruppen (`g…`). Jede Ausnahme muss aus der Fassung hervorgehen und über mindestens einen `teilgruppe_von`-Schritt zu einer eingeschlossenen Gruppe führen. Dieselbe Gruppe darf nicht in beiden Listen stehen. Gruppen ohne diese Verbindung sind als Ausnahme unzulässig. |
 | `haupttext_status` | `nur_titel`, `nur_original`, `teilweise_transkribiert` oder `transkribiert`. Verfügbarkeit des Haupttexts; Titel, Original, Teil- und Volltranskription auseinanderhalten. |
 | `original` | Öffentliches Original; konkrete Fassung öffnen, bei FragDenStaat Vorschau statt Download. |
 | `original_status` | Bei Betriebsregeln `nur_verlinkt` oder `nur_vorgang`; bei Gruppenregeln `nur_verlinkt`. Status des Originallinks; konkrete Fassung und bloßen Vorgang unterscheiden. |
@@ -510,7 +510,7 @@ feldbelege:
     bemerkung: "Der verlinkte Wikidata-Eintrag nennt diese Klasse unter P31."
 ```
 
-- Feldpfade sind konkret: verschachtelte Felder mit Punkt, Listenpositionen ab 1, beispielsweise `gilt_fuer.gruppen[1]`. Nach einer Umsortierung prüfen, dass die Belege noch zum richtigen Eintrag zeigen.
+- Feldpfade sind konkret: verschachtelte Felder mit Punkt, Listenpositionen ab 1, beispielsweise `gilt_fuer[1]`. Nach einer Umsortierung prüfen, dass die Belege noch zum richtigen Eintrag zeigen.
 - Fehlende oder unbekannte Werte nicht erfinden. `null`, leere Listen und leere Objekte sind keine Aussagen. `false` und `0` sind dagegen Werte und brauchen einen Beleg.
 - Interne Kennungen (`dokument_id` bei Regeln, `stellen_id` bei Stellen, `gruppen_id` bei Gruppen, jeweils nur auf oberster Ebene), das bei Regeln erzeugte `art`, automatisch erzeugte Werte der Action und die Belege selbst brauchen keinen zusätzlichen Beleg. Externe IDs, verlinkte interne IDs und die Gruppenart sind inhaltliche Angaben.
 - Unveränderte Altwerte werden nicht auf Vorrat nachbelegt. Ein bereits belegter Wert darf nicht durch Entfernen seines letzten Belegs unbelegt werden. Bisherige fachspezifische Belegfelder bleiben vorerst erhalten: Die Belegpflicht ändert ihre Bedeutung nicht und fehlende Abrufdaten werden nicht ergänzt, ohne die Quelle tatsächlich zu prüfen.
@@ -524,7 +524,7 @@ feldbelege:
 | `dokument_id`, `titel`, `sprache`, `art`, `website_dokument_id` | Kennung, Anzeige und Ablage; `art` wird bei neuen Regeln erzeugt. |
 | `regeltyp`, `regeltyp_sicherheit`, `regeltyp_beleg.quelle`, `regeltyp_beleg.art`, `regeltyp_beleg.rechtsgrundlage` | Typ und Beleg. |
 | `bereitgestellt_von`, `gruppen_id`, `titelquelle.url`, `titelquelle.art`, `titelquelle.bezeichnung`, `titelquelle.fragdenstaat_id`, `titelquelle.fundstelle`, `titelquelle.listenposition`, `titelquelle.stand`, `titelquelle.stelle` | Bereitstellende Stelle oder herausgebende Gruppe und Fundstelle zum Titel. |
-| `gilt_fuer.gruppen`, `gilt_fuer.ausgenommen` | Belegte Ein- und Ausschlüsse von Gruppen. |
+| `gilt_fuer`, `gilt_nicht_fuer` | Belegte Ein- und Ausschlüsse von Gruppen. |
 | `haupttext_status`, `original`, `original_status`, `original_abrufdatum`, `freigabequelle`, `online_recherche_am` | Verfügbarkeit, verlinktes Original und Recherchezeitpunkt. |
 | `quellenkandidaten.titel`, `quellenkandidaten.url`, `hinweis_zur_quelle` | Mögliche Fundstellen und Hinweise. |
 | `quellenmetadaten.portal`, `quellenmetadaten.externe_dokument_id`, `quellenmetadaten.normgeber`, `quellenmetadaten.aktenzeichen`, `quellenmetadaten.fundstelle`, `quellenmetadaten.fassung_vom`, `quellenmetadaten.fassung_gueltig_ab`, `quellenmetadaten.fassung_gueltig_bis` | Metadaten der amtlichen Fundstelle. |
