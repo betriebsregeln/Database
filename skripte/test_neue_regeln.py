@@ -38,16 +38,16 @@ class NeueRegelnTest(unittest.TestCase):
     def rule(self, folder="Weisungen/br2", typ="dienstanweisung", extra="",
              identifier="br2", title="Neue Anweisung", certainty="unsicher", provider="bs62", default_scope=True):
         if default_scope and "gilt_fuer:" not in extra:
-            extra += "gilt_fuer: [{fragdenstaat_id: 85, begruendung: Geltung, fundstelle: https://example.org/regel.pdf}]\n"
+            extra += "gilt_fuer: [{stellen_id: bs62, begruendung: Geltung, fundstelle: https://example.org/regel.pdf}]\n"
         self.put(f"{folder}/dokument.md",
                  f"---\ndokument_id: {identifier}\ntitel: {title}\nregeltyp: {typ}\nregeltyp_sicherheit: {certainty}\n"
                  f"bereitgestellt_von: {provider}\n{extra}---\n\n## Text\n")
         self.git("add", ".")
 
-    def zuordnung(self, number=85, fundstelle="https://example.org/regel.pdf#page=1", certainty="sicher"):
+    def zuordnung(self, number=62, fundstelle="https://example.org/regel.pdf#page=1", certainty="sicher"):
         self.rule(certainty=certainty, extra=(
             "regeltyp_beleg: {quelle: https://example.org/regel.pdf}\n"
-            f"gilt_fuer: [{{fragdenstaat_id: {number}, begruendung: Stelle ausdrücklich erfasst, "
+            f"gilt_fuer: [{{stellen_id: bs{number}, begruendung: Stelle ausdrücklich erfasst, "
             f"fundstelle: '{fundstelle}', weitere_fundstellen: [https://example.org/behörde]}}]\n"
         ))
 
@@ -146,10 +146,11 @@ class NeueRegelnTest(unittest.TestCase):
         self.zuordnung(number=86)
         with self.assertRaisesRegex(app.Formatfehler, "86.*keine eindeutige Stelle"):
             app.pruefen(self.root, self.base)
-        self.put("Stellen/00001-00400/bs63.md", "---\nstellen_id: bs63\nfragdenstaat_id: '85'\n---\n")
+        for path in ("Stellen/00001-00400/bs63.md", "Stellen/00401-00800/bs63.md"):
+            self.put(path, "---\nstellen_id: bs63\n---\n")
         self.git("add", ".")
-        self.zuordnung()
-        with self.assertRaisesRegex(app.Formatfehler, "85.*keine eindeutige Stelle"):
+        self.zuordnung(number=63)
+        with self.assertRaisesRegex(app.Formatfehler, "bs63.*keine eindeutige Stelle"):
             app.pruefen(self.root, self.base)
 
     def test_neue_belegte_zuordnung_einer_bestehenden_regel(self):
@@ -160,7 +161,7 @@ class NeueRegelnTest(unittest.TestCase):
         self.put("Weisungen/br2/dokument.md", doc.read_text().replace("Neue Anweisung", "Anderer Titel"))
         self.assertNotIn(path, app.pruefen(self.root, "HEAD"))
         self.put("Weisungen/br2/dokument.md", doc.read_text().replace("art: weisung", "art: weisung\n"
-                 "gilt_fuer: [{fragdenstaat_id: 85, begruendung: Geltung, fundstelle: https://example.org/a}]"))
+                 "gilt_fuer: [{stellen_id: bs62, begruendung: Geltung, fundstelle: https://example.org/a}]"))
         self.assertIn(path, app.pruefen(self.root, "HEAD"))
 
     def test_sichere_neue_regel_braucht_expliziten_beleg(self):
