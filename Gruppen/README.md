@@ -6,8 +6,8 @@ Das Verzeichnis ergänzt [Stellen](../Stellen), ersetzt sie aber nicht. Bereits 
 
 - Pro Gruppe eine Datei `Gruppen/gN.md`; `gruppen_id` ist dauerhaft und entspricht dem Dateinamen. Namen können sich ändern, die ID bleibt.
 - Erforderlich sind `gruppen_id`, `name`, `art` und mindestens eine öffentliche URL in `quellen`. Für den Pilot verwendete Arten: `arbeitgeber`, `gewerkschaftsgliederung`, `geltungsgruppe`. Für weitere Einträge: `organisationseinheit` (etwa ein Referat) und `personalvertretung` (etwa der Personalrat einer Stelle).
-- Bei belegter Zugehörigkeit kann `uebergeordnet_stellen_id` auf eine vorhandene `bs…`-ID verweisen. Zugehörigkeit sagt nichts über die Geltung einer Regel aus.
-- Im Dokument Verhandlungspartner und Geltungsbereich getrennt verlinken. Vertretung durch eine Stelle bedeutet nicht, dass die Stelle selbst Vertragspartei ist oder dass die Vereinbarung für ihre gesamte Belegschaft gilt. Maßgeblich ist die belegte Fassung. Der Pilot verlinkt im Wortlaut und befüllt keine zusätzlichen `gilt_fuer`-Zuordnungen.
+- `stellen_ids` verknüpft eine Gruppe belegt mit vorhandenen `bs…`-IDs. `teilgruppe_von` verweist auf eine belegte Obergruppe. Die Zugehörigkeit zur Stelle ersetzt keinen Geltungsbeleg. [Felder und Beispiel](../DATENFELDER.md#geltung-über-gruppen).
+- Im Dokument Verhandlungspartner und Geltungsbereich getrennt verlinken. Vertretung durch eine Stelle bedeutet nicht, dass die Stelle selbst Vertragspartei ist oder dass die Vereinbarung für ihre gesamte Belegschaft gilt. Maßgeblich ist die belegte Fassung. Ein- und Ausschlüsse werden an der Regel, nicht an der Gruppe erfasst.
 
 ## Pilot: BACom II
 
@@ -19,4 +19,4 @@ Das Verzeichnis ergänzt [Stellen](../Stellen), ersetzt sie aber nicht. Bereits 
 | Vertragspartei | [g3 · DGB Bezirk Nord](g3.md) | [Verhandlungspartner](../Vereinbarungen/r1709/dokument.md#verhandlungspartner) |
 | Geltungsgruppe laut Original | [g4 · Beschäftigte im Anwendungsbereich von BACom II](g4.md) | [Abschnitt 2: Geltungsbereich](../Vereinbarungen/r1709/dokument.md#2-geltungsbereich) |
 
-Noch keine automatische Auswertung in Redaktion oder Website. Aus der Regel wird weder heutige Geltung noch eine Liste einzelner Dienststellen abgeleitet.
+Der historische Pilot ist ein Beispiel für die Trennung von Verhandlung und Geltung. Er wird nicht automatisch in neue Zuordnungen umgedeutet.
