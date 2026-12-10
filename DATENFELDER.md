@@ -173,6 +173,7 @@ in dieser Datei auf `main`.
 | `anfragen.url`, `anfragen.gestellt_am`, `anfragen.geprueft_am`, `anfragen.fundstelle`, `anfragen.ziele.ziel`, `anfragen.ziele.ergebnis`, `anfragen.ziele.geprueft_am`, `anfragen.ziele.fundstelle` | Anfrageverlauf je Hauptdokument oder Anlage; siehe [IMPORT.md](IMPORT.md#3-wie-verlinke-ich-anfragen). |
 | `fassung`, `unterzeichnet_am`, `inkrafttreten`, `gueltig_bis`, `geltung_bestaetigt_am`, `geltung_bestaetigt_quelle`, `fundstelle_inkrafttreten`, `heutige_geltung` | Belegte Fassung und zeitliche Geltung. |
 | `evaluationen.gegenstand`, `evaluationen.nach_monaten`, `evaluationen.fristbeginn`, `evaluationen.rhythmus`, `evaluationen.fundstelle`, `evaluationen.durchführung` | Geplante und durchgeführte Evaluationen getrennt erfassen. |
+| `transkription.zuletzt_geprueft_am` | Optionales ISO-Datum `JJJJ-MM-TT`: Letzter vollständiger Abgleich des transkribierten Haupttexts mit der konkret verlinkten Originalfassung. Nur bei `haupttext_status: transkribiert`, vorhandenem Text und Originallink. Anlagen separat prüfen; Import, OCR oder ein bloßer Abruf setzen das Datum nicht. |
 | `transkription.hinweis`, `transkription.redaktionelle_hinweise`, `themen` | Hinweise zur Transkription und Schlagwörter für die Themensuche. |
 
 ### Feldpfade: Stelle

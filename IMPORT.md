@@ -95,3 +95,7 @@ anfragen:
 Neue Regeln brauchen mindestens eine belegte Stelle unter `gilt_fuer`. Die Stelle muss über ihre interne `stellen_id` im Repository eindeutig vorhanden sein. Ein FragDenStaat-Profil ist dafür nicht nötig. `bereitgestellt_von` allein genügt nicht. Bei einer offenen Zuordnung bleibt der Fund ein entsprechend gekennzeichneter Vorschlag. Jeder Eintrag unter `gilt_fuer` braucht mindestens eine konkrete Fundstelle. Wenn z. B. das Original den Geltungsbereich beschreibt und eine zweite Quelle die Nutzung durch die Stelle belegt, beide URLs an derselben Zuordnung hinterlegen. Ohne ausreichenden Beleg keine Zuordnung eintragen. Das Format steht in [DATENFELDER.md](DATENFELDER.md).
 
 Wenn ein Commit `gilt_fuer` ergänzt oder korrigiert, sollen in der Commit-Nachricht die betroffenen Stellendateien auf GitHub verlinkt werden, soweit die Zuordnung zur `bs`-ID eindeutig ist. Bei mehreren Zuordnungen je Regel die Stellen gesammelt auflisten. Diese Links helfen bei der Prüfung, ersetzen aber keine Quellen im Datensatz.
+
+## Prüfdatum für Transkriptionen
+
+Nach vollständigem Seitenabgleich mit der Originalfassung optional `transkription.zuletzt_geprueft_am: JJJJ-MM-TT` setzen. Das Datum gilt für den Haupttext, nicht automatisch für Anlagen. Bei ungeprüfter Änderung des Wortlauts oder Austausch der Originalfassung das bisherige Datum entfernen. Markdown ist maßgeblich; die Action erzeugt die JSON-Fassung. Alte Transkriptionen nicht rückwirkend ohne belegten Abgleich datieren.
