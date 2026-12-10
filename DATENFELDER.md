@@ -69,7 +69,9 @@ Die Website ergänzt die beim Regeltyp der Stelle **belegt** hinterlegten weiter
 
 ### Volltext und Anlagen
 
-Der Markdown-Volltext, der Originallink und der Pfad zu einer PDF-Kopie sind getrennte Angaben. Bei FragDenStaat führt die Fundstelle zur Vorschau, nicht zum Direktdownload.
+Der Markdown-Volltext, die Originalquelle und eine PDF-Kopie sind getrennte Angaben. Bei FragDenStaat führt die Fundstelle zur Vorschau, nicht zum Direktdownload.
+
+PDF-Kopien liegen immer im Ordner `dokumente/` der jeweiligen Regel. Im Feld `link_zum_dokument_im_repo` steht nur der Dateiname, ohne `./dokumente/`. Bilder liegen in `bilder/` und werden nur im Markdown-Transkript eingebunden, z. B. `![Ablaufdiagramm](./bilder/abbildung-1.png)`.
 
 | Datenfeld | Was kommt rein? |
 | --- | --- |
@@ -77,13 +79,13 @@ Der Markdown-Volltext, der Originallink und der Pfad zu einer PDF-Kopie sind get
 | `volltext.fundstelle` | Link zum Original der erfassten Fassung, auch wenn noch keine Transkription vorliegt |
 | `volltext.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | `volltext.bemerkung` | Was transkribiert oder nur verlinkt ist |
-| `volltext.link_zum_dokument_im_repo` | Optionaler relativer Pfad zur vorhandenen PDF-Kopie, z. B. `./dokumente/original.pdf` |
+| `volltext.link_zum_dokument_im_repo` | Optional: Dateiname der vorhandenen PDF-Kopie in `dokumente/`, z. B. `original.pdf` |
 | `volltext.transkriptionsstatus` | `nicht_transkribiert`, `teilweise` oder `vollstaendig`. Gilt nur für das Hauptdokument. |
 | `anlagen[1].bezeichnung` | Bezeichnung laut Original, z. B. „Anlage 1: Antragsformular“ |
 | `anlagen[1].fundstelle` | Link zum Original dieser Anlage |
 | `anlagen[1].abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | `anlagen[1].bemerkung` | Z. B. „Vordruck, nur verlinkt“ oder „Im Hauptdokument genannt, liegt nicht vor“ |
-| `anlagen[1].link_zum_dokument_im_repo` | Optionaler relativer Pfad zur vorhandenen PDF-Kopie dieser Anlage |
+| `anlagen[1].link_zum_dokument_im_repo` | Optional: Dateiname der vorhandenen PDF-Kopie dieser Anlage in `dokumente/`, z. B. `anlage-1.pdf` |
 | `anlagen[1].transkriptionsstatus` | Derselbe Status wie beim Volltext, aber nur für diese Anlage |
 
 Anlage 2, 3 usw. bekommen jeweils denselben Feldblock. Fehlt die Originalanlage, bleiben ihre Fundstelle und ihr Abrufdatum leer. Die Fundstelle im Hauptdokument kann in der Bemerkung belegen, dass die Anlage erwähnt wird.
