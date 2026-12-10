@@ -36,7 +36,9 @@ class NeueRegelnTest(unittest.TestCase):
         output.write_text(text)
 
     def rule(self, folder="Weisungen/br2", typ="dienstanweisung", extra="",
-             identifier="br2", title="Neue Anweisung", certainty="unsicher", provider="bs62"):
+             identifier="br2", title="Neue Anweisung", certainty="unsicher", provider="bs62", default_scope=True):
+        if default_scope and "gilt_fuer:" not in extra:
+            extra += "gilt_fuer: [{fragdenstaat_id: 85, begruendung: Geltung, fundstelle: https://example.org/regel.pdf}]\n"
         self.put(f"{folder}/dokument.md",
                  f"---\ndokument_id: {identifier}\ntitel: {title}\nregeltyp: {typ}\nregeltyp_sicherheit: {certainty}\n"
                  f"bereitgestellt_von: {provider}\n{extra}---\n\n## Text\n")
@@ -152,10 +154,7 @@ class NeueRegelnTest(unittest.TestCase):
 
     def test_neue_belegte_zuordnung_einer_bestehenden_regel(self):
         path = Path("Stellen/00001-00400/bs62.md")
-        self.rule(certainty="sicher", extra="regeltyp_beleg: {quelle: https://example.org/regel.pdf}\n")
-        for dest, content in app.pruefen(self.root, self.base).items():
-            self.put(dest, content)
-        self.git("add", ".")
+        self.rule(certainty="sicher", extra="art: weisung\nregeltyp_beleg: {quelle: https://example.org/regel.pdf}\n", default_scope=False)
         self.git("commit", "-qm", "Regel im Bestand")
         doc = self.root / "Weisungen/br2/dokument.md"
         self.put("Weisungen/br2/dokument.md", doc.read_text().replace("Neue Anweisung", "Anderer Titel"))
@@ -280,6 +279,24 @@ class NeueRegelnTest(unittest.TestCase):
             with self.assertRaises(app.Formatfehler):
                 app.namenslisten_normalisieren({"namenslisten": {"dienstvereinbarungen": v}})
 
+
+    def test_no_scope_and_removal_of_last_scope(self):
+        self.rule(default_scope=False)
+        with self.assertRaisesRegex(app.Formatfehler, "Mindestens eine belegte Stelle"):
+            app.pruefen(self.root, self.base)
+        self.zuordnung(certainty="unsicher", number=86)
+        with self.assertRaisesRegex(app.Formatfehler, "keine eindeutige Stelle"):
+            app.pruefen(self.root, self.base)
+        self.rule()
+        for path, data in app.pruefen(self.root, self.base).items():
+            self.put(path, data)
+        self.git("add", ".")
+        self.git("commit", "-qm", "Regel mit Zuordnung")
+        path = "Weisungen/br2/dokument.md"
+        self.put(path, "".join(line for line in (self.root / path).read_text().splitlines(True)
+                               if not line.startswith("gilt_fuer:")))
+        with self.assertRaisesRegex(app.Formatfehler, "Mindestens eine belegte Stelle"):
+            app.pruefen(self.root, "HEAD")
 
     def test_art_and_json_only_generated_by_the_normalizer(self):
         self.rule()
