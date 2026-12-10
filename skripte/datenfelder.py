@@ -6,9 +6,10 @@ ABSCHNITTE = ("Betriebsregel", "Stelle", "JSON-Hülle")
 PFAD = re.compile(r"(?:[\w]+|\*)(?:\.(?:[\w]+|\*))*")
 
 
-def feldschema(text):
+def feldschema(text, *, gruppe_erforderlich=False):
     schema = {}
-    for typ in ABSCHNITTE:
+    abschnitte = (*ABSCHNITTE, "Gruppe") if gruppe_erforderlich or re.search(r"^### Feldpfade: Gruppe[ \t]*$", text, re.M) else ABSCHNITTE
+    for typ in abschnitte:
         title = f"### Feldpfade: {typ}"
         matches = re.findall(rf"^{re.escape(title)}[ \t]*\n(.*?)(?=^#{{1,3}} |\Z)", text, re.M | re.S)
         rows = re.findall(r"^\|\s*(`[^|]+)\|", matches[0], re.M) if len(matches) == 1 else []
