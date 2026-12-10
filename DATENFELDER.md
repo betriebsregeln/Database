@@ -9,113 +9,83 @@ Die Tabelle zeigt den vereinbarten Aufbau für neue Regel-Datensätze. Unbekannt
 
 **Stand:** Das ist die neue Lesefassung. Bis zur technischen Umstellung bleiben das bisherige Speicherformat mit `feldbelege` und der GitHub-Check unverändert. Die unten aufklappbare Feldliste ist maßgeblich für Importe. Bestehende Anfrage-Daten werden nicht gelöscht.
 
-### Titel, Regeltyp, Sprache und Bereitstellung
+Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML.
 
 | Datenfeld | Was kommt rein? |
 | --- | --- |
-| `titel` | Wortlaut des Titels |
-| `titel.fundstelle` | Link zum Original oder zur Namensliste |
-| `titel.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `titel.bemerkung` | Wo der Titel steht, z. B. „Seite 1, Überschrift“ |
-| `regeltyp` | Dokumenttyp, z. B. `rahmendienstvereinbarung` |
-| `regeltyp.fundstelle` | Link zur Quelle, die den Typ belegt. Kann dieselbe wie beim Titel sein. |
-| `regeltyp.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `regeltyp.bemerkung` | Woran der Typ erkennbar ist |
-| `sprache` | Sprache des Dokuments, z. B. `de` |
-| `sprache.fundstelle` | Link zum Dokument, an dem die Sprache geprüft wurde |
-| `sprache.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `sprache.bemerkung` | Z. B. „Der Haupttext ist auf Deutsch.“ |
-| `bereitgestellt_von` | `bs…`-ID der bereitstellenden Stelle. Das sagt nicht, für wen die Regel gilt. |
-| `bereitgestellt_von.fundstelle` | Link zur Veröffentlichung oder zur Nachricht mit dem bereitgestellten Dokument |
-| `bereitgestellt_von.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `bereitgestellt_von.bemerkung` | Wie die Bereitstellung erkennbar ist |
+| **`titel`** | Wortlaut des Titels |
+| ↳ `fundstelle` | Link zum Original oder zur Namensliste |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Wo der Titel steht, z. B. „Seite 1, Überschrift“ |
+| **`regeltyp`** | Dokumenttyp, z. B. `rahmendienstvereinbarung` |
+| ↳ `fundstelle` | Link zur Quelle, die den Typ belegt. Kann dieselbe wie beim Titel sein. |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Woran der Typ erkennbar ist |
+| **`sprache`** | Sprache des Dokuments, z. B. `de` |
+| ↳ `fundstelle` | Link zum Dokument, an dem die Sprache geprüft wurde |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Z. B. „Der Haupttext ist auf Deutsch.“ |
+| **`bereitgestellt_von`** | `bs…`-ID der bereitstellenden Stelle. Das sagt nicht, für wen die Regel gilt. |
+| ↳ `fundstelle` | Link zur Veröffentlichung oder zur Nachricht mit dem bereitgestellten Dokument |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Wie die Bereitstellung erkennbar ist |
 | `dokument_id` | Eindeutige interne `r…`-ID, passend zum Ordnernamen. **Kein Beleg nötig.** |
+| **`gilt_fuer`** | **Liste:** Ein Eintrag pro `bs…`-ID, für die die Regel direkt gilt. |
+| ↳ `fundstelle` | Link zum Beleg für die jeweilige Stelle, z. B. zum Geltungsabschnitt |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Warum die Stelle erfasst ist |
+| **`gilt_nicht_fuer`** | **Optionale Liste:** Ein Eintrag pro `bs…`-ID, die die Regel ausdrücklich ausnimmt. |
+| ↳ `fundstelle` | Link zum Beleg für die jeweilige Ausnahme |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Warum die Stelle ausgenommen ist |
+| **`tarifgebiet`** | **Liste:** Ein Eintrag pro räumlichem Tarifgebiet laut Vertrag. |
+| ↳ `fundstelle` | Link zur Quelle, die das jeweilige Tarifgebiet belegt, z. B. zur Klausel im Original. |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Wo das Gebiet genannt ist und welche räumlichen Einschränkungen die Quelle nennt. |
+| **`unterzeichnet_am`** | Datum der Unterzeichnung (`JJJJ-MM-TT`) |
+| ↳ `fundstelle` | Link zur Quelle mit dem Unterzeichnungsdatum |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Wo das Datum steht, z. B. „Letzte Seite, über den Unterschriften“ |
+| **`inkrafttreten`** | Beginn der Geltung (`JJJJ-MM-TT`), nicht automatisch das Unterzeichnungsdatum |
+| ↳ `fundstelle` | Link zur Quelle, die den Beginn der Geltung belegt |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Wo der Beginn steht, z. B. „§ 12 Abs. 1“ |
+| **`gueltig_bis`** | Belegtes Ende der Geltung (`JJJJ-MM-TT`). Ein Kündigungstermin allein reicht nicht. |
+| ↳ `fundstelle` | Link zur Befristung, Aufhebung oder sonstigen Quelle für das Ende |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Warum die Geltung an diesem Datum endet |
+| **`heutige_geltung`** | Gilt noch oder gilt nicht mehr. Ohne Beleg bleibt das Feld leer; die Anzeige lautet „Nicht geprüft“. |
+| ↳ `fundstelle` | Link zum Beleg für den Status genau dieser Fassung |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Was die Quelle bestätigt |
+| **`volltext`** | Transkribierter Wortlaut des Hauptdokuments in Markdown |
+| ↳ `fundstelle` | Link zum Original der erfassten Fassung, auch wenn noch keine Transkription vorliegt |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Was transkribiert oder nur verlinkt ist |
+| ↳ `link_zum_dokument_im_repo` | Optional: Dateiname der vorhandenen PDF-Kopie in `dokumente/`, z. B. `original.pdf` |
+| ↳ `transkriptionsstatus` | `nicht_transkribiert`, `teilweise` oder `vollstaendig`. Gilt nur für das Hauptdokument. |
+| **`anlagen`** | **Liste:** Ein eigener Eintrag pro Anlage, in der Reihenfolge des Originals. |
+| ↳ `bezeichnung` | Bezeichnung laut Original, z. B. „Anlage 1: Antragsformular“ |
+| ↳ `fundstelle` | Link zum Original dieser Anlage |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Z. B. „Vordruck, nur verlinkt“ oder „Im Hauptdokument genannt, liegt nicht vor“ |
+| ↳ `link_zum_dokument_im_repo` | Optional: Dateiname der vorhandenen PDF-Kopie dieser Anlage in `dokumente/`, z. B. `anlage-1.pdf` |
+| ↳ `transkriptionsstatus` | Derselbe Status wie beim Volltext, aber nur für diese Anlage |
+| **`verwandte_themen`** | **Liste:** Redaktionelle Schlagwörter, z. B. „Homeoffice“ oder „Datenschutz“. **Kein Beleg nötig.** |
+| **`ersetzt`** | **Optionale Liste:** Ein Eintrag pro `r…`-ID einer abgelösten Regel. |
+| ↳ `fundstelle` | Link zur Quelle, die die Ablösung nennt |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Wo die Ablösung steht |
+| **`ersetzt_durch`** | **Optionale Liste:** Ein Eintrag pro `r…`-ID einer Nachfolgeregel. |
+| ↳ `fundstelle` | Link zur Quelle, die die Nachfolgeregel nennt |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Wo steht, dass die neuere Regel diese Regel ablöst |
 
-### Für welche Stellen gilt die Regel?
+### Hinweise zur Anwendung
 
-Die Website ergänzt die beim Regeltyp der Stelle **belegt** hinterlegten weiteren Stellen. Danach zieht sie die Ausnahmen dieser einzelnen Regel ab. Die Liste bei der Stelle bleibt unverändert. Bloße Unterstellung reicht nicht als Beleg.
-
-| Datenfeld | Was kommt rein? |
-| --- | --- |
-| `gilt_fuer` | Liste der `bs…`-IDs, für die die Regel direkt gilt |
-| `gilt_fuer.fundstelle` | Link zum Beleg für die jeweilige Stelle, z. B. zum Geltungsabschnitt |
-| `gilt_fuer.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `gilt_fuer.bemerkung` | Warum die Stelle erfasst ist |
-| `gilt_nicht_fuer` | Optionale Liste der `bs…`-IDs, die diese Regel vollständig ausnimmt, obwohl sie sonst erfasst wären |
-| `gilt_nicht_fuer.fundstelle` | Link zum Beleg für die jeweilige Ausnahme |
-| `gilt_nicht_fuer.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `gilt_nicht_fuer.bemerkung` | Warum die Stelle ausgenommen ist |
-
-### Tarifgebiet bei Tarifverträgen
-
-| Datenfeld | Was kommt rein? |
-| --- | --- |
-| `tarifgebiet` | Räumlicher Geltungsbereich laut Tarifvertrag. Bei mehreren Tarifgebieten steht jedes in einem eigenen Eintrag. |
-| `tarifgebiet.fundstelle` | Link zur Quelle, die das jeweilige Tarifgebiet belegt, z. B. zur Klausel im Original. |
-| `tarifgebiet.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `tarifgebiet.bemerkung` | Wo das Gebiet genannt ist und welche räumlichen Einschränkungen die Quelle nennt. |
-
-Das Tarifgebiet allein belegt nicht, dass der Tarifvertrag für eine konkrete Stelle gilt.
-
-### Unterzeichnung und Gültigkeit
-
-| Datenfeld | Was kommt rein? |
-| --- | --- |
-| `unterzeichnet_am` | Datum der Unterzeichnung (`JJJJ-MM-TT`) |
-| `unterzeichnet_am.fundstelle` | Link zur Quelle mit dem Unterzeichnungsdatum |
-| `unterzeichnet_am.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `unterzeichnet_am.bemerkung` | Wo das Datum steht, z. B. „Letzte Seite, über den Unterschriften“ |
-| `inkrafttreten` | Beginn der Geltung (`JJJJ-MM-TT`), nicht automatisch das Unterzeichnungsdatum |
-| `inkrafttreten.fundstelle` | Link zur Quelle, die den Beginn der Geltung belegt |
-| `inkrafttreten.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `inkrafttreten.bemerkung` | Wo der Beginn steht, z. B. „§ 12 Abs. 1“ |
-| `gueltig_bis` | Belegtes Ende der Geltung (`JJJJ-MM-TT`). Ein Kündigungstermin allein reicht nicht. |
-| `gueltig_bis.fundstelle` | Link zur Befristung, Aufhebung oder sonstigen Quelle für das Ende |
-| `gueltig_bis.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `gueltig_bis.bemerkung` | Warum die Geltung an diesem Datum endet |
-| `heutige_geltung` | Gilt noch oder gilt nicht mehr. Ohne Beleg bleibt das Feld leer; die Anzeige lautet „Nicht geprüft“. |
-| `heutige_geltung.fundstelle` | Link zum Beleg für den Status genau dieser Fassung |
-| `heutige_geltung.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `heutige_geltung.bemerkung` | Was die Quelle bestätigt |
-
-### Volltext und Anlagen
-
-Der Markdown-Volltext, die Originalquelle und eine PDF-Kopie sind getrennte Angaben. Bei FragDenStaat führt die Fundstelle zur Vorschau, nicht zum Direktdownload.
-
-PDF-Kopien liegen immer im Ordner `dokumente/` der jeweiligen Regel. Im Feld `link_zum_dokument_im_repo` steht nur der Dateiname, ohne `./dokumente/`. Bilder liegen in `bilder/` und werden nur im Markdown-Transkript eingebunden, z. B. `![Ablaufdiagramm](./bilder/abbildung-1.png)`.
-
-| Datenfeld | Was kommt rein? |
-| --- | --- |
-| `volltext` | Transkribierter Wortlaut des Hauptdokuments in Markdown |
-| `volltext.fundstelle` | Link zum Original der erfassten Fassung, auch wenn noch keine Transkription vorliegt |
-| `volltext.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `volltext.bemerkung` | Was transkribiert oder nur verlinkt ist |
-| `volltext.link_zum_dokument_im_repo` | Optional: Dateiname der vorhandenen PDF-Kopie in `dokumente/`, z. B. `original.pdf` |
-| `volltext.transkriptionsstatus` | `nicht_transkribiert`, `teilweise` oder `vollstaendig`. Gilt nur für das Hauptdokument. |
-| `anlagen[1].bezeichnung` | Bezeichnung laut Original, z. B. „Anlage 1: Antragsformular“ |
-| `anlagen[1].fundstelle` | Link zum Original dieser Anlage |
-| `anlagen[1].abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `anlagen[1].bemerkung` | Z. B. „Vordruck, nur verlinkt“ oder „Im Hauptdokument genannt, liegt nicht vor“ |
-| `anlagen[1].link_zum_dokument_im_repo` | Optional: Dateiname der vorhandenen PDF-Kopie dieser Anlage in `dokumente/`, z. B. `anlage-1.pdf` |
-| `anlagen[1].transkriptionsstatus` | Derselbe Status wie beim Volltext, aber nur für diese Anlage |
-
-Anlage 2, 3 usw. bekommen jeweils denselben Feldblock. Fehlt die Originalanlage, bleiben ihre Fundstelle und ihr Abrufdatum leer. Die Fundstelle im Hauptdokument kann in der Bemerkung belegen, dass die Anlage erwähnt wird.
-
-### Themen, Vorgänger und Nachfolger
-
-| Datenfeld | Was kommt rein? |
-| --- | --- |
-| `verwandte_themen` | Redaktionelle Schlagwörter, z. B. „Homeoffice“ oder „Datenschutz“. **Kein Beleg nötig.** |
-| `ersetzt` | `r…`-ID einer früheren Regel, die diese Regel ablöst |
-| `ersetzt.fundstelle` | Link zur Quelle, die die Ablösung nennt |
-| `ersetzt.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `ersetzt.bemerkung` | Wo die Ablösung steht |
-| `ersetzt_durch` | `r…`-ID einer neueren Regel, die diese Regel ablöst |
-| `ersetzt_durch.fundstelle` | Link zur Quelle, die die Nachfolgeregel nennt |
-| `ersetzt_durch.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| `ersetzt_durch.bemerkung` | Wo steht, dass die neuere Regel diese Regel ablöst |
-
-Bei mehreren Vorgängern oder Nachfolgern bekommt jede Verknüpfung ihren eigenen Beleg. Anfragen sind nicht Teil des vorgeschlagenen Regel-Datensatzes.
+- **Geltung:** Die Website soll die belegten weiteren Stellen beim Regeltyp ergänzen und danach die Ausnahmen dieser Regel abziehen. Bloße Unterstellung oder ein passendes Tarifgebiet belegen nicht, dass die Regel für eine Stelle gilt.
+- **Original und Kopie:** Bei FragDenStaat führt die Fundstelle zur Vorschau, nicht zum Direktdownload. Für eine vorhandene PDF-Kopie in `dokumente/` reicht im Feld `link_zum_dokument_im_repo` der Dateiname. Bilder liegen in `bilder/` und werden nur im Markdown-Transkript eingebunden.
+- **Fehlende Anlage:** Fundstelle und Abrufdatum der Anlage bleiben leer. In der Bemerkung kann die Stelle im Hauptdokument stehen, an der die Anlage genannt wird. Anfragen sind nicht Teil des vorgeschlagenen Regel-Datensatzes.
 
 <details>
 <summary>Aktives Speicherformat und Feldliste für GitHub</summary>
