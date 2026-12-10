@@ -6,7 +6,7 @@ Diese Seite ist die Referenz für die Datenbank. [IMPORT.md](IMPORT.md) erklärt
 - [Regeltyp und Ablage](#betriebsregeln-ablage-und-regeltyp)
 - Regeln: [Quellen](#quelle-und-bereitstellung), [Geltung](#geltungsbereich-und-fassungsstand), [Volltext und Anlagen](#haupttext-transkription-und-anlagen)
 - [Stellen und Namenslisten](#stellen-und-namenslisten)
-- [Gruppen](#gruppen), [Gruppenregeln](#gruppenregeln) und [Geltung über Gruppen](#geltung-über-gruppen)
+- [Gruppen](#gruppen), [Regeln mit einer Gruppe als Herausgeberin](#regeln-mit-einer-gruppe-als-herausgeberin) und [Geltung über Gruppen](#geltung-über-gruppen)
 - [Jedes Feld im Detail](#felder-im-detail-wert-und-format)
 - [Erlaubte Feldpfade für GitHub](#erlaubte-feldpfade-für-den-import)
 
@@ -46,7 +46,7 @@ Wenn ein Regeltyp aus dem Titel hervorgeht, gehört das in die Bemerkung, etwa �
 | Frage | Feld | Nicht daraus ableiten |
 | --- | --- | --- |
 | Welche Stelle hat den Titel oder die Fassung bereitgestellt? | `bereitgestellt_von` | Dass die Regel dort gilt. |
-| Wo ist der Titel belegt? | `titelquelle` | Dass die konkrete Fassung öffentlich lesbar ist. |
+| Wo ist der Titel belegt? | `feldbelege` zum Feld `titel` | Dass die konkrete Fassung öffentlich lesbar ist. |
 | Wo ist die konkrete Fassung lesbar? | `original`; ohne Original ggf. `freigabequelle` für den öffentlichen Vorgang | Dass die Fassung heute noch gilt. |
 | Für welche Gruppen gilt die Fassung laut Beleg? | `gilt_fuer` | Dass alle Beschäftigten einer zugeordneten Stelle erfasst sind. |
 
@@ -89,8 +89,8 @@ Bei `regeltyp_sicherheit: sicher` verlangt die GitHub-Prüfung für neue oder in
 | Feld | Inhalt |
 | --- | --- |
 | `bereitgestellt_von` | Pflicht bei neuen Regeln ohne `gruppen_id`: interne `stellen_id` der bereitstellenden Stelle, z. B. `bs62`. Die Stelle muss unter `Stellen/` existieren. Keine FragDenStaat-ID und kein Nachweis der Geltung. |
-| `gruppen_id` | Interne `g…`-ID der herausgebenden Gruppe. Anstelle von `bereitgestellt_von` verwenden. Belegt keine Geltung; `gilt_fuer` bleibt ohne eigenständigen Nachweis leer. |
-| `titelquelle` | Öffentliche Quelle, in der der Titel eindeutig genannt wird, zum Beispiel die konkrete Nachricht mit der Namensliste oder die amtliche Dokumentseite. Eine URL als Text ist zulässig. Verwende ein Objekt mit `url`, wenn du Zusatzangaben wie `stand`, `bezeichnung`, `listenposition` oder `fundstelle` erfassen willst. Die Titelquelle ist kein Nachweis für das Vorliegen des Volltexts. |
+| `gruppen_id` | Interne `g…`-ID der herausgebenden Gruppe. Anstelle von `bereitgestellt_von` verwenden. Der Herausgeber ersetzt nie den eigenen Beleg unter `gilt_fuer`. |
+| `titelquelle` | Optionaler Kontext einer Namensliste, etwa Listenposition, Bezeichnung oder Stand. Fundstelle und Abrufdatum zum Titel stehen unter `feldbelege`. Keine URL ein zweites Mal speichern. Eine Titelnennung belegt keinen Volltext. |
 | `original`, `original_status`, `original_abrufdatum` | `original` verlinkt die exakte öffentlich zugängliche Fassung. Status `nur_verlinkt` für einen direkten Quellenlink oder `nur_vorgang`, wenn nur der öffentliche Vorgang verlinkt werden kann. Im zweiten Fall `original` weglassen und `freigabequelle` als Beleg zum Vorgang verwenden. Das tatsächliche Abrufdatum unter `original_abrufdatum` angeben. |
 | `quellenkandidaten`, `hinweis_zur_quelle` | Mögliche öffentliche Fundstellen (`titel`, `url`) und ein Hinweis zur Identifizierung der Fassung. Quellkandidaten sind kein belegtes Original und ändern den Haupttextstatus nicht. |
 | `quellenmetadaten` | Optionale Angaben zur amtlichen Fundstelle: `portal`, `externe_dokument_id`, `normgeber`, `aktenzeichen`, `fundstelle`, `fassung_vom`, `fassung_gueltig_ab` und ggf. `fassung_gueltig_bis`. Die Fassungsdaten beschreiben die konkrete verlinkte Fassung, nicht automatisch das ursprüngliche Inkrafttreten. |
@@ -102,9 +102,9 @@ Bei `regeltyp_sicherheit: sicher` verlangt die GitHub-Prüfung für neue oder in
 | `gilt_fuer` | Pflicht: nicht leere Liste der belegten Gruppen-IDs (`g…`). Keine Stellen-IDs oder Unterfelder. |
 | `gilt_nicht_fuer` | Optional: Liste belegter Ausnahmen (`g…`). Jede Ausnahme muss eine echte Teilgruppe mindestens einer in `gilt_fuer` genannten Gruppe sein. |
 | `inkrafttreten`, `gueltig_bis` | Beginn und Ende der Geltung, wie im Dokument oder einer ausdrücklichen Aufhebungs-/Ablösungsregel angegeben. Datum im Format `JJJJ-MM-TT`. Ist kein genaues Datum belegt, Feld weglassen; ein leeres Ende bedeutet nicht „unbefristet“. Nicht aus Unterzeichnung, PDF-Stand oder Abrufdatum ableiten. |
-| `geltung_bestaetigt_am`, `geltung_bestaetigt_quelle` | Datum einer ausdrücklichen Bestätigung der Geltung dieser Fassung und öffentlicher Link zur konkreten Bestätigung. Beide Felder zusammen erfassen. Nicht mit Inkrafttreten, Abrufdatum oder Titelquelle verwechseln. |
+| `geltung_bestaetigt_am` | Datum einer ausdrücklichen Bestätigung der Geltung genau dieser Fassung. Der Link zur Bestätigung steht als Fundstelle dieses Felds in `feldbelege`. Nicht mit Inkrafttreten, Abrufdatum oder Titelquelle verwechseln. |
 
-Unterzeichnung und Evaluation nur mit Beleg eintragen. Bei Evaluationen Planung und Durchführung trennen. Ohne bestätigte heutige Geltung `heutige_geltung: ungeprüft` setzen. Datumswerte in YAML als Zeichenketten im Format `JJJJ-MM-TT`. `website_dokument_id` erhält eine alte Website-Zuordnung.
+Unterzeichnung und Evaluation nur mit Beleg eintragen. Bei Evaluationen Planung und Durchführung trennen. Ohne belastbaren Nachweis `heutige_geltung` weglassen; die Anzeige lautet dann „Nicht geprüft“. Ein belegtes Ende oder eine bestätigte heutige Geltung ist dagegen eine inhaltliche Angabe. Datumswerte in YAML als Zeichenketten im Format `JJJJ-MM-TT`. `website_dokument_id` erhält eine alte Website-Zuordnung.
 
 ### Haupttext, Transkription und Anlagen
 
@@ -301,20 +301,11 @@ feldbelege:
 
 `g2` bleibt Teil von `g1`. Erst der Eintrag unter `gilt_nicht_fuer` schließt die Auszubildenden **bei dieser Regel** aus. Ohne diese Ausnahme gehören sie zum Umfang von `g1`. Eine Regel nur für Auszubildende kann direkt `g2` einschließen. Der Beleg zur Teilgruppe ersetzt nicht den Beleg für den Ausschluss in der Regel. Wikidata `ist_eine` klassifiziert die Stelle (z. B. „Unternehmen“), belegt aber weder diese Gruppenbeziehung noch die Regelgeltung.
 
-## Gruppenregeln
+## Regeln mit einer Gruppe als Herausgeberin
 
-[Gruppenregeln](Gruppenregeln/) sind Regelwerke einer Gemeinschaft ohne Stellen-Datensatz, zum Beispiel eine Vereinssatzung oder ein Verhaltenskodex. Sie stehen getrennt von Betriebsvereinbarungen und Weisungen. Eine Gruppe bekommt weder eine fiktive Stellen-ID noch eine FragDenStaat-Zuordnung.
+Satzungen, Verhaltenskodizes, Leitbilder, Haus- und Schulordnungen sind dieselben Regel-Datensätze wie andere Vereinbarungen und Weisungen. Neue Einträge bekommen eine `r…`-ID in `Vereinbarungen/` oder `Weisungen/`, passend zum belegten Regeltyp. Sie brauchen keine fiktive Stelle und keine FragDenStaat-ID. Ist eine Gruppe die Herausgeberin, steht sie in `gruppen_id`; die betroffenen Gruppen stehen davon unabhängig und belegt in `gilt_fuer`.
 
-| Feld | Was gehört hinein? |
-| --- | --- |
-| `dokument_id` | Dauerhafte ID `gr…`, passend zum Verzeichnis `Gruppenregeln/grN/`. |
-| `titel` | Titel aus der Originalquelle. |
-| `regeltyp` | `vereinssatzung` für die Satzung eines Vereins, `verhaltenskodex` für einen Code of Conduct. |
-| `gruppen_id` | Vorhandene `g…`-ID der herausgebenden Gruppe. Das Feld sagt nicht, für welche Personen, Räume oder Veranstaltungen die Regel gilt. |
-| `original`, `original_status` | Öffentlicher Originallink und `nur_verlinkt`. Das Original bleibt bei der Quelle; hier werden Titel und Metadaten erfasst. |
-| `feldbelege` | Fundstelle, Abrufdatum und Bemerkung für alle inhaltlichen Werte. Der Link auf eine Satzung oder Wiki-Fassung bestätigt nicht automatisch deren heutige Geltung. |
-
-`dokument.md` ist die Quelle innerhalb des Repos. `dokument.json` enthält dieselben Metadaten, den redaktionellen Hinweis im Markdown-Text und keine Kopie des Originalwortlauts. Beim ersten Import wird dieses getrennte Schema zusammen mit den Beispielen geprüft und freigegeben. Danach liest die Action die erlaubten Feldpfade und Typen aus der Basis auf `main`.
+Die folgenden technischen Angaben zu `Gruppenregeln/gr…` dienen nur dem Lesen und Prüfen vorhandener Altdaten. Neue Regeln werden dort nicht angelegt.
 
 ### Werte für den Gruppenregeltyp
 
@@ -335,7 +326,7 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `feldbelege.fundstelle` | Öffentliche HTTP(S)-URL. Öffentlicher Link zur genauen Fundstelle, möglichst mit Seite oder Nachricht. |
 | `feldbelege.abrufdatum` | Tatsächliches Abrufdatum als Text `JJJJ-MM-TT`. Tatsächlicher Abruf der Fundstelle, nicht Datum ihrer Veröffentlichung. |
 | `feldbelege.bemerkung` | Kurze, nicht leere Erklärung, wie die Fundstelle den Wert stützt. |
-| `dokument_id` | Text: `r…` bei Betriebsregeln, `gr…` bei Gruppenregeln. Pflicht; muss dem Ordnernamen entsprechen. Interne r-Kennung; mit Ordnernamen und repo-weitem Index abgleichen. |
+| `dokument_id` | Repositoryweit eindeutige `r…`-ID, passend zum Ordnernamen. Interne Kennung; braucht keine externe Fundstelle. |
 | `titel` | Wortlaut des Titels; am Dokumentkopf oder an der konkreten Namensliste prüfen. |
 | `sprache` | Sprachcode; aus der Sprache des Dokuments, nicht aus der Website-Sprache bestimmen. |
 | `art` | Erzeugte Ablagekategorie; Zuordnung des Regeltyps und Verzeichnis prüfen. |
@@ -347,11 +338,9 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `regeltyp_beleg.rechtsgrundlage` | Genannte Rechtsgrundlage; die einschlägige, ggf. historische Fassung prüfen. |
 | `bereitgestellt_von` | Text: genau eine vorhandene `bs…`-ID. Pflicht bei neuen Regeln ohne `gruppen_id`. Interne ID der bereitstellenden Stelle; Absender bzw. Veröffentlichende prüfen, keine Geltung ableiten. |
 | `gruppen_id` | Text: `g…` einer vorhandenen herausgebenden Gruppe, statt `bereitgestellt_von`. Nachweis bei der Originalquelle prüfen; nicht als Geltungsbereich behandeln. |
-| `titelquelle.url` | Öffentliche Fundstelle zum Titel; exakten Eintrag suchen. |
 | `titelquelle.art` | Gattung der Titelquelle; Art der geöffneten Quelle überprüfen. |
 | `titelquelle.bezeichnung` | Bezeichnung der Titelquelle; am Kopf oder an der Überschrift prüfen. |
 | `titelquelle.fragdenstaat_id` | FragDenStaat-ID im Kontext der Titelquelle; mit dem referenzierten Profil abgleichen. |
-| `titelquelle.fundstelle` | Genauere Fundstelle innerhalb der Titelquelle; etwa Nachricht, Seite oder Abschnitt. |
 | `titelquelle.listenposition` | Position des Eintrags; die Nummer in der ursprünglichen Namensliste prüfen. |
 | `titelquelle.stand` | Stand der Titelquelle; aus der Liste oder Veröffentlichung, nicht vom Abrufdatum übernehmen. |
 | `titelquelle.stelle` | Stelle laut Titelquelle; den dort genannten Bezug prüfen. |
@@ -402,9 +391,7 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `inkrafttreten` | Belegter Beginn der Geltung; Inkrafttretensklausel oder ausdrückliche Bestätigung prüfen. |
 | `gueltig_bis` | Belegtes Ende der Geltung; Befristung, Ablösung oder Aufhebung direkt prüfen. |
 | `geltung_bestaetigt_am` | Datum der ausdrücklichen Bestätigung dieser Fassung. |
-| `geltung_bestaetigt_quelle` | Öffentliche Quelle der Bestätigung; prüfen, ob sie sich auf dieselbe Fassung bezieht. |
-| `fundstelle_inkrafttreten` | Fundstelle für den Regelungsbeginn; konkrete Klausel öffnen. |
-| `heutige_geltung` | Heutiger Geltungsstatus; ohne belastbaren Nachweis als ungeprüft behandeln. |
+| `heutige_geltung` | Belegter heutiger Geltungsstatus. Ohne Nachweis nicht befüllen; die Anzeige leitet daraus „Nicht geprüft“ ab. |
 | `evaluationen.gegenstand` | Gegenstand der Evaluation; im Wortlaut der Evaluationsklausel prüfen. |
 | `evaluationen.nach_monaten` | Zahl der Monate bis zur Evaluation; nicht ohne belegten Fristbeginn in ein Datum umrechnen. |
 | `evaluationen.fristbeginn` | Belegter Auslöser bzw. Beginn der Evaluationsfrist. |
@@ -473,11 +460,11 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `stellen_ids` | Liste eindeutiger `bs…`-IDs; jede direkte Gruppen-Stellen-Zuordnung einzeln belegen. |
 | `teilgruppe_von` | Optionale einzelne `g…`-ID der belegten Obergruppe. Verweis muss auf eine andere vorhandene Gruppe zeigen. Die Kette muss kreisfrei bleiben. |
 
-### Gruppenregel
+### Gruppenregel (Altbestand)
 
 | Feldpfad | Was darf hinein? |
 | --- | --- |
-| `dokument_id` | Text: `r…` bei Betriebsregeln, `gr…` bei Gruppenregeln. Pflicht; muss dem Ordnernamen entsprechen. Interne gr-Kennung; mit Verzeichnis und Eindeutigkeit abgleichen. |
+| `dokument_id` | Vorhandene `gr…`-ID, passend zum Ordnernamen im Altbestand. |
 | `titel` | Originaltitel der Gruppenregel. |
 | `regeltyp` | `vereinssatzung` oder `verhaltenskodex`. Typ der Gruppenregel; Satzung und Verhaltenskodex am Original unterscheiden. |
 | `gruppen_id` | Text: interne Kennung `g…`; bei Gruppenregeln Verweis auf eine vorhandene Gruppe. Interne g-Kennung der herausgebenden Gruppe; nicht als Geltungsbereich lesen. |
@@ -530,7 +517,7 @@ feldbelege:
 | `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum`, `feldbelege.bemerkung` | Fundstelle, Abrufdatum und Bemerkung für konkret benannte Datenfelder. |
 | `dokument_id`, `titel`, `sprache`, `art`, `website_dokument_id` | Kennung, Anzeige und Ablage; `art` wird bei neuen Regeln erzeugt. |
 | `regeltyp`, `regeltyp_sicherheit`, `regeltyp_beleg.quelle`, `regeltyp_beleg.art`, `regeltyp_beleg.rechtsgrundlage` | Typ und Beleg. |
-| `bereitgestellt_von`, `gruppen_id`, `titelquelle.url`, `titelquelle.art`, `titelquelle.bezeichnung`, `titelquelle.fragdenstaat_id`, `titelquelle.fundstelle`, `titelquelle.listenposition`, `titelquelle.stand`, `titelquelle.stelle` | Bereitstellende Stelle oder herausgebende Gruppe und Fundstelle zum Titel. |
+| `bereitgestellt_von`, `gruppen_id`, `titelquelle.art`, `titelquelle.bezeichnung`, `titelquelle.fragdenstaat_id`, `titelquelle.listenposition`, `titelquelle.stand`, `titelquelle.stelle` | Bereitstellende Stelle oder herausgebende Gruppe und optionaler Kontext der Titelliste. |
 | `gilt_fuer`, `gilt_nicht_fuer` | Belegte Ein- und Ausschlüsse von Gruppen. |
 | `haupttext_status`, `original`, `original_status`, `original_abrufdatum`, `freigabequelle`, `online_recherche_am` | Verfügbarkeit, verlinktes Original und Recherchezeitpunkt. |
 | `quellenkandidaten.titel`, `quellenkandidaten.url`, `hinweis_zur_quelle` | Mögliche Fundstellen und Hinweise. |
@@ -539,7 +526,7 @@ feldbelege:
 | `bestandteile.titel`, `bestandteile.quelle`, `bestandteile.listenposition` | Abschnitte im selben Original. |
 | `begleitmaterial.titel`, `begleitmaterial.art`, `begleitmaterial.status`, `begleitmaterial.titelquelle.listenposition`, `begleitmaterial.titelquelle.url`, `begleitmaterial.beleg_zur_einordnung` | Zusätzliches Material und sein Beleg. |
 | `anfragen.url`, `anfragen.gestellt_am`, `anfragen.geprueft_am`, `anfragen.fundstelle`, `anfragen.ziele.ziel`, `anfragen.ziele.ergebnis`, `anfragen.ziele.geprueft_am`, `anfragen.ziele.fundstelle` | Anfrageverlauf je Hauptdokument oder Anlage; siehe [IMPORT.md](IMPORT.md#3-wie-verlinke-ich-anfragen). |
-| `fassung`, `unterzeichnet_am`, `inkrafttreten`, `gueltig_bis`, `geltung_bestaetigt_am`, `geltung_bestaetigt_quelle`, `fundstelle_inkrafttreten`, `heutige_geltung` | Belegte Fassung und zeitliche Geltung. |
+| `fassung`, `unterzeichnet_am`, `inkrafttreten`, `gueltig_bis`, `geltung_bestaetigt_am`, `heutige_geltung` | Belegte Fassung und zeitliche Geltung. |
 | `evaluationen.gegenstand`, `evaluationen.nach_monaten`, `evaluationen.fristbeginn`, `evaluationen.rhythmus`, `evaluationen.fundstelle`, `evaluationen.durchführung` | Geplante und durchgeführte Evaluationen getrennt erfassen. |
 | `transkription.zuletzt_geprueft_am` | Optionales ISO-Datum `JJJJ-MM-TT`: Letzter vollständiger Abgleich des transkribierten Haupttexts mit der konkret verlinkten Originalfassung. Nur bei `haupttext_status: transkribiert`, vorhandenem Text und Originallink. Anlagen separat prüfen; Import, OCR oder ein bloßer Abruf setzen das Datum nicht. |
 | `transkription.hinweis`, `transkription.redaktionelle_hinweise`, `themen` | Hinweise zur Transkription und Schlagwörter für die Themensuche. |
