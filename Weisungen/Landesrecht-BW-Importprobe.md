@@ -4,11 +4,11 @@ Stand: 2026-12-08. Fünf Verwaltungsvorschriften, keine Gesetze und keine Dienst
 
 | Eintrag | Original |
 | --- | --- |
-| [Verwaltungsvorschrift des Justizministeriums für die Bewertung von Dienstposten bei den Gerichten und Staatsanwaltschaften (VwV Dienstpostenbewertung)](br1668/dokument.md) | [Landesrecht BW](https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000046465) |
-| [Verwaltungsvorschrift des Sozialministeriums zur Durchführung von Teilzeitbeschäftigung in Form des Freistellungsjahres (VwV-Freistellungsjahr Sozialministerium)](br1669/dokument.md) | [Landesrecht BW](https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000045250) |
-| [Verwaltungsvorschrift des Staatsministeriums zur Durchführung von Teilzeitbeschäftigung in Form eines Freistellungsjahres (VwV-Freistellungsjahr)](br1670/dokument.md) | [Landesrecht BW](https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000035779) |
-| [Verwaltungsvorschrift des Kultusministeriums über den Referenzrahmen Schulqualität Baden-Württemberg](br1671/dokument.md) | [Landesrecht BW](https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000038297) |
-| [Verwaltungsvorschrift des Kultusministeriums Anrechnungsstunden und Freistellungen für Lehrkräfte an öffentlichen Schulen (VwV Anrechnungsstunden und Freistellungen)](br1672/dokument.md) | [Landesrecht BW](https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000039969) |
+| [Verwaltungsvorschrift des Justizministeriums für die Bewertung von Dienstposten bei den Gerichten und Staatsanwaltschaften (VwV Dienstpostenbewertung)](1668/dokument.md) | [Landesrecht BW](https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000046465) |
+| [Verwaltungsvorschrift des Sozialministeriums zur Durchführung von Teilzeitbeschäftigung in Form des Freistellungsjahres (VwV-Freistellungsjahr Sozialministerium)](1669/dokument.md) | [Landesrecht BW](https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000045250) |
+| [Verwaltungsvorschrift des Staatsministeriums zur Durchführung von Teilzeitbeschäftigung in Form eines Freistellungsjahres (VwV-Freistellungsjahr)](1670/dokument.md) | [Landesrecht BW](https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000035779) |
+| [Verwaltungsvorschrift des Kultusministeriums über den Referenzrahmen Schulqualität Baden-Württemberg](1671/dokument.md) | [Landesrecht BW](https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000038297) |
+| [Verwaltungsvorschrift des Kultusministeriums Anrechnungsstunden und Freistellungen für Lehrkräfte an öffentlichen Schulen (VwV Anrechnungsstunden und Freistellungen)](1672/dokument.md) | [Landesrecht BW](https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000039969) |
 
 ## Was funktioniert
 

@@ -13,10 +13,10 @@ Das Verzeichnis ergänzt [Stellen](../Stellen), ersetzt sie aber nicht. Bereits 
 
 | Beziehung | Eintrag | Beleg |
 | --- | --- | --- |
-| Vertragspartei | [g1 · Freie und Hansestadt Hamburg als Arbeitgeberin](g1.md) | [Verhandlungspartner](../Vereinbarungen/br1709/dokument.md#verhandlungspartner) |
-| Vertretung der Vertragspartei | [bs2161 · Personalamt Hamburg](../Stellen/02001-02400/bs2161.md), im Original beim Senat genannt | [Verhandlungspartner](../Vereinbarungen/br1709/dokument.md#verhandlungspartner) |
-| Vertragspartei | [g2 · dbb hamburg](g2.md) | [Verhandlungspartner](../Vereinbarungen/br1709/dokument.md#verhandlungspartner) |
-| Vertragspartei | [g3 · DGB Bezirk Nord](g3.md) | [Verhandlungspartner](../Vereinbarungen/br1709/dokument.md#verhandlungspartner) |
-| Geltungsgruppe laut Original | [g4 · Beschäftigte im Anwendungsbereich von BACom II](g4.md) | [Abschnitt 2: Geltungsbereich](../Vereinbarungen/br1709/dokument.md#2-geltungsbereich) |
+| Vertragspartei | [g1 · Freie und Hansestadt Hamburg als Arbeitgeberin](g1.md) | [Verhandlungspartner](../Vereinbarungen/1709/dokument.md#verhandlungspartner) |
+| Vertretung der Vertragspartei | [bs2161 · Personalamt Hamburg](../Stellen/02001-02400/bs2161.md), im Original beim Senat genannt | [Verhandlungspartner](../Vereinbarungen/1709/dokument.md#verhandlungspartner) |
+| Vertragspartei | [g2 · dbb hamburg](g2.md) | [Verhandlungspartner](../Vereinbarungen/1709/dokument.md#verhandlungspartner) |
+| Vertragspartei | [g3 · DGB Bezirk Nord](g3.md) | [Verhandlungspartner](../Vereinbarungen/1709/dokument.md#verhandlungspartner) |
+| Geltungsgruppe laut Original | [g4 · Beschäftigte im Anwendungsbereich von BACom II](g4.md) | [Abschnitt 2: Geltungsbereich](../Vereinbarungen/1709/dokument.md#2-geltungsbereich) |
 
 Noch keine automatische Auswertung in Redaktion oder Website. Aus der Regel wird weder heutige Geltung noch eine Liste einzelner Dienststellen abgeleitet.

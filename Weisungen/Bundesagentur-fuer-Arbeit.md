@@ -39,4 +39,4 @@ Die eindeutig zuordenbaren Anlagen stehen in den Metadaten ihrer Hauptweisung. D
 
 ## Ältere MAT-Anlage
 
-Die [Weisung 202201010](br1663/dokument.md) nennt die MAT-Anlage 1 mit Stand vom 13. Januar 2022. Ihr damaliger Link liefert die neuere Fassung; diese bleibt separat als [MAT-Fassung vom 2. Juni 2026](br1380/dokument.md) erfasst.
+Die [Weisung 202201010](1663/dokument.md) nennt die MAT-Anlage 1 mit Stand vom 13. Januar 2022. Ihr damaliger Link liefert die neuere Fassung; diese bleibt separat als [MAT-Fassung vom 2. Juni 2026](1380/dokument.md) erfasst.

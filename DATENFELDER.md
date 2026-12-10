@@ -39,8 +39,8 @@ Ob ein Haupttext transkribiert wurde, steht separat in `haupttext_status`. Wann 
 | `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93` |
 | `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift` |
 
-- [BMJV, br1](Vereinbarungen/br1/dokument.md): `art` ist **Vereinbarung**, der genaue Typ **Dienstvereinbarung**.
-- [Deutsche Bahn, br1283](Vereinbarungen/br1283/dokument.md): ebenfalls `art` **Vereinbarung**, aber der genaue Typ ist **Konzernbetriebsvereinbarung**.
+- [BMJV, br1](Vereinbarungen/1/dokument.md): `art` ist **Vereinbarung**, der genaue Typ **Dienstvereinbarung**.
+- [Deutsche Bahn, br1283](Vereinbarungen/1283/dokument.md): ebenfalls `art` **Vereinbarung**, aber der genaue Typ ist **Konzernbetriebsvereinbarung**.
 - `hamburger_regelung_paragraf_93` wird als **§ 93 Hamburger Regelung** angezeigt. Die Hamburger Namensliste führt die als §-93-Regelungen bezeichneten oder amtlich als solche naheliegenden Einträge vorläufig als `unsicher`. Belegte Vereinbarungen nach **§ 94 HmbPersVG a. F.** gehören ebenfalls zu diesem Typ. Die historische Rechtsgrundlage bleibt im Beleg stehen. Der **heutige § 94**, FAQs und bloße Verweise reichen dafür nicht. [Gesetzesbegründung, Zu § 93](https://www.buergerschaft-hh.de/parldok/tcl/PDDocView.tcl?doknum=10838&lp=20&mode=get#page=66).
 - `geschaeftsanweisung` steht für **Geschäftsanweisung**, wenn die herausgebende Stelle das Dokument so bezeichnet.
 - Sagt die Quelle nur „Vereinbarung“ oder „Weisung“, reicht das für die grobe Ablage, nicht für den genauen Typ. Nicht vom Thema, Dateinamen oder Regeltyp eines zitierten Dokuments auf den Typ schließen.
@@ -207,7 +207,7 @@ anfrage_reaktionen:
 | `quellen` | Liste mit mindestens einer öffentlichen URL, die die Gruppe oder ihre im Dokument beschriebene Rolle belegt. |
 | `uebergeordnet_stellen_id` | Optionaler Verweis auf eine vorhandene `bs…`-ID, wenn die Zugehörigkeit belegt ist. Keine Geltungszuordnung. |
 
-**Verhandlung und Geltung sind getrennt.** Eine Vertragspartei oder ihre Vertretung kann im Abschnitt „Verhandlungspartner“ verlinkt werden. Der „Geltungsbereich“ verweist dagegen auf die tatsächlich erfasste Gruppe und übernimmt Bedingungen und Ausnahmen aus der konkreten Fassung. Beispiel: Bei [BACom II](Vereinbarungen/br1709/dokument.md#2-geltungsbereich) erfasst [g4](Gruppen/g4.md) Beschäftigte nur, soweit sie BACom II oder seine Fachverfahren für ihre Aufgaben nutzen; daraus folgt keine pauschale Zuordnung aller Hamburger Dienststellen.
+**Verhandlung und Geltung sind getrennt.** Eine Vertragspartei oder ihre Vertretung kann im Abschnitt „Verhandlungspartner“ verlinkt werden. Der „Geltungsbereich“ verweist dagegen auf die tatsächlich erfasste Gruppe und übernimmt Bedingungen und Ausnahmen aus der konkreten Fassung. Beispiel: Bei [BACom II](Vereinbarungen/1709/dokument.md#2-geltungsbereich) erfasst [g4](Gruppen/g4.md) Beschäftigte nur, soweit sie BACom II oder seine Fachverfahren für ihre Aufgaben nutzen; daraus folgt keine pauschale Zuordnung aller Hamburger Dienststellen.
 
 **Stand des Piloten:** Die Gruppen stehen in eigenen Markdown-Dateien und sind im Regeltext verlinkt. Sie sind noch keine eigenen Felder an der Betriebsregel. `gilt_fuer.stellen_id` akzeptiert weiterhin ausschließlich `bs…`-IDs. Gruppendateien selbst werden gegen die [erlaubten Gruppenfelder](#feldpfade-gruppe) geprüft.
 
