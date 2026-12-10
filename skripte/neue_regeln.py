@@ -703,6 +703,57 @@ def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None):
     return output, errors
 
 
+def fehlende_stellen_pruefen(root, base, folders):
+    """Verhindert verwaiste Regelverweise, wenn eine Stelle gelöscht wird."""
+    deleted = git_paths(root, "diff", "--diff-filter=D", "--name-only", "--no-renames", "-z", base, "--", "Stellen")
+    deleted = [p for p in deleted if ist_stellendatei(p)]
+    if not deleted:
+        return []
+    still_here = stellen_index(root)
+    removed = {p.stem for p in deleted if not still_here.get(p.stem)}
+    if not removed:
+        return []
+    legacy_removed = defaultdict(set)
+    for p in deleted:
+        if p.stem not in removed:
+            continue
+        try:
+            old_meta = lesen_md(git_blob(root, base, p))[0]
+        except (ValueError, yaml.YAMLError):
+            continue
+        old_id = fragdenstaat_nummer(old_meta.get("fragdenstaat_id"))
+        if old_id is not None:
+            legacy_removed[old_id].add(p.stem)
+    errors = []
+    for folder, members in folders.items():
+        path = folder / "dokument.md"
+        if path not in members:
+            continue
+        raw = lesen(root, path)
+        marker = FRONTMATTER.fullmatch(raw)
+        if not marker or "gilt_fuer" not in marker[1]:
+            continue
+        try:
+            meta = lesen_md(raw)[0]
+        except (ValueError, yaml.YAMLError):
+            continue
+        rows = meta.get("gilt_fuer")
+        if not isinstance(rows, list):
+            continue
+        referenced = set()
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            bs = row.get("stellen_id")
+            if isinstance(bs, str) and bs in removed:
+                referenced.add(bs)
+            if "stellen_id" not in row:
+                referenced.update(legacy_removed.get(fragdenstaat_nummer(row.get("fragdenstaat_id")), ()))
+        if referenced:
+            errors.append(f"{folder.name}: kann {', '.join(sorted(referenced))} nicht löschen; die Regel verweist weiterhin unter gilt_fuer darauf.")
+    return errors
+
+
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
     # Auch beim lokalen Lauf gilt die Basis, nie eine im PR geänderte Erlaubnisliste.
     doc = git_blob(root, base, PurePosixPath("DATENFELDER.md"))
@@ -747,18 +798,24 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
                 felder_pruefen(meta, old_for_fields, schema["Betriebsregel"])
                 changed_scope = is_new or meta.get("gilt_fuer") != old.get("gilt_fuer")
                 old_rows = old.get("gilt_fuer")
-                if changed_scope and isinstance(old_rows, list) and any(isinstance(r, dict) and "fragdenstaat_id" in r for r in old_rows):
+                canonical_old = old
+                canonical_meta = meta
+                status_changed = (meta.get("regeltyp"), meta.get("regeltyp_sicherheit")) != (old.get("regeltyp"), old.get("regeltyp_sicherheit"))
+                if (changed_scope or status_changed) and isinstance(old_rows, list) and any(isinstance(r, dict) and "fragdenstaat_id" in r for r in old_rows):
                     if aliases is None:
                         aliases = alte_stellen_ids(root)
                     old_canonical = scope_migrieren(old_rows, aliases)
                     if old_canonical is not None:
-                        old = {**old, "gilt_fuer": old_canonical}
+                        canonical_old = {**old, "gilt_fuer": old_canonical}
+                        # Unveränderte Altverweise werden nur für die Leselogik abgebildet.
+                        if not changed_scope:
+                            canonical_meta = {**meta, "gilt_fuer": old_canonical}
                 if changed_scope:
                     rows = meta.get("gilt_fuer")
-                    pure_migration = not is_new and bool(rows) and rows == old.get("gilt_fuer")
+                    pure_migration = not is_new and bool(rows) and rows == canonical_old.get("gilt_fuer")
                     for number in (zuordnungen(meta, strict=True) if pure_migration else geltungsbelege(meta)):
                         references[number].add(folder.name)
-                candidates.extend(regeltyp_aus_geltung(meta, old, folder, mapping))
+                candidates.extend(regeltyp_aus_geltung(canonical_meta, canonical_old, folder, mapping))
             js = folder / "dokument.json"
             if js in members:
                 current_json = json_lesen(lesen(root, js))
@@ -793,6 +850,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
                 "regeltyp": typ, "regeltyp_sicherheit": "sicher", "quelle": source,
                 "bemerkung": f"Abgeleitet aus der belegten Geltung von {rule}.",
             })
+    if not errors:
+        errors.extend(fehlende_stellen_pruefen(root, base, folders))
     if not errors:
         updates, place_errors = stellen_aenderungen(root, base, inferred, schema["Stelle"])
         result.update(updates)

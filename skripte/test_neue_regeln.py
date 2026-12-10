@@ -299,6 +299,32 @@ class NeueRegelnTest(unittest.TestCase):
         with self.assertRaisesRegex(app.Formatfehler, "Mindestens eine belegte Stelle"):
             app.pruefen(self.root, "HEAD")
 
+    def test_sichere_alte_zuordnung_bleibt_fuer_ableitung_lesbar(self):
+        path = Path("Weisungen/br2/dokument.md")
+        place = Path("Stellen/00001-00400/bs62.md")
+        self.rule(certainty="unsicher", extra="art: weisung\ngilt_fuer: [{fragdenstaat_id: 85, begruendung: Geltung, fundstelle: https://example.org/a}]\n")
+        self.git("commit", "-qm", "Legacy")
+        before = (self.root / path).read_text()
+        self.put(path, before.replace("regeltyp_sicherheit: unsicher", "regeltyp_sicherheit: sicher\nregeltyp_beleg: {quelle: https://example.org/a}"))
+        result = app.pruefen(self.root, "HEAD")
+        self.assertIn(place, result)
+        self.assertIn("fragdenstaat_id: 85", (self.root / path).read_text())
+
+    def test_stelle_koennen_wir_nicht_mit_bestandsverweisen_loeschen(self):
+        for kind in ("fragdenstaat_id: 85", "stellen_id: bs62"):
+            with self.subTest(kind=kind):
+                path = Path("Vereinbarungen/br1/dokument.md")
+                self.put(path, "---\ndokument_id: br1\nart: vereinbarung\ngilt_fuer: [{" + kind + "}]\n---\n")
+                self.git("add", ".")
+                self.git("commit", "-qm", "Legacy-Geltungsverweis")
+                target = Path("Stellen/00001-00400/bs62.md")
+                saved = (self.root / target).read_text()
+                self.git("rm", "-q", str(target))
+                with self.assertRaisesRegex(app.Formatfehler, "br1.*kann bs62 nicht löschen"):
+                    app.pruefen(self.root, "HEAD")
+                self.put(target, saved)
+                self.git("add", ".")
+
     def test_art_and_json_only_generated_by_the_normalizer(self):
         self.rule()
         generated = app.pruefen(self.root, self.base)
