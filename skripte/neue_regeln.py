@@ -1,12 +1,13 @@
 """Prüft neue Betriebsregeln und erzeugt die abgeleitete Ablagekategorie."""
 import argparse
+import hashlib
 import json
 import re
 import subprocess
 from collections import defaultdict
 from datetime import date
 from pathlib import Path, PurePosixPath
-from urllib.parse import urlsplit
+from urllib.parse import parse_qsl, urlsplit
 
 import yaml
 
@@ -906,6 +907,84 @@ def gruppenregeln_pruefen(root, base, allowed, type_doc):
     return errors
 
 
+def pdf_fundstelle(wert, *, vorschau=False):
+    if not ist_beleg_url(wert):
+        return False
+    url = urlsplit(wert)
+    host = url.hostname or ""
+    if url.scheme != "https" or any(re.search(
+            r"token|signature|session|secret|password|credential|jwt|ticket|expire|^auth$|^code$|^sig$|^key$",
+            key, re.I) for key, _ in parse_qsl(url.query, keep_blank_values=True)):
+        return False
+    if (host == "igmetall.de" or host.endswith(".igmetall.de")) and re.search(r"/(?:aktive|login|account|mitglieder|extranet|tarifindex)(?:/|$)", url.path, re.I):
+        return False
+    if host in {"media.frag-den-staat.de", "media.fragdenstaat.de"}:
+        return False
+    if vorschau and host in {"fragdenstaat.de", "www.fragdenstaat.de"}:
+        return bool(re.fullmatch(r"/anfrage/[^/]+/[0-9]+/anhang/[^/]+/?", url.path)
+                    or re.match(r"^/dokumente/[^/]+", url.path))
+    return not re.search(r"/(?:login|account|session|oauth2?)(?:/|$)", url.path, re.I)
+
+
+def originaldokumente_pruefen(root, folder, members, changed):
+    dirname = "Originaldokumente"
+    kopien = {p for p in members if len(p.parts) >= 3 and p.parts[2] == dirname}
+    neue_pdfs = {p for p in members & changed if p.suffix.lower() == ".pdf"}
+    if neue_pdfs - kopien:
+        raise Formatfehler("Neue oder geänderte PDFs müssen unter Originaldokumente/ liegen.")
+    md = folder / "dokument.md"
+    if not kopien and md not in changed and not any(
+            p.is_relative_to(folder / dirname) for p in changed):
+        return
+    if md not in members:
+        raise Formatfehler("PDF-Kopien brauchen eine dokument.md.")
+    meta, _ = lesen_md(lesen(root, md))
+    rows = meta.get("originaldokumente", [])
+    if not isinstance(rows, list):
+        raise Formatfehler("originaldokumente muss eine Liste sein.")
+    used = set()
+    for row in rows:
+        if not isinstance(row, dict):
+            raise Formatfehler("originaldokumente braucht pro PDF ein Objekt.")
+        role = row.get("rolle")
+        fields = {"datei", "rolle", "sha256", "freigabequelle"}
+        if role == "hauptdokument":
+            name, quelle = "hauptdokument.pdf", meta.get("original")
+        elif role == "anlage":
+            fields.add("anlagen_nummer")
+            no = row.get("anlagen_nummer")
+            if not isinstance(no, str) or not re.fullmatch(r"[0-9]{1,3}", no) or int(no) < 1:
+                raise Formatfehler("PDF-Anlage braucht eine numerische anlagen_nummer als Text.")
+            name = f"anlage-{int(no):02}.pdf"
+            matches = [a for a in (meta.get("anlagen") or []) if isinstance(a, dict)
+                       and a.get("nummer") == no and a.get("status") != "fehlt"]
+            if len(matches) != 1:
+                raise Formatfehler("PDF-Anlage braucht genau einen passenden Eintrag in anlagen.")
+            quelle = matches[0].get("quelle")
+        else:
+            raise Formatfehler("rolle muss hauptdokument oder anlage sein.")
+        rel = f"{dirname}/{name}"
+        path = folder / rel
+        if set(row) != fields or row["datei"] != rel or path not in kopien or path in used:
+            raise Formatfehler(f"{rel}: Datei, Eintrag oder Dateiname stimmt nicht eindeutig überein.")
+        if not pdf_fundstelle(quelle, vorschau=True) or not pdf_fundstelle(row["freigabequelle"]):
+            raise Formatfehler(f"{rel}: Öffentliche externe Fundstelle und Freigabequelle nötig.")
+        sha = row["sha256"]
+        if not isinstance(sha, str) or not re.fullmatch(r"[a-f0-9]{64}", sha):
+            raise Formatfehler(f"{rel}: Gültiger SHA-256 erforderlich.")
+        actual = root / path
+        if any(p.is_symlink() for p in (actual, actual.parent, actual.parent.parent)) or not actual.is_file():
+            raise Formatfehler(f"{rel}: Eine reguläre PDF-Datei ist erforderlich.")
+        if actual.stat().st_size > 50 * 1024 * 1024:
+            raise Formatfehler(f"{rel}: PDF größer als 50 MiB; nur die Quelle verlinken.")
+        raw = actual.read_bytes()
+        if not raw.startswith(b"%PDF-") or b"%%EOF" not in raw[-1024:] or hashlib.sha256(raw).hexdigest() != sha:
+            raise Formatfehler(f"{rel}: Kein vollständiges PDF oder SHA-256 stimmt nicht überein.")
+        used.add(path)
+    if kopien != used:
+        raise Formatfehler("Alle Dateien unter Originaldokumente/ brauchen einen eindeutigen Eintrag.")
+
+
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, trusted_generated_head=None):
     # Auch beim lokalen Lauf gilt die Basis, nie eine im PR geänderte Erlaubnisliste.
     doc = git_blob(root, base, PurePosixPath("DATENFELDER.md"))
@@ -932,6 +1011,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
             if len(owners[regel_id_schluessel(folder.name)]) > 1:
                 matches = ", ".join(str(p) for p in sorted(owners[regel_id_schluessel(folder.name)]))
                 raise Formatfehler(f"dokument_id {folder.name} ist doppelt: {matches}.")
+            originaldokumente_pruefen(root, folder, members, changed)
             if is_new:
                 result.update(neue_dateien(root, folder, members, mapping, generated_ok, stellen,
                                            generated_from))

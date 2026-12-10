@@ -16,7 +16,7 @@ Suche zuerst auf offiziellen Seiten und bei FragDenStaat nach dem Volltext und b
 
 - **Ein Ordner pro Regel:** `Vereinbarungen/r1/` oder `Weisungen/<dokument_id>/`. Die `dokument_id` entspricht dem Ordnernamen, ist repo-weit eindeutig und bleibt gleich, wenn ein Volltext oder eine neue Fassung hinzukommt. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen. Tarifverträge haben noch keinen eigenen Import.
 - **Zwei Dateien:** In `dokument.md` steht oben YAML zwischen zwei Zeilen mit `---`. Bei neuen Regeln reicht diese Datei für den Pull Request. Die Action erzeugt oder aktualisiert bei einer Änderung im Pull Request `dokument.json` daraus: `schema_version`, `metadaten` (das YAML), `text_markdown` (der Text unter dem YAML) und `bilder` (Liste relativer Bildpfade). Nur Markdown bearbeiten; die JSON ist abgeleitet. Bereits erfasste Zusatzdaten werden erhalten. Widersprechen sich die Ausgangsdateien, stoppt die Action, statt Daten aus dem Altbestand zu überschreiben. Die [Dokumentvorlage](Vorlagen/dokument.md) zeigt die Grundstruktur.
-- **Originale und Anlagen:** Keine PDF-Kopien und keine Verweisordner im Repository. Beim Haupttext und jeder Anlage direkt die öffentliche Quelle verlinken: amtliches Dokument oder bei FragDenStaat ausschließlich die **Dokumentvorschau** (ggf. mit Seitenangabe). Nie einen FragDenStaat-Direktdownload verlinken. Fehlt eine verifizierte Vorschau, den öffentlichen Vorgang als solchen verlinken. Den Quellenlink vom Originalwortlaut trennen.
+- **Originale und Anlagen:** Standardmäßig nur verlinken. Für öffentlich weiterveröffentlichbare Kopien gilt die [optionale PDF-Ablage](#optionale-pdf-kopien). Beim Haupttext und jeder Anlage direkt die öffentliche Quelle verlinken: amtliches Dokument oder bei FragDenStaat ausschließlich die **Dokumentvorschau** (ggf. mit Seitenangabe). Nie einen FragDenStaat-Direktdownload verlinken. Fehlt eine verifizierte Vorschau, den öffentlichen Vorgang als solchen verlinken. Den Quellenlink vom Originalwortlaut trennen.
 - **Anlagen im Text:** Nach dem Haupttext in Originalreihenfolge, jeweils etwa als `## Anlage 2`. Vordrucke nur mit ihrem Namen direkt zur öffentlichen Quelle verlinken. Leseanlagen und Glossar wortgetreu im selben Markdown und JSON übernehmen und die Fundstelle direkt verlinken. Gehört eine Anlage zum selben PDF, deren Seite verlinken. [Beispiel mit Anlagen: r2](Vereinbarungen/r2/dokument.md).
 - **Text und Bilder:** Wortlaut, Überschriften, Nummerierung und Reihenfolge erhalten; Inhaltsverzeichnisse auslassen, auch bei Anlagen. GitHub erzeugt die Gliederung aus den Überschriften. Logos und Unterschriften nicht transkribieren oder als einzelne Bilder ablegen. Freigegebene Abbildungen mit Beleg und Alternativtext relativ aus `bilder/` verlinken. Keine Daten unter Schwärzungen oder privaten Sicherungen übernehmen. Bei sichtbaren Unterschriften im Original einen Markdown-Hinweis beim Quellenlink setzen: amtliche Quelle `[!NOTE]`, FragDenStaat `[!WARNING]`. Bei FragDenStaat zuerst eine öffentlich geschwärzte Fassung suchen. Der Hinweis gehört nicht zum Originalwortlaut.
 
@@ -99,3 +99,21 @@ Wenn ein Commit `gilt_fuer` ergänzt oder korrigiert, sollen in der Commit-Nachr
 ## Prüfdatum für Transkriptionen
 
 Nach vollständigem Seitenabgleich mit der Originalfassung optional `transkription.zuletzt_geprueft_am: JJJJ-MM-TT` setzen. Das Datum gilt für den Haupttext, nicht automatisch für Anlagen. Bei ungeprüfter Änderung des Wortlauts oder Austausch der Originalfassung das bisherige Datum entfernen. Markdown ist maßgeblich; die Action erzeugt die JSON-Fassung. Alte Transkriptionen nicht rückwirkend ohne belegten Abgleich datieren.
+
+## Optionale PDF-Kopien
+
+`Originaldokumente/` enthält Dateien, nicht erst die fachliche Zuordnung. Das Hauptdokument bleibt Hauptdokument. Nur eine in der Quelle als solche ausgewiesene Anlage kommt zusätzlich in `anlagen`; identische Vertragsnummern begründen keine Anlagenbeziehung.
+
+```text
+Vereinbarungen/r123/
+  dokument.md
+  Originaldokumente/
+    hauptdokument.pdf
+    anlage-01.pdf
+```
+
+Dasselbe gilt in `Weisungen/`. Bei Anlagen mit nicht numerischer Nummer vorerst nur die Quelle verlinken. Steht die Anlage im Haupt-PDF, das PDF nicht duplizieren; `anlagen[].quelle` soll auf die passende Seite zeigen. `dokument.json` erzeugt die Action wie bisher.
+
+1. Im PR **vor Upload** prüfen: PDF und konkrete Fassung sind öffentlich zugänglich, die Weiterveröffentlichung ist durch eine offene Lizenz oder ausdrückliche Freigabe belegt, und die Fassung ist datenschutzrechtlich für die öffentliche Ablage geprüft. Bei ungeklärten Rechten, unklarer Schwärzung, interner oder mitgliedergeschützter Quelle bleibt die PDF privat; keine IG-Metall-Mitglieder-PDFs hochladen. Auch ein öffentlicher GitHub-PR veröffentlicht seinen Inhalt.
+2. Externe Fundstellen bleiben in `original` bzw. `anlagen[].quelle`. Für FragDenStaat die öffentliche PDF-Vorschau verlinken, nicht den Direktdownload.
+3. Je PDF unter `originaldokumente` einschreiben: `datei`, `rolle`, bei einer Anlage `anlagen_nummer` (identisch zum Eintrag in `anlagen`), `sha256` (z. B. mit `sha256sum`) und `freigabequelle`. Die vorhandene Feldbelegpflicht gilt auch hier. Die GitHub-Prüfung prüft Struktur, vorhandene Dateien und Fingerabdruck; die Lizenz, Datenschutzprüfung und inhaltliche Zuordnung müssen Menschen vor dem Upload prüfen.

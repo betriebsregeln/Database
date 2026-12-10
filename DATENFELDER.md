@@ -63,6 +63,8 @@ Bei `regeltyp_sicherheit: sicher` verlangt die GitHub-Prüfung für neue oder in
 | `quellenkandidaten`, `hinweis_zur_quelle` | Mögliche öffentliche Fundstellen (`titel`, `url`) und ein Hinweis zur Identifizierung der Fassung. Quellkandidaten sind kein belegtes Original und ändern den Haupttextstatus nicht. |
 | `quellenmetadaten` | Optionale Angaben zur amtlichen Fundstelle: `portal`, `externe_dokument_id`, `normgeber`, `aktenzeichen`, `fundstelle`, `fassung_vom`, `fassung_gueltig_ab` und ggf. `fassung_gueltig_bis`. Die Fassungsdaten beschreiben die konkrete verlinkte Fassung, nicht automatisch das ursprüngliche Inkrafttreten. |
 
+Zusätzlich kann eine **zur öffentlichen Weiterveröffentlichung freigegebene PDF-Kopie** unter `Originaldokumente/` liegen. `originaldokumente` verknüpft die Kopie mit ihrer Rolle und dem Freigabebeleg; `original` bzw. `anlagen[].quelle` bleibt die externe Fundstelle. Kopien sind optional, siehe [Importregeln](IMPORT.md#optionale-pdf-kopien).
+
 ### Geltungsbereich und Fassungsstand
 
 | Feld | Inhalt |
@@ -287,6 +289,11 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `quellenmetadaten.fassung_vom` | Datum dieser Fassung laut Portal oder Dokument. |
 | `quellenmetadaten.fassung_gueltig_ab` | Beginn des Fassungszeitraums laut Portal; nicht ohne Weiteres ursprüngliches Inkrafttreten. |
 | `quellenmetadaten.fassung_gueltig_bis` | Ende des Fassungszeitraums laut Portal; aus leeren Angaben keine Unbefristung ableiten. |
+| `originaldokumente.datei` | Relativer Pfad `Originaldokumente/hauptdokument.pdf` oder `Originaldokumente/anlage-01.pdf` (Anlagennummer mindestens zweistellig). |
+| `originaldokumente.rolle` | `hauptdokument` oder `anlage`. Ein zusätzliches PDF ist nicht automatisch eine Anlage. |
+| `originaldokumente.anlagen_nummer` | Nur bei `rolle: anlage`: Text, identisch mit der vorhandenen `anlagen[].nummer`; diese Anlage benötigt einen Quellenlink. |
+| `originaldokumente.sha256` | SHA-256 der exakten eingecheckten PDF-Datei, 64 Kleinbuchstaben/Ziffern im Hexformat. |
+| `originaldokumente.freigabequelle` | Öffentlicher HTTPS-Link zum Nachweis der Weiterveröffentlichung der konkreten Fassung (z. B. Lizenz oder veröffentlichte Freigabe). Der bloße öffentliche Abruf reicht nicht. |
 | `anlagen.nummer` | Text, auch bei einer rein numerischen Nummer (z. B. `"1"`). Anlagennummer als Zeichenkette; mit Originalverzeichnis oder Anlagenkopf abgleichen. |
 | `anlagen.name` | Name der Anlage; Überschrift der konkreten Anlage prüfen. |
 | `anlagen.status` | `transkribiert`, `teilweise_transkribiert`, `nur_verlinkt` oder `fehlt`. Verfügbarkeit der einzelnen Anlage; getrennt vom Haupttext prüfen. |
@@ -443,6 +450,7 @@ feldbelege:
 | `haupttext_status`, `original`, `original_status`, `original_abrufdatum`, `freigabequelle`, `online_recherche_am` | Verfügbarkeit, verlinktes Original und Recherchezeitpunkt. |
 | `quellenkandidaten.titel`, `quellenkandidaten.url`, `hinweis_zur_quelle` | Mögliche Fundstellen und Hinweise. |
 | `quellenmetadaten.portal`, `quellenmetadaten.externe_dokument_id`, `quellenmetadaten.normgeber`, `quellenmetadaten.aktenzeichen`, `quellenmetadaten.fundstelle`, `quellenmetadaten.fassung_vom`, `quellenmetadaten.fassung_gueltig_ab`, `quellenmetadaten.fassung_gueltig_bis` | Metadaten der amtlichen Fundstelle. |
+| `originaldokumente.datei`, `originaldokumente.rolle`, `originaldokumente.anlagen_nummer`, `originaldokumente.sha256`, `originaldokumente.freigabequelle` | Optionale öffentlich freigegebene PDF-Kopien. |
 | `anlagen.nummer`, `anlagen.name`, `anlagen.status`, `anlagen.quelle`, `anlagen.abrufdatum`, `anlagen.art` | Formelle Anlagen. |
 | `bestandteile.titel`, `bestandteile.quelle`, `bestandteile.listenposition` | Abschnitte im selben Original. |
 | `begleitmaterial.titel`, `begleitmaterial.art`, `begleitmaterial.status`, `begleitmaterial.titelquelle.listenposition`, `begleitmaterial.titelquelle.url`, `begleitmaterial.beleg_zur_einordnung` | Zusätzliches Material und sein Beleg. |
