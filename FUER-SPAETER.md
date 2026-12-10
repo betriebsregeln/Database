@@ -14,6 +14,8 @@ Fällt dir ein Fehler oder eine Lücke auf? Melde sie als [GitHub-Issue](https:/
 
 ## Offene Vorhaben
 
+- [ ] **Änderungsvorschläge über Betriebsregeln.org noch einmal prüfen.** Sobald die Website öffentlich erreichbar ist, den Weg von einer Stelle oder Regel über den Editor bis zum GitHub-Issue unter dem eigenen Konto durchspielen. Prüfen, wie die Redaktion diese Issues als bearbeitbare Vorschläge anzeigen kann, statt sie nur separat aufzulisten. Vorschläge sollen mit Datensatz-ID, betroffenem Feld, Begründung und öffentlicher Fundstelle zur Prüfung vorliegen. Die Datenbank erst nach redaktioneller Freigabe ändern (Vier-Augen-Prinzip).
+
 - [ ] **Münchner Stadtgesellschaften bei FragDenStaat ergänzen.** Für alle 19 [direkt vollständig städtischen GmbHs und gGmbHs](https://stadt.muenchen.de/infos/unternehmensbeteiligungen.html) soll es ein eigenes Profil geben. [Stadtwerke München](https://fragdenstaat.de/behoerde/17414/stadtwerke-munchen-swm/) und [Münchner Wohnen](https://fragdenstaat.de/behoerde/52062/muenchener-wohnen/) haben eins; für die München Klinik sind bisher nur Standortprofile bestätigt. MGH und die Betriebsgesellschaft des Deutschen Theaters sind schon vorgeschlagen.
 
 - [ ] **Münchner Informationsfreiheitssatzung in Betriebsregeln zuordnen.** Stadtverwaltung, Eigenbetriebe und GmbHs bzw. gGmbHs mit der Stadt als direkter Alleingesellschafterin prüfen. Die [Münchner Satzung](https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/38/version1/0.html) als eigene Transparenzvorschrift führen, nicht als Bundes-IFG.
