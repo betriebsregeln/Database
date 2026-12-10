@@ -64,6 +64,16 @@ class NeueRegelnTest(unittest.TestCase):
             f"fundstelle: '{fundstelle}', weitere_fundstellen: [https://example.org/behörde]}}]\n"
         ))
 
+    def test_pr_generiert_json_mit_transkriptionspruefdatum(self):
+        self.rule(extra="haupttext_status: transkribiert\noriginal: https://example.org/regel.pdf\n"
+                        "transkription: {zuletzt_geprueft_am: '2026-12-10'}\n")
+        result = app.pruefen(self.root, self.base)
+        self.assertIn("2026-12-10", str(result))
+        self.rule(extra="haupttext_status: nur_original\noriginal: https://example.org/regel.pdf\n"
+                        "transkription: {zuletzt_geprueft_am: '2026-12-10'}\n")
+        with self.assertRaisesRegex(app.Formatfehler, "vollständig"):
+            app.pruefen(self.root, self.base)
+
     def test_unbekannte_neue_felder_in_regel(self):
         for contents, key in [
             ("extra_feld: null\n", "extra_feld"),

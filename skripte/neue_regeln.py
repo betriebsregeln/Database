@@ -808,8 +808,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
                 result.update(vorhandene_dateien(root, base, folder, members, prior[folder]))
             md = folder / "dokument.md"
             if md in changed:
-                meta, text = lesen_md(lesen(root, md))
-                transkriptionsdatum_pruefen(meta, text)
+                meta, marker = lesen_md(lesen(root, md))
+                transkriptionsdatum_pruefen(meta, body_markdown(marker))
                 old = old_for_fields = {}
                 if md in prior.get(folder, ()):
                     try:
