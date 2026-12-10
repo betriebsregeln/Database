@@ -1,0 +1,29 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?item ?direct ?hqde ?de ?en ?fds ?closed ?typed ?form ?other ?notEntity ?nonCompany ?hqOutside WHERE {
+ { SELECT DISTINCT ?item WHERE {
+  { VALUES ?root { wd:Q4830453 wd:Q783794 } ?item wdt:P31/wdt:P279* ?root . }
+  { { ?item wdt:P17 wd:Q183 . } UNION { ?item wdt:P159 ?loc1 . ?loc1 wdt:P131* ?state1 . ?state1 wdt:P31 wd:Q1221156 . } }
+ } }
+ BIND(EXISTS { ?item wdt:P17 wd:Q183 } AS ?direct)
+ BIND(EXISTS { ?item wdt:P159 ?loc . ?loc wdt:P131* ?state . ?state wdt:P31 wd:Q1221156 . } AS ?hqde)
+ BIND(EXISTS { { ?item wdt:P31/wdt:P279* wd:Q6881511 . } UNION { ?item wdt:P31/wdt:P279* wd:Q17990971 . } } AS ?typed)
+ BIND(EXISTS { ?item wdt:P1454 ?legal . } AS ?form)
+ BIND(EXISTS { ?item wdt:P17 ?otherCountry . FILTER(?otherCountry != wd:Q183) } AS ?other)
+ BIND(EXISTS {
+  VALUES ?excluded { wd:Q811979 wd:Q17334923 wd:Q5 wd:Q4167410 wd:Q18616576 wd:Q1656682 }
+  ?item wdt:P31/wdt:P279* ?excluded .
+ } AS ?notEntity)
+ BIND(EXISTS {
+  VALUES ?excluded { wd:Q3914 wd:Q33506 wd:Q7075 wd:Q327333 }
+  ?item wdt:P31/wdt:P279* ?excluded .
+ } AS ?nonCompany)
+ BIND(EXISTS {
+  ?item wdt:P159 ?locElse . ?locElse wdt:P131*/wdt:P17 ?countryElse . FILTER(?countryElse != wd:Q183) .
+ } AS ?hqOutside)
+ OPTIONAL { ?item rdfs:label ?de FILTER(LANG(?de)="de") }
+ OPTIONAL { ?item rdfs:label ?en FILTER(LANG(?en)="en") }
+ OPTIONAL { ?item wdt:P6744 ?fds }
+ OPTIONAL { ?item wdt:P576 ?closed }
+}
