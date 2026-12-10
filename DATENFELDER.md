@@ -2,27 +2,44 @@
 
 Diese Seite ist die Referenz für die Datenbank. [IMPORT.md](IMPORT.md) erklärt, wie neue Einträge aufgenommen werden. Wenn du nur ein Feld nachschlagen willst, starte hier:
 
-- [Grundregel: Belege pro Datenfeld](#grundregel-jeder-inhaltliche-wert-braucht-einen-beleg)
+- [Daten erfassen: Wert und Beleg](#daten-erfassen-wert-und-beleg)
 - [Regeltyp und Ablage](#betriebsregeln-ablage-und-regeltyp)
 - Regeln: [Quellen](#quelle-und-bereitstellung), [Geltung](#geltungsbereich-und-fassungsstand), [Volltext und Anlagen](#haupttext-transkription-und-anlagen)
 - [Stellen und Namenslisten](#stellen-und-namenslisten)
-- [Gruppen](#gruppen) und [Gruppenregeln](#gruppenregeln)
+- [Gruppen](#gruppen), [Gruppenregeln](#gruppenregeln) und [Geltung über Gruppen](#geltung-über-gruppen)
 - [Jedes Feld im Detail](#felder-im-detail-wert-und-format)
 - [Erlaubte Feldpfade für GitHub](#erlaubte-feldpfade-für-den-import)
 
-## Grundregel: Jeder inhaltliche Wert braucht einen Beleg
+## Daten erfassen: Wert und Beleg
 
-In der Redaktion sollen **Quelle (URL)**, **Abgerufen (Datum)** und **Bemerkung** direkt beim belegten Wert sichtbar sein. In Markdown bleibt `feldbelege` der gemeinsame Ort dafür. Das gilt für Regeln, Stellen, Gruppen und für jede Verknüpfung zwischen ihnen. Je Wert ist mindestens ein Beleg nötig; mehrere sind möglich. Eine Fundstelle darf mehrere Felder belegen, wenn sie alle Aussagen tatsächlich stützt.
+Ein **inhaltlicher Wert** sagt etwas über die Regel, Stelle oder Gruppe aus. Der **Beleg** zeigt, woher diese Angabe kommt. Das gilt auch für Verknüpfungen, etwa „diese Regel gilt für diese Gruppe“.
 
-| Angabe | Was kommt hinein? |
-| --- | --- |
-| Quelle (URL) | Öffentlicher Link zur konkreten Fundstelle, möglichst mit Seite, Absatz oder Nachrichtenanker. Bei FragDenStaat die Dokumentvorschau, nicht den Mediendownload verlinken. |
-| Abgerufen (Datum) | Tatsächlicher Abruf der Quelle im Format `JJJJ-MM-TT`. Nicht das Datum des Dokuments oder der Veröffentlichung. |
-| Bemerkung | Kurz erklären, wo und wie die Quelle den Wert stützt. Beim Titel etwa „Wortlaut auf dem Deckblatt“, beim aus dem Titel abgeleiteten Regeltyp etwa „Typ aus der Bezeichnung ‚Dienstvereinbarung‘ auf dem Deckblatt abgeleitet“. Titel und Typ getrennt belegen, wenn die Fundstellen oder Erklärungen verschieden sind. |
+### So wird ein Feld belegt
 
-**Was keine externe Quelle braucht:** Die eigene `dokument_id` wird intern vergeben. Das gilt entsprechend für die eigene `stellen_id` bzw. `gruppen_id` im jeweiligen Datensatz. Sobald eine dieser IDs eine **andere** Stelle, Gruppe oder Regel bezeichnet, muss diese Verknüpfung belegt sein. Die Action errechnet `art` einer Betriebsregel aus ihrem belegten `regeltyp`; dafür wird kein eigener Beleg angelegt. Belegfelder selbst brauchen keinen weiteren Beleg.
+| In der Redaktion | In Markdown | Was gehört hinein? |
+| --- | --- | --- |
+| Quelle (URL) | `feldbelege.fundstelle` | Öffentlicher Link zur konkreten Fundstelle. Bei FragDenStaat die Dokumentvorschau, nicht den Mediendownload, verwenden. |
+| Abgerufen (Datum) | `feldbelege.abrufdatum` | Tag, an dem die Quelle tatsächlich geprüft wurde (`JJJJ-MM-TT`). Nicht das Datum des Dokuments. |
+| Bemerkung | `feldbelege.bemerkung` | Kurze Erklärung, wie die Quelle den Wert stützt, z. B. „Wortlaut auf dem Deckblatt“. |
+| Beleg gilt für | `feldbelege.felder` | Die konkreten Felder, die diese Quelle stützt, z. B. `titel`. |
 
-Im aktuellen Import werden Fundstelle und Abrufdatum für neue oder geänderte Werte bereits geprüft. Die einheitliche Bemerkung im Beleg (`feldbelege.bemerkung`) ist hier als Ziel beschrieben; sie ist noch kein zugelassener Feldpfad und wird von der Action noch nicht verlangt. Unveränderte Altwerte werden nicht ohne Quellenprüfung nachgetragen.
+**Kleines YAML-Beispiel:** Der Titel wird vom Deckblatt übernommen. URL und Werte sind frei erfunden.
+
+```yaml
+dokument_id: r900001
+titel: "Dienstvereinbarung zur mobilen Arbeit"
+feldbelege:
+  - felder: [titel]
+    fundstelle: https://example.org/mobile-arbeit.pdf#page=1
+    abrufdatum: '2026-12-10'
+    bemerkung: "Wortlaut auf dem Deckblatt."
+```
+
+- **Mindestens ein Beleg pro inhaltlichem Wert.** Eine Quelle darf mehrere Felder belegen, wenn sie alle Aussagen tatsächlich stützt. Eine unklare Angabe bleibt offen oder ein redaktioneller Vorschlag. Die GitHub Action prüft neue und geänderte Werte. Unveränderte Altwerte werden nicht auf Vorrat nachbelegt.
+- **Was keinen eigenen Beleg braucht:** die eigene `dokument_id`, entsprechend die eigene `stellen_id` oder `gruppen_id`, und technisch erzeugte Werte. Insbesondere wird `art` einer Betriebsregel aus ihrem belegten `regeltyp` errechnet. Eine ID, die auf einen **anderen** Datensatz verweist, ist dagegen eine inhaltliche Angabe.
+- **Was ein Beleg nicht beweist:** Eine Titelliste kann einen Titel belegen, aber nicht automatisch den Geltungsbereich oder die heutige Gültigkeit. Ein Link allein sagt auch nicht, welche Stelle das Dokument bereitgestellt hat.
+
+Wenn ein Regeltyp aus dem Titel hervorgeht, gehört das in die Bemerkung, etwa „Typ aus der Bezeichnung ‚Dienstvereinbarung‘ auf dem Deckblatt abgeleitet“. Unterscheidet sich die Begründung je Wert, werden getrennte Belege erfasst, auch wenn sie dieselbe URL verwenden.
 
 ## Vier Fragen zu einer Regel
 
@@ -31,7 +48,7 @@ Im aktuellen Import werden Fundstelle und Abrufdatum für neue oder geänderte W
 | Welche Stelle hat den Titel oder die Fassung bereitgestellt? | `bereitgestellt_von` | Dass die Regel dort gilt. |
 | Wo ist der Titel belegt? | `titelquelle` | Dass die konkrete Fassung öffentlich lesbar ist. |
 | Wo ist die konkrete Fassung lesbar? | `original`; ohne Original ggf. `freigabequelle` für den öffentlichen Vorgang | Dass die Fassung heute noch gilt. |
-| Für welche Stelle gilt die Fassung laut Beleg? | `gilt_fuer` | Dass jede nachgeordnete Stelle oder jede Beschäftigtengruppe erfasst ist. |
+| Für welche Gruppen gilt die Fassung laut Beleg? | `gilt_fuer` | Dass alle Beschäftigten einer zugeordneten Stelle erfasst sind. |
 
 Ob ein Haupttext transkribiert wurde, steht separat in `haupttext_status`. Wann der Originalwortlaut zuletzt vollständig abgeglichen wurde, steht in `transkription.zuletzt_geprueft_am`.
 
@@ -82,7 +99,7 @@ Bei `regeltyp_sicherheit: sicher` verlangt die GitHub-Prüfung für neue oder in
 
 | Feld | Inhalt |
 | --- | --- |
-| `gilt_fuer` | Mindestens eine belegte Regel-Stellen-Zuordnung pro Regel. Bei neuen Regeln und Änderungen von `gilt_fuer` prüft die Action die Zuordnungen; unbearbeitete Altzuordnungen werden nicht nachträglich gefüllt. Pro Stelle: interne `stellen_id` (z. B. `bs62`), `begruendung`, eine Pflicht-URL in `fundstelle` und bei Bedarf weitere eindeutige URLs als Liste `weitere_fundstellen`. Die Belege müssen zusammen zeigen, dass die konkrete Fassung für die Stelle (oder den in der Begründung genannten Teil) gilt. Bereitstellung, bloße Titelnennung, Regeltyp und Organisationsbaum reichen nicht. Ohne Geltungsbeleg bleibt die Zuordnung offen und die Regel zunächst ein redaktioneller Vorschlag. Die Quellstelle bleibt unter `bereitgestellt_von` und `titelquelle`. |
+| `gilt_fuer` | Ein Geltungsbereich mit einer oder mehreren belegten Gruppen (`gruppen`) und optional belegten Ausnahmen (`ausgenommen`). Nur `g…`-IDs. Quellen und Angaben zum Umfang stehen in `feldbelege`. Ohne nachvollziehbaren Geltungsbeleg bleibt die Regel ein redaktioneller Vorschlag. |
 | `inkrafttreten`, `gueltig_bis` | Beginn und Ende der Geltung, wie im Dokument oder einer ausdrücklichen Aufhebungs-/Ablösungsregel angegeben. Datum im Format `JJJJ-MM-TT`. Ist kein genaues Datum belegt, Feld weglassen; ein leeres Ende bedeutet nicht „unbefristet“. Nicht aus Unterzeichnung, PDF-Stand oder Abrufdatum ableiten. |
 | `geltung_bestaetigt_am`, `geltung_bestaetigt_quelle` | Datum einer ausdrücklichen Bestätigung der Geltung dieser Fassung und öffentlicher Link zur konkreten Bestätigung. Beide Felder zusammen erfassen. Nicht mit Inkrafttreten, Abrufdatum oder Titelquelle verwechseln. |
 
@@ -222,35 +239,45 @@ anfrage_reaktionen:
 | `name` | Belegter Name der Gruppe; für eine Geltungsgruppe eine verständliche Bezeichnung, die den belegten Umfang nicht erweitert. |
 | `art` | `arbeitgeber`, `gewerkschaftsgliederung`, `geltungsgruppe`, `organisationseinheit`, `personalvertretung` oder `gemeinschaft` (eine eigenständig auftretende Gemeinschaft ohne eigenen Stellen-Datensatz). Dieses Feld ist nicht die Ablagekategorie einer Betriebsregel. |
 | `quellen` | Liste mit mindestens einer öffentlichen URL, die die Gruppe oder ihre im Dokument beschriebene Rolle belegt. |
-| `uebergeordnet_stellen_id` | Optionaler Verweis auf eine vorhandene `bs…`-ID, wenn die Zugehörigkeit belegt ist. Keine Geltungszuordnung. |
+| `stellen_ids` | Optionale Liste vorhandener `bs…`-IDs. Jede Beziehung wird an der Gruppe belegt. Sie dient der Anzeige, nicht als zusätzlicher Nachweis der Regelgeltung. |
 
 **Verhandlung und Geltung sind getrennt.** Eine Vertragspartei oder ihre Vertretung kann im Abschnitt „Verhandlungspartner“ verlinkt werden. Der „Geltungsbereich“ verweist dagegen auf die tatsächlich erfasste Gruppe und übernimmt Bedingungen und Ausnahmen aus der konkreten Fassung. Beispiel: Bei [BACom II](Vereinbarungen/r1709/dokument.md#2-geltungsbereich) erfasst [g4](Gruppen/g4.md) Beschäftigte nur, soweit sie BACom II oder seine Fachverfahren für ihre Aufgaben nutzen; daraus folgt keine pauschale Zuordnung aller Hamburger Dienststellen.
 
-**Heute:** Gruppen stehen in eigenen Markdown-Dateien und sind im Regeltext verlinkt. `gilt_fuer.stellen_id` akzeptiert im aktuellen Import weiterhin ausschließlich `bs…`-IDs. Gruppendateien werden gegen die [erlaubten Gruppenfelder](#feldpfade-gruppe) geprüft.
+### Geltung über Gruppen
 
-### Zielmodell: Geltung über Gruppen
+| Wo? | Was wird gespeichert und belegt? |
+| --- | --- |
+| Regel | `gilt_fuer.gruppen`: eine oder mehrere eingeschlossene Gruppen. `gilt_fuer.ausgenommen`: ausdrücklich ausgenommene Gruppen, falls vorhanden. Beide Listen enthalten nur `g…`-IDs. Beleg ist der Geltungssatz der konkreten Fassung. |
+| Gruppe | `stellen_ids`: die zugehörigen Stellen (`bs…`). Eine Gruppe kann mehreren Stellen zugeordnet sein; eine Stelle kann in mehreren Gruppen vorkommen. Jede Beziehung wird an der Gruppe belegt, nicht in der Regel wiederholt. |
+| Website | Zeigt die Regel bei den Stellen der **eingeschlossenen** Gruppen, je Stelle nur einmal. Die Anzeige nennt den belegten Umfang und die Ausnahmen. Daraus folgt keine Geltung für alle Beschäftigten einer Stelle oder für ihre Tochterunternehmen. |
 
-Eine Regel hat **einen Geltungsbereich**. Er enthält eine oder mehrere eingeschlossene Gruppen und bei Bedarf ausdrücklich ausgenommene Gruppen. In diesem Zielmodell stehen unter `gilt_fuer` nur `g…`-IDs, keine Stellen-IDs. Bei Gruppen sind mehrere Stellen möglich, und eine Stelle kann mehreren Gruppen zugeordnet sein. Die Beziehung wird nur an der Gruppe gepflegt.
+#### Durchgehendes Beispiel: Beschäftigte bei BMW, ohne Auszubildende
 
-Schematisches Beispiel mit erfundenen IDs. Die Feldnamen in diesem Beispiel sind **noch keine Importfreigabe**:
+Die folgenden beiden **Ausschnitte** zeigen das Format. IDs, Links und Geltung sind nur ein Beispiel, keine Aussage über eine tatsächliche BMW-Vereinbarung.
 
 ```yaml
 # In der Regel
 gilt_fuer:
   gruppen: [g12]      # Beschäftigte bei BMW
   ausgenommen: [g13]  # Auszubildende bei BMW
+feldbelege:
+  - felder: ['gilt_fuer.gruppen[1]', 'gilt_fuer.ausgenommen[1]']
+    fundstelle: https://example.org/mobile-arbeit.pdf#page=2
+    abrufdatum: '2026-12-10'
+    bemerkung: "Der Geltungsabschnitt nennt Beschäftigte bei BMW und schließt Auszubildende aus."
 ```
 
 ```yaml
-# In der Gruppe g12
+# In Gruppen/g12.md
 stellen_ids: [bs123]  # BMW
+feldbelege:
+  - felder: ['stellen_ids[1]']
+    fundstelle: https://example.org/mobile-arbeit.pdf#page=2
+    abrufdatum: '2026-12-10'
+    bemerkung: "Der Abschnitt ordnet die genannte Beschäftigtengruppe der BMW AG zu."
 ```
 
-1. **Die Regel belegt ihren Geltungsbereich.** Jede Aufnahme und jede Ausnahme braucht einen Beleg zur konkreten Fassung. Wenn dieselbe Passage beides stützt, kann ein Beleg beide Einträge abdecken. Eine Quelle zur Bereitstellung reicht dafür nicht.
-2. **Die Gruppe belegt jede Stellenzuordnung.** Die Website folgt den Verknüpfungen der eingeschlossenen Gruppen und zeigt die Regel auf den zugeordneten Stellenseiten. Bei mehreren Wegen erscheint sie dort nur einmal, mit dem belegten Umfang und den Ausnahmen. Dass eine Regel auf einer Stellenseite erscheint, bedeutet nicht, dass sie für alle Beschäftigten oder für Tochterunternehmen gilt.
-3. **Typ ist nicht Zielgruppe.** `ist_eine` aus Wikidata kann für Filter wie „Unternehmen“ verwendet werden. Es ist kein Beleg dafür, wer von einer Regel erfasst ist.
-
-Für den ersten Test reichen direkte Gruppen- und Stellenverknüpfungen. Verschachtelte Gruppen und ein Verweis auf den Geltungsbereich einer konkreten Fassung einer anderen Regel sind mögliche spätere Erweiterungen, keine automatische Vererbung. Altdaten und bestehende Anzeigen bleiben bis zur getrennten Umstellung erhalten. Erst Schema, Validator und Website vorbereiten, dann belegte Zuordnungen einzeln migrieren.
+Die Ausnahme `g13` ist ein eigener Gruppendatensatz. Sie schränkt **diese** Regel ein, ohne die Beschäftigtengruppe für andere Regeln neu zu definieren. Wikidata `ist_eine` klassifiziert die Stelle (z. B. „Unternehmen“), belegt aber weder diese Gruppenbeziehung noch die Regelgeltung.
 
 ## Gruppenregeln
 
@@ -285,6 +312,7 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `feldbelege.felder` | Liste konkreter Feldpfade; Listenpositionen ab 1, keine Platzhalter. Betroffene konkrete YAML-Pfade; jeder Pfad muss auf den belegten Wert zeigen. |
 | `feldbelege.fundstelle` | Öffentliche HTTP(S)-URL. Öffentlicher Link zur genauen Fundstelle, möglichst mit Seite oder Nachricht. |
 | `feldbelege.abrufdatum` | Tatsächliches Abrufdatum als Text `JJJJ-MM-TT`. Tatsächlicher Abruf der Fundstelle, nicht Datum ihrer Veröffentlichung. |
+| `feldbelege.bemerkung` | Kurze, nicht leere Erklärung, wie die Fundstelle den Wert stützt. |
 | `dokument_id` | Text: `r…` bei Betriebsregeln, `gr…` bei Gruppenregeln. Pflicht; muss dem Ordnernamen entsprechen. Interne r-Kennung; mit Ordnernamen und repo-weitem Index abgleichen. |
 | `titel` | Wortlaut des Titels; am Dokumentkopf oder an der konkreten Namensliste prüfen. |
 | `sprache` | Sprachcode; aus der Sprache des Dokuments, nicht aus der Website-Sprache bestimmen. |
@@ -305,10 +333,8 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `titelquelle.listenposition` | Position des Eintrags; die Nummer in der ursprünglichen Namensliste prüfen. |
 | `titelquelle.stand` | Stand der Titelquelle; aus der Liste oder Veröffentlichung, nicht vom Abrufdatum übernehmen. |
 | `titelquelle.stelle` | Stelle laut Titelquelle; den dort genannten Bezug prüfen. |
-| `gilt_fuer.stellen_id` | Text: `bs…` einer vorhandenen Stelle. Für neue Regeln mindestens eine belegte Zuordnung. Interne ID der betroffenen Stelle; Geltungswortlaut und Identität gemeinsam prüfen. |
-| `gilt_fuer.begruendung` | Begründung des belegten Umfangs; Bedingungen und Ausnahmen erhalten. |
-| `gilt_fuer.fundstelle` | Öffentliche HTTP(S)-URL. Für jede erfasste Zuordnung Pflicht. Erster verpflichtender Link zum Geltungsbeleg; nicht bloß zur Bereitstellung. |
-| `gilt_fuer.weitere_fundstellen` | Optionale Liste zusätzlicher öffentlicher URLs. Weitere Geltungsbelege; anzeigen, welche Teilbehauptung jede Quelle stützt. |
+| `gilt_fuer.gruppen` | Nicht leere Liste eindeutiger IDs vorhandener Gruppen (`g…`). Jede Aufnahme anhand des Geltungssatzes belegen. |
+| `gilt_fuer.ausgenommen` | Optionale Liste eindeutiger IDs vorhandener Gruppen (`g…`). Jede Ausnahme muss aus der Fassung hervorgehen. |
 | `haupttext_status` | `nur_titel`, `nur_original`, `teilweise_transkribiert` oder `transkribiert`. Verfügbarkeit des Haupttexts; Titel, Original, Teil- und Volltranskription auseinanderhalten. |
 | `original` | Öffentliches Original; konkrete Fassung öffnen, bei FragDenStaat Vorschau statt Download. |
 | `original_status` | Bei Betriebsregeln `nur_verlinkt` oder `nur_vorgang`; bei Gruppenregeln `nur_verlinkt`. Status des Originallinks; konkrete Fassung und bloßen Vorgang unterscheiden. |
@@ -375,6 +401,7 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `feldbelege.felder` | Liste konkreter Feldpfade; Listenpositionen ab 1, keine Platzhalter. Betroffene konkrete YAML-Pfade; jeder Pfad muss auf den belegten Wert zeigen. |
 | `feldbelege.fundstelle` | Öffentliche HTTP(S)-URL. Öffentlicher Link zur genauen Fundstelle, möglichst mit Seite oder Nachricht. |
 | `feldbelege.abrufdatum` | Tatsächliches Abrufdatum als Text `JJJJ-MM-TT`. Tatsächlicher Abruf der Fundstelle, nicht Datum ihrer Veröffentlichung. |
+| `feldbelege.bemerkung` | Kurze, nicht leere Erklärung, wie die Fundstelle den Wert stützt. |
 | `stellen_id` | Text: interne Kennung `bs…`; keine externe ID. Interne bs-Kennung; zum Dateinamen und Stellendatensatz abgleichen. |
 | `name` | Name der Stelle; offizielles Profil und gegebenenfalls Namensänderung prüfen. |
 | `zustaendigkeit` | Zuständigkeit laut Behördenverzeichnis; nicht aus dem Namen oder Sitz ableiten. |
@@ -416,11 +443,12 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `feldbelege.felder` | Liste konkreter Feldpfade; Listenpositionen ab 1, keine Platzhalter. Betroffene konkrete YAML-Pfade; jeder Pfad muss auf den belegten Wert zeigen. |
 | `feldbelege.fundstelle` | Öffentliche HTTP(S)-URL. Öffentlicher Link zur genauen Fundstelle, möglichst mit Seite oder Nachricht. |
 | `feldbelege.abrufdatum` | Tatsächliches Abrufdatum als Text `JJJJ-MM-TT`. Tatsächlicher Abruf der Fundstelle, nicht Datum ihrer Veröffentlichung. |
+| `feldbelege.bemerkung` | Kurze, nicht leere Erklärung, wie die Fundstelle den Wert stützt. |
 | `gruppen_id` | Text: interne Kennung `g…`; bei Gruppenregeln Verweis auf eine vorhandene Gruppe. Interne g-Kennung; mit Dateinamen abgleichen. |
 | `name` | Belegter Gruppenname; bei Geltungsgruppen den erfassten Personenkreis nicht ausweiten. |
 | `art` | Gruppenart; mit Rolle oder Funktion im Beleg abgleichen. |
 | `quellen` | Liste öffentlicher URLs. Öffentliche Quellen für Gruppe und Rolle. |
-| `uebergeordnet_stellen_id` | Belegte Zugehörigkeit zu einer vorhandenen Stelle; keine Geltung ableiten. |
+| `stellen_ids` | Liste eindeutiger `bs…`-IDs; jede Gruppen-Stellen-Zuordnung einzeln belegen. |
 
 ### Gruppenregel
 
@@ -435,6 +463,7 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `feldbelege.felder` | Liste konkreter Feldpfade; Listenpositionen ab 1, keine Platzhalter. Betroffene konkrete YAML-Pfade; jeder Pfad muss auf den belegten Wert zeigen. |
 | `feldbelege.fundstelle` | Öffentliche HTTP(S)-URL. Öffentlicher Link zur genauen Fundstelle, möglichst mit Seite oder Nachricht. |
 | `feldbelege.abrufdatum` | Tatsächliches Abrufdatum als Text `JJJJ-MM-TT`. Tatsächlicher Abruf der Fundstelle, nicht Datum ihrer Veröffentlichung. |
+| `feldbelege.bemerkung` | Kurze, nicht leere Erklärung, wie die Fundstelle den Wert stützt. |
 
 ### JSON-Hülle
 
@@ -453,7 +482,7 @@ Ein Punkt trennt verschachtelte Felder. `*` steht in den Namenslisten für einen
 
 ### Belegpflicht je Datenfeld
 
-Jeder neue oder geänderte inhaltliche YAML-Wert in einer Betriebsregel, Stelle, Gruppe oder Gruppenregel braucht eine öffentlich zugängliche **Fundstelle** und das tatsächliche **Abrufdatum** (`JJJJ-MM-TT`). Ein Beleg kann mehrere Felder abdecken, aber nur, wenn die Fundstelle jede dieser Angaben tatsächlich stützt. Pro Feld sind mehrere Belege möglich. Die Action prüft Zuordnung, URL-Format und Datum; ob die Quelle den Inhalt tatsächlich belegt, prüft die Redaktion.
+Jeder neue oder geänderte inhaltliche YAML-Wert in einer Betriebsregel, Stelle, Gruppe oder Gruppenregel braucht eine öffentlich zugängliche **Fundstelle**, das tatsächliche **Abrufdatum** (`JJJJ-MM-TT`) und eine **Bemerkung**, die erklärt, wie der Wert belegt ist. Ein Beleg kann mehrere Felder abdecken, aber nur, wenn die Fundstelle jede dieser Angaben tatsächlich stützt. Pro Feld sind mehrere Belege möglich. Die Action prüft Zuordnung, URL-Format und Datum; ob die Quelle den Inhalt tatsächlich belegt, prüft die Redaktion.
 
 ```yaml
 ist_eine:
@@ -462,9 +491,10 @@ feldbelege:
   - felder: ['ist_eine[1]']
     fundstelle: https://www.wikidata.org/wiki/Q498251#P31
     abrufdatum: '2026-12-10'
+    bemerkung: "Der verlinkte Wikidata-Eintrag nennt diese Klasse unter P31."
 ```
 
-- Feldpfade sind konkret: verschachtelte Felder mit Punkt, Listenpositionen ab 1, beispielsweise `gilt_fuer[1].stellen_id`. Nach einer Umsortierung prüfen, dass die Belege noch zum richtigen Eintrag zeigen.
+- Feldpfade sind konkret: verschachtelte Felder mit Punkt, Listenpositionen ab 1, beispielsweise `gilt_fuer.gruppen[1]`. Nach einer Umsortierung prüfen, dass die Belege noch zum richtigen Eintrag zeigen.
 - Fehlende oder unbekannte Werte nicht erfinden. `null`, leere Listen und leere Objekte sind keine Aussagen. `false` und `0` sind dagegen Werte und brauchen einen Beleg.
 - Interne Kennungen (`dokument_id` bei Regeln, `stellen_id` bei Stellen, `gruppen_id` bei Gruppen, jeweils nur auf oberster Ebene), das bei Regeln erzeugte `art`, automatisch erzeugte Werte der Action und die Belege selbst brauchen keinen zusätzlichen Beleg. Externe IDs, verlinkte interne IDs und die Gruppenart sind inhaltliche Angaben.
 - Unveränderte Altwerte werden nicht auf Vorrat nachbelegt. Ein bereits belegter Wert darf nicht durch Entfernen seines letzten Belegs unbelegt werden. Bisherige fachspezifische Belegfelder bleiben vorerst erhalten: Die Belegpflicht ändert ihre Bedeutung nicht und fehlende Abrufdaten werden nicht ergänzt, ohne die Quelle tatsächlich zu prüfen.
@@ -474,11 +504,11 @@ feldbelege:
 
 | Feldpfade | Bedeutung |
 | --- | --- |
-| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum` | Einheitliche Fundstelle und Abrufdatum für konkret benannte Datenfelder. |
+| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum`, `feldbelege.bemerkung` | Fundstelle, Abrufdatum und Bemerkung für konkret benannte Datenfelder. |
 | `dokument_id`, `titel`, `sprache`, `art`, `website_dokument_id` | Kennung, Anzeige und Ablage; `art` wird bei neuen Regeln erzeugt. |
 | `regeltyp`, `regeltyp_sicherheit`, `regeltyp_beleg.quelle`, `regeltyp_beleg.art`, `regeltyp_beleg.rechtsgrundlage` | Typ und Beleg. |
 | `bereitgestellt_von`, `gruppen_id`, `titelquelle.url`, `titelquelle.art`, `titelquelle.bezeichnung`, `titelquelle.fragdenstaat_id`, `titelquelle.fundstelle`, `titelquelle.listenposition`, `titelquelle.stand`, `titelquelle.stelle` | Bereitstellende Stelle oder herausgebende Gruppe und Fundstelle zum Titel. |
-| `gilt_fuer.stellen_id`, `gilt_fuer.begruendung`, `gilt_fuer.fundstelle`, `gilt_fuer.weitere_fundstellen` | Belegte Zuordnung; Freitext zum belegten Umfang gehört in `begruendung`. |
+| `gilt_fuer.gruppen`, `gilt_fuer.ausgenommen` | Belegte Ein- und Ausschlüsse von Gruppen. |
 | `haupttext_status`, `original`, `original_status`, `original_abrufdatum`, `freigabequelle`, `online_recherche_am` | Verfügbarkeit, verlinktes Original und Recherchezeitpunkt. |
 | `quellenkandidaten.titel`, `quellenkandidaten.url`, `hinweis_zur_quelle` | Mögliche Fundstellen und Hinweise. |
 | `quellenmetadaten.portal`, `quellenmetadaten.externe_dokument_id`, `quellenmetadaten.normgeber`, `quellenmetadaten.aktenzeichen`, `quellenmetadaten.fundstelle`, `quellenmetadaten.fassung_vom`, `quellenmetadaten.fassung_gueltig_ab`, `quellenmetadaten.fassung_gueltig_bis` | Metadaten der amtlichen Fundstelle. |
@@ -495,7 +525,7 @@ feldbelege:
 
 | Feldpfade | Bedeutung |
 | --- | --- |
-| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum` | Einheitliche Fundstelle und Abrufdatum für konkret benannte Datenfelder. |
+| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum`, `feldbelege.bemerkung` | Fundstelle, Abrufdatum und Bemerkung für konkret benannte Datenfelder. |
 | `stellen_id`, `name`, `zustaendigkeit`, `fragdenstaat_id`, `wikidata_id`, `wikidata_kandidaten`, `ist_eine`, `zuordnung`, `zuletzt_abgeglichen` | Identität und Wikidata-Abgleich. |
 | `kontakt_url`, `tarif_gewerkschaften.stellen_id`, `tarif_gewerkschaften.bereich`, `tarif_gewerkschaften.quelle`, `tarif_gewerkschaften.stand` | Offizieller Kontakt und belegte Gewerkschaftszuordnung für Tarifauskünfte. |
 | `hat_regeltypen.regeltyp`, `hat_regeltypen.regeltyp_sicherheit`, `hat_regeltypen.quelle`, `hat_regeltypen.bemerkung` | Erfasste Regeltypen und ihre Belege. |
@@ -507,15 +537,15 @@ feldbelege:
 
 | Feldpfade | Bedeutung |
 | --- | --- |
-| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum` | Einheitliche Fundstelle und Abrufdatum für konkret benannte Datenfelder. |
-| `gruppen_id`, `name`, `art`, `quellen`, `uebergeordnet_stellen_id` | Kennung, Bezeichnung, Art, Belege und optionale Zugehörigkeit zu einer Stelle. |
+| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum`, `feldbelege.bemerkung` | Fundstelle, Abrufdatum und Bemerkung für konkret benannte Datenfelder. |
+| `gruppen_id`, `name`, `art`, `quellen`, `stellen_ids` | Kennung, Bezeichnung, Art, Belege und optionale Zugehörigkeit zu einer Stelle. |
 
 ### Feldpfade: Gruppenregel
 
 | Feldpfade | Bedeutung |
 | --- | --- |
 | `dokument_id`, `titel`, `regeltyp`, `gruppen_id`, `original`, `original_status` | Kennung, Typ, Herausgeber und öffentliches Original. |
-| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum` | Belege der inhaltlichen Felder. |
+| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum`, `feldbelege.bemerkung` | Belege der inhaltlichen Felder. |
 
 ### Feldpfade: JSON-Hülle
 
