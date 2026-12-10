@@ -1,6 +1,3 @@
-# Gruppenregeln
+# Gruppenregeln (Altbestand)
 
-Eigenständige Regelwerke von Gruppen. [Felder und Typen](../DATENFELDER.md#gruppenregeln). Die Originale sind verlinkt; aus der Herausgeberschaft wird keine Geltung abgeleitet.
-
-- [gr1: Vereinssatzung von chaos.jetzt](gr1/dokument.md)
-- [gr2: Code of Conduct von chaos.jetzt](gr2/dokument.md)
+Vorhandene `gr…`-Dokumente bleiben hier lesbar. Neue Satzungen und Verhaltenskodizes erhalten reguläre `r…`-IDs; siehe [Datenfelder](../DATENFELDER.md#regeln-mit-einer-gruppe-als-herausgeberin). Die herausgebende Gruppe ist kein Geltungsnachweis.

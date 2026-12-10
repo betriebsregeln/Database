@@ -22,15 +22,15 @@ Suche zuerst auf offiziellen Seiten und bei FragDenStaat nach dem Volltext und b
 
 ### GitHub-Prüfung für neue Regeln
 
-In einer neuen Regel müssen `dokument_id`, `titel`, `regeltyp`, `regeltyp_sicherheit` und entweder `bereitgestellt_von` oder `gruppen_id` stehen. Für `bereitgestellt_von` die interne BS-ID einer vorhandenen Stelle verwenden, z. B. `bs62`, nicht ihre FragDenStaat-ID. Für Regeln einer herausgebenden Gruppe stattdessen eine belegte `gruppen_id` aus `Gruppen/` angeben. Ohne eigenständigen Beleg keine Stelle oder Gruppe als Geltungsbereich eintragen. Die r-ID darf nur einmal im Repository vorkommen und muss zum Ordnernamen passen. `art` im Pull Request in **beiden** Formaten weglassen; die Action ergänzt das Feld vor dem Merge auf deinem PR-Branch anhand der Regeltyp-Tabelle in [DATENFELDER.md](DATENFELDER.md#werte-für-den-regeltyp). Bestehende Regeln ohne Änderung bleiben unangetastet.
+In einer neuen Regel müssen `dokument_id`, `titel`, `regeltyp`, `regeltyp_sicherheit` und entweder `bereitgestellt_von` oder `gruppen_id` stehen. Für `bereitgestellt_von` die interne BS-ID einer vorhandenen Stelle verwenden, z. B. `bs62`, nicht ihre FragDenStaat-ID. Für Regeln einer herausgebenden Gruppe stattdessen eine belegte `gruppen_id` aus `Gruppen/` angeben. Unter `gilt_fuer` muss mindestens eine belegte Gruppen-ID stehen; weder Herausgeberschaft noch Bereitstellung ersetzen diesen Beleg. Die r-ID darf nur einmal im Repository vorkommen und muss zum Ordnernamen passen. `art` im Pull Request in **beiden** Formaten weglassen; die Action ergänzt das Feld vor dem Merge auf deinem PR-Branch anhand der Regeltyp-Tabelle in [DATENFELDER.md](DATENFELDER.md#werte-für-den-regeltyp). Bestehende Regeln ohne Änderung bleiben unangetastet.
 
 Ein fehlgeschlagener Check blockiert einen Merge erst, wenn in GitHub **Neue Regeln prüfen** als erforderlicher Statuscheck für `main` eingerichtet ist. Die Action schreibt nicht auf `main`. Neue Regeln bitte auf einem separaten Branch in diesem Repository anlegen. PRs aus Forks werden nicht automatisch beschrieben. Bei weiteren Änderungen nach einem Bot-Commit nur die Markdown-Datei bearbeiten. Das vom Bot erzeugte `art` darf stehen bleiben.
 
 ### Was der PR-Check bei einer belegten Zuordnung macht
 
-1. **Regel prüfen:** Bei einer neuen oder geänderten `gilt_fuer`-Zuordnung prüft die Action, ob der Regeltyp `sicher` und belegt ist. Die Zuordnung braucht eine interne Stellen-ID (`bs…`), eine Begründung und mindestens einen HTTP(S)-Link in `fundstelle`. Weitere Belege gehören nach `weitere_fundstellen`. Wird ein Typ neu auf `sicher` gesetzt, werden auch seine schon belegten Zuordnungen berücksichtigt.
-2. **Stelle ergänzen:** Die FragDenStaat-ID muss zu genau einer Datei unter `Stellen/` passen. Fehlt der Regeltyp in `hat_regeltypen`, ergänzt die Action ihn als `sicher` mit der Fundstelle und einem Verweis auf die Betriebsregel. Eine vorhandene Einstufung oder Quelle wird nicht überschrieben. Fehlt der Namenslisten-Eintrag, ergänzt die Action den Typ im passenden Bündel bzw. legt die Liste an. Das ist **kein** Nachweis, dass alle Titel bekannt sind, und löst keine Anfrage aus.
-3. **Ergebnis erneut prüfen:** Die erzeugte Stellen-Datei durchläuft denselben Stellen-Check wie eine von Hand geänderte Datei. Erst danach schreibt der Bot die Änderungen zusammen mit den abgeleiteten Regeldateien auf den PR-Branch. Mehrdeutige Ziele oder ein gleichzeitiges Entfernen desselben Typs bzw. Namenslisten-Eintrags blockieren den Check. Der Bot schreibt nicht auf `main`.
+1. **Geltung prüfen:** Die Action prüft Gruppen-IDs und die Belege zum Ein- und Ausschluss. Eine ausgenommene Gruppe muss eine Teilgruppe mindestens einer eingeschlossenen Gruppe sein. Sie darf nicht gleichzeitig ausdrücklich eingeschlossen sein.
+2. **Stellen ableiten:** Eine Gruppen-Stellen-Zuordnung steht nur an der Gruppe. Eine zugeordnete Stelle beweist nicht, dass die Regel für ihre gesamte Belegschaft gilt. Ein vorhandener Regeltyp oder Namenslistenstand wird durch die bloße Anzeige einer Regel nicht überschrieben.
+3. **Prüfergebnis festhalten:** Dokumentation und Prüfcode bestimmen die erlaubte Struktur. Die Redaktion prüft, ob die Belege den konkreten Geltungsumfang tatsächlich zeigen.
 
 Der Check beurteilt das Datenformat, nicht den Inhalt eines Belegs. Die Redaktion prüft weiterhin, ob die Fundstellen die Geltung wirklich belegen. Unveränderte Altzuordnungen werden nicht nachträglich aufgefüllt; beim Entfernen einer Zuordnung werden keine Regeltypen automatisch gelöscht.
 
@@ -90,11 +90,11 @@ anfragen:
 - Titel ohne Volltext zählen nicht als öffentlich lesbare Betriebsregeln oder Transkriptionen. Haupttext- und Anlagenstatus getrennt auswerten. [r4](Vereinbarungen/r4/dokument.md) zeigt einen transkribierten Haupttext, drei transkribierte Anlagen, einen verlinkten Vordruck und eine fehlende Anlage.
 - Für die spätere Website gilt: Originalvorschau zuerst, Anfragen je Hauptdokument oder Anlage standardmäßig eingeklappt. Bestehende URLs erhalten. Bei einem Fehler den letzten gültigen Stand nicht überschreiben.
 
-## Geltung je Stelle belegen
+## Geltung über Gruppen belegen
 
-Neue Regeln brauchen mindestens eine belegte Stelle unter `gilt_fuer`. Die Stelle muss über ihre interne `stellen_id` im Repository eindeutig vorhanden sein. Ein FragDenStaat-Profil ist dafür nicht nötig. `bereitgestellt_von` allein genügt nicht. Bei einer offenen Zuordnung bleibt der Fund ein entsprechend gekennzeichneter Vorschlag. Jeder Eintrag unter `gilt_fuer` braucht mindestens eine konkrete Fundstelle. Wenn z. B. das Original den Geltungsbereich beschreibt und eine zweite Quelle die Nutzung durch die Stelle belegt, beide URLs an derselben Zuordnung hinterlegen. Ohne ausreichenden Beleg keine Zuordnung eintragen. Das Format steht in [DATENFELDER.md](DATENFELDER.md).
+In `gilt_fuer` und dem optionalen `gilt_nicht_fuer` stehen nur Gruppen-IDs. Belege gehören zu den einzelnen Einträgen in `feldbelege`: Fundstelle, Abrufdatum und Bemerkung. Die Zuordnung einer Gruppe zu Stellen oder zu ihrer Obergruppe wird getrennt im Gruppendatensatz belegt. Ohne ausreichend belegte Geltung bleibt der Fund ein Vorschlag. Das genaue Format und ein Beispiel stehen in [DATENFELDER.md](DATENFELDER.md#geltung-über-gruppen).
 
-Wenn ein Commit `gilt_fuer` ergänzt oder korrigiert, sollen in der Commit-Nachricht die betroffenen Stellendateien auf GitHub verlinkt werden, soweit die Zuordnung zur `bs`-ID eindeutig ist. Bei mehreren Zuordnungen je Regel die Stellen gesammelt auflisten. Diese Links helfen bei der Prüfung, ersetzen aber keine Quellen im Datensatz.
+Wenn ein Commit die Geltung ändert, bei eindeutig zuordenbaren Stellen nach Möglichkeit die betroffenen Stellendateien auf GitHub verlinken. Diese Links helfen bei der Prüfung, ersetzen aber keine Quellen im Datensatz.
 
 ## Prüfdatum für Transkriptionen
 
