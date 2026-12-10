@@ -58,6 +58,8 @@ Die GitHub-Prüfung verlangt den Beleg für neue oder in ihrer Einstufung bzw. B
 | `fragdenstaat_id`, `wikidata_id` | Numerische FragDenStaat-ID und eindeutige Wikidata-Q-ID. Fehlt ein eindeutiger Treffer, bleibt die Wikidata-ID leer. |
 | `ist_eine` | Optionale redaktionelle Liste eindeutiger Wikidata-Q-IDs für die Art der Stelle, z. B. `Q99935030` (Oberste Bundesbehörde). Sie wird nicht nach Wikidata zurückgeschrieben. Die Redaktion zeigt direkt aus Wikidata gelesene P31-Klassen getrennt an; der wöchentliche Abgleich speichert sie nur im Datenzweig `wikidata-klassen`. Weder manuelle noch synchronisierte Klassen belegen einen Regeltyp, eine Namensliste oder die Geltung einer Regel. |
 | `zuordnung`, `zuletzt_abgeglichen` | Ergebnis und Datum des Wikidata-Abgleichs. |
+| `kontakt_url` | Optionaler offizieller Kontakt oder Tarifauskunft der Stelle (öffentliche HTTPS-Seite). Kein Ersatz für ein FragDenStaat-Profil. |
+| `tarif_gewerkschaften` | Optionale Liste belegter Anlaufstellen für Tarifauskünfte. Pro Eintrag: `stellen_id` der Gewerkschaft als eigener Stellendatensatz, `bereich` (Betrieb, Region oder Beschäftigtengruppe), `quelle` (öffentlicher HTTPS-Beleg) und optional `stand` (`JJJJ-MM-TT`). Kein Verweis auf Mitgliedschaft, Eigentum oder Geltung eines bestimmten Tarifvertrags. Mehrere Einträge möglich. |
 | `namenslisten` | Objekt mit einer Zeile pro Namensliste. Jede Liste braucht `regeltypen` mit mindestens einem Regeltyp. `nachweise` ordnet Quellen und Stand einzelnen erfassten Regeltypen zu. Keine einzelnen Dokumenttitel speichern. |
 | `anfrage_reaktionen` | Optional. Liste öffentlicher FragDenStaat-Anfragen mit `anfrage_url` und festen `reaktionen`. Im öffentlichen Markdown lesbar, auf Betriebsregeln.org nicht angezeigt. Nur ohne Anmeldung belegte Reaktionen aufnehmen. |
 | `transparenzvorschriften` | Von FragDenStaat für diese Stelle hinterlegte Rechtsgrundlagen für Informationsanfragen. Keine Zuordnung nur nach Bund oder Bundesland und keine Aussage dazu, ob im Einzelfall ein Anspruch besteht. Fehlt der Block, wurde die Stelle noch nicht abgeglichen. |
@@ -178,6 +180,7 @@ in dieser Datei auf `main`.
 | Feldpfade | Bedeutung |
 | --- | --- |
 | `stellen_id`, `name`, `zustaendigkeit`, `fragdenstaat_id`, `wikidata_id`, `wikidata_kandidaten`, `ist_eine`, `zuordnung`, `zuletzt_abgeglichen` | Identität und Wikidata-Abgleich. |
+| `kontakt_url`, `tarif_gewerkschaften.stellen_id`, `tarif_gewerkschaften.bereich`, `tarif_gewerkschaften.quelle`, `tarif_gewerkschaften.stand` | Offizieller Kontakt und belegte Gewerkschaftszuordnung für Tarifauskünfte. |
 | `hat_regeltypen.regeltyp`, `hat_regeltypen.regeltyp_sicherheit`, `hat_regeltypen.quelle`, `hat_regeltypen.bemerkung` | Erfasste Regeltypen und ihre Belege. |
 | `namenslisten.*.regeltypen`, `namenslisten.*.anfrage_url`, `namenslisten.*.alte_anfragen`, `namenslisten.*.nachweise.*.alle_titel_bekannt`, `namenslisten.*.nachweise.*.bekannt_seit`, `namenslisten.*.nachweise.*.quelle`, `namenslisten.*.nachweise.*.bemerkung` | Namenslisten und Belege je Typ. |
 | `anfrage_reaktionen.anfrage_url`, `anfrage_reaktionen.reaktionen` | Öffentliche Reaktion zur jeweiligen Anfrage. |
