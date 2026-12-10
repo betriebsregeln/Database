@@ -46,6 +46,17 @@ Die Website ergänzt die beim Regeltyp der Stelle **belegt** hinterlegten weiter
 | `gilt_nicht_fuer.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | `gilt_nicht_fuer.bemerkung` | Warum die Stelle ausgenommen ist |
 
+### Tarifgebiet bei Tarifverträgen
+
+| Datenfeld | Was kommt rein? |
+| --- | --- |
+| `tarifgebiet` | Räumlicher Geltungsbereich laut Tarifvertrag. Bei mehreren Tarifgebieten steht jedes in einem eigenen Eintrag. |
+| `tarifgebiet.fundstelle` | Link zur Quelle, die das jeweilige Tarifgebiet belegt, z. B. zur Klausel im Original. |
+| `tarifgebiet.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| `tarifgebiet.bemerkung` | Wo das Gebiet genannt ist und welche räumlichen Einschränkungen die Quelle nennt. |
+
+Das Tarifgebiet allein belegt nicht, dass der Tarifvertrag für eine konkrete Stelle gilt.
+
 ### Unterzeichnung und Gültigkeit
 
 | Datenfeld | Was kommt rein? |
