@@ -545,12 +545,12 @@ def zuordnungen(meta, strict=False):
         return {}
     indexed = defaultdict(list)
     for row in rows:
-        number = fragdenstaat_nummer(row.get("fragdenstaat_id")) if isinstance(row, dict) else None
-        if number is None:
+        key = row.get("stellen_id") if isinstance(row, dict) else None
+        if not isinstance(key, str) or not STELLEN_ID.fullmatch(key) or "fragdenstaat_id" in row:
             if strict:
-                raise Formatfehler("gilt_fuer braucht je Zuordnung eine gültige fragdenstaat_id.")
+                raise Formatfehler("gilt_fuer braucht je Zuordnung eine gültige stellen_id (bs-Nummer), keine fragdenstaat_id.")
             continue
-        indexed[number].append(row)
+        indexed[key].append(row)
     return indexed
 
 
@@ -560,13 +560,13 @@ def geltungsbelege(meta):
         raise Formatfehler("gilt_fuer: Mindestens eine belegte Stelle ist Pflicht. bereitgestellt_von zählt nicht.")
     for number, rows in links.items():
         if len(rows) != 1:
-            raise Formatfehler(f"gilt_fuer: FragDenStaat-ID {number} ist mehrfach eingetragen.")
+            raise Formatfehler(f"gilt_fuer: Stellen-ID {number} ist mehrfach eingetragen.")
         row = rows[0]
         extra = row.get("weitere_fundstellen", [])
         if (not ist_beleg_url(row.get("fundstelle")) or not isinstance(row.get("begruendung"), str)
                 or not row["begruendung"].strip() or not isinstance(extra, list)
                 or not all(ist_beleg_url(x) for x in extra)):
-            raise Formatfehler(f"gilt_fuer: FragDenStaat-ID {number} braucht Begründung und gültige Fundstellen-Links.")
+            raise Formatfehler(f"gilt_fuer: Stellen-ID {number} braucht Begründung und gültige Fundstellen-Links.")
     return links
 
 
@@ -585,7 +585,7 @@ def regeltyp_aus_geltung(meta, alt, folder, mapping):
         if prev and unchanged:
             continue
         if len(rows) != 1:
-            raise Formatfehler(f"gilt_fuer: FragDenStaat-ID {number} ist mehrfach eingetragen.")
+            raise Formatfehler(f"gilt_fuer: Stellen-ID {number} ist mehrfach eingetragen.")
         row = rows[0]
         source, extra = row.get("fundstelle"), row.get("weitere_fundstellen", [])
         if (not ist_beleg_url(source) or not isinstance(row.get("begruendung"), str)
@@ -593,7 +593,7 @@ def regeltyp_aus_geltung(meta, alt, folder, mapping):
                 or not all(ist_beleg_url(x) for x in extra)):
             if unchanged:
                 continue  # Historische Zuordnung beim Ändern der Einstufung nicht als belegt behandeln.
-            raise Formatfehler(f"gilt_fuer: FragDenStaat-ID {number} braucht Begründung und gültige Fundstellen-Links.")
+            raise Formatfehler(f"gilt_fuer: Stellen-ID {number} braucht Begründung und gültige Fundstellen-Links.")
         if not isinstance(typ, str) or mapping.get(typ) != KATEGORIEN[folder.parts[0]]:
             raise Formatfehler("gilt_fuer: Regeltyp fehlt oder passt nicht zur Ablage.")
         regeltyp_nachweis_pruefen(meta)  # Kein Bestandsschutz für neue Folgeänderungen.
@@ -601,31 +601,51 @@ def regeltyp_aus_geltung(meta, alt, folder, mapping):
     return candidates
 
 
-def stellen_nach_fragdenstaat(root, ids):
-    matches = defaultdict(list)
+def alte_stellen_ids(root):
+    """Nur für die einmalige, verlustfreie Migration alter Verweise."""
+    aliases = defaultdict(set)
     for path in git_paths(root, "ls-files", "-z", "--", "Stellen"):
         if not ist_stellendatei(path) or not (root / path).exists():
             continue
-        # Nur mögliche Ziele parsen. Unbeteiligte Altdateien werden nicht validiert.
-        raw = lesen(root, path)
-        marker = FRONTMATTER.fullmatch(raw)
-        header = marker[1] if marker else raw
-        if "fragdenstaat_id" not in header:
+        marker = FRONTMATTER.fullmatch(lesen(root, path))
+        if not marker:
             continue
-        if not ids.intersection(int(value) for value in re.findall(r"(?<![0-9])[1-9][0-9]{0,11}(?![0-9])", header)):
+        raw = re.search(r"""(?m)^fragdenstaat_id:[ 	]*['"]?([1-9][0-9]{0,11})['"]?[ 	]*$""", marker[1])
+        if not raw:
             continue
         try:
-            meta, _ = lesen_md(raw)
-        except (ValueError, KeyError, TypeError, yaml.YAMLError):
-            # Ein unlesbares mögliches Ziel darf nicht zu einer falschen Zuordnung führen.
-            if re.search(r"(?m)^[ \t]*fragdenstaat_id[ \t]*:[ \t]*['\"]?(?:" +
-                         "|".join(map(str, sorted(ids))) + r")(?![0-9])", header):
-                raise Formatfehler(f"{path}: Stellen-YAML für gilt_fuer ist nicht lesbar.")
+            meta = yaml.load(marker[1], Loader=Loader)
+        except (ValueError, yaml.YAMLError):
+            # Eine mögliche, aber nicht verifizierte Stelle darf kein eindeutiger Treffer werden.
+            aliases[int(raw[1])].add(None)
             continue
-        number = fragdenstaat_nummer(meta.get("fragdenstaat_id"))
-        if number in ids:
-            matches[number].append(path)
-    return matches
+        if isinstance(meta, dict) and meta.get("stellen_id") == path.stem and fragdenstaat_nummer(meta.get("fragdenstaat_id")) == int(raw[1]):
+            aliases[int(raw[1])].add(path.stem)
+        else:
+            aliases[int(raw[1])].add(None)
+    return {num: next(iter(targets)) for num, targets in aliases.items() if len(targets) == 1 and None not in targets}
+
+
+def scope_migrieren(rows, aliases):
+    if not isinstance(rows, list):
+        return None
+    rebuilt = []
+    for row in rows:
+        if not isinstance(row, dict):
+            return None
+        r = row.copy()
+        if "fragdenstaat_id" in r:
+            key = aliases.get(fragdenstaat_nummer(r.pop("fragdenstaat_id")))
+            if key is None or ("stellen_id" in r and r["stellen_id"] != key):
+                return None
+            r["stellen_id"] = key
+        if not isinstance(r.get("stellen_id"), str) or not STELLEN_ID.fullmatch(r["stellen_id"]):
+            return None
+        rebuilt.append(r)
+    if len({r["stellen_id"] for r in rebuilt}) != len(rebuilt):
+        return None
+    return rebuilt
+
 
 
 def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None):
@@ -683,6 +703,57 @@ def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None):
     return output, errors
 
 
+def fehlende_stellen_pruefen(root, base, folders):
+    """Verhindert verwaiste Regelverweise, wenn eine Stelle gelöscht wird."""
+    deleted = git_paths(root, "diff", "--diff-filter=D", "--name-only", "--no-renames", "-z", base, "--", "Stellen")
+    deleted = [p for p in deleted if ist_stellendatei(p)]
+    if not deleted:
+        return []
+    still_here = stellen_index(root)
+    removed = {p.stem for p in deleted if not still_here.get(p.stem)}
+    if not removed:
+        return []
+    legacy_removed = defaultdict(set)
+    for p in deleted:
+        if p.stem not in removed:
+            continue
+        try:
+            old_meta = lesen_md(git_blob(root, base, p))[0]
+        except (ValueError, yaml.YAMLError):
+            continue
+        old_id = fragdenstaat_nummer(old_meta.get("fragdenstaat_id"))
+        if old_id is not None:
+            legacy_removed[old_id].add(p.stem)
+    errors = []
+    for folder, members in folders.items():
+        path = folder / "dokument.md"
+        if path not in members:
+            continue
+        raw = lesen(root, path)
+        marker = FRONTMATTER.fullmatch(raw)
+        if not marker or "gilt_fuer" not in marker[1]:
+            continue
+        try:
+            meta = lesen_md(raw)[0]
+        except (ValueError, yaml.YAMLError):
+            continue
+        rows = meta.get("gilt_fuer")
+        if not isinstance(rows, list):
+            continue
+        referenced = set()
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            bs = row.get("stellen_id")
+            if isinstance(bs, str) and bs in removed:
+                referenced.add(bs)
+            if "stellen_id" not in row:
+                referenced.update(legacy_removed.get(fragdenstaat_nummer(row.get("fragdenstaat_id")), ()))
+        if referenced:
+            errors.append(f"{folder.name}: kann {', '.join(sorted(referenced))} nicht löschen; die Regel verweist weiterhin unter gilt_fuer darauf.")
+    return errors
+
+
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
     # Auch beim lokalen Lauf gilt die Basis, nie eine im PR geänderte Erlaubnisliste.
     doc = git_blob(root, base, PurePosixPath("DATENFELDER.md"))
@@ -696,7 +767,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
     # IDs bestehender Ordner bleiben reserviert, auch wenn ein PR den Altordner löscht.
     for folder in folders.keys() | prior.keys():
         owners[folder.name].add(folder)
-    stellen = stellen_index(root) if folders.keys() - prior.keys() else {}
+    stellen = stellen_index(root) if changed else {}
+    aliases = None
     result, errors, candidates = {}, [], []
     references = defaultdict(set)
     for folder, members in sorted(folders.items()):
@@ -724,10 +796,26 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
                         old = meta
                 # Ein unlesbarer Altstand ist keine Erlaubnis für neue Felder.
                 felder_pruefen(meta, old_for_fields, schema["Betriebsregel"])
-                if is_new or meta.get("gilt_fuer") != old.get("gilt_fuer"):
-                    for number in geltungsbelege(meta):
+                changed_scope = is_new or meta.get("gilt_fuer") != old.get("gilt_fuer")
+                old_rows = old.get("gilt_fuer")
+                canonical_old = old
+                canonical_meta = meta
+                status_changed = (meta.get("regeltyp"), meta.get("regeltyp_sicherheit")) != (old.get("regeltyp"), old.get("regeltyp_sicherheit"))
+                if (changed_scope or status_changed) and isinstance(old_rows, list) and any(isinstance(r, dict) and "fragdenstaat_id" in r for r in old_rows):
+                    if aliases is None:
+                        aliases = alte_stellen_ids(root)
+                    old_canonical = scope_migrieren(old_rows, aliases)
+                    if old_canonical is not None:
+                        canonical_old = {**old, "gilt_fuer": old_canonical}
+                        # Unveränderte Altverweise werden nur für die Leselogik abgebildet.
+                        if not changed_scope:
+                            canonical_meta = {**meta, "gilt_fuer": old_canonical}
+                if changed_scope:
+                    rows = meta.get("gilt_fuer")
+                    pure_migration = not is_new and bool(rows) and rows == canonical_old.get("gilt_fuer")
+                    for number in (zuordnungen(meta, strict=True) if pure_migration else geltungsbelege(meta)):
                         references[number].add(folder.name)
-                candidates.extend(regeltyp_aus_geltung(meta, old, folder, mapping))
+                candidates.extend(regeltyp_aus_geltung(canonical_meta, canonical_old, folder, mapping))
             js = folder / "dokument.json"
             if js in members:
                 current_json = json_lesen(lesen(root, js))
@@ -739,20 +827,31 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
             errors.append(f"{folder}: {ex}")
     inferred = defaultdict(dict)
     if (references or candidates) and not errors:
-        matches = stellen_nach_fragdenstaat(root, set(references) | {x[0] for x in candidates})
+        matches = {}
+        for bs in set(references) | {x[0] for x in candidates}:
+            targets = stellen.get(bs, [])
+            if len(targets) == 1:
+                try:
+                    if lesen_md(lesen(root, targets[0]))[0].get("stellen_id") != bs:
+                        targets = []
+                except (ValueError, yaml.YAMLError):
+                    targets = []
+            matches[bs] = targets
         for number, rules in sorted(references.items()):
             if len(matches[number]) != 1:
-                errors.append(f"{', '.join(sorted(rules))}: Für FragDenStaat-ID {number} gibt es keine eindeutige Stelle unter Stellen/.")
+                errors.append(f"{', '.join(sorted(rules))}: Für Stellen-ID {number} gibt es keine eindeutige Stelle unter Stellen/.")
         for number, typ, source, rule in candidates:
             targets = matches[number]
             if len(targets) != 1:
                 if number not in references:
-                    errors.append(f"{rule}: Für FragDenStaat-ID {number} gibt es keine eindeutige Stelle unter Stellen/.")
+                    errors.append(f"{rule}: Für Stellen-ID {number} gibt es keine eindeutige Stelle unter Stellen/.")
                 continue
             inferred[targets[0]].setdefault(typ, {
                 "regeltyp": typ, "regeltyp_sicherheit": "sicher", "quelle": source,
                 "bemerkung": f"Abgeleitet aus der belegten Geltung von {rule}.",
             })
+    if not errors:
+        errors.extend(fehlende_stellen_pruefen(root, base, folders))
     if not errors:
         updates, place_errors = stellen_aenderungen(root, base, inferred, schema["Stelle"])
         result.update(updates)

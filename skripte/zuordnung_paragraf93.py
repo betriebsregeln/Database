@@ -34,6 +34,14 @@ def integer(x):
     return type(x) is int and x > 0
 
 
+def recorded_stelle(row, stellen):
+    bs = row.get("stellen_id")
+    if isinstance(bs, str) and re.fullmatch(r"bs[1-9][0-9]*", bs):
+        return bs
+    fds = row.get("fragdenstaat_id")
+    return stellen[fds][0]["stellen_id"] if integer(fds) and fds in stellen else None
+
+
 def inventory(root):
     stellen, regeln = {}, {}
     if not all((root / p).is_dir() for p in ("Stellen", "Vereinbarungen", "Weisungen")):
@@ -65,9 +73,9 @@ def inventory(root):
             if bid != p.parent.name or not re.fullmatch(r"br[0-9]+", bid) or bid in regeln:
                 raise ValueError(f"{p}: Ungültige oder doppelte Regel-ID")
             existing = m.get("gilt_fuer") or []
-            if not isinstance(existing, list) or not all(isinstance(z, dict) and integer(z.get("fragdenstaat_id")) for z in existing):
+            if not isinstance(existing, list) or not all(isinstance(z, dict) and (recorded_stelle(z, stellen) or integer(z.get("fragdenstaat_id"))) for z in existing):
                 raise ValueError(f"{p}: Ungültiges gilt_fuer")
-            existing_ids = [z["fragdenstaat_id"] for z in existing]
+            existing_ids = [recorded_stelle(z, stellen) or z.get("fragdenstaat_id") for z in existing]
             if len(set(existing_ids)) != len(existing_ids):
                 raise ValueError(f"{p}: Doppelte vorhandene Stellenzuordnungen")
             regeln[bid] = (p, d, existing)
@@ -85,9 +93,9 @@ def draft(stellen, regeln):
     rows = []
     for bid, (_, d, existing) in sorted(regeln.items(), key=lambda k: int(k[0][2:])):
         m = d["metadaten"]
-        prior = {x["fragdenstaat_id"] for x in existing}
+        prior = {recorded_stelle(x, stellen) for x in existing}
         rows.append(dict(dokument_id=bid, titel=m["titel"], heutige_geltung=m.get("heutige_geltung"),
-            vorhandenes_gilt_fuer=existing, gilt_fuer=[x for x in kandid if x["fragdenstaat_id"] not in prior]))
+            vorhandenes_gilt_fuer=existing, gilt_fuer=[x for x in kandid if x["stellen_id"] not in prior]))
     return dict(schema_version=1, modus="nur_entwurf", warnung=WARNUNG,
         stellenzahl=len(stellen), regelzahl=len(regeln), anzahl_kandidaten=sum(len(x["gilt_fuer"]) for x in rows), regeln=rows)
 
@@ -106,12 +114,14 @@ def export(root, target, proofs, stellen, regeln):
     rows = json.loads(proofs.read_text(encoding="utf-8"))
     if not isinstance(rows, list) or not rows:
         raise ValueError("Belegdatei muss eine nichtleere JSON-Liste sein.")
-    required = {"dokument_id", "fragdenstaat_id", "fundstelle", "begruendung", "geltung_geprueft"}
+    required = {"dokument_id", "fundstelle", "begruendung", "geltung_geprueft"}
+    by_bs = {m["stellen_id"]:fds for fds,(m,_) in stellen.items()}
     additions, seen = {}, set()
     for x in rows:
-        if not isinstance(x, dict) or not required <= set(x) <= required | {"weitere_fundstellen"} or x["geltung_geprueft"] is not True:
+        if not isinstance(x, dict) or not required <= set(x) <= required | {"weitere_fundstellen", "stellen_id", "fragdenstaat_id"} or x["geltung_geprueft"] is not True:
             raise ValueError("Jede Zeile braucht eine ausdrückliche Geltungsprüfung und alle Belegfelder.")
-        bid, fds = x["dokument_id"], x["fragdenstaat_id"]
+        bid, bs = x["dokument_id"], recorded_stelle(x, stellen)
+        fds = by_bs.get(bs)
         if not isinstance(bid, str) or bid not in regeln or not integer(fds) or fds not in stellen:
             raise ValueError(f"Kein gültiges Regel/Stellen-Paar: {bid}, {fds}")
         if (bid, fds) in seen:
@@ -138,8 +148,8 @@ def export(root, target, proofs, stellen, regeln):
             unique.add(url)
         if re.search(r"aufgehoben|au[ßs]er.?kraft|abgelaufen|historisch|ersetzt", str(m.get("heutige_geltung", "")), re.I):
             raise ValueError(f"{bid}: Historische Regel nicht als aktuell exportieren.")
-        if fds not in {e["fragdenstaat_id"] for e in regeln[bid][2]}:
-            entry = {k: x[k] for k in ("fragdenstaat_id", "fundstelle", "begruendung")}
+        if bs not in {recorded_stelle(e, stellen) for e in regeln[bid][2]}:
+            entry = {"stellen_id": bs, **{k: x[k] for k in ("fundstelle", "begruendung")}}
             if more:
                 entry["weitere_fundstellen"] = more
             additions.setdefault(bid, []).append(entry)
@@ -151,7 +161,13 @@ def export(root, target, proofs, stellen, regeln):
         m, body = frontmatter(md_path)
         if m != d["metadaten"] or body.lstrip("\n") != d.get("text_markdown", ""):
             raise ValueError(f"{bid}: Markdown und JSON stimmen vor dem Export nicht überein.")
-        m["gilt_fuer"] = existing + sorted(add, key=lambda x: x["fragdenstaat_id"])
+        migrated = []
+        for entry in existing:
+            key = recorded_stelle(entry, stellen)
+            if not key:
+                raise ValueError(f"{bid}: Altzuordnung zuerst eindeutig auf eine Stellen-ID umstellen.")
+            migrated.append({**{k:v for k,v in entry.items() if k != "fragdenstaat_id"}, "stellen_id":key})
+        m["gilt_fuer"] = migrated + sorted(add, key=lambda x: x["stellen_id"])
         out_d = {**d, "metadaten": m}
         fm = yaml.safe_dump(m, allow_unicode=True, sort_keys=False)
         if yaml.safe_load(fm) != json.loads(json_text(out_d))["metadaten"]:

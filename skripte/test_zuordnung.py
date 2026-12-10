@@ -43,8 +43,8 @@ class TestZuordnung(unittest.TestCase):
         j=json.loads((out/self.json_rel).read_text())
         self.assertEqual(m,j["metadaten"])
         self.assertEqual(body,"\n## Text\n")
-        self.assertEqual(m["gilt_fuer"][0],self.rule["gilt_fuer"][0])
-        self.assertEqual(m["gilt_fuer"][1]["fragdenstaat_id"],32)
+        self.assertEqual(m["gilt_fuer"][0],{**{k:v for k,v in self.rule["gilt_fuer"][0].items() if k!="fragdenstaat_id"},"stellen_id":"bs31"})
+        self.assertEqual(m["gilt_fuer"][1]["stellen_id"],"bs32")
         self.assertEqual(before,snapshot())
 
     def test_approval_and_scope_guards(self):
