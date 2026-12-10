@@ -239,7 +239,8 @@ anfrage_reaktionen:
 | `name` | Belegter Name der Gruppe; für eine Geltungsgruppe eine verständliche Bezeichnung, die den belegten Umfang nicht erweitert. |
 | `art` | `arbeitgeber`, `gewerkschaftsgliederung`, `geltungsgruppe`, `organisationseinheit`, `personalvertretung` oder `gemeinschaft` (eine eigenständig auftretende Gemeinschaft ohne eigenen Stellen-Datensatz). Dieses Feld ist nicht die Ablagekategorie einer Betriebsregel. |
 | `quellen` | Liste mit mindestens einer öffentlichen URL, die die Gruppe oder ihre im Dokument beschriebene Rolle belegt. |
-| `stellen_ids` | Optionale Liste vorhandener `bs…`-IDs. Jede Beziehung wird an der Gruppe belegt. Sie dient der Anzeige, nicht als zusätzlicher Nachweis der Regelgeltung. |
+| `stellen_ids` | Direkte Zuordnung zu einer oder mehreren vorhandenen Stellen (`bs…`), jeweils belegt. Bei einer Teilgruppe nur eintragen, wenn ihre Stellenzuordnung eine Einschränkung braucht oder sich nicht eindeutig aus der Obergruppe ergibt. |
+| `teilgruppe_von` | Optionale ID genau einer vorhandenen Obergruppe (`g…`). Der Beleg muss zeigen, dass die Teilgruppe vollständig zur Obergruppe gehört. Kein Verweis auf sich selbst und keine Kreise. |
 
 **Verhandlung und Geltung sind getrennt.** Eine Vertragspartei oder ihre Vertretung kann im Abschnitt „Verhandlungspartner“ verlinkt werden. Der „Geltungsbereich“ verweist dagegen auf die tatsächlich erfasste Gruppe und übernimmt Bedingungen und Ausnahmen aus der konkreten Fassung. Beispiel: Bei [BACom II](Vereinbarungen/r1709/dokument.md#2-geltungsbereich) erfasst [g4](Gruppen/g4.md) Beschäftigte nur, soweit sie BACom II oder seine Fachverfahren für ihre Aufgaben nutzen; daraus folgt keine pauschale Zuordnung aller Hamburger Dienststellen.
 
@@ -248,18 +249,18 @@ anfrage_reaktionen:
 | Wo? | Was wird gespeichert und belegt? |
 | --- | --- |
 | Regel | `gilt_fuer.gruppen`: eine oder mehrere eingeschlossene Gruppen. `gilt_fuer.ausgenommen`: ausdrücklich ausgenommene Gruppen, falls vorhanden. Beide Listen enthalten nur `g…`-IDs. Beleg ist der Geltungssatz der konkreten Fassung. |
-| Gruppe | `stellen_ids`: die zugehörigen Stellen (`bs…`). Eine Gruppe kann mehreren Stellen zugeordnet sein; eine Stelle kann in mehreren Gruppen vorkommen. Jede Beziehung wird an der Gruppe belegt, nicht in der Regel wiederholt. |
-| Website | Zeigt die Regel bei den Stellen der **eingeschlossenen** Gruppen, je Stelle nur einmal. Die Anzeige nennt den belegten Umfang und die Ausnahmen. Daraus folgt keine Geltung für alle Beschäftigten einer Stelle oder für ihre Tochterunternehmen. |
+| Gruppe | `stellen_ids` für direkte Zuordnungen oder `teilgruppe_von` für eine belegte Obergruppe. Die Beziehung steht nur an der Gruppe. Eine Stelle kann mehrere Gruppen haben und eine Gruppe mehreren Stellen zugeordnet sein. |
+| Website | Zeigt die Regel je zugeordneter Stelle einmal. Eine Teilgruppe ohne eigene Stellenliste übernimmt eine eindeutige einzelne Stelle ihrer Obergruppe. Hat die Obergruppe mehrere Stellen, werden diese nicht pauschal übernommen; die Teilgruppe braucht dann eine eigene belegte Zuordnung. Die Anzeige nennt Umfang und Ausnahmen, ohne daraus Geltung für die ganze Stelle oder Tochterunternehmen abzuleiten. |
 
 #### Durchgehendes Beispiel: Beschäftigte bei BMW, ohne Auszubildende
 
-Die folgenden beiden **Ausschnitte** zeigen das Format. IDs, Links und Geltung sind nur ein Beispiel, keine Aussage über eine tatsächliche BMW-Vereinbarung.
+Die folgenden drei **Ausschnitte** zeigen das Format. Die kurzen Gruppennamen werden in der Anzeige durch die zugehörige Stelle ergänzt. IDs, Links und Geltung sind nur ein Beispiel, keine Aussage über eine tatsächliche BMW-Vereinbarung.
 
 ```yaml
 # In der Regel
 gilt_fuer:
-  gruppen: [g12]      # Beschäftigte bei BMW
-  ausgenommen: [g13]  # Auszubildende bei BMW
+  gruppen: [g1]      # Beschäftigte bei BMW
+  ausgenommen: [g2]  # Auszubildende bei BMW
 feldbelege:
   - felder: ['gilt_fuer.gruppen[1]', 'gilt_fuer.ausgenommen[1]']
     fundstelle: https://example.org/mobile-arbeit.pdf#page=2
@@ -268,16 +269,30 @@ feldbelege:
 ```
 
 ```yaml
-# In Gruppen/g12.md
+# In Gruppen/g1.md
+gruppen_id: g1
+name: Beschäftigte
 stellen_ids: [bs123]  # BMW
 feldbelege:
-  - felder: ['stellen_ids[1]']
+  - felder: [name, 'stellen_ids[1]']
     fundstelle: https://example.org/mobile-arbeit.pdf#page=2
     abrufdatum: '2026-12-10'
     bemerkung: "Der Abschnitt ordnet die genannte Beschäftigtengruppe der BMW AG zu."
 ```
 
-Die Ausnahme `g13` ist ein eigener Gruppendatensatz. Sie schränkt **diese** Regel ein, ohne die Beschäftigtengruppe für andere Regeln neu zu definieren. Wikidata `ist_eine` klassifiziert die Stelle (z. B. „Unternehmen“), belegt aber weder diese Gruppenbeziehung noch die Regelgeltung.
+```yaml
+# In Gruppen/g2.md
+gruppen_id: g2
+name: Auszubildende
+teilgruppe_von: g1
+feldbelege:
+  - felder: [name, teilgruppe_von]
+    fundstelle: https://example.org/mobile-arbeit.pdf#page=2
+    abrufdatum: '2026-12-10'
+    bemerkung: "Der Geltungsabschnitt benennt Auszubildende als Teil der Beschäftigten bei BMW."
+```
+
+`g2` bleibt Teil von `g1`. Erst der Eintrag unter `ausgenommen` schließt die Auszubildenden **bei dieser Regel** aus. Ohne diese Ausnahme gehören sie zum Umfang von `g1`. Eine Regel nur für Auszubildende kann direkt `g2` einschließen. Der Beleg zur Teilgruppe ersetzt nicht den Beleg für den Ausschluss in der Regel. Wikidata `ist_eine` klassifiziert die Stelle (z. B. „Unternehmen“), belegt aber weder diese Gruppenbeziehung noch die Regelgeltung.
 
 ## Gruppenregeln
 
@@ -334,7 +349,7 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `titelquelle.stand` | Stand der Titelquelle; aus der Liste oder Veröffentlichung, nicht vom Abrufdatum übernehmen. |
 | `titelquelle.stelle` | Stelle laut Titelquelle; den dort genannten Bezug prüfen. |
 | `gilt_fuer.gruppen` | Nicht leere Liste eindeutiger IDs vorhandener Gruppen (`g…`). Jede Aufnahme anhand des Geltungssatzes belegen. |
-| `gilt_fuer.ausgenommen` | Optionale Liste eindeutiger IDs vorhandener Gruppen (`g…`). Jede Ausnahme muss aus der Fassung hervorgehen. |
+| `gilt_fuer.ausgenommen` | Optionale Liste eindeutiger IDs vorhandener Teilgruppen (`g…`). Jede Ausnahme muss aus der Fassung hervorgehen und direkt oder über weitere Teilgruppen zu einer eingeschlossenen Gruppe gehören. |
 | `haupttext_status` | `nur_titel`, `nur_original`, `teilweise_transkribiert` oder `transkribiert`. Verfügbarkeit des Haupttexts; Titel, Original, Teil- und Volltranskription auseinanderhalten. |
 | `original` | Öffentliches Original; konkrete Fassung öffnen, bei FragDenStaat Vorschau statt Download. |
 | `original_status` | Bei Betriebsregeln `nur_verlinkt` oder `nur_vorgang`; bei Gruppenregeln `nur_verlinkt`. Status des Originallinks; konkrete Fassung und bloßen Vorgang unterscheiden. |
@@ -448,7 +463,8 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `name` | Belegter Gruppenname; bei Geltungsgruppen den erfassten Personenkreis nicht ausweiten. |
 | `art` | Gruppenart; mit Rolle oder Funktion im Beleg abgleichen. |
 | `quellen` | Liste öffentlicher URLs. Öffentliche Quellen für Gruppe und Rolle. |
-| `stellen_ids` | Liste eindeutiger `bs…`-IDs; jede Gruppen-Stellen-Zuordnung einzeln belegen. |
+| `stellen_ids` | Liste eindeutiger `bs…`-IDs; jede direkte Gruppen-Stellen-Zuordnung einzeln belegen. |
+| `teilgruppe_von` | Optionale einzelne `g…`-ID der belegten Obergruppe. Verweis muss auf eine andere vorhandene Gruppe zeigen. Die Kette muss kreisfrei bleiben. |
 
 ### Gruppenregel
 
@@ -538,7 +554,7 @@ feldbelege:
 | Feldpfade | Bedeutung |
 | --- | --- |
 | `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum`, `feldbelege.bemerkung` | Fundstelle, Abrufdatum und Bemerkung für konkret benannte Datenfelder. |
-| `gruppen_id`, `name`, `art`, `quellen`, `stellen_ids` | Kennung, Bezeichnung, Art, Belege und optionale Zugehörigkeit zu einer Stelle. |
+| `gruppen_id`, `name`, `art`, `quellen`, `stellen_ids`, `teilgruppe_von` | Kennung, Bezeichnung, Art, Belege und optionale direkte Stellenzuordnung oder Teilgruppenbeziehung. |
 
 ### Feldpfade: Gruppenregel
 
