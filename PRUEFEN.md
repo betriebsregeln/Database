@@ -4,7 +4,7 @@ Die verbindliche Beschreibung, was in jedes Feld gehört, steht in [DATENFELDER.
 
 ## So gehst du vor
 
-1. Einen Stand wählen und dessen Commit-SHA notieren. Über `br…`, `bs…`, `g…` oder `gr…` die passende Markdown-Datei finden. YAML und Text in Markdown sind die Quelle im Repo; Regel-JSON ist daraus erzeugt.
+1. Einen Stand wählen und dessen Commit-SHA notieren. Über `r…`, `bs…`, `g…` oder `gr…` die passende Markdown-Datei finden. YAML und Text in Markdown sind die Quelle im Repo; Regel-JSON ist daraus erzeugt.
 2. Struktur prüfen: eindeutige ID, passender Datei- oder Ordnername, gültige Verweise und Feldpfade, Formate, Pflichtfelder sowie erlaubte Werte nach [DATENFELDER.md](DATENFELDER.md#felder-im-detail-wert-und-format). Bei alten Datensätzen können Felder oder Belege fehlen, auch wenn ein PR-Check grün ist.
 3. Inhalt prüfen: Für jeden gesetzten inhaltlichen Wert gemäß [Belegpflicht](DATENFELDER.md#belegpflicht-je-datenfeld) den konkreten `feldbelege`-Eintrag (Fundstelle und Abrufdatum) oder vorhandenen Fachbeleg nachschlagen. Quelle tatsächlich öffnen und Identität, konkrete Fassung und Aussage prüfen. Ein erreichbarer Link allein zählt nicht als Beleg. Für technische und erzeugte Werte stattdessen Dateipfad, Index oder Export vergleichen.
 4. Je Feld `bestätigt`, `abweichend`, `nicht belegt`, `Quelle nicht erreichbar` oder `nicht anwendbar` festhalten. Fehlt bei Altwerten nur das Abrufdatum, nicht rückdatieren. Ein fehlender optionaler Wert ist keine Negativaussage. Nicht jede Zeile im Bestand ist damit bereits geprüft.

@@ -8,21 +8,21 @@ Suche zuerst auf offiziellen Seiten und bei FragDenStaat nach dem Volltext und b
 
 | Was du hast | Was du einträgst | Beispiel |
 | --- | --- | --- |
-| Nur den Titel | `haupttext_status: nur_titel`, `titelquelle` und `online_recherche_am`. Markdown enthält nur YAML, `text_markdown` in JSON bleibt leer. Kein Quellenlink auf ein nicht verfügbares Original und keine erfundene Transkription. | [br3: Protokollkleidung](Vereinbarungen/3/dokument.md) |
+| Nur den Titel | `haupttext_status: nur_titel`, `titelquelle` und `online_recherche_am`. Markdown enthält nur YAML, `text_markdown` in JSON bleibt leer. Kein Quellenlink auf ein nicht verfügbares Original und keine erfundene Transkription. | [r3: Protokollkleidung](Vereinbarungen/r3/dokument.md) |
 | Das Original, aber keinen abgeglichenen Text | `haupttext_status: nur_original` und die Originalquelle erfassen. Den Textbereich leer lassen. | Eine verlinkte PDF ist kein Transkript. |
-| Einen geprüften Lesetext | Wortgetreuen Text unter dem YAML eintragen. `haupttext_status: transkribiert` oder `teilweise_transkribiert` setzen. Anlagen haben eigene Statuswerte. | [br1: Ortsflexibles Arbeiten](Vereinbarungen/1/dokument.md) |
+| Einen geprüften Lesetext | Wortgetreuen Text unter dem YAML eintragen. `haupttext_status: transkribiert` oder `teilweise_transkribiert` setzen. Anlagen haben eigene Statuswerte. | [r1: Ortsflexibles Arbeiten](Vereinbarungen/r1/dokument.md) |
 
 ## 2. Wo kommt es hin?
 
-- **Ein Ordner pro Regel:** `Vereinbarungen/br1/` oder `Weisungen/<dokument_id>/`. Die `dokument_id` entspricht dem Ordnernamen, ist repo-weit eindeutig und bleibt gleich, wenn ein Volltext oder eine neue Fassung hinzukommt. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen. Tarifverträge haben noch keinen eigenen Import.
+- **Ein Ordner pro Regel:** `Vereinbarungen/r1/` oder `Weisungen/<dokument_id>/`. Die `dokument_id` entspricht dem Ordnernamen, ist repo-weit eindeutig und bleibt gleich, wenn ein Volltext oder eine neue Fassung hinzukommt. Gesetze und Verordnungen von gesetze-im-internet.de sind Rechtsgrundlagen, keine Weisungen. Tarifverträge haben noch keinen eigenen Import.
 - **Zwei Dateien:** In `dokument.md` steht oben YAML zwischen zwei Zeilen mit `---`. Bei neuen Regeln reicht diese Datei für den Pull Request. Die Action erzeugt oder aktualisiert bei einer Änderung im Pull Request `dokument.json` daraus: `schema_version`, `metadaten` (das YAML), `text_markdown` (der Text unter dem YAML) und `bilder` (Liste relativer Bildpfade). Nur Markdown bearbeiten; die JSON ist abgeleitet. Bereits erfasste Zusatzdaten werden erhalten. Widersprechen sich die Ausgangsdateien, stoppt die Action, statt Daten aus dem Altbestand zu überschreiben. Die [Dokumentvorlage](Vorlagen/dokument.md) zeigt die Grundstruktur.
 - **Originale und Anlagen:** Keine PDF-Kopien und keine Verweisordner im Repository. Beim Haupttext und jeder Anlage direkt die öffentliche Quelle verlinken: amtliches Dokument oder bei FragDenStaat ausschließlich die **Dokumentvorschau** (ggf. mit Seitenangabe). Nie einen FragDenStaat-Direktdownload verlinken. Fehlt eine verifizierte Vorschau, den öffentlichen Vorgang als solchen verlinken. Den Quellenlink vom Originalwortlaut trennen.
-- **Anlagen im Text:** Nach dem Haupttext in Originalreihenfolge, jeweils etwa als `## Anlage 2`. Vordrucke nur mit ihrem Namen direkt zur öffentlichen Quelle verlinken. Leseanlagen und Glossar wortgetreu im selben Markdown und JSON übernehmen und die Fundstelle direkt verlinken. Gehört eine Anlage zum selben PDF, deren Seite verlinken. [Beispiel mit Anlagen: br2](Vereinbarungen/2/dokument.md).
+- **Anlagen im Text:** Nach dem Haupttext in Originalreihenfolge, jeweils etwa als `## Anlage 2`. Vordrucke nur mit ihrem Namen direkt zur öffentlichen Quelle verlinken. Leseanlagen und Glossar wortgetreu im selben Markdown und JSON übernehmen und die Fundstelle direkt verlinken. Gehört eine Anlage zum selben PDF, deren Seite verlinken. [Beispiel mit Anlagen: r2](Vereinbarungen/r2/dokument.md).
 - **Text und Bilder:** Wortlaut, Überschriften, Nummerierung und Reihenfolge erhalten; Inhaltsverzeichnisse auslassen, auch bei Anlagen. GitHub erzeugt die Gliederung aus den Überschriften. Logos und Unterschriften nicht transkribieren oder als einzelne Bilder ablegen. Freigegebene Abbildungen mit Beleg und Alternativtext relativ aus `bilder/` verlinken. Keine Daten unter Schwärzungen oder privaten Sicherungen übernehmen. Bei sichtbaren Unterschriften im Original einen Markdown-Hinweis beim Quellenlink setzen: amtliche Quelle `[!NOTE]`, FragDenStaat `[!WARNING]`. Bei FragDenStaat zuerst eine öffentlich geschwärzte Fassung suchen. Der Hinweis gehört nicht zum Originalwortlaut.
 
 ### GitHub-Prüfung für neue Regeln
 
-In einer neuen Regel müssen `dokument_id`, `titel`, `regeltyp`, `regeltyp_sicherheit` und `bereitgestellt_von` stehen. Für `bereitgestellt_von` die interne BS-ID einer vorhandenen Stelle verwenden, z. B. `bs62`, nicht ihre FragDenStaat-ID. Die br-ID darf nur einmal im Repository vorkommen und muss zum Ordnernamen passen. `art` im Pull Request in **beiden** Formaten weglassen; die Action ergänzt das Feld vor dem Merge auf deinem PR-Branch anhand der Regeltyp-Tabelle in [DATENFELDER.md](DATENFELDER.md#werte-für-den-regeltyp). Bestehende Regeln ohne Änderung bleiben unangetastet.
+In einer neuen Regel müssen `dokument_id`, `titel`, `regeltyp`, `regeltyp_sicherheit` und `bereitgestellt_von` stehen. Für `bereitgestellt_von` die interne BS-ID einer vorhandenen Stelle verwenden, z. B. `bs62`, nicht ihre FragDenStaat-ID. Die r-ID darf nur einmal im Repository vorkommen und muss zum Ordnernamen passen. `art` im Pull Request in **beiden** Formaten weglassen; die Action ergänzt das Feld vor dem Merge auf deinem PR-Branch anhand der Regeltyp-Tabelle in [DATENFELDER.md](DATENFELDER.md#werte-für-den-regeltyp). Bestehende Regeln ohne Änderung bleiben unangetastet.
 
 Ein fehlgeschlagener Check blockiert einen Merge erst, wenn in GitHub **Neue Regeln prüfen** als erforderlicher Statuscheck für `main` eingerichtet ist. Die Action schreibt nicht auf `main`. Neue Regeln bitte auf einem separaten Branch in diesem Repository anlegen. PRs aus Forks werden nicht automatisch beschrieben. Bei weiteren Änderungen nach einem Bot-Commit nur die Markdown-Datei bearbeiten. Das vom Bot erzeugte `art` darf stehen bleiben.
 
@@ -82,12 +82,12 @@ anfragen:
     ergebnis: geliefert
 ```
 
-[Realer Eintrag mit offener Anfrage: br3](Vereinbarungen/3/dokument.md). Das alte Feld `volltext_anfrage` durch einen Eintrag unter `anfragen` mit Ziel `hauptdokument` ersetzen. Unbekannte Ergebnisse als `ungeklaert` behandeln.
+[Realer Eintrag mit offener Anfrage: r3](Vereinbarungen/r3/dokument.md). Das alte Feld `volltext_anfrage` durch einen Eintrag unter `anfragen` mit Ziel `hauptdokument` ersetzen. Unbekannte Ergebnisse als `ungeklaert` behandeln.
 
 ## Vor dem Import prüfen
 
 - ID, YAML und JSON stimmen überein; alle relativen Pfade und Quellenlinks funktionieren.
-- Titel ohne Volltext zählen nicht als öffentlich lesbare Betriebsregeln oder Transkriptionen. Haupttext- und Anlagenstatus getrennt auswerten. [br4](Vereinbarungen/4/dokument.md) zeigt einen transkribierten Haupttext, drei transkribierte Anlagen, einen verlinkten Vordruck und eine fehlende Anlage.
+- Titel ohne Volltext zählen nicht als öffentlich lesbare Betriebsregeln oder Transkriptionen. Haupttext- und Anlagenstatus getrennt auswerten. [r4](Vereinbarungen/r4/dokument.md) zeigt einen transkribierten Haupttext, drei transkribierte Anlagen, einen verlinkten Vordruck und eine fehlende Anlage.
 - Für die spätere Website gilt: Originalvorschau zuerst, Anfragen je Hauptdokument oder Anlage standardmäßig eingeklappt. Bestehende URLs erhalten. Bei einem Fehler den letzten gültigen Stand nicht überschreiben.
 
 ## Geltung je Stelle belegen
