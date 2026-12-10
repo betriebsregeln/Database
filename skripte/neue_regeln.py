@@ -14,7 +14,11 @@ from datenfelder import aussagen, belegpflicht_aktiv, feldbelege_pruefen, feldsc
 
 
 KATEGORIEN = {"Vereinbarungen": "vereinbarung", "Weisungen": "weisung"}
-ID = re.compile(r"br[1-9][0-9]*")
+ID = re.compile(r"(?:br|r)[1-9][0-9]*")
+
+def regel_id_schluessel(value):
+    """Altes und neues Präfix reservieren dieselbe Nummer."""
+    return value[1:] if value.startswith("br") and ID.fullmatch(value) else value
 STELLEN_ID = re.compile(r"bs[1-9][0-9]*")
 GRUPPEN_ID = re.compile(r"g[1-9][0-9]*")
 FRONTMATTER = re.compile(r"\A---\r?\n(.*?)\r?\n---(?:\r?\n|\Z)(.*)\Z", re.S)
@@ -164,7 +168,7 @@ def regeltyp_nachweis_pruefen(meta, alt=None):
 
 def feldformat(meta, folder, mapping):
     if not ID.fullmatch(folder.name) or meta.get("dokument_id") != folder.name:
-        raise Formatfehler("dokument_id muss eine br-ID sein und zum Ordnernamen passen.")
+        raise Formatfehler("dokument_id muss eine Regel-ID (r… oder br…) sein und zum Ordnernamen passen.")
     title = meta.get("titel")
     if not isinstance(title, str) or not title.strip():
         raise Formatfehler("titel fehlt oder ist leer.")
@@ -900,7 +904,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     owners = defaultdict(set)
     # IDs bestehender Ordner bleiben reserviert, auch wenn ein PR den Altordner löscht.
     for folder in folders.keys() | prior.keys():
-        owners[folder.name].add(folder)
+        owners[regel_id_schluessel(folder.name)].add(folder)
     stellen = stellen_index(root) if changed else {}
     aliases = None
     result, errors, candidates = {}, [], []
@@ -910,8 +914,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
         if not is_new and not (changed & (members | prior[folder])):
             continue
         try:
-            if len(owners[folder.name]) > 1:
-                matches = ", ".join(str(p) for p in sorted(owners[folder.name]))
+            if len(owners[regel_id_schluessel(folder.name)]) > 1:
+                matches = ", ".join(str(p) for p in sorted(owners[regel_id_schluessel(folder.name)]))
                 raise Formatfehler(f"dokument_id {folder.name} ist doppelt: {matches}.")
             if is_new:
                 result.update(neue_dateien(root, folder, members, mapping, generated_ok, stellen,

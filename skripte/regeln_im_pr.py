@@ -15,7 +15,7 @@ REPO = "betriebsregeln/Database"
 CHECK = "Neue Regeln prüfen"
 SHA = re.compile(r"[0-9a-f]{40}")
 STELLE_PATH = re.compile(r"Stellen/(?:[0-9]{5,}-[0-9]{5,}/)?bs[1-9][0-9]*\.md")
-RULE_PATH = re.compile(r"(Vereinbarungen|Weisungen)/br[1-9][0-9]*/dokument\.(md|json)")
+RULE_PATH = re.compile(r"(Vereinbarungen|Weisungen)/(?:br|r)[1-9][0-9]*/dokument\.(md|json)")
 MUTATION = """
 mutation($input: CreateCommitOnBranchInput!) {
   createCommitOnBranch(input: $input) { commit { oid } }
