@@ -2,27 +2,46 @@
 
 Diese Seite ist die Referenz für die Datenbank. [IMPORT.md](IMPORT.md) erklärt, wie neue Einträge aufgenommen werden. Wenn du nur ein Feld nachschlagen willst, starte hier:
 
-- [Grundregel: Belege pro Datenfeld](#grundregel-jeder-inhaltliche-wert-braucht-einen-beleg)
+- [Daten erfassen: Wert und Beleg](#daten-erfassen-wert-und-beleg)
 - [Regeltyp und Ablage](#betriebsregeln-ablage-und-regeltyp)
 - Regeln: [Quellen](#quelle-und-bereitstellung), [Geltung](#geltungsbereich-und-fassungsstand), [Volltext und Anlagen](#haupttext-transkription-und-anlagen)
 - [Stellen und Namenslisten](#stellen-und-namenslisten)
-- [Gruppen](#gruppen) und [Gruppenregeln](#gruppenregeln)
+- [Gruppen](#gruppen), [Gruppenregeln](#gruppenregeln) und [geplante Gruppen-Geltung](#zielmodell-geltung-über-gruppen)
 - [Jedes Feld im Detail](#felder-im-detail-wert-und-format)
 - [Erlaubte Feldpfade für GitHub](#erlaubte-feldpfade-für-den-import)
 
-## Grundregel: Jeder inhaltliche Wert braucht einen Beleg
+## Daten erfassen: Wert und Beleg
 
-In der Redaktion sollen **Quelle (URL)**, **Abgerufen (Datum)** und **Bemerkung** direkt beim belegten Wert sichtbar sein. In Markdown bleibt `feldbelege` der gemeinsame Ort dafür. Das gilt für Regeln, Stellen, Gruppen und für jede Verknüpfung zwischen ihnen. Je Wert ist mindestens ein Beleg nötig; mehrere sind möglich. Eine Fundstelle darf mehrere Felder belegen, wenn sie alle Aussagen tatsächlich stützt.
+Ein **inhaltlicher Wert** sagt etwas über die Regel, Stelle oder Gruppe aus. Der **Beleg** zeigt, woher diese Angabe kommt. Das gilt auch für Verknüpfungen, etwa „diese Regel gilt für diese Gruppe“.
 
-| Angabe | Was kommt hinein? |
-| --- | --- |
-| Quelle (URL) | Öffentlicher Link zur konkreten Fundstelle, möglichst mit Seite, Absatz oder Nachrichtenanker. Bei FragDenStaat die Dokumentvorschau, nicht den Mediendownload verlinken. |
-| Abgerufen (Datum) | Tatsächlicher Abruf der Quelle im Format `JJJJ-MM-TT`. Nicht das Datum des Dokuments oder der Veröffentlichung. |
-| Bemerkung | Kurz erklären, wo und wie die Quelle den Wert stützt. Beim Titel etwa „Wortlaut auf dem Deckblatt“, beim aus dem Titel abgeleiteten Regeltyp etwa „Typ aus der Bezeichnung ‚Dienstvereinbarung‘ auf dem Deckblatt abgeleitet“. Titel und Typ getrennt belegen, wenn die Fundstellen oder Erklärungen verschieden sind. |
+### Heute im Import
 
-**Was keine externe Quelle braucht:** Die eigene `dokument_id` wird intern vergeben. Das gilt entsprechend für die eigene `stellen_id` bzw. `gruppen_id` im jeweiligen Datensatz. Sobald eine dieser IDs eine **andere** Stelle, Gruppe oder Regel bezeichnet, muss diese Verknüpfung belegt sein. Die Action errechnet `art` einer Betriebsregel aus ihrem belegten `regeltyp`; dafür wird kein eigener Beleg angelegt. Belegfelder selbst brauchen keinen weiteren Beleg.
+| In der Redaktion | In Markdown | Was gehört hinein? |
+| --- | --- | --- |
+| Quelle (URL) | `feldbelege.fundstelle` | Öffentlicher Link zur konkreten Fundstelle. Bei FragDenStaat die Dokumentvorschau, nicht den Mediendownload, verwenden. |
+| Abgerufen (Datum) | `feldbelege.abrufdatum` | Tag, an dem die Quelle tatsächlich geprüft wurde (`JJJJ-MM-TT`). Nicht das Datum des Dokuments. |
+| Beleg gilt für | `feldbelege.felder` | Die konkreten Felder, die diese Quelle stützt, z. B. `titel`. |
 
-Im aktuellen Import werden Fundstelle und Abrufdatum für neue oder geänderte Werte bereits geprüft. Die einheitliche Bemerkung im Beleg (`feldbelege.bemerkung`) ist hier als Ziel beschrieben; sie ist noch kein zugelassener Feldpfad und wird von der Action noch nicht verlangt. Unveränderte Altwerte werden nicht ohne Quellenprüfung nachgetragen.
+**Kleines YAML-Beispiel:** Der Titel wird vom Deckblatt übernommen. URL und Werte sind frei erfunden.
+
+```yaml
+dokument_id: r900001
+titel: "Dienstvereinbarung zur mobilen Arbeit"
+feldbelege:
+  - felder: [titel]
+    fundstelle: https://example.org/mobile-arbeit.pdf#page=1
+    abrufdatum: '2026-12-10'
+```
+
+- **Mindestens ein Beleg pro inhaltlichem Wert.** Eine Quelle darf mehrere Felder belegen, wenn sie alle Aussagen tatsächlich stützt. Eine unklare Angabe bleibt offen oder ein redaktioneller Vorschlag. Die GitHub Action prüft neue und geänderte Werte. Unveränderte Altwerte werden nicht auf Vorrat nachbelegt.
+- **Was keinen eigenen Beleg braucht:** die eigene `dokument_id`, entsprechend die eigene `stellen_id` oder `gruppen_id`, und technisch erzeugte Werte. Insbesondere wird `art` einer Betriebsregel aus ihrem belegten `regeltyp` errechnet. Eine ID, die auf einen **anderen** Datensatz verweist, ist dagegen eine inhaltliche Angabe.
+- **Was ein Beleg nicht beweist:** Eine Titelliste kann einen Titel belegen, aber nicht automatisch den Geltungsbereich oder die heutige Gültigkeit. Ein Link allein sagt auch nicht, welche Stelle das Dokument bereitgestellt hat.
+
+### Geplant: eine Bemerkung pro Beleg
+
+Neben **Quelle** und **Abrufdatum** soll die Redaktion bei jedem inhaltlichen Wert eine kurze **Bemerkung** anzeigen und erfassen können. Darin steht, *wie* die Quelle den Wert stützt: beim Titel z. B. „Wortlaut auf dem Deckblatt“, beim Regeltyp z. B. „Aus der Bezeichnung ‚Dienstvereinbarung‘ auf dem Deckblatt abgeleitet“.
+
+Ein Beleg darf mehrere Werte abdecken, wenn auch dieselbe Bemerkung für alle passt. Sonst werden getrennte Belege erfasst, auch wenn sie dieselbe URL verwenden. Das einheitliche Feld `feldbelege.bemerkung` ist **noch nicht für den Import zugelassen**. Das YAML-Beispiel zum [geplanten Gruppenmodell](#zielmodell-geltung-über-gruppen) zeigt, wie die drei Angaben zusammen aussehen sollen.
 
 ## Vier Fragen zu einer Regel
 
@@ -230,27 +249,43 @@ anfrage_reaktionen:
 
 ### Zielmodell: Geltung über Gruppen
 
-Eine Regel hat **einen Geltungsbereich**. Er enthält eine oder mehrere eingeschlossene Gruppen und bei Bedarf ausdrücklich ausgenommene Gruppen. In diesem Zielmodell stehen unter `gilt_fuer` nur `g…`-IDs, keine Stellen-IDs. Bei Gruppen sind mehrere Stellen möglich, und eine Stelle kann mehreren Gruppen zugeordnet sein. Die Beziehung wird nur an der Gruppe gepflegt.
+**Noch nicht im Import oder auf der Website umgesetzt.** Die folgenden Feldpfade sind ein Entwurf, keine Erweiterung der Erlaubnisliste.
 
-Schematisches Beispiel mit erfundenen IDs. Die Feldnamen in diesem Beispiel sind **noch keine Importfreigabe**:
+| Wo? | Was wird gespeichert und belegt? |
+| --- | --- |
+| Regel | `gilt_fuer.gruppen`: eine oder mehrere eingeschlossene Gruppen. `gilt_fuer.ausgenommen`: ausdrücklich ausgenommene Gruppen, falls vorhanden. Beide Listen enthalten nur `g…`-IDs. Beleg ist der Geltungssatz der konkreten Fassung. |
+| Gruppe | `stellen_ids`: die zugehörigen Stellen (`bs…`). Eine Gruppe kann mehreren Stellen zugeordnet sein; eine Stelle kann in mehreren Gruppen vorkommen. Jede Beziehung wird an der Gruppe belegt, nicht in der Regel wiederholt. |
+| Website | Zeigt die Regel bei den Stellen der **eingeschlossenen** Gruppen, je Stelle nur einmal. Die Anzeige nennt den belegten Umfang und die Ausnahmen. Daraus folgt keine Geltung für alle Beschäftigten einer Stelle oder für ihre Tochterunternehmen. |
+
+#### Durchgehendes Beispiel: Beschäftigte bei BMW, ohne Auszubildende
+
+Die folgenden beiden **Ausschnitte** zeigen das geplante Format. IDs, Links und Geltung sind nur ein Beispiel, keine Aussage über eine tatsächliche BMW-Vereinbarung.
 
 ```yaml
 # In der Regel
 gilt_fuer:
   gruppen: [g12]      # Beschäftigte bei BMW
   ausgenommen: [g13]  # Auszubildende bei BMW
+feldbelege:
+  - felder: ['gilt_fuer.gruppen[1]', 'gilt_fuer.ausgenommen[1]']
+    fundstelle: https://example.org/mobile-arbeit.pdf#page=2
+    abrufdatum: '2026-12-10'
+    bemerkung: "Der Geltungsabschnitt nennt Beschäftigte bei BMW und schließt Auszubildende aus."
 ```
 
 ```yaml
-# In der Gruppe g12
+# In Gruppen/g12.md
 stellen_ids: [bs123]  # BMW
+feldbelege:
+  - felder: ['stellen_ids[1]']
+    fundstelle: https://example.org/mobile-arbeit.pdf#page=2
+    abrufdatum: '2026-12-10'
+    bemerkung: "Der Abschnitt ordnet die genannte Beschäftigtengruppe der BMW AG zu."
 ```
 
-1. **Die Regel belegt ihren Geltungsbereich.** Jede Aufnahme und jede Ausnahme braucht einen Beleg zur konkreten Fassung. Wenn dieselbe Passage beides stützt, kann ein Beleg beide Einträge abdecken. Eine Quelle zur Bereitstellung reicht dafür nicht.
-2. **Die Gruppe belegt jede Stellenzuordnung.** Die Website folgt den Verknüpfungen der eingeschlossenen Gruppen und zeigt die Regel auf den zugeordneten Stellenseiten. Bei mehreren Wegen erscheint sie dort nur einmal, mit dem belegten Umfang und den Ausnahmen. Dass eine Regel auf einer Stellenseite erscheint, bedeutet nicht, dass sie für alle Beschäftigten oder für Tochterunternehmen gilt.
-3. **Typ ist nicht Zielgruppe.** `ist_eine` aus Wikidata kann für Filter wie „Unternehmen“ verwendet werden. Es ist kein Beleg dafür, wer von einer Regel erfasst ist.
+Die Ausnahme `g13` ist ein eigener Gruppendatensatz. Sie schränkt **diese** Regel ein, ohne die Beschäftigtengruppe für andere Regeln neu zu definieren. Wikidata `ist_eine` klassifiziert die Stelle (z. B. „Unternehmen“), belegt aber weder diese Gruppenbeziehung noch die Regelgeltung.
 
-Für den ersten Test reichen direkte Gruppen- und Stellenverknüpfungen. Verschachtelte Gruppen und ein Verweis auf den Geltungsbereich einer konkreten Fassung einer anderen Regel sind mögliche spätere Erweiterungen, keine automatische Vererbung. Altdaten und bestehende Anzeigen bleiben bis zur getrennten Umstellung erhalten. Erst Schema, Validator und Website vorbereiten, dann belegte Zuordnungen einzeln migrieren.
+**Reihenfolge der Umstellung:** Zuerst Schema, GitHub-Prüfung und Website an einem belegten Beispiel testen. Bis dahin bleiben bestehende Zuordnungen und Anzeigen unverändert. Später können belegte Untergruppen oder Verweise auf den Geltungsbereich einer bestimmten Fassung ergänzt werden, ohne automatische Vererbung.
 
 ## Gruppenregeln
 
