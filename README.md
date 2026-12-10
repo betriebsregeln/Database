@@ -15,3 +15,7 @@ Damit in Zukunft jedes Wesen die Möglichkeit bekommt zu sehen was gilt.
 - [Importregeln und Feldbeschreibung](IMPORT.md)
 
 `dokument.md` ist die Quelle für Text und Metadaten; `dokument.json` ist der daraus erzeugte Export.
+
+## Mitmachen
+
+Bitte prüfe Stellen und Regeln und schlage Korrekturen mit einem öffentlichen Beleg vor. Du kannst ein [Issue eröffnen](https://github.com/betriebsregeln/Database/issues/new) oder einen Pull Request einreichen. Die [Später-Liste mit Prüfhilfe](FUER-SPAETER.md) sammelt offene Vorhaben und erklärt, was in einen Vorschlag gehört.

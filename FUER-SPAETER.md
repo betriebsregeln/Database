@@ -1,0 +1,23 @@
+# Für später
+
+Offene Ideen für Betriebsregeln. Die Liste ist keine Zusage, dass eine Zuordnung bereits geprüft oder umgesetzt ist.
+
+## Mitmachen: Stellen und Regeln prüfen
+
+Fällt dir ein Fehler oder eine Lücke auf? Melde sie als [GitHub-Issue](https://github.com/betriebsregeln/Database/issues/new) oder schlage die Änderung als Pull Request vor.
+
+- **Stelle prüfen:** Stimmt die Zuordnung zu FragDenStaat und Wikidata? Sind Rechtsform, Stellenart oder Überordnung belegt?
+- **Regel prüfen:** Stimmen Titel, Regeltyp, Fassung, Anlagen und Geltungsbereich mit der Fundstelle überein?
+- Nenne die **`bs…`- oder `br…`-ID**, das betroffene Feld und einen **öffentlichen Beleg**. Sag dazu, was offen oder unsicher ist. Bitte keine privaten Schreiben, Zugangslinks oder personenbezogenen Daten hochladen.
+
+Änderungen werden vor der Übernahme geprüft. Siehe [Datenfelder](DATENFELDER.md) und [Importregeln](IMPORT.md).
+
+## Offene Vorhaben
+
+- [ ] **Münchner Stadtgesellschaften bei FragDenStaat ergänzen.** Für alle 19 [direkt vollständig städtischen GmbHs und gGmbHs](https://stadt.muenchen.de/infos/unternehmensbeteiligungen.html) soll es ein eigenes Profil geben. [Stadtwerke München](https://fragdenstaat.de/behoerde/17414/stadtwerke-munchen-swm/) und [Münchner Wohnen](https://fragdenstaat.de/behoerde/52062/muenchener-wohnen/) haben eins; für die München Klinik sind bisher nur Standortprofile bestätigt. MGH und die Betriebsgesellschaft des Deutschen Theaters sind schon vorgeschlagen.
+
+- [ ] **Münchner Informationsfreiheitssatzung in Betriebsregeln zuordnen.** Stadtverwaltung, Eigenbetriebe und GmbHs bzw. gGmbHs mit der Stadt als direkter Alleingesellschafterin prüfen. Die [Münchner Satzung](https://stadt.muenchen.de/rathaus/stadtrecht/vorschrift/38/version1/0.html) als eigene Transparenzvorschrift führen, nicht als Bundes-IFG.
+
+- [ ] **Rechtsformen erkennen und Wikidata-Vorschläge machen.** Ein Skript soll Namenszusätze wie GmbH, gGmbH, AG, eG und GmbH & Co. KG erkennen und als Kandidaten behandeln. Testfall: [radio.de GmbH (bs61603)](Stellen/61601-62000/bs61603.md) / [Wikidata Q140518410](https://www.wikidata.org/wiki/Q140518410). Vor einem Vorschlag für [Rechtsform (P1454)](https://www.wikidata.org/wiki/Property:P1454) die juristische Person anhand des offiziellen Impressums und, wenn nötig, eines Registerbelegs bestätigen. Vorschlag mit Quelle, Abrufdatum und Unsicherheit in die Redaktion geben. Nicht automatisch auf Wikidata schreiben; Namenszusätze sind kein Beleg für Eigentum oder Stellenart.
+
+- [ ] **Stellenart, Organisation und Beteiligungen getrennt speichern.** Stellenart ([P31](https://www.wikidata.org/wiki/Property:P31)) beantwortet „Was ist das?“, etwa Behörde, Eigenbetrieb oder öffentliches Unternehmen. Rechtsform ([P1454](https://www.wikidata.org/wiki/Property:P1454)) beantwortet „Wie ist es rechtlich organisiert?“, etwa GmbH oder AöR. Organisatorische Überordnung ([P749](https://www.wikidata.org/wiki/Property:P749)) und Aufsicht ([P797](https://www.wikidata.org/wiki/Property:P797)) sind eigene Beziehungen. Eigentum ([P127](https://www.wikidata.org/wiki/Property:P127)) als Liste direkter Beteiligungen führen: Eigentümer-ID, Kapitalanteil in Prozent, ggf. abweichender Stimmrechtsanteil, Stand oder Gültigkeitszeitraum und Fundstelle. Unbekannte Anteile offenlassen. Indirekte Beteiligungen als Kette oder ausdrücklich als berechneten Wert anzeigen, nicht als direkte Beteiligung speichern. Für Prozentwerte eignen sich amtliche Beteiligungsberichte, Gesellschafterlisten oder Jahresberichte; das Impressum belegt vor allem Identität und Rechtsform. Transparenzpflicht und `gilt_fuer` bleiben separat und werden nicht aus Beteiligungen abgeleitet.
