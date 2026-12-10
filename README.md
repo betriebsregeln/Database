@@ -18,7 +18,7 @@ Damit in Zukunft jedes Wesen die Möglichkeit bekommt zu sehen was gilt.
 
 ## Daten nachprüfen
 
-Die [Prüfanleitung](PRUEFEN.md) erklärt für jeden erlaubten Feldpfad, wie du den Wert überprüfen kannst. [DATENFELDER.md](DATENFELDER.md) bleibt die Referenz für die Datenstruktur. Ein grüner GitHub-Check bestätigt die Struktur, nicht den Inhalt eines Belegs.
+Die [Prüfanleitung](PRUEFEN.md) erklärt den Ablauf. In [DATENFELDER.md](DATENFELDER.md#felder-im-detail-wert-und-format) steht pro Feld, was hineingehört. Ein grüner GitHub-Check bestätigt die Struktur, nicht den Inhalt eines Belegs.
 
 ## Mitmachen
 
