@@ -10,12 +10,13 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 from neue_regeln import Formatfehler, pruefen, typen_aus_tabelle
+from regel_ids_migration_pr import namenswechsel_pruefen
 
 REPO = "betriebsregeln/Database"
 CHECK = "Neue Regeln prüfen"
 SHA = re.compile(r"[0-9a-f]{40}")
 STELLE_PATH = re.compile(r"Stellen/(?:[0-9]{5,}-[0-9]{5,}/)?bs[1-9][0-9]*\.md")
-RULE_PATH = re.compile(r"(Vereinbarungen|Weisungen)/br[1-9][0-9]*/dokument\.(md|json)")
+RULE_PATH = re.compile(r"(Vereinbarungen|Weisungen)/(?:br|r)[1-9][0-9]*/dokument\.(md|json)")
 MUTATION = """
 mutation($input: CreateCommitOnBranchInput!) {
   createCommitOnBranch(input: $input) { commit { oid } }
@@ -140,8 +141,11 @@ def process(event):
             git("worktree", "add", "--detach", str(checkout), merged)
             try:
                 anchor = None if generated else letzter_bot_commit(base, head)
-                changes = pruefen(checkout, base, generated_ok=generated, mapping=mapping,
-                                   generated_from=anchor, trusted_generated_head=head if generated else None)
+                if namenswechsel_pruefen(checkout, base, merged):
+                    changes = {}
+                else:
+                    changes = pruefen(checkout, base, generated_ok=generated, mapping=mapping,
+                                       generated_from=anchor, trusted_generated_head=head if generated else None)
             finally:
                 git("worktree", "remove", "--force", str(checkout))
         if generated and changes:

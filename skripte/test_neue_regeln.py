@@ -32,9 +32,9 @@ class NeueRegelnTest(unittest.TestCase):
         self.put("DATENFELDER.md", "".join(line for line in schema.read_text().splitlines(keepends=True)
                                                if not line.startswith("| `feldbelege.felder`")))
         self.put("Stellen/00001-00400/bs62.md", "---\nstellen_id: bs62\nfragdenstaat_id: 85\n---\n")
-        self.put("Vereinbarungen/br1/dokument.md", "---\ndokument_id: br1\nart: vereinbarung\n---\n")
-        self.put("Vereinbarungen/br1/dokument.json", json.dumps({
-            "schema_version": 1, "metadaten": {"dokument_id": "br1", "art": "vereinbarung"},
+        self.put("Vereinbarungen/r1/dokument.md", "---\ndokument_id: r1\nart: vereinbarung\n---\n")
+        self.put("Vereinbarungen/r1/dokument.json", json.dumps({
+            "schema_version": 1, "metadaten": {"dokument_id": "r1", "art": "vereinbarung"},
             "text_markdown": "", "bilder": []
         }))
         self.git("add", ".")
@@ -49,8 +49,8 @@ class NeueRegelnTest(unittest.TestCase):
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(text)
 
-    def rule(self, folder="Weisungen/br2", typ="dienstanweisung", extra="",
-             identifier="br2", title="Neue Anweisung", certainty="unsicher", provider="bs62", default_scope=True):
+    def rule(self, folder="Weisungen/r2", typ="dienstanweisung", extra="",
+             identifier="r2", title="Neue Anweisung", certainty="unsicher", provider="bs62", default_scope=True):
         if default_scope and "gilt_fuer:" not in extra:
             extra += "gilt_fuer: [{stellen_id: bs62, begruendung: Geltung, fundstelle: https://example.org/regel.pdf}]\n"
         self.put(f"{folder}/dokument.md",
@@ -70,8 +70,8 @@ class NeueRegelnTest(unittest.TestCase):
                         "transkription: {zuletzt_geprueft_am: '2026-12-10'}\n")
         result = app.pruefen(self.root, self.base)
         self.assertIn("2026-12-10", str(result))
-        path = self.root / "Weisungen/br2/dokument.md"
-        self.put("Weisungen/br2/dokument.md", path.read_text().replace("## Text\n", ""))
+        path = self.root / "Weisungen/r2/dokument.md"
+        self.put("Weisungen/r2/dokument.md", path.read_text().replace("## Text\n", ""))
         with self.assertRaisesRegex(app.Formatfehler, "vollständig"):
             app.pruefen(self.root, self.base)
 
@@ -131,8 +131,8 @@ class NeueRegelnTest(unittest.TestCase):
 
     def test_unbekanntes_feld_in_json_huelle(self):
         self.rule()
-        self.put("Weisungen/br2/dokument.json", json.dumps({
-            "metadaten": app.lesen_md((self.root / "Weisungen/br2/dokument.md").read_text())[0],
+        self.put("Weisungen/r2/dokument.json", json.dumps({
+            "metadaten": app.lesen_md((self.root / "Weisungen/r2/dokument.md").read_text())[0],
             "text_markdown": "## Text\n", "freies_feld": 42,
         }))
         self.git("add", ".")
@@ -172,12 +172,12 @@ class NeueRegelnTest(unittest.TestCase):
         self.assertEqual(meta["hat_regeltypen"], [{
             "regeltyp": "dienstanweisung", "regeltyp_sicherheit": "sicher",
             "quelle": "https://example.org/regel.pdf#page=1",
-            "bemerkung": "Abgeleitet aus der belegten Geltung von br2.",
+            "bemerkung": "Abgeleitet aus der belegten Geltung von r2.",
         }])
         self.assertEqual(meta["namenslisten"]["dienstanweisungen"], {
             "regeltypen": ["dienstanweisung", "organisationsverfuegung"], "nachweise": {}
         })
-        self.assertEqual(set(out), {path, Path("Weisungen/br2/dokument.md"), Path("Weisungen/br2/dokument.json")})
+        self.assertEqual(set(out), {path, Path("Weisungen/r2/dokument.md"), Path("Weisungen/r2/dokument.json")})
         for dest, content in out.items():
             self.put(dest, content)
         self.git("add", ".")
@@ -216,10 +216,10 @@ class NeueRegelnTest(unittest.TestCase):
         path = Path("Stellen/00001-00400/bs62.md")
         self.rule(certainty="sicher", extra="art: weisung\nregeltyp_beleg: {quelle: https://example.org/regel.pdf}\n", default_scope=False)
         self.git("commit", "-qm", "Regel im Bestand")
-        doc = self.root / "Weisungen/br2/dokument.md"
-        self.put("Weisungen/br2/dokument.md", doc.read_text().replace("Neue Anweisung", "Anderer Titel"))
+        doc = self.root / "Weisungen/r2/dokument.md"
+        self.put("Weisungen/r2/dokument.md", doc.read_text().replace("Neue Anweisung", "Anderer Titel"))
         self.assertNotIn(path, app.pruefen(self.root, "HEAD"))
-        self.put("Weisungen/br2/dokument.md", doc.read_text().replace("art: weisung", "art: weisung\n"
+        self.put("Weisungen/r2/dokument.md", doc.read_text().replace("art: weisung", "art: weisung\n"
                  "gilt_fuer: [{stellen_id: bs62, begruendung: Geltung, fundstelle: https://example.org/a}]"))
         self.assertIn(path, app.pruefen(self.root, "HEAD"))
 
@@ -352,14 +352,14 @@ class NeueRegelnTest(unittest.TestCase):
             self.put(path, data)
         self.git("add", ".")
         self.git("commit", "-qm", "Regel mit Zuordnung")
-        path = "Weisungen/br2/dokument.md"
+        path = "Weisungen/r2/dokument.md"
         self.put(path, "".join(line for line in (self.root / path).read_text().splitlines(True)
                                if not line.startswith("gilt_fuer:")))
         with self.assertRaisesRegex(app.Formatfehler, "Mindestens eine belegte Stelle"):
             app.pruefen(self.root, "HEAD")
 
     def test_sichere_alte_zuordnung_bleibt_fuer_ableitung_lesbar(self):
-        path = Path("Weisungen/br2/dokument.md")
+        path = Path("Weisungen/r2/dokument.md")
         place = Path("Stellen/00001-00400/bs62.md")
         self.rule(certainty="unsicher", extra="art: weisung\ngilt_fuer: [{fragdenstaat_id: 85, begruendung: Geltung, fundstelle: https://example.org/a}]\n")
         self.git("commit", "-qm", "Legacy")
@@ -372,14 +372,14 @@ class NeueRegelnTest(unittest.TestCase):
     def test_stelle_koennen_wir_nicht_mit_bestandsverweisen_loeschen(self):
         for kind in ("fragdenstaat_id: 85", "stellen_id: bs62"):
             with self.subTest(kind=kind):
-                path = Path("Vereinbarungen/br1/dokument.md")
-                self.put(path, "---\ndokument_id: br1\nart: vereinbarung\ngilt_fuer: [{" + kind + "}]\n---\n")
+                path = Path("Vereinbarungen/r1/dokument.md")
+                self.put(path, "---\ndokument_id: r1\nart: vereinbarung\ngilt_fuer: [{" + kind + "}]\n---\n")
                 self.git("add", ".")
                 self.git("commit", "-qm", "Legacy-Geltungsverweis")
                 target = Path("Stellen/00001-00400/bs62.md")
                 saved = (self.root / target).read_text()
                 self.git("rm", "-q", str(target))
-                with self.assertRaisesRegex(app.Formatfehler, "br1.*kann bs62 nicht löschen"):
+                with self.assertRaisesRegex(app.Formatfehler, "r1.*kann bs62 nicht löschen"):
                     app.pruefen(self.root, "HEAD")
                 self.put(target, saved)
                 self.git("add", ".")
@@ -387,7 +387,7 @@ class NeueRegelnTest(unittest.TestCase):
     def test_art_and_json_only_generated_by_the_normalizer(self):
         self.rule()
         generated = app.pruefen(self.root, self.base)
-        md, js = (Path(f"Weisungen/br2/dokument.{e}") for e in ("md", "json"))
+        md, js = (Path(f"Weisungen/r2/dokument.{e}") for e in ("md", "json"))
         self.assertNotIn("art:", (self.root / md).read_text())
         j = json.loads(generated[js])
         self.assertEqual(j["metadaten"]["art"], "weisung")
@@ -401,36 +401,36 @@ class NeueRegelnTest(unittest.TestCase):
             app.pruefen(self.root, self.base)
 
     def test_old_rule_does_not_need_new_fields(self):
-        self.put("Vereinbarungen/br1/dokument.md", "---\ndokument_id: br1\nart: vereinbarung\n---\n\nAlte Regel.\n")
+        self.put("Vereinbarungen/r1/dokument.md", "---\ndokument_id: r1\nart: vereinbarung\n---\n\nAlte Regel.\n")
         self.git("add", ".")
         changes = app.pruefen(self.root, self.base)
-        self.assertEqual(set(map(str, changes)), {"Vereinbarungen/br1/dokument.json"})
+        self.assertEqual(set(map(str, changes)), {"Vereinbarungen/r1/dokument.json"})
         self.assertEqual(json.loads(next(iter(changes.values())))["text_markdown"], "Alte Regel.\n")
 
     def test_markdown_metadata_and_images_are_regenerated(self):
-        self.put("Vereinbarungen/br1/dokument.md", "---\ndokument_id: br1\nart: vereinbarung\ntitel: Titel neu\n---\n\nText\n")
-        self.put("Vereinbarungen/br1/bilder/abb.svg", "<svg/>")
+        self.put("Vereinbarungen/r1/dokument.md", "---\ndokument_id: r1\nart: vereinbarung\ntitel: Titel neu\n---\n\nText\n")
+        self.put("Vereinbarungen/r1/bilder/abb.svg", "<svg/>")
         self.git("add", ".")
-        d = json.loads(app.pruefen(self.root, self.base)[Path("Vereinbarungen/br1/dokument.json")])
+        d = json.loads(app.pruefen(self.root, self.base)[Path("Vereinbarungen/r1/dokument.json")])
         self.assertEqual(d["metadaten"]["titel"], "Titel neu")
         self.assertEqual(d["bilder"], ["bilder/abb.svg"])
 
     def test_json_only_manual_edit_rejected(self):
-        self.put("Vereinbarungen/br1/dokument.json",
-                 '{"metadaten":{"dokument_id":"br1","art":"vereinbarung"},"text_markdown":"Handarbeit"}')
+        self.put("Vereinbarungen/r1/dokument.json",
+                 '{"metadaten":{"dokument_id":"r1","art":"vereinbarung"},"text_markdown":"Handarbeit"}')
         self.git("add", ".")
         with self.assertRaisesRegex(app.Formatfehler, "manuell verändert"):
             app.pruefen(self.root, self.base)
 
     def test_legacy_difference_does_not_get_overwritten(self):
-        path = "Vereinbarungen/br1/dokument.json"
+        path = "Vereinbarungen/r1/dokument.json"
         j = json.loads((self.root / path).read_text())
         j["metadaten"]["alte_notiz"] = "Nur in JSON"
         self.put(path, json.dumps(j))
         self.git("add", ".")
         self.git("commit", "-qm", "Legacy-Abweichung")
         base = self.git("rev-parse", "HEAD").strip()
-        self.put("Vereinbarungen/br1/dokument.md", "---\ndokument_id: br1\nart: vereinbarung\n---\nNeuer Text")
+        self.put("Vereinbarungen/r1/dokument.md", "---\ndokument_id: r1\nart: vereinbarung\n---\nNeuer Text")
         self.git("add", ".")
         with self.assertRaisesRegex(app.Formatfehler, "alte_notiz"):
             app.pruefen(self.root, base)
@@ -443,15 +443,15 @@ class NeueRegelnTest(unittest.TestCase):
         self.git("add", ".")
         self.git("commit", "-qm", "Bot-Stand")
         bot_commit = self.git("rev-parse", "HEAD").strip()
-        p = Path("Weisungen/br2/dokument.md")
+        p = Path("Weisungen/r2/dokument.md")
         self.put(p, (self.root / p).read_text().replace("## Text", "## Aktualisiert"))
         self.git("add", ".")
         result = app.pruefen(self.root, self.base, generated_from=bot_commit)
-        self.assertEqual(set(map(str, result)), {"Weisungen/br2/dokument.json"})
+        self.assertEqual(set(map(str, result)), {"Weisungen/r2/dokument.json"})
         self.assertEqual(json.loads(next(iter(result.values())))["text_markdown"], "## Aktualisiert\n")
 
     def test_invalid_missing_fields_and_wrong_folder(self):
-        path = "Weisungen/br2/dokument.md"
+        path = "Weisungen/r2/dokument.md"
         self.rule()
         raw = (self.root / path).read_text()
         for field in ("dokument_id", "titel", "regeltyp", "regeltyp_sicherheit", "bereitgestellt_von"):
@@ -469,20 +469,20 @@ class NeueRegelnTest(unittest.TestCase):
                     app.pruefen(self.root, self.base)
 
     def test_duplicate_between_directories(self):
-        self.rule("Weisungen/br1", identifier="br1")
+        self.rule("Weisungen/r1", identifier="r1")
         with self.assertRaisesRegex(app.Formatfehler, "doppelt"):
             app.pruefen(self.root, self.base)
 
     def test_existing_id_cannot_be_changed_into_duplicate(self):
         self.rule()
-        self.put("Vereinbarungen/br1/dokument.md", "---\ndokument_id: br2\n---\n")
+        self.put("Vereinbarungen/r1/dokument.md", "---\ndokument_id: r2\n---\n")
         self.git("add", ".")
         with self.assertRaisesRegex(app.Formatfehler, "dokument_id darf nicht geändert"):
             app.pruefen(self.root, self.base)
 
     def test_art_in_supplied_json_is_rejected(self):
         self.rule(typ="richtlinie")
-        self.put("Weisungen/br2/dokument.json", '{"metadaten":{"art":"weisung"}}')
+        self.put("Weisungen/r2/dokument.json", '{"metadaten":{"art":"weisung"}}')
         self.git("add", ".")
         with self.assertRaisesRegex(app.Formatfehler, "art auch in dokument.json"):
             app.pruefen(self.root, self.base)
@@ -501,9 +501,9 @@ class NeueRegelnTest(unittest.TestCase):
             app.pruefen(self.root, self.base)
 
     def test_typed_hamburg_agreement(self):
-        self.rule("Vereinbarungen/br2", typ="hamburger_regelung_paragraf_93", certainty="unsicher")
+        self.rule("Vereinbarungen/r2", typ="hamburger_regelung_paragraf_93", certainty="unsicher")
         files = app.pruefen(self.root, self.base)
-        json_text = files[Path("Vereinbarungen/br2/dokument.json")]
+        json_text = files[Path("Vereinbarungen/r2/dokument.json")]
         self.assertEqual(json.loads(json_text)["metadaten"]["art"], "vereinbarung")
 
 
