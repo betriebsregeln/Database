@@ -20,3 +20,14 @@ Das Verzeichnis ergänzt [Stellen](../Stellen), ersetzt sie aber nicht. Bereits 
 | Geltungsgruppe laut Original | [g4 · Beschäftigte im Anwendungsbereich von BACom II](g4.md) | [Abschnitt 2: Geltungsbereich](../Vereinbarungen/br1709/dokument.md#2-geltungsbereich) |
 
 Noch keine automatische Auswertung in Redaktion oder Website. Aus der Regel wird weder heutige Geltung noch eine Liste einzelner Dienststellen abgeleitet.
+
+## Beschäftigtengruppen für Stellen mit FragDenStaat-ID
+
+Der zusätzliche, rein lesende Vorschlagslauf deckt Stellen mit gültiger, eindeutiger FragDenStaat-ID ab, auch wenn sie keine Wikidata-ID haben. Eine FragDenStaat-ID ist **kein Beleg**, dass die Stelle selbst Personen beschäftigt oder dass eine konkrete Betriebsregel für sie gilt.
+
+```bash
+python3 skripte/beschaeftigtengruppen_fds.py --root . \
+  --revision "$(git rev-parse HEAD)" --out /tmp/fragdenstaat-gruppen-vorschlaege.json
+```
+
+Pro geeigneter Stelle entsteht höchstens ein ungeprüfter Vorschlag „Beschäftigte von …“. Allgemeine Beschäftigtengruppen, die bereits eindeutig zur Stelle gehören, werden nicht doppelt vorgeschlagen. Bei abweichenden Gruppennamen oder doppelten Kennungen wird der Fall zur Prüfung markiert. Ist eine Gruppe bestätigt, erst dann einen belegten Gruppeneintrag mit einer freien `g…`-ID anlegen. Der Lauf erzeugt keine Gruppendateien, erfasst keine Personen und setzt kein `gilt_fuer`. Der bestehende Vorschlagslauf nach direkten Wikidata-Unternehmensklassen bleibt unverändert.
