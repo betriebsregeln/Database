@@ -554,6 +554,22 @@ def zuordnungen(meta, strict=False):
     return indexed
 
 
+def geltungsbelege(meta):
+    links = zuordnungen(meta, strict=True)
+    if not links:
+        raise Formatfehler("gilt_fuer: Mindestens eine belegte Stelle ist Pflicht. bereitgestellt_von zählt nicht.")
+    for number, rows in links.items():
+        if len(rows) != 1:
+            raise Formatfehler(f"gilt_fuer: FragDenStaat-ID {number} ist mehrfach eingetragen.")
+        row = rows[0]
+        extra = row.get("weitere_fundstellen", [])
+        if (not ist_beleg_url(row.get("fundstelle")) or not isinstance(row.get("begruendung"), str)
+                or not row["begruendung"].strip() or not isinstance(extra, list)
+                or not all(ist_beleg_url(x) for x in extra)):
+            raise Formatfehler(f"gilt_fuer: FragDenStaat-ID {number} braucht Begründung und gültige Fundstellen-Links.")
+    return links
+
+
 def regeltyp_aus_geltung(meta, alt, folder, mapping):
     if meta.get("regeltyp_sicherheit") != "sicher":
         return []
@@ -682,6 +698,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
         owners[folder.name].add(folder)
     stellen = stellen_index(root) if folders.keys() - prior.keys() else {}
     result, errors, candidates = {}, [], []
+    references = defaultdict(set)
     for folder, members in sorted(folders.items()):
         is_new = folder not in prior
         if not is_new and not (changed & (members | prior[folder])):
@@ -707,6 +724,9 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
                         old = meta
                 # Ein unlesbarer Altstand ist keine Erlaubnis für neue Felder.
                 felder_pruefen(meta, old_for_fields, schema["Betriebsregel"])
+                if is_new or meta.get("gilt_fuer") != old.get("gilt_fuer"):
+                    for number in geltungsbelege(meta):
+                        references[number].add(folder.name)
                 candidates.extend(regeltyp_aus_geltung(meta, old, folder, mapping))
             js = folder / "dokument.json"
             if js in members:
@@ -718,12 +738,16 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
         except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
             errors.append(f"{folder}: {ex}")
     inferred = defaultdict(dict)
-    if candidates and not errors:
-        matches = stellen_nach_fragdenstaat(root, {x[0] for x in candidates})
+    if (references or candidates) and not errors:
+        matches = stellen_nach_fragdenstaat(root, set(references) | {x[0] for x in candidates})
+        for number, rules in sorted(references.items()):
+            if len(matches[number]) != 1:
+                errors.append(f"{', '.join(sorted(rules))}: Für FragDenStaat-ID {number} gibt es keine eindeutige Stelle unter Stellen/.")
         for number, typ, source, rule in candidates:
             targets = matches[number]
             if len(targets) != 1:
-                errors.append(f"{rule}: Für FragDenStaat-ID {number} gibt es keine eindeutige Stelle unter Stellen/.")
+                if number not in references:
+                    errors.append(f"{rule}: Für FragDenStaat-ID {number} gibt es keine eindeutige Stelle unter Stellen/.")
                 continue
             inferred[targets[0]].setdefault(typ, {
                 "regeltyp": typ, "regeltyp_sicherheit": "sicher", "quelle": source,
