@@ -1,11 +1,11 @@
 # Datenfelder
 
-[Regeln](#regeln) · [Stellen](#stellen) · [Gruppen](#gruppen)  
+[Regeln](#regeln) · [Stellen](#stellen)  
 [Importanleitung](IMPORT.md) · [Prüfanleitung](PRUEFEN.md)
 
 ## Regeln
 
-Vereinbarungen, Weisungen und Regeln mit einer Gruppe als Herausgeberin verwenden `r…`-IDs. `dokument.md` ist maßgeblich; die Action erzeugt `dokument.json` und leitet `art` aus `regeltyp` ab. Neue Satzungen, CoCs, Leitbilder, Haus- und Schulordnungen gehören in dieselbe Ablage. Eine bereitstellende Stelle oder eine herausgebende Gruppe ist nicht automatisch das Ziel der Regel.
+Vereinbarungen und Weisungen verwenden `r…`-IDs. `dokument.md` ist maßgeblich; die Action erzeugt `dokument.json` und leitet `art` aus `regeltyp` ab. Neue Satzungen, CoCs, Leitbilder, Haus- und Schulordnungen gehören in dieselbe Ablage. Eine bereitstellende Stelle ist nicht automatisch das Ziel der Regel.
 
 ### Belegpflicht je Datenfeld
 
@@ -22,9 +22,13 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93`, `satzung`, `verhaltenskodex`, `leitbild` |
 | `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift`, `hausordnung`, `schulordnung` |
 
-### Geltung über Gruppen
+### Wie „Gilt für“ funktioniert
 
-`gilt_fuer` und `gilt_nicht_fuer` sind zwei getrennte Listen. Beispiel: `gilt_fuer: [g1]` und `gilt_nicht_fuer: [g2]`. Die Ausnahme ist nur zulässig, wenn `g2` über `teilgruppe_von` direkt oder indirekt zu einer eingeschlossenen Gruppe gehört. Der Ausschluss erfasst deren Untergruppen. Keine Duplikate, fehlenden IDs oder ausdrückliche Wiedereinschlüsse unterhalb eines Ausschlusses. Bei geänderten Gruppenbeziehungen werden betroffene Regeln erneut geprüft. Die Website zeigt nur belegbar zugeordnete Stellen an, nicht automatisch die gesamte Belegschaft oder Tochterunternehmen.
+1. **In der Regel:** Unter `gilt_fuer` stehen die unmittelbar belegten Stellen. `gilt_nicht_fuer` nennt Stellen, die diese einzelne Regel ausdrücklich ausnimmt.
+2. **Bei der Stelle:** Unter `geltung_auch_fuer` steht pro Regeltyp, für welche weiteren Stellen die Regeln nachweislich gelten. Die Fundstelle muss die Weitergeltung belegen. Dass eine Behörde zum Geschäftsbereich gehört, genügt nicht.
+3. **Auf der Website:** Zur direkten Liste kommen die belegten weiteren Stellen hinzu. Es wird nur eine Ebene ausgewertet. Anschließend werden die Ausnahmen abgezogen und doppelte Treffer zusammengeführt. Abgeleitete Treffer zeigen „Gilt über …“ und die Fundstelle.
+
+**Beispiel mit fiktiven IDs:** Das Innenministerium (`bs100`) hat für Rahmendienstvereinbarungen das BSI (`bs200`) und eine weitere Behörde (`bs300`) hinterlegt. In der Videoüberwachungs-DV steht `gilt_fuer: [bs100]` und `gilt_nicht_fuer: [bs200]`. Sie erscheint beim Innenministerium und bei `bs300`, nicht beim BSI. Die Zuordnung beim Ministerium bleibt unverändert. Ist beim BSI nur ein Personenkreis ausgenommen, bleibt die Regel sichtbar und zeigt die konkrete Einschränkung.
 
 <a id="betriebsregeln-ablage-und-regeltyp"></a>
 
@@ -37,18 +41,16 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `dokument_id` | Repositoryweit eindeutige `r…`-ID, passend zum Ordnernamen. Interne Kennung; braucht keine externe Fundstelle. |
 | `titel` | Wortlaut des Titels; am Dokumentkopf oder an der konkreten Namensliste prüfen. |
 | `sprache` | Sprachcode; aus der Sprache des Dokuments, nicht aus der Website-Sprache bestimmen. |
-| `art` | Ablagekategorie oder Gruppenart. Bei Regeln erzeugt die Action sie aus `regeltyp`; nicht von Hand setzen. |
+| `art` | Ablagekategorie. Die Action erzeugt sie aus `regeltyp`; nicht von Hand setzen. |
 | `regeltyp` | Pflicht bei neuen Betriebsregeln; nur Werte aus [Werte für den Regeltyp](#werte-für-den-regeltyp). Konkrete Dokumentart; Selbstbezeichnung im Original oder amtliche Auskunft prüfen. |
-| `regeltyp_sicherheit` | Pflicht: `sicher` nur mit eindeutigem Standardbeleg zu `regeltyp`; andernfalls `unsicher`. Wenn der Titel den Typ nennt, darf derselbe Beleg beide Werte abdecken. |
 
 <a id="quelle-und-bereitstellung"></a>
 
-#### Bereitstellung und Herausgabe
+#### Bereitstellung
 
 | Feld | Inhalt |
 | --- | --- |
-| `bereitgestellt_von` | Text: genau eine vorhandene `bs…`-ID. Pflicht bei neuen Regeln ohne `gruppen_id`. Interne ID der bereitstellenden Stelle; Absender bzw. Veröffentlichende prüfen, keine Geltung ableiten. |
-| `gruppen_id` | Text: `g…` einer vorhandenen herausgebenden Gruppe, statt `bereitgestellt_von`. Nachweis bei der Originalquelle prüfen; nicht als Geltungsbereich behandeln. |
+| `bereitgestellt_von` | Optionale `bs…`-ID der bereitstellenden Stelle. Keine Geltung daraus ableiten. |
 
 <a id="geltungsbereich-und-fassungsstand"></a>
 
@@ -56,8 +58,10 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 
 | Feld | Inhalt |
 | --- | --- |
-| `gilt_fuer` | Pflicht: mindestens eine belegte, vorhandene `g…`-ID. Keine Stellen-IDs. |
-| `gilt_nicht_fuer` | Optionale Liste belegter Ausnahmen. Jede ID muss eine echte Teilgruppe einer in `gilt_fuer` genannten Gruppe sein. |
+| `gilt_fuer` | Pflicht: Liste mit mindestens einer belegten, vorhandenen `bs…`-ID. Jede direkte Zuordnung einzeln belegen. |
+| `gilt_nicht_fuer` | Optionale Liste mit vorhandenen `bs…`-IDs. Nur belegte vollständige Ausnahmen aus der sonst geltenden Stellenliste. |
+| `geltung_einschraenkungen.stellen_id` | Optionale Einschränkung für eine Stelle, bei der die Regel grundsätzlich gilt. Vorhandene `bs…`-ID. |
+| `geltung_einschraenkungen.beschreibung` | Belegter Hinweis zum Personenkreis oder zur Einschränkung, z. B. „Auszubildende ausgenommen“. Die Regel bleibt bei der Stelle sichtbar. |
 | `fassung` | Fassungsbezeichnung; mit Datum oder Versionsangabe auf der Quelle abgleichen. |
 | `unterzeichnet_am` | Unterzeichnungsdatum; nicht mit Inkrafttreten gleichsetzen. |
 | `inkrafttreten` | Belegter Beginn der Geltung; Inkrafttretensklausel oder ausdrückliche Bestätigung prüfen. |
@@ -76,7 +80,7 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | Feld | Inhalt |
 | --- | --- |
 | `original` | Öffentliches Original; konkrete Fassung öffnen, bei FragDenStaat Vorschau statt Download. |
-| `original_status` | Bei Betriebsregeln `nur_verlinkt` oder `nur_vorgang`; bei Gruppenregeln `nur_verlinkt`. Status des Originallinks; konkrete Fassung und bloßen Vorgang unterscheiden. |
+| `original_status` | `nur_verlinkt` oder `nur_vorgang`. Status des Originallinks; konkrete Fassung und bloßen Vorgang unterscheiden. |
 | `freigabequelle` | Öffentlicher Beleg für den Vorgang, nicht Ersatz für eine lesbare Originalfassung. |
 | `online_recherche_am` | Datum der tatsächlich durchgeführten Online-Recherche; keine Aussage über Nichtvorhandensein. |
 | `quellenkandidaten.titel` | Titel eines ungeprüften Quellenkandidaten; noch nicht als bestätigten Originaltitel werten. |
@@ -150,36 +154,6 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `text_markdown` | Generierter Text; bleibt ohne Transkription leer, soweit das betreffende Format keine redaktionellen Hinweise vorsieht. Aus Markdown übernommener Text; mit dem Bereich nach YAML vergleichen. |
 | `bilder` | Generierte Liste relativer Dateipfade. Relative Bildpfade des Exports; zugehörige Dateien und Referenzen prüfen. |
 
-<a id="gruppenregeln"></a>
-
-### Feldpfade: Gruppenregel
-
-Die folgenden Felder gelten nur für vorhandene Dokumente unter `Gruppenregeln/gr…`. Keine neuen `gr…`-IDs.
-
-#### Nur für vorhandene `gr…`-Datensätze
-
-| Feld | Inhalt |
-| --- | --- |
-| `dokument_id` | Vorhandene `gr…`-ID, passend zum Ordnernamen im Altbestand. |
-| `titel` | Originaltitel der Gruppenregel. |
-| `regeltyp` | `vereinssatzung` oder `verhaltenskodex`. Typ der Gruppenregel; Satzung und Verhaltenskodex am Original unterscheiden. |
-| `gruppen_id` | Text: interne Kennung `g…`; bei Gruppenregeln Verweis auf eine vorhandene Gruppe. Interne g-Kennung der herausgebenden Gruppe; nicht als Geltungsbereich lesen. |
-| `original` | Öffentliche Originalseite der Gruppenregel; konkrete Fassung prüfen. |
-| `original_status` | Bei Betriebsregeln `nur_verlinkt` oder `nur_vorgang`; bei Gruppenregeln `nur_verlinkt`. Verlinkungsstatus; nicht als heutige Geltung lesen. |
-| `feldbelege.felder` | Welche Werte belegt werden. Konkrete Feldpfade angeben, bei Listen ab 1, z. B. `gilt_fuer[1]`. |
-| `feldbelege.fundstelle` | Öffentliche URL zur konkreten Quelle, möglichst mit Seite oder Absatz. Bei FragDenStaat die Vorschau verlinken. |
-| `feldbelege.abrufdatum` | Tatsächlicher Abruf der Quelle (`JJJJ-MM-TT`), nicht das Datum des Dokuments. |
-| `feldbelege.bemerkung` | Kurz und konkret: Wie stützt die Quelle den Wert? Beispiel: „Titel laut Deckblatt“. |
-
-### Werte für den Gruppenregeltyp
-
-| Gruppenregeltyp | Bedeutung |
-| --- | --- |
-| `vereinssatzung` | Satzung eines Vereins. |
-| `verhaltenskodex` | Code of Conduct. |
-
-<a id="stellen-und-namenslisten"></a>
-
 ## Stellen
 
 Eine Stelle ist eine Behörde, ein Unternehmen oder eine andere eigenständige Organisation. Sie hat eine interne `bs…`-ID. Eine Wikidata-Klasse oder FragDenStaat-ID hilft beim Abgleich, ersetzt aber keinen Geltungsnachweis.
@@ -224,6 +198,15 @@ Eine Stelle ist eine Behörde, ein Unternehmen oder eine andere eigenständige O
 | --- | --- |
 | `hat_regeltypen.regeltyp` | Regeltyp der Stelle; Existenz oder nachvollziehbaren Hinweis prüfen. |
 | `hat_regeltypen.regeltyp_sicherheit` | `sicher` nur mit eindeutigem Beleg zum konkreten Eintrag, andernfalls `unsicher`. Fundstelle und Erklärung im Standardbeleg hinterlegen. |
+
+#### Geltung bei weiteren Stellen
+
+| Feld | Inhalt |
+| --- | --- |
+| `geltung_auch_fuer.regeltyp` | Regeltyp aus der Liste unter [Regeln](#werte-für-den-regeltyp). Nur verwenden, wenn die Fundstelle die Weitergeltung für diesen Typ trägt. |
+| `geltung_auch_fuer.stellen_id` | Vorhandene `bs…`-ID der weiteren Stelle. Ein Eintrag je Kombination aus Regeltyp und Zielstelle. Keine Selbstverweise. |
+
+Die Zuordnung steht bei der Ausgangsstelle, etwa dem Innenministerium. Belege in `feldbelege` referenzieren beide Werte, z. B. `geltung_auch_fuer[1].regeltyp` und `geltung_auch_fuer[1].stellen_id`. Eine Zuordnung, die nur für eine bestimmte Vereinbarung belegt ist, gehört direkt in deren `gilt_fuer`, nicht in die allgemeine Liste der Stelle.
 
 #### Namenslisten und Nachweise
 
@@ -272,35 +255,3 @@ Nur öffentliche Reaktionen zur kanonischen Anfrage-URL erfassen. Keine persönl
 | `auskunft` | Auskunft erteilt |
 | `dokumente` | Dokumente bereitgestellt |
 | `sonstiges` | Sonstige öffentlich belegte Reaktion |
-
-## Gruppen
-
-Eine Gruppe ist ein wiederverwendbarer Personenkreis oder eine Einheit. Sie hat eine `g…`-ID. Beispiel: **Beschäftigte** ist der Name der Gruppe, **BMW AG** ihre Stelle. **Auszubildende** kann eine Teilgruppe der Beschäftigten sein. Nur die jeweilige Regel entscheidet, ob die Teilgruppe eingeschlossen oder ausdrücklich ausgenommen ist.
-
-`art` ist hier die Rolle der Gruppe: `arbeitgeber`, `gewerkschaftsgliederung`, `geltungsgruppe`, `organisationseinheit`, `personalvertretung` oder `gemeinschaft`. Eine Gruppe kann mehrere belegte Stellen haben. Eine Teilgruppe ohne eigene Stellenliste übernimmt nur eine eindeutig zuordenbare einzelne Stelle der Obergruppe. Bei mehreren möglichen Stellen braucht sie eine eigene belegte Zuordnung. Verhandlungspartner und Zielgruppe getrennt erfassen.
-
-### Feldpfade: Gruppe
-
-#### Name und Art
-
-| Feld | Inhalt |
-| --- | --- |
-| `gruppen_id` | Dauerhafte interne `g…`-ID. Entspricht dem Dateinamen und bleibt bei Umbenennung gleich. |
-| `name` | Belegter Gruppenname; bei Geltungsgruppen den erfassten Personenkreis nicht ausweiten. |
-| `art` | Gruppenart. Die möglichen Werte stehen oberhalb dieser Tabelle. |
-
-#### Stellen und Obergruppe
-
-| Feld | Inhalt |
-| --- | --- |
-| `stellen_ids` | Liste eindeutiger vorhandener `bs…`-IDs. Jede direkte Gruppen-Stellen-Zuordnung einzeln belegen. |
-| `teilgruppe_von` | Optionale `g…`-ID genau einer belegten Obergruppe. Die Kette darf weder auf sich selbst zurückführen noch einen Kreis bilden. |
-
-#### Belege je Feld
-
-| Feld | Inhalt |
-| --- | --- |
-| `feldbelege.felder` | Welche Werte belegt werden. Konkrete Feldpfade angeben, bei Listen ab 1, z. B. `gilt_fuer[1]`. |
-| `feldbelege.fundstelle` | Öffentliche URL zur konkreten Quelle, möglichst mit Seite oder Absatz. Bei FragDenStaat die Vorschau verlinken. |
-| `feldbelege.abrufdatum` | Tatsächlicher Abruf der Quelle (`JJJJ-MM-TT`), nicht das Datum des Dokuments. |
-| `feldbelege.bemerkung` | Kurz und konkret: Wie stützt die Quelle den Wert? Beispiel: „Titel laut Deckblatt“. |
