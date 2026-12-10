@@ -38,7 +38,6 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `titel` | Wortlaut des Titels; am Dokumentkopf oder an der konkreten Namensliste prüfen. |
 | `sprache` | Sprachcode; aus der Sprache des Dokuments, nicht aus der Website-Sprache bestimmen. |
 | `art` | Ablagekategorie oder Gruppenart. Bei Regeln erzeugt die Action sie aus `regeltyp`; nicht von Hand setzen. |
-| `website_dokument_id` | Historische Webseiten-ID; gegen die frühere Seite oder den Importbeleg prüfen. |
 | `regeltyp` | Pflicht bei neuen Betriebsregeln; nur Werte aus [Werte für den Regeltyp](#werte-für-den-regeltyp). Konkrete Dokumentart; Selbstbezeichnung im Original oder amtliche Auskunft prüfen. |
 | `regeltyp_sicherheit` | Pflicht: `sicher` nur mit eindeutiger Quelle; andernfalls `unsicher`. |
 | `regeltyp_beleg.quelle` | Spezifischer Altbeleg oder Zusatzkontext zum Regeltyp. Maßgeblich für neue Werte ist der Beleg zu `regeltyp` in `feldbelege`. |
