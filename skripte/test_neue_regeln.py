@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 
 import neue_regeln as app
+from schema_testhilfe import klassischer_stand
 
 class TranskriptionsdatumTest(unittest.TestCase):
     def test_gueltig_nur_mit_volltext_und_original(self):
@@ -29,7 +30,7 @@ class NeueRegelnTest(unittest.TestCase):
         self.git("config", "user.email", "test@example.invalid")
         self.git("config", "user.name", "Test")
         schema = Path(__file__).resolve().parents[1] / "DATENFELDER.md"
-        self.put("DATENFELDER.md", "".join(line for line in schema.read_text().splitlines(keepends=True)
+        self.put("DATENFELDER.md", "".join(line for line in klassischer_stand(schema.read_text()).splitlines(keepends=True)
                                                if not line.startswith("| `feldbelege.felder`")))
         self.put("Stellen/00001-00400/bs62.md", "---\nstellen_id: bs62\nfragdenstaat_id: 85\n---\n")
         self.put("Vereinbarungen/r1/dokument.md", "---\ndokument_id: r1\nart: vereinbarung\n---\n")

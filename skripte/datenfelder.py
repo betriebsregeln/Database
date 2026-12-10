@@ -108,7 +108,7 @@ def aussagen(data, typ):
     return dict(walk(data))
 
 
-def feldbelege_pruefen(data, old, typ, url_gueltig, *, heute=None, automatisch=None):
+def feldbelege_pruefen(data, old, typ, url_gueltig, *, heute=None, automatisch=None, bemerkungspflicht=False):
     from datetime import date
     today = heute or date.today()
     current, previous = aussagen(data, typ), aussagen(old, typ)
@@ -119,10 +119,26 @@ def feldbelege_pruefen(data, old, typ, url_gueltig, *, heute=None, automatisch=N
     rows = data.get("feldbelege", [])
     if not isinstance(rows, list):
         raise ValueError("feldbelege muss eine Liste sein.")
+    alte_zeilen = list(old.get("feldbelege", []) or [])
     for i, row in enumerate(rows, 1):
         where = f"feldbelege[{i}]"
-        if not isinstance(row, dict) or set(row) != {"felder", "fundstelle", "abrufdatum"}:
-            raise ValueError(f"{where}: felder, fundstelle und abrufdatum sind Pflicht.")
+        basis_keys = {"felder", "fundstelle", "abrufdatum"}
+        optional_keys = {"bemerkung"} if bemerkungspflicht else set()
+        if not isinstance(row, dict) or not basis_keys <= set(row) <= basis_keys | optional_keys:
+            raise ValueError(f"{where}: felder, fundstelle und abrufdatum sind Pflicht; unerlaubte Felder sind nicht zulässig.")
+        identisch = row in alte_zeilen
+        if identisch:
+            alte_zeilen.remove(row)
+        if "bemerkung" in row and (not isinstance(row["bemerkung"], str) or not row["bemerkung"].strip()):
+            raise ValueError(f"{where}.bemerkung braucht eine kurze Erklärung.")
+        if bemerkungspflicht and "bemerkung" not in row:
+            pfade = row["felder"]
+            unveraendert = (identisch and isinstance(pfade, list)
+                            and all(isinstance(p, str) and p in previous and p in current
+                                    and type(current[p]) is type(previous[p]) and current[p] == previous[p]
+                                    for p in pfade))
+            if not unveraendert:
+                raise ValueError(f"{where}.bemerkung ist für neue oder geänderte Belege und belegte Werte Pflicht.")
         fields = row["felder"]
         if not isinstance(fields, list) or not fields or not all(isinstance(f, str) for f in fields):
             raise ValueError(f"{where}.felder braucht eine Liste konkreter Feldpfade.")
