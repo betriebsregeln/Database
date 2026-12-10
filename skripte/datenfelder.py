@@ -6,9 +6,11 @@ ABSCHNITTE = ("Betriebsregel", "Stelle", "JSON-Hülle")
 PFAD = re.compile(r"(?:[\w]+|\*)(?:\.(?:[\w]+|\*))*")
 
 
-def feldschema(text, *, gruppe_erforderlich=False):
+def feldschema(text, *, gruppe_erforderlich=False, gruppenregel_erforderlich=False):
     schema = {}
     abschnitte = (*ABSCHNITTE, "Gruppe") if gruppe_erforderlich or re.search(r"^### Feldpfade: Gruppe[ \t]*$", text, re.M) else ABSCHNITTE
+    if gruppenregel_erforderlich or re.search(r"^### Feldpfade: Gruppenregel[ \t]*$", text, re.M):
+        abschnitte = (*abschnitte, "Gruppenregel")
     for typ in abschnitte:
         title = f"### Feldpfade: {typ}"
         matches = re.findall(rf"^{re.escape(title)}[ \t]*\n(.*?)(?=^#{{1,3}} |\Z)", text, re.M | re.S)
@@ -83,7 +85,8 @@ def aussagen(data, typ):
     """Konkrete Blattwerte; interne Dokumentkennungen sind keine Quellenaussagen."""
     from json import dumps
     technical = {"Betriebsregel": {"dokument_id", "art"},
-                 "Stelle": {"stellen_id"}, "Gruppe": {"gruppen_id"}}[typ]
+                 "Stelle": {"stellen_id"}, "Gruppe": {"gruppen_id"},
+                 "Gruppenregel": {"dokument_id"}}[typ]
 
     def walk(value, path="", depth=0):
         if depth > 64:

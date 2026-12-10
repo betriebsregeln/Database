@@ -831,6 +831,62 @@ def gruppen_aenderungen_pruefen(root, base, felder, *, belegpflicht=False):
     return errors
 
 
+def gruppenregel_typen(doc):
+    section = re.search(r"^### Werte für den Gruppenregeltyp[ \t]*$\n(.*?)(?=^#{1,3} |\Z)", doc, re.M | re.S)
+    values = re.findall(r"^\| `([a-z][a-z0-9_]*)` \| .+? \|[ \t]*$", section[1], re.M) if section else []
+    if not values or len(set(values)) != len(values):
+        raise Formatfehler("DATENFELDER.md: Gruppenregeltypen fehlen oder sind doppelt.")
+    return set(values)
+
+
+def gruppenregeln_pruefen(root, base, allowed, type_doc):
+    directory = "Gruppenregeln"
+    changed = set(git_paths(root, "diff", "--name-only", "--no-renames", "-z", base, "--", directory))
+    deleted_groups = {p.stem for p in git_paths(root, "diff", "--diff-filter=D", "--name-only",
+                                                "-z", base, "--", "Gruppen")}
+    if not changed and not deleted_groups:
+        return []
+    paths = set(git_paths(root, "ls-files", "-z", "--", directory)) - {PurePosixPath(directory + "/README.md")}
+    old_paths = set(git_paths(root, "ls-tree", "-r", "--name-only", "-z", base, "--", directory))
+    errors = []
+    for path in sorted(paths):
+        if len(path.parts) != 3 or not re.fullmatch(r"gr[1-9][0-9]*", path.parent.name) or path.name not in {"dokument.md", "dokument.json"}:
+            errors.append(f"{path}: Gruppenregeln liegen als dokument.md und dokument.json in einem grN-Ordner.")
+    for folder in sorted({p.parent for p in paths if len(p.parts) == 3}):
+        md, js = (folder / f"dokument.{ext}" for ext in ("md", "json"))
+        if not deleted_groups and not (changed & {md, js}):
+            continue
+        try:
+            if allowed is None:
+                raise Formatfehler("DATENFELDER.md braucht das Schema für Gruppenregeln.")
+            if not {md, js} <= paths:
+                raise Formatfehler("dokument.md und dokument.json sind zusammen erforderlich.")
+            meta, mark = lesen_md(lesen(root, md))
+            felder_pruefen(meta, {}, allowed)
+            if meta.get("dokument_id") != folder.name:
+                raise Formatfehler("dokument_id muss zum grN-Ordner passen.")
+            if not isinstance(meta.get("titel"), str) or not meta["titel"].strip():
+                raise Formatfehler("titel fehlt.")
+            if meta.get("regeltyp") not in gruppenregel_typen(type_doc):
+                raise Formatfehler("regeltyp ist für Gruppenregeln nicht dokumentiert.")
+            group = meta.get("gruppen_id")
+            if not isinstance(group, str) or not GRUPPEN_ID.fullmatch(group):
+                raise Formatfehler("gruppen_id muss eine gN-ID sein.")
+            group_path = PurePosixPath(f"Gruppen/{group}.md")
+            if not (root / group_path).is_file() or lesen_md(lesen(root, group_path))[0].get("gruppen_id") != group:
+                raise Formatfehler(f"Herausgebende Gruppe {group} wurde nicht gefunden.")
+            if meta.get("original_status") != "nur_verlinkt" or not ist_beleg_url(meta.get("original")):
+                raise Formatfehler("Ein öffentliches Original und original_status: nur_verlinkt sind erforderlich.")
+            old = lesen_md(git_blob(root, base, md))[0] if md in old_paths else {}
+            feldbelege_pruefen(meta, old, "Gruppenregel", ist_beleg_url)
+            expected = {"schema_version": 1, "metadaten": meta, "text_markdown": body_markdown(mark), "bilder": []}
+            if json_lesen(lesen(root, js)) != expected:
+                raise Formatfehler("dokument.json stimmt nicht mit dokument.md überein.")
+        except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
+            errors.append(f"{folder}: {ex}")
+    return errors
+
+
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, trusted_generated_head=None):
     # Auch beim lokalen Lauf gilt die Basis, nie eine im PR geänderte Erlaubnisliste.
     doc = git_blob(root, base, PurePosixPath("DATENFELDER.md"))
@@ -939,16 +995,27 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
         result.update(updates)
         errors.extend(place_errors)
     errors.extend(gruppen_aenderungen_pruefen(root, base, schema.get("Gruppe"), belegpflicht=belegpflicht))
+    schema_path = PurePosixPath("DATENFELDER.md")
+    gruppen_schema, gruppen_doc = schema.get("Gruppenregel"), doc
     if not errors:
-        schema_path = PurePosixPath("DATENFELDER.md")
         if git_paths(root, "diff", "--name-only", "-z", base, "--", str(schema_path)):
             try:
                 proposed = lesen(root, schema_path)
-                if not belegpflicht_aktiv(feldschema(proposed, gruppe_erforderlich="Gruppe" in schema)) and belegpflicht:
+                proposed_schema = feldschema(proposed, gruppe_erforderlich="Gruppe" in schema,
+                                              gruppenregel_erforderlich="Gruppenregel" in schema)
+                if "Gruppenregel" in proposed_schema:
+                    gruppenregel_typen(proposed)
+                    # Nur die Einführung eines separaten Datensatztyps. Bereits
+                    # aktive Schemas bleiben für Änderungen an Daten auf main fixiert.
+                    if gruppen_schema is None:
+                        gruppen_schema, gruppen_doc = proposed_schema["Gruppenregel"], proposed
+                if not belegpflicht_aktiv(proposed_schema) and belegpflicht:
                     raise ValueError("Belegpflicht nicht durch Entfernen der Feldpfade deaktivieren.")
                 typen_aus_tabelle(proposed)
             except (ValueError, OSError) as ex:
                 errors.append(f"DATENFELDER.md: {ex}")
+    if not errors:
+        errors.extend(gruppenregeln_pruefen(root, base, gruppen_schema, gruppen_doc))
     if errors:
         raise Formatfehler("\n".join(errors))
     return result

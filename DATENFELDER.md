@@ -5,7 +5,7 @@ Diese Seite ist die Referenz für die Datenbank. [IMPORT.md](IMPORT.md) erklärt
 - [Regeltyp und Ablage](#betriebsregeln-ablage-und-regeltyp)
 - Regeln: [Quellen](#quelle-und-bereitstellung), [Geltung](#geltungsbereich-und-fassungsstand), [Volltext und Anlagen](#haupttext-transkription-und-anlagen)
 - [Stellen und Namenslisten](#stellen-und-namenslisten)
-- [Gruppen](#gruppen)
+- [Gruppen](#gruppen) und [Gruppenregeln](#gruppenregeln)
 - [Erlaubte Feldpfade für GitHub](#erlaubte-feldpfade-für-den-import)
 
 ## Vier Fragen zu einer Regel
@@ -202,13 +202,35 @@ anfrage_reaktionen:
 | --- | --- |
 | `gruppen_id` | Dauerhafte ID der Gruppe, z. B. `g4`. Sie entspricht dem Dateinamen und bleibt bei einer Namensänderung gleich. |
 | `name` | Belegter Name der Gruppe; für eine Geltungsgruppe eine verständliche Bezeichnung, die den belegten Umfang nicht erweitert. |
-| `art` | `arbeitgeber`, `gewerkschaftsgliederung`, `geltungsgruppe`, `organisationseinheit` oder `personalvertretung`. Dieses Feld ist nicht die Ablagekategorie einer Betriebsregel. |
+| `art` | `arbeitgeber`, `gewerkschaftsgliederung`, `geltungsgruppe`, `organisationseinheit`, `personalvertretung` oder `gemeinschaft` (eine eigenständig auftretende Gemeinschaft ohne eigenen Stellen-Datensatz). Dieses Feld ist nicht die Ablagekategorie einer Betriebsregel. |
 | `quellen` | Liste mit mindestens einer öffentlichen URL, die die Gruppe oder ihre im Dokument beschriebene Rolle belegt. |
 | `uebergeordnet_stellen_id` | Optionaler Verweis auf eine vorhandene `bs…`-ID, wenn die Zugehörigkeit belegt ist. Keine Geltungszuordnung. |
 
 **Verhandlung und Geltung sind getrennt.** Eine Vertragspartei oder ihre Vertretung kann im Abschnitt „Verhandlungspartner“ verlinkt werden. Der „Geltungsbereich“ verweist dagegen auf die tatsächlich erfasste Gruppe und übernimmt Bedingungen und Ausnahmen aus der konkreten Fassung. Beispiel: Bei [BACom II](Vereinbarungen/br1709/dokument.md#2-geltungsbereich) erfasst [g4](Gruppen/g4.md) Beschäftigte nur, soweit sie BACom II oder seine Fachverfahren für ihre Aufgaben nutzen; daraus folgt keine pauschale Zuordnung aller Hamburger Dienststellen.
 
 **Stand des Piloten:** Die Gruppen stehen in eigenen Markdown-Dateien und sind im Regeltext verlinkt. Sie sind noch keine eigenen Felder an der Betriebsregel. `gilt_fuer.stellen_id` akzeptiert weiterhin ausschließlich `bs…`-IDs. Gruppendateien selbst werden gegen die [erlaubten Gruppenfelder](#feldpfade-gruppe) geprüft.
+
+## Gruppenregeln
+
+[Gruppenregeln](Gruppenregeln/) sind Regelwerke einer Gemeinschaft ohne Stellen-Datensatz, zum Beispiel eine Vereinssatzung oder ein Verhaltenskodex. Sie stehen getrennt von Betriebsvereinbarungen und Weisungen. Eine Gruppe bekommt weder eine fiktive Stellen-ID noch eine FragDenStaat-Zuordnung.
+
+| Feld | Was gehört hinein? |
+| --- | --- |
+| `dokument_id` | Dauerhafte ID `gr…`, passend zum Verzeichnis `Gruppenregeln/grN/`. |
+| `titel` | Titel aus der Originalquelle. |
+| `regeltyp` | `vereinssatzung` für die Satzung eines Vereins, `verhaltenskodex` für einen Code of Conduct. |
+| `gruppen_id` | Vorhandene `g…`-ID der herausgebenden Gruppe. Das Feld sagt nicht, für welche Personen, Räume oder Veranstaltungen die Regel gilt. |
+| `original`, `original_status` | Öffentlicher Originallink und `nur_verlinkt`. Das Original bleibt bei der Quelle; hier werden Titel und Metadaten erfasst. |
+| `feldbelege` | Fundstelle und Abrufdatum für alle inhaltlichen Werte. Der Link auf eine Satzung oder Wiki-Fassung bestätigt nicht automatisch deren heutige Geltung. |
+
+`dokument.md` ist die Quelle innerhalb des Repos. `dokument.json` enthält dieselben Metadaten, den redaktionellen Hinweis im Markdown-Text und keine Kopie des Originalwortlauts. Beim ersten Import wird dieses getrennte Schema zusammen mit den Beispielen geprüft und freigegeben. Danach liest die Action die erlaubten Feldpfade und Typen aus der Basis auf `main`.
+
+### Werte für den Gruppenregeltyp
+
+| Gruppenregeltyp | Bedeutung |
+| --- | --- |
+| `vereinssatzung` | Satzung eines Vereins. |
+| `verhaltenskodex` | Code of Conduct. |
 
 ## Erlaubte Feldpfade für den Import
 
@@ -218,7 +240,7 @@ Ein Punkt trennt verschachtelte Felder. `*` steht in den Namenslisten für einen
 
 ### Belegpflicht je Datenfeld
 
-Jeder neue oder geänderte inhaltliche YAML-Wert in einer Betriebsregel, Stelle oder Gruppe braucht eine öffentlich zugängliche **Fundstelle** und das tatsächliche **Abrufdatum** (`JJJJ-MM-TT`). Ein Beleg kann mehrere Felder abdecken, aber nur, wenn die Fundstelle jede dieser Angaben tatsächlich stützt. Pro Feld sind mehrere Belege möglich. Die Action prüft Zuordnung, URL-Format und Datum; ob die Quelle den Inhalt tatsächlich belegt, prüft die Redaktion.
+Jeder neue oder geänderte inhaltliche YAML-Wert in einer Betriebsregel, Stelle, Gruppe oder Gruppenregel braucht eine öffentlich zugängliche **Fundstelle** und das tatsächliche **Abrufdatum** (`JJJJ-MM-TT`). Ein Beleg kann mehrere Felder abdecken, aber nur, wenn die Fundstelle jede dieser Angaben tatsächlich stützt. Pro Feld sind mehrere Belege möglich. Die Action prüft Zuordnung, URL-Format und Datum; ob die Quelle den Inhalt tatsächlich belegt, prüft die Redaktion.
 
 ```yaml
 ist_eine:
@@ -231,7 +253,7 @@ feldbelege:
 
 - Feldpfade sind konkret: verschachtelte Felder mit Punkt, Listenpositionen ab 1, beispielsweise `gilt_fuer[1].stellen_id`. Nach einer Umsortierung prüfen, dass die Belege noch zum richtigen Eintrag zeigen.
 - Fehlende oder unbekannte Werte nicht erfinden. `null`, leere Listen und leere Objekte sind keine Aussagen. `false` und `0` sind dagegen Werte und brauchen einen Beleg.
-- Interne Kennungen (`dokument_id`, `stellen_id`, `gruppen_id` nur auf oberster Ebene), das bei Regeln erzeugte `art`, automatisch erzeugte Werte der Action und die Belege selbst brauchen keinen zusätzlichen Beleg. Externe IDs, verlinkte interne IDs und die Gruppenart sind inhaltliche Angaben.
+- Interne Kennungen (`dokument_id` bei Regeln, `stellen_id` bei Stellen, `gruppen_id` bei Gruppen, jeweils nur auf oberster Ebene), das bei Regeln erzeugte `art`, automatisch erzeugte Werte der Action und die Belege selbst brauchen keinen zusätzlichen Beleg. Externe IDs, verlinkte interne IDs und die Gruppenart sind inhaltliche Angaben.
 - Unveränderte Altwerte werden nicht auf Vorrat nachbelegt. Ein bereits belegter Wert darf nicht durch Entfernen seines letzten Belegs unbelegt werden. Bisherige fachspezifische Belegfelder bleiben vorerst erhalten: Die Belegpflicht ändert ihre Bedeutung nicht und fehlende Abrufdaten werden nicht ergänzt, ohne die Quelle tatsächlich zu prüfen.
 - Bei Wikidata übernimmt der Import direkte P31-Werte, keine aus Oberklassen abgeleiteten Typen. Die Klassifikation belegt weder einen Regeltyp noch die Geltung einer Regel. Der [P31-Importer](skripte/wikidata_p31_import.py) liest den Abgleich `ist-eine.json`, zeigt standardmäßig nur vorgeschlagene Dateien an und verändert sie erst lokal mit `--schreiben`. Er überspringt mehrdeutige Wikidata-Zuordnungen und überschreibt keine vorhandene Klassifikation.
 
@@ -274,6 +296,13 @@ feldbelege:
 | --- | --- |
 | `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum` | Einheitliche Fundstelle und Abrufdatum für konkret benannte Datenfelder. |
 | `gruppen_id`, `name`, `art`, `quellen`, `uebergeordnet_stellen_id` | Kennung, Bezeichnung, Art, Belege und optionale Zugehörigkeit zu einer Stelle. |
+
+### Feldpfade: Gruppenregel
+
+| Feldpfade | Bedeutung |
+| --- | --- |
+| `dokument_id`, `titel`, `regeltyp`, `gruppen_id`, `original`, `original_status` | Kennung, Typ, Herausgeber und öffentliches Original. |
+| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum` | Belege der inhaltlichen Felder. |
 
 ### Feldpfade: JSON-Hülle
 
