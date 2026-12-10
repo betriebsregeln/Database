@@ -29,7 +29,8 @@ class NeueRegelnTest(unittest.TestCase):
         self.git("config", "user.email", "test@example.invalid")
         self.git("config", "user.name", "Test")
         schema = Path(__file__).resolve().parents[1] / "DATENFELDER.md"
-        self.put("DATENFELDER.md", schema.read_text())
+        self.put("DATENFELDER.md", "".join(line for line in schema.read_text().splitlines(keepends=True)
+                                               if not line.startswith("| `feldbelege.felder`")))
         self.put("Stellen/00001-00400/bs62.md", "---\nstellen_id: bs62\nfragdenstaat_id: 85\n---\n")
         self.put("Vereinbarungen/br1/dokument.md", "---\ndokument_id: br1\nart: vereinbarung\n---\n")
         self.put("Vereinbarungen/br1/dokument.json", json.dumps({

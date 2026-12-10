@@ -31,9 +31,10 @@ class TestP31(unittest.TestCase):
     def test_snapshot_labels(self):
         def get(ids, prop):
             for key in ids:
-                yield key, ({"claims": {"P31": [claim("Q2")]}} if prop == "claims" else
+                yield key, ({"claims": {"P31": [claim("Q2")]}, "lastrevid": 42} if prop == "claims|info" else
                             {"labels": {"de": {"value": "Behörde"}}} if key == "Q2" else {})
         result = snapshot({"Q1"}, get)
+        self.assertEqual(result["revisionen"], {"Q1": 42})
         self.assertEqual(result["klassen"], {"Q2": "Behörde", "Q99935030": "Oberste Bundesbehörde"})
         self.assertEqual(result["stellen"], {"Q1": ["Q2"]})
 

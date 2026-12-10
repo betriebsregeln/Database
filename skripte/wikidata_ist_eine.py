@@ -113,11 +113,14 @@ def batches(ids, props, read=api, pause=time.sleep):
 
 
 def snapshot(ids, get=batches):
-    rows, profile = {}, {}
-    for key, entity in get(ids, "claims"):
+    rows, profile, revisions = {}, {}, {}
+    for key, entity in get(ids, "claims|info"):
         if "missing" in entity:
             continue
         rows[key] = direct_classes(entity)
+        revision = entity.get("lastrevid")
+        if type(revision) is int and revision > 0:
+            revisions[key] = revision
         profile[key] = public_profile(entity, key)
     if set(rows) - ids or len(rows) < len(ids) * 0.9:
         raise ValueError("Zu viele Wikidata-Einträge fehlen; letzter Datenstand bleibt erhalten.")
@@ -128,7 +131,7 @@ def snapshot(ids, get=batches):
         label = raw.get("de", {}).get("value") or FEATURED.get(key) or raw.get("en", {}).get("value") or key
         labels[key] = label
     return {"schema": 1, "abgerufen_am": datetime.now(timezone.utc).date().isoformat(),
-            "klassen": labels, "stellen": rows, "stellenfelder": profile}
+            "klassen": labels, "stellen": rows, "stellenfelder": profile, "revisionen": revisions}
 
 
 def main():

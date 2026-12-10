@@ -67,3 +67,83 @@ def felder_pruefen(data, old, allowed, **options):
             invalid.append(shown)
     if invalid:
         raise ValueError("Nicht in DATENFELDER.md dokumentierte Felder: " + ", ".join(sorted(set(invalid))))
+
+
+def belegpflicht_aktiv(schema):
+    keys = {("feldbelege", name) for name in ("felder", "fundstelle", "abrufdatum")}
+    types = ("Betriebsregel", "Stelle", "Gruppe")
+    if any(("feldbelege",) in schema.get(typ, ()) for typ in types):
+        if not all(keys <= schema.get(typ, set()) for typ in types):
+            raise ValueError("DATENFELDER.md: Feldbelege für Betriebsregel, Stelle und Gruppe vollständig definieren.")
+        return True
+    return False
+
+
+def aussagen(data, typ):
+    """Konkrete Blattwerte; interne Dokumentkennungen sind keine Quellenaussagen."""
+    from json import dumps
+    technical = {"Betriebsregel": {"dokument_id", "art"},
+                 "Stelle": {"stellen_id"}, "Gruppe": {"gruppen_id"}}[typ]
+
+    def walk(value, path="", depth=0):
+        if depth > 64:
+            raise ValueError("Metadaten sind zu tief verschachtelt.")
+        if isinstance(value, dict):
+            for key, child in value.items():
+                if not path and (key in technical or key == "feldbelege"):
+                    continue
+                if re.fullmatch(r"\w+", key):
+                    target = f"{path}.{key}" if path else key
+                else:
+                    target = f"{path}[{dumps(key, ensure_ascii=False)}]"
+                yield from walk(child, target, depth + 1)
+        elif isinstance(value, list):
+            for i, child in enumerate(value, 1):
+                yield from walk(child, f"{path}[{i}]", depth + 1)
+        elif value is not None and not (isinstance(value, str) and not value.strip()):
+            yield path, value
+    return dict(walk(data))
+
+
+def feldbelege_pruefen(data, old, typ, url_gueltig, *, heute=None, automatisch=None):
+    from datetime import date
+    today = heute or date.today()
+    current, previous = aussagen(data, typ), aussagen(old, typ)
+    covered = set()
+    prior_covered = {field for row in old.get("feldbelege", []) or []
+                     if isinstance(row, dict) and isinstance(row.get("felder"), list)
+                     for field in row["felder"] if isinstance(field, str)}
+    rows = data.get("feldbelege", [])
+    if not isinstance(rows, list):
+        raise ValueError("feldbelege muss eine Liste sein.")
+    for i, row in enumerate(rows, 1):
+        where = f"feldbelege[{i}]"
+        if not isinstance(row, dict) or set(row) != {"felder", "fundstelle", "abrufdatum"}:
+            raise ValueError(f"{where}: felder, fundstelle und abrufdatum sind Pflicht.")
+        fields = row["felder"]
+        if not isinstance(fields, list) or not fields or not all(isinstance(f, str) for f in fields):
+            raise ValueError(f"{where}.felder braucht eine Liste konkreter Feldpfade.")
+        if len(set(fields)) != len(fields):
+            raise ValueError(f"{where}.felder enthält doppelte Feldpfade.")
+        for field in fields:
+            if field not in current:
+                raise ValueError(f"{where}: {field} verweist nicht auf einen vorhandenen Wert.")
+        if not url_gueltig(row["fundstelle"]):
+            raise ValueError(f"{where}.fundstelle braucht einen HTTP(S)-Link.")
+        day = row["abrufdatum"]
+        if type(day) is date:
+            day = day.isoformat()
+        try:
+            if not isinstance(day, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", day) or date.fromisoformat(day) > today:
+                raise ValueError()
+        except ValueError:
+            raise ValueError(f"{where}.abrufdatum braucht ein gültiges Datum (JJJJ-MM-TT), nicht in der Zukunft.") from None
+        covered.update(fields)
+    needed = {field for field, value in current.items()
+              if field in prior_covered or type(value) is not type(previous.get(field))
+              or value != previous.get(field)}
+    needed -= {field for field, value in (automatisch or {}).items()
+               if field not in prior_covered and type(value) is type(current.get(field))
+               and value == current.get(field)}
+    if needed - covered:
+        raise ValueError("Fundstelle und Abrufdatum fehlen für: " + ", ".join(sorted(needed - covered)))
