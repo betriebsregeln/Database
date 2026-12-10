@@ -13,6 +13,7 @@ def klassischer_stand(text):
             "gilt_fuer.weitere_fundstellen", "titelquelle.url", "titelquelle.fundstelle",
             "titelquelle.art", "geltung_bestaetigt_quelle", "fundstelle_inkrafttreten",
             "regeltyp_beleg.quelle", "regeltyp_beleg.art", "regeltyp_beleg.rechtsgrundlage",
+            "regeltyp_sicherheit", "gruppen_id",
         },
         "Stelle": {
             "hat_regeltypen.quelle", "hat_regeltypen.bemerkung",

@@ -27,6 +27,13 @@ class Gruppentest(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
         self.schema = (Path(__file__).resolve().parents[1] / "DATENFELDER.md").read_text()
+        # Deckt zusätzlich den Stand vor Entfernung der zwei Regel-Felder ab,
+        # auch wenn die echte Referenz bereits beide nicht mehr führt.
+        schema = app.feldschema(self.schema)["Betriebsregel"]
+        for field in ("regeltyp_sicherheit", "gruppen_id"):
+            if (field,) not in schema:
+                title = "### Feldpfade: Betriebsregel\n"
+                self.schema = self.schema.replace(title, f"{title}| `{field}` | Alt-Testfeld |\n", 1)
         self.git("init", "-q")
         self.git("config", "user.email", "test@example.org")
         self.git("config", "user.name", "Test")
@@ -66,6 +73,85 @@ class Gruppentest(unittest.TestCase):
         self.record("Vereinbarungen/r1/dokument.md", data)
         self.git("add", ".")
         return data
+
+    def neues_regelschema(self):
+        title = "### Feldpfade: Betriebsregel\n"
+        start = self.schema.index(title) + len(title)
+        end = self.schema.index("\n### ", start)
+        rows = self.schema[start:end].splitlines(keepends=True)
+        for field in ("regeltyp_sicherheit", "gruppen_id"):
+            assert sum(row.startswith(f"| `{field}` |") for row in rows) == 1
+            rows = [row for row in rows if not row.startswith(f"| `{field}` |")]
+        self.schema = self.schema[:start] + "".join(rows) + self.schema[end:]
+        self.put("DATENFELDER.md", self.schema)
+        self.base = self.commit()
+
+    def ohne_altfelder(self, **extra):
+        data = {"dokument_id": "r1", "titel": "Rahmendienstvereinbarung",
+                "regeltyp": "rahmendienstvereinbarung", "gilt_fuer": ["g1"], **extra}
+        data["feldbelege"] = belege(*app.aussagen(data, "Betriebsregel"))
+        self.record("Vereinbarungen/r1/dokument.md", data)
+        self.git("add", ".")
+        return data
+
+    def test_rahmendienstvereinbarung_ohne_legacy_felder(self):
+        self.neues_regelschema()
+        self.group("g1", name="Alle Beschäftigten der ersten Behörde", stellen_ids=["bs1"])
+        self.group("g2", name="Alle Beschäftigten der zweiten Behörde", stellen_ids=["bs2"])
+        self.ohne_altfelder(gilt_fuer=["g1", "g2"])
+        out = app.pruefen(self.root, self.base)
+        meta = json.loads(out[PurePosixPath("Vereinbarungen/r1/dokument.json")])["metadaten"]
+        self.assertEqual(meta["gilt_fuer"], ["g1", "g2"])
+        self.assertIn(PurePosixPath("Stellen/00001-00400/bs2.md"), out)
+        for field in ("regeltyp_sicherheit", "gruppen_id", "bereitgestellt_von"):
+            self.assertNotIn(field, meta)
+        place = app.lesen_md(out[PurePosixPath("Stellen/00001-00400/bs1.md")])[0]
+        self.assertEqual(place["hat_regeltypen"][0]["regeltyp_sicherheit"], "sicher")
+        self.assertEqual(place["hat_regeltypen"][0]["regeltyp"], "rahmendienstvereinbarung")
+
+        self.group("g1", name="Alle Beschäftigten im gemeinsamen Geltungsbereich",
+                   stellen_ids=["bs1", "bs2"])
+        self.ohne_altfelder()
+        shared = app.pruefen(self.root, self.base)
+        self.assertIn(PurePosixPath("Stellen/00001-00400/bs1.md"), shared)
+        self.assertIn(PurePosixPath("Stellen/00001-00400/bs2.md"), shared)
+        self.assertNotIn(PurePosixPath("Stellen/00001-00400/bs3.md"), shared)
+
+    def test_neue_regel_braucht_typ_beleg_aber_keine_herausgabe(self):
+        self.neues_regelschema()
+        self.group("g1")
+        self.ohne_altfelder(bereitgestellt_von="bs2")
+        out = app.pruefen(self.root, self.base)
+        self.assertFalse(any(str(p).startswith("Stellen/") for p in out))
+        for extra in ({"gruppen_id": "g1"}, {"regeltyp_sicherheit": "sicher"}):
+            self.ohne_altfelder(**extra)
+            with self.assertRaisesRegex(app.Formatfehler, "Nicht in DATENFELDER.md"):
+                app.pruefen(self.root, self.base)
+        self.ohne_altfelder(bereitgestellt_von="bs404")
+        with self.assertRaisesRegex(app.Formatfehler, "bereitgestellt_von.*nicht eindeutig"):
+            app.pruefen(self.root, self.base)
+        data = self.ohne_altfelder()
+        data["feldbelege"][0]["felder"].remove("regeltyp")
+        self.record("Vereinbarungen/r1/dokument.md", data)
+        with self.assertRaisesRegex(app.Formatfehler, "regeltyp braucht .*feldbelege"):
+            app.pruefen(self.root, self.base)
+
+    def test_altbestand_unsicher_bleibt_ohne_automatische_ableitung(self):
+        self.neues_regelschema()
+        self.group("g1", stellen_ids=["bs1"])
+        self.group("g2", stellen_ids=["bs2"])
+        data = self.rule(no=[])
+        base = self.commit()
+        data["gilt_fuer"] = ["g2"]
+        self.record("Vereinbarungen/r1/dokument.md", data)
+        out = app.pruefen(self.root, base)
+        self.assertFalse(any(str(p).startswith("Stellen/") for p in out))
+        meta = json.loads(out[PurePosixPath("Vereinbarungen/r1/dokument.json")])["metadaten"]
+        self.assertEqual(meta["regeltyp_sicherheit"], "unsicher")
+        data["regeltyp"] = "dienstanweisung"
+        self.record("Vereinbarungen/r1/dokument.md", data)
+        with self.assertRaisesRegex(app.Formatfehler, "gehört nach Weisungen"):
+            app.pruefen(self.root, base)
 
     def test_bmw_geltung_und_json(self):
         self.group("g1", stellen_ids=["bs1"])

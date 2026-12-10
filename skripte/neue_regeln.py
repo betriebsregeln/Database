@@ -172,7 +172,14 @@ def kanonischer_beleg(meta, *feldpfade):
     return None
 
 
-def regeltyp_nachweis_pruefen(meta, alt=None, *, kanonisch=False):
+def regeltyp_nachweis_pruefen(meta, alt=None, *, kanonisch=False, typ_ohne_sicherheit=False):
+    if typ_ohne_sicherheit:
+        if (alt is not None and meta.get("regeltyp") == alt.get("regeltyp")
+                and ("regeltyp_sicherheit" in meta or "regeltyp_sicherheit" not in alt)):
+            return  # Unveränderter historischer Typ ist kein neuer Befund.
+        if not kanonischer_beleg(meta, "regeltyp"):
+            raise Formatfehler("regeltyp braucht eine öffentliche Fundstelle, Abrufdatum und Bemerkung in feldbelege.")
+        return
     if alt is not None and all(meta.get(k) == alt.get(k) for k in (
             "regeltyp", "regeltyp_sicherheit", "regeltyp_beleg", "original")):
         return
@@ -195,7 +202,7 @@ def regeltyp_nachweis_pruefen(meta, alt=None, *, kanonisch=False):
                        "oder einen Original-Link bei Belegart dokument. Ohne Beleg: unsicher.")
 
 
-def feldformat(meta, folder, mapping):
+def feldformat(meta, folder, mapping, *, typ_ohne_sicherheit=False):
     if not NEW_ID.fullmatch(folder.name) or meta.get("dokument_id") != folder.name:
         raise Formatfehler("dokument_id: Neue Regeln brauchen eine r-ID, die dem Ordnernamen entspricht; br-IDs sind nicht erlaubt.")
     title = meta.get("titel")
@@ -204,7 +211,7 @@ def feldformat(meta, folder, mapping):
     typ = meta.get("regeltyp")
     if not isinstance(typ, str) or typ not in mapping:
         raise Formatfehler("regeltyp fehlt oder steht nicht in DATENFELDER.md.")
-    if meta.get("regeltyp_sicherheit") not in ("sicher", "unsicher"):
+    if not typ_ohne_sicherheit and meta.get("regeltyp_sicherheit") not in ("sicher", "unsicher"):
         raise Formatfehler("regeltyp_sicherheit muss sicher oder unsicher sein.")
     art = mapping[typ]
     if art != KATEGORIEN[folder.parts[0]]:
@@ -231,8 +238,10 @@ def gruppenherausgabe_pruefen(root, meta):
         raise Formatfehler(f"Herausgebende Gruppe {gruppe} wurde nicht gefunden.")
 
 
-def bereitstellung_pruefen(root, meta, stellen):
+def bereitstellung_pruefen(root, meta, stellen, *, ohne_gruppenherausgabe=False):
     bs = meta.get("bereitgestellt_von")
+    if ohne_gruppenherausgabe and "bereitgestellt_von" not in meta and "gruppen_id" not in meta:
+        return
     if "gruppen_id" in meta:
         if bs is not None:
             raise Formatfehler("Herausgebende Gruppe oder bereitstellende Stelle angeben, nicht beides.")
@@ -287,15 +296,16 @@ def json_datei(result, path, current, expected):
         result[path] = json.dumps(expected, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
 
 
-def neue_dateien(root, folder, members, mapping, generated_ok, stellen, generated_from, *, kanonisch=False):
+def neue_dateien(root, folder, members, mapping, generated_ok, stellen, generated_from, *,
+                 kanonisch=False, typ_ohne_sicherheit=False, ohne_gruppenherausgabe=False):
     md, js = (folder / f"dokument.{ext}" for ext in ("md", "json"))
     if md not in members:
         raise Formatfehler("dokument.md fehlt; sie ist die Quelle für dokument.json.")
     source = lesen(root, md)
     meta, marker = lesen_md(source)
-    art = feldformat(meta, folder, mapping)
-    regeltyp_nachweis_pruefen(meta, kanonisch=kanonisch)
-    bereitstellung_pruefen(root, meta, stellen)
+    art = feldformat(meta, folder, mapping, typ_ohne_sicherheit=typ_ohne_sicherheit)
+    regeltyp_nachweis_pruefen(meta, kanonisch=kanonisch, typ_ohne_sicherheit=typ_ohne_sicherheit)
+    bereitstellung_pruefen(root, meta, stellen, ohne_gruppenherausgabe=ohne_gruppenherausgabe)
     has_art = "art" in meta
     prior_json = None
     if generated_from:
@@ -357,7 +367,8 @@ def reparatur_alter_import(raw, previous, meta, marker, folder):
     return recovered, old
 
 
-def vorhandene_dateien(root, base, folder, members, prior_members, *, kanonisch=False):
+def vorhandene_dateien(root, base, folder, members, prior_members, *, kanonisch=False,
+                       typ_ohne_sicherheit=False, mapping=None):
     md, js = (folder / f"dokument.{ext}" for ext in ("md", "json"))
     if md not in members:
         raise Formatfehler("dokument.md fehlt; die JSON kann nicht ohne sie geführt werden.")
@@ -374,7 +385,10 @@ def vorhandene_dateien(root, base, folder, members, prior_members, *, kanonisch=
             if previous is None:
                 raise
             old_meta, mark = reparatur_alter_import(old_source, previous, meta, marker, folder)
-    regeltyp_nachweis_pruefen(meta, old_meta, kanonisch=kanonisch)
+    if typ_ohne_sicherheit and meta.get("regeltyp") != old_meta.get("regeltyp"):
+        feldformat(meta, folder, mapping, typ_ohne_sicherheit=True)
+    regeltyp_nachweis_pruefen(meta, old_meta, kanonisch=kanonisch,
+                             typ_ohne_sicherheit=typ_ohne_sicherheit)
     if previous is not None:
         if md not in prior_members:
             raise Formatfehler("Der Altbestand hat nur JSON. Altdaten vor der Umstellung in Markdown prüfen.")
@@ -1009,14 +1023,20 @@ def neue_regelwerte_pruefen(meta, alt):
         raise Formatfehler("heutige_geltung ohne Beleg weglassen; nicht „ungeprüft“ eintragen.")
 
 
-def regeltyp_aus_gruppengeltung(meta, folder, mapping, targets, gruppennetz, *, kanonisch_stelle=False):
+def regeltyp_aus_gruppengeltung(meta, folder, mapping, targets, gruppennetz, *,
+                               kanonisch_stelle=False, typ_ohne_sicherheit=False):
     """Erfasst einen belegten Typ an einer Stelle, niemals Gesamtgeltung."""
-    if meta.get("regeltyp_sicherheit") != "sicher":
+    if typ_ohne_sicherheit:
+        # Nur tatsächlich belegte Typen ableiten. Unveränderte historische
+        # „unsicher“-Werte bleiben als solche lesbar.
+        if meta.get("regeltyp_sicherheit") == "unsicher" or not kanonischer_beleg(meta, "regeltyp"):
+            return []
+    elif meta.get("regeltyp_sicherheit") != "sicher":
         return []
     typ = meta.get("regeltyp")
     if not isinstance(typ, str) or mapping.get(typ) != KATEGORIEN[folder.parts[0]]:
         raise Formatfehler("gilt_fuer: Regeltyp fehlt oder passt nicht zur Ablage.")
-    regeltyp_nachweis_pruefen(meta, kanonisch=True)
+    regeltyp_nachweis_pruefen(meta, kanonisch=True, typ_ohne_sicherheit=typ_ohne_sicherheit)
     result = []
     for i, gid in enumerate(meta["gilt_fuer"], 1):
         proof = kanonischer_beleg(meta, f"gilt_fuer[{i}]")
@@ -1110,6 +1130,9 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     belegpflicht = belegpflicht_aktiv(schema)
     gruppenaktiv = gruppenmodell(schema)
     bemerkungspflicht = bemerkung_aktiv(schema)
+    regel_schema = schema["Betriebsregel"]
+    typ_ohne_sicherheit = gruppenaktiv and ("regeltyp_sicherheit",) not in regel_schema
+    ohne_gruppenherausgabe = gruppenaktiv and ("gruppen_id",) not in regel_schema
     if mapping is None:
         mapping = typen_aus_tabelle(doc)
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
@@ -1157,10 +1180,13 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 raise Formatfehler(f"dokument_id {folder.name} ist doppelt: {matches}.")
             if is_new:
                 result.update(neue_dateien(root, folder, members, mapping, generated_ok, stellen,
-                                           generated_from, kanonisch=gruppenaktiv))
+                                           generated_from, kanonisch=gruppenaktiv,
+                                           typ_ohne_sicherheit=typ_ohne_sicherheit,
+                                           ohne_gruppenherausgabe=ohne_gruppenherausgabe))
             else:
                 result.update(vorhandene_dateien(root, base, folder, members, prior[folder],
-                                                  kanonisch=gruppenaktiv))
+                                                  kanonisch=gruppenaktiv,
+                                                  typ_ohne_sicherheit=typ_ohne_sicherheit, mapping=mapping))
             md = folder / "dokument.md"
             if md in changed:
                 meta, marker = lesen_md(lesen(root, md))
@@ -1179,8 +1205,11 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                                        bemerkungspflicht=bemerkungspflicht)
                 if gruppenaktiv:
                     neue_regelwerte_pruefen(meta, old)
-                if meta.get("gruppen_id") is not None:
-                    bereitstellung_pruefen(root, meta, stellen)
+                if (meta.get("gruppen_id") is not None or (ohne_gruppenherausgabe
+                        and "bereitgestellt_von" in meta
+                        and ("bereitgestellt_von" not in old
+                             or meta.get("bereitgestellt_von") != old.get("bereitgestellt_von")))):
+                    bereitstellung_pruefen(root, meta, stellen, ohne_gruppenherausgabe=ohne_gruppenherausgabe)
                 changed_scope = (is_new or meta.get("gilt_fuer") != old.get("gilt_fuer")) and not (
                     meta.get("gruppen_id") is not None and meta.get("gilt_fuer") in (None, [])
                 )
@@ -1196,7 +1225,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                     if is_new or changed_scope or status_changed:
                         candidates.extend(regeltyp_aus_gruppengeltung(
                             meta, folder, mapping, targets, gruppennetz,
-                            kanonisch_stelle=("hat_regeltypen", "quelle") not in schema["Stelle"]))
+                            kanonisch_stelle=("hat_regeltypen", "quelle") not in schema["Stelle"],
+                            typ_ohne_sicherheit=typ_ohne_sicherheit))
                 if not group_scope and (changed_scope or status_changed) and isinstance(old_rows, list) and any(isinstance(r, dict) and "fragdenstaat_id" in r for r in old_rows):
                     if aliases is None:
                         aliases = alte_stellen_ids(root)
