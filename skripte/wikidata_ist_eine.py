@@ -11,6 +11,8 @@ from urllib.request import Request, urlopen
 
 import yaml
 
+from wikidata_profile import public_profile
+
 QID = re.compile(r"Q[1-9][0-9]*\Z")
 FILE = re.compile(r"bs[1-9][0-9]*\.md\Z")
 API = "https://www.wikidata.org/w/api.php"
@@ -111,7 +113,12 @@ def batches(ids, props, read=api, pause=time.sleep):
 
 
 def snapshot(ids, get=batches):
-    rows = {key: direct_classes(entity) for key, entity in get(ids, "claims") if "missing" not in entity}
+    rows, profile = {}, {}
+    for key, entity in get(ids, "claims"):
+        if "missing" in entity:
+            continue
+        rows[key] = direct_classes(entity)
+        profile[key] = public_profile(entity, key)
     if set(rows) - ids or len(rows) < len(ids) * 0.9:
         raise ValueError("Zu viele Wikidata-Einträge fehlen; letzter Datenstand bleibt erhalten.")
     class_ids = set(FEATURED).union(*(set(row) for row in rows.values()))
@@ -121,7 +128,7 @@ def snapshot(ids, get=batches):
         label = raw.get("de", {}).get("value") or FEATURED.get(key) or raw.get("en", {}).get("value") or key
         labels[key] = label
     return {"schema": 1, "abgerufen_am": datetime.now(timezone.utc).date().isoformat(),
-            "klassen": labels, "stellen": rows}
+            "klassen": labels, "stellen": rows, "stellenfelder": profile}
 
 
 def main():
