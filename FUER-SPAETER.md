@@ -8,7 +8,7 @@ Fällt dir ein Fehler oder eine Lücke auf? Melde sie als [GitHub-Issue](https:/
 
 - **Stelle prüfen:** Stimmt die Zuordnung zu FragDenStaat und Wikidata? Sind Rechtsform, Stellenart oder Überordnung belegt?
 - **Regel prüfen:** Stimmen Titel, Regeltyp, Fassung, Anlagen und Geltungsbereich mit der Fundstelle überein?
-- Nenne die **`bs…`- oder `br…`-ID**, das betroffene Feld und einen **öffentlichen Beleg**. Sag dazu, was offen oder unsicher ist. Bitte keine privaten Schreiben, Zugangslinks oder personenbezogenen Daten hochladen.
+- Nenne die **`bs…`- oder `r…`-ID**, das betroffene Feld und einen **öffentlichen Beleg**. Sag dazu, was offen oder unsicher ist. Bitte keine privaten Schreiben, Zugangslinks oder personenbezogenen Daten hochladen.
 
 Änderungen werden vor der Übernahme geprüft. Siehe [Datenfelder](DATENFELDER.md) und [Importregeln](IMPORT.md).
 

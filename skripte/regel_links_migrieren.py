@@ -28,7 +28,7 @@ def rewrite(value, file_path, mapping):
         key=posixpath.normpath(posixpath.join(str(PurePosixPath(file_path).parent),left+'br'+right.split('/',1)[0]))
         if key not in mapping:
             return m[0]
-        return m[1]+left+right
+        return m[1]+left+"r"+right
     value=ABSOLUTE.sub(absolute,value)
     return RELATIVE.sub(relative,value)
 
