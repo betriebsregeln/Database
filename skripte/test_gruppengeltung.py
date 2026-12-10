@@ -52,7 +52,9 @@ class Gruppentest(unittest.TestCase):
         self.put(path, "---\n" + yaml.safe_dump(data, sort_keys=False) + "---\n\n# Text\n")
 
     def group(self, gid, **relations):
-        data = {"gruppen_id": gid, "name": gid, "art": "geltungsgruppe", "quellen": [URL], **relations}
+        data = {"gruppen_id": gid, "name": gid, "art": "geltungsgruppe", **relations}
+        if ("quellen",) in app.feldschema(self.schema)["Gruppe"]:
+            data["quellen"] = [URL]
         data["feldbelege"] = belege(*app.aussagen(data, "Gruppe"))
         self.record(f"Gruppen/{gid}.md", data)
 
@@ -76,6 +78,59 @@ class Gruppentest(unittest.TestCase):
         generated = out[PurePosixPath("Stellen/00001-00400/bs1.md")]
         self.assertIn("hat_regeltypen", generated)
         self.assertIn("namenslisten", generated)
+        if ("hat_regeltypen", "quelle") not in app.feldschema(self.schema)["Stelle"]:
+            md = app.lesen_md(generated)[0]
+            self.assertNotIn("quelle", md["hat_regeltypen"][0])
+            self.assertEqual(md["feldbelege"][0]["abrufdatum"], DAY)
+            self.assertIn("hat_regeltypen[1].regeltyp", md["feldbelege"][0]["felder"])
+            self.assertIn("hat_regeltypen[1].regeltyp_sicherheit", md["feldbelege"][0]["felder"])
+
+    def test_canonical_rejects_new_duplicate_proofs_but_keeps_legacy_values(self):
+        schema = app.feldschema(self.schema)
+        if ("quellen",) in schema["Gruppe"]:
+            self.skipTest("Feldbeleg-Bereinigung noch nicht im Test-Schema aktiviert.")
+        self.group("g1", stellen_ids=["bs1"])
+        self.rule(no=[])
+        app.pruefen(self.root, self.base)
+        for extra in ({"titelquelle": {"listenposition": 2}},
+                      {"regeltyp_beleg": {"quelle": URL}},
+                      {"evaluationen": [{"fundstelle": URL}]}):
+            with self.subTest(extra=extra):
+                self.rule(no=[], **extra)
+                with self.assertRaisesRegex(app.Formatfehler, "Nicht in DATENFELDER.md"):
+                    app.pruefen(self.root, self.base)
+        old = {"gruppen_id": "g1", "name": "Bestand", "art": "geltungsgruppe",
+               "quellen": [URL], "stellen_ids": ["bs1"]}
+        old["feldbelege"] = belege(*app.aussagen(old, "Gruppe"))
+        self.rule(no=[])
+        self.record("Gruppen/g1.md", old)
+        base = self.commit()
+        self.record("Gruppen/g1.md", {**old, "name": "Bestand bestätigt"})
+        self.git("add", ".")
+        app.pruefen(self.root, base)
+        self.record("Gruppen/g1.md", {**old, "quellen": [URL + "-neue-url"]})
+        self.git("add", ".")
+        with self.assertRaisesRegex(app.Formatfehler, "quellen"):
+            app.pruefen(self.root, base)
+
+    def test_canonical_manual_secure_place_tag(self):
+        schema = app.feldschema(self.schema)
+        if ("hat_regeltypen", "quelle") in schema["Stelle"]:
+            self.skipTest("Feldbeleg-Bereinigung noch nicht im Test-Schema aktiviert.")
+        meta = {"stellen_id": "bs1", "hat_regeltypen": [
+            {"regeltyp": "dienstvereinbarung", "regeltyp_sicherheit": "sicher"}]}
+        meta["feldbelege"] = belege(*app.aussagen(meta, "Stelle"))
+        path = "Stellen/00001-00400/bs1.md"
+        self.record(path, meta)
+        self.git("add", ".")
+        generated = app.lesen_md(app.pruefen(self.root, self.base)[PurePosixPath(path)])[0]
+        self.assertIn("dienstvereinbarung", generated["namenslisten"]["dienstvereinbarungen"]["regeltypen"])
+        self.assertNotIn("quelle", generated["hat_regeltypen"][0])
+        self.assertEqual(generated["feldbelege"][0]["abrufdatum"], DAY)
+        self.record(path, {**meta, "feldbelege": []})
+        self.git("add", ".")
+        with self.assertRaisesRegex(app.Formatfehler, "Fundstelle und Abrufdatum"):
+            app.pruefen(self.root, self.base)
 
     def test_exclusion_and_overlap(self):
         self.group("g1", stellen_ids=["bs1"])
@@ -164,7 +219,7 @@ class Gruppentest(unittest.TestCase):
 
     def test_altwert_nicht_neu_setzen(self):
         self.group("g1", stellen_ids=["bs1"])
-        for extras, why in [({"heutige_geltung": "ungeprüft"}, "heutige_geltung"), ({"titelquelle": URL}, "Namenslistenkontext")]:
+        for extras, why in [({"heutige_geltung": "ungeprüft"}, "heutige_geltung"), ({"titelquelle": URL}, "titelquelle")]:
             self.rule(no=[], **extras)
             with self.assertRaisesRegex(app.Formatfehler, why):
                 app.pruefen(self.root, self.base)

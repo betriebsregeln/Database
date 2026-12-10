@@ -10,6 +10,9 @@ import unicodedata
 
 import yaml
 
+from datenfelder import feldschema
+from gruppengeltung import bemerkung_aktiv, gruppenmodell
+
 
 LEGAL = {"Q9299236", "Q111085686", "Q444863"}
 REGISTERED = "Q9299236"
@@ -117,6 +120,16 @@ def write(root, path, meta, body):
 
 
 def batch(root, rows, bs_files, day, limit, min_g, allowed):
+    doc = root / "DATENFELDER.md"
+    schema = feldschema(doc.read_text(encoding="utf-8")) if doc.is_file() else {}
+    gruppe_neu = bool(schema) and gruppenmodell(schema)
+    beleg_neu = bool(schema) and bemerkung_aktiv(schema)
+    gruppen_quellen = not schema or ("quellen",) in schema.get("Gruppe", ())
+    tag_quelle = not schema or ("hat_regeltypen", "quelle") in schema["Stelle"]
+
+    def proof(fields, url, note):
+        return {"felder": fields, "fundstelle": url, "abrufdatum": day,
+                **({"bemerkung": note} if beleg_neu else {})}
     next_bs = max(int(bs[2:]) for bs in bs_files)+1
     next_g = max(min_g, max((int(G.fullmatch(p.name)[1])+1 for p in (root/"Gruppen").glob("g*.md") if G.fullmatch(p.name)),default=1))
     written = []
@@ -130,25 +143,37 @@ def batch(root, rows, bs_files, day, limit, min_g, allowed):
             path = f"Stellen/{start:05d}-{start+399:05d}/{bs}.md"
             next_bs += 1
             # Gesetzliche Pflicht belegt den Typ, nicht den Wortlaut, Stand oder ein konkretes Dokument.
+            kind_fields = ["hat_regeltypen[1].regeltyp", "hat_regeltypen[1].regeltyp_sicherheit",
+                           "namenslisten.vereinssatzung.regeltypen[1]"]
+            if tag_quelle:
+                kind_fields.append("hat_regeltypen[1].quelle")
             data = {"stellen_id":bs,"name":name,"wikidata_id":q,"zuordnung":"zugeordnet","zuletzt_abgeglichen":day,
-                    "hat_regeltypen":[{"regeltyp":"vereinssatzung","regeltyp_sicherheit":"sicher","quelle":LAW}],
+                    "hat_regeltypen":[{"regeltyp":"vereinssatzung","regeltyp_sicherheit":"sicher",
+                                       **({"quelle": LAW} if tag_quelle else {})}],
                     "namenslisten":{"vereinssatzung":{"regeltypen":["vereinssatzung"],"nachweise":{}}},
-                    "feldbelege":[{"felder":["name","wikidata_id","zuordnung","zuletzt_abgeglichen"],"fundstelle":src,"abrufdatum":day},
-                                  {"felder":["hat_regeltypen[1].regeltyp","hat_regeltypen[1].regeltyp_sicherheit",
-                                             "hat_regeltypen[1].quelle","namenslisten.vereinssatzung.regeltypen[1]"],
-                                   "fundstelle":LAW,"abrufdatum":day}]}
+                    "feldbelege":[proof(["name","wikidata_id","zuordnung","zuletzt_abgeglichen"], src,
+                                          "Über den Wikidata-Eintrag als Verein identifiziert."),
+                                  proof(kind_fields, LAW, "§ 57 BGB verlangt eine Satzung; die konkrete Fassung ist nicht belegt.")]}
             if row["p31_verein"]:
                 data["ist_eine"] = ["Q48204"]
-                data["feldbelege"].append({"felder":["ist_eine[1]"],"fundstelle":src+"#P31","abrufdatum":day})
+                data["feldbelege"].append(proof(["ist_eine[1]"], src + "#P31", "Wikidata nennt direkt die Klasse Verein."))
             write(root,path,data,f"# {escape(name)}\n\n[Rechtsform laut Wikidata]({src}#P1454). Keine Aussage zur Gemeinnützigkeit, Informationspflicht oder zu einer konkreten Satzungsfassung.")
         else:
             bs = Path(path).stem
         g = "g"+str(next_g)
         next_g += 1
-        group = {"gruppen_id":g,"name":row["gruppenname"],"art":"geltungsgruppe","uebergeordnet_stellen_id":bs,
-                 "quellen":[row["fundstelle"],MEMBERS],
-                 "feldbelege":[{"felder":["name","uebergeordnet_stellen_id","quellen[1]"],"fundstelle":row["fundstelle"],"abrufdatum":day},
-                               {"felder":["art","quellen[2]"],"fundstelle":MEMBERS,"abrufdatum":day}]}
+        relation = {"stellen_ids": [bs]} if gruppe_neu else {"uebergeordnet_stellen_id": bs}
+        name_fields = ["name", "stellen_ids[1]" if gruppe_neu else "uebergeordnet_stellen_id"]
+        role_fields = ["art"]
+        if gruppen_quellen:
+            name_fields.append("quellen[1]")
+            role_fields.append("quellen[2]")
+        group = {"gruppen_id":g,"name":row["gruppenname"],"art":"geltungsgruppe", **relation,
+                 **({"quellen": [row["fundstelle"], MEMBERS]} if gruppen_quellen else {}),
+                 "feldbelege":[proof(name_fields, row["fundstelle"],
+                                      "Die Vereinsgruppe gehört zum belegten Verein; ihr Name ist redaktionell gebildet."),
+                               proof(role_fields, MEMBERS,
+                                     "§ 32 BGB beschreibt Vereinsmitglieder; er belegt keine konkrete Mitgliedschaft.")]}
         write(root,f"Gruppen/{g}.md",group,f"# {escape(row['gruppenname'])}\n\nAbstrakte Gruppe der Vereinsmitglieder der [zugeordneten Stelle](../{path}). Keine Einzelpersonen, Mitgliedszahlen oder Geltungszuordnungen.")
         written.append({"wiki":q,"stelle":path,"gruppe":f"Gruppen/{g}.md"})
     return written

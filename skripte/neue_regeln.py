@@ -147,6 +147,31 @@ def ist_beleg_url(wert):
         return False
 
 
+def kanonischer_beleg(meta, *feldpfade):
+    """Erster vollständiger Standardbeleg für einen konkreten Pfad."""
+    rows = meta.get("feldbelege")
+    if not isinstance(rows, list):
+        return None
+    for row in rows:
+        if not isinstance(row, dict) or not isinstance(row.get("felder"), list):
+            continue
+        if not set(feldpfade).intersection(x for x in row["felder"] if isinstance(x, str)):
+            continue
+        url, day, note = (row.get(k) for k in ("fundstelle", "abrufdatum", "bemerkung"))
+        if not ist_beleg_url(url) or not isinstance(note, str) or not note.strip():
+            continue
+        try:
+            if type(day) is date:
+                day = day.isoformat()
+            if (not isinstance(day, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", day)
+                    or date.fromisoformat(day) > date.today()):
+                continue
+        except ValueError:
+            continue
+        return {"fundstelle": url, "abrufdatum": day, "bemerkung": note}
+    return None
+
+
 def regeltyp_nachweis_pruefen(meta, alt=None, *, kanonisch=False):
     if alt is not None and all(meta.get(k) == alt.get(k) for k in (
             "regeltyp", "regeltyp_sicherheit", "regeltyp_beleg", "original")):
@@ -156,12 +181,8 @@ def regeltyp_nachweis_pruefen(meta, alt=None, *, kanonisch=False):
         raise Formatfehler("regeltyp_sicherheit muss sicher oder unsicher sein.")
     if sicherheit != "sicher":
         return
-    if kanonisch and isinstance(meta.get("feldbelege"), list) and any(
-            isinstance(row, dict) and isinstance(row.get("felder"), list)
-            and "regeltyp" in row["felder"] and ist_beleg_url(row.get("fundstelle"))
-            and isinstance(row.get("bemerkung"), str) and row["bemerkung"].strip()
-            for row in meta["feldbelege"]):
-        return  # Datum und vollständige Feldabdeckung prüft feldbelege_pruefen.
+    if kanonisch and kanonischer_beleg(meta, "regeltyp"):
+        return
     beleg = meta.get("regeltyp_beleg")
     if isinstance(beleg, dict):
         if beleg.get("art") == "dokument":
@@ -501,7 +522,36 @@ def listen_nach_typ(listen):
     return index
 
 
-def stelle_synchronisieren(vorher, jetzt):
+def stellen_belege_ausrichten(jetzt, aktualisiert):
+    """Halte bestehende Standardbelege beim Bot-Umsortieren bei ihrer Aussage."""
+    before = aussagen(jetzt, "Stelle")
+    after = aussagen({**jetzt, **aktualisiert}, "Stelle")
+    prior = list(typen_index(jetzt))
+    final = list(typen_index(aktualisiert))
+    index = {typ: i for i, typ in enumerate(final, 1)}
+    result = []
+    for row in jetzt.get("feldbelege", []):
+        fields = []
+        for field in row["felder"]:
+            m = re.fullmatch(r"hat_regeltypen\[([1-9][0-9]*)\](\..+)", field)
+            if m:
+                typ = prior[int(m[1]) - 1]
+                target = f"hat_regeltypen[{index[typ]}]{m[2]}" if typ in index else None
+            elif field.startswith("namenslisten") and ".regeltypen[" in field:
+                prefix = field.rsplit("[", 1)[0] + "["
+                typ = regeltyp_id(before[field])
+                target = next((k for k, v in after.items()
+                               if k.startswith(prefix) and regeltyp_id(v) == typ), None)
+            else:
+                target = field if field in after else None
+            if target is not None and target not in fields:
+                fields.append(target)
+        if fields:
+            result.append({**row, "felder": fields})
+    return result
+
+
+def stelle_synchronisieren(vorher, jetzt, *, kanonisch=False):
     alt_typen, typen = typen_index(vorher), typen_index(jetzt)
     alte_listen = namenslisten_normalisieren(vorher)
     listen = namenslisten_normalisieren(jetzt)
@@ -534,6 +584,7 @@ def stelle_synchronisieren(vorher, jetzt):
         elif typ not in listen[key]["regeltypen"]:
             listen[key]["regeltypen"].append(typ)
         index = listen_nach_typ(listen)
+    original_positions = {typ: i for i, typ in enumerate(typen_index(jetzt), 1)}
     for typ, eintrag in typen.items():
         alt = alt_typen.get(typ, {})
         sicherheit = eintrag.get("regeltyp_sicherheit")
@@ -542,10 +593,18 @@ def stelle_synchronisieren(vorher, jetzt):
             continue
         if sicherheit is not None and sicherheit not in ("sicher", "unsicher"):
             raise Formatfehler(f"hat_regeltypen.{typ}: regeltyp_sicherheit muss sicher oder unsicher sein.")
-        if sicherheit == "sicher" and not ist_beleg_url(quelle):
-            raise Formatfehler(f"hat_regeltypen.{typ}: sicher braucht einen Link in quelle. "
-                               "Ohne Beleg: unsicher.")
-    return {"hat_regeltypen": list(typen.values()), "namenslisten": listen}
+        if sicherheit == "sicher":
+            if kanonisch:
+                pfad = f"hat_regeltypen[{original_positions[typ]}]"
+                if not kanonischer_beleg(jetzt, pfad + ".regeltyp", pfad + ".regeltyp_sicherheit"):
+                    raise Formatfehler(f"hat_regeltypen.{typ}: sicher braucht einen Standardbeleg in feldbelege.")
+            elif not ist_beleg_url(quelle):
+                raise Formatfehler(f"hat_regeltypen.{typ}: sicher braucht einen Link in quelle. "
+                                   "Ohne Beleg: unsicher.")
+    updates = {"hat_regeltypen": list(typen.values()), "namenslisten": listen}
+    if kanonisch and "feldbelege" in jetzt:
+        updates["feldbelege"] = stellen_belege_ausrichten(jetzt, updates)
+    return updates
 
 
 def yaml_abschnitte_setzen(raw, before, mark, updates):
@@ -742,6 +801,7 @@ def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None, *, belegpfli
                 feldbelege_pruefen(now, old, "Stelle", ist_beleg_url, automatisch=automatisch,
                                     bemerkungspflicht=bemerkungspflicht)
             combined = now
+            kanonisch = ("hat_regeltypen", "quelle") not in felder
             if inferred:
                 current_types, old_types = typen_index(now), typen_index(old)
                 current_lists = listen_nach_typ(namenslisten_normalisieren(now))
@@ -750,16 +810,29 @@ def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None, *, belegpfli
                     if ((typ in old_types and typ not in current_types)
                             or (typ in old_lists and typ not in current_lists)):
                         raise Formatfehler(f"{typ} wird im PR entfernt und zugleich durch eine belegte Zuordnung benötigt. Bitte auflösen.")
-                    current_types.setdefault(typ, entry)  # Explizite Einstufungen nicht überschreiben.
-                combined = {**now, "hat_regeltypen": list(current_types.values())}
-            updates = stelle_synchronisieren(old, combined)
+                    if typ in current_types:
+                        continue  # Explizite Einstufungen nicht überschreiben.
+                    if kanonisch:
+                        proof = entry.get("feldbeleg")
+                        if not proof:
+                            continue  # Kein Abrufdatum erfinden.
+                        if combined is now:
+                            combined = {**now, "feldbelege": list(now.get("feldbelege", []))}
+                        pos = len(current_types) + 1
+                        pfad = f"hat_regeltypen[{pos}]"
+                        combined["feldbelege"].append(
+                            {"felder": [pfad + ".regeltyp", pfad + ".regeltyp_sicherheit"], **proof})
+                        entry = {k: entry[k] for k in ("regeltyp", "regeltyp_sicherheit")}
+                    current_types[typ] = entry
+                combined = {**combined, "hat_regeltypen": list(current_types.values())}
+            updates = stelle_synchronisieren(old, combined, kanonisch=kanonisch)
             updated = yaml_abschnitte_setzen(raw, now, marker, updates)
             if updated != raw:
                 felder_pruefen(lesen_md(updated)[0], old, felder)
             if inferred:
                 # Dieselbe Stellenprüfung auch gegen das tatsächlich erzeugte YAML ausführen.
                 generated, _ = lesen_md(updated)
-                if stelle_synchronisieren(old, generated) != updates:
+                if stelle_synchronisieren(old, generated, kanonisch=kanonisch) != updates:
                     raise Formatfehler("Die erneut geprüfte Stelle ist nicht konsistent.")
                 listed = listen_nach_typ(namenslisten_normalisieren(generated))
                 if not inferred.keys() <= typen_index(generated).keys() or not inferred.keys() <= listed.keys():
@@ -851,9 +924,10 @@ def gruppen_aenderungen_pruefen(root, base, felder, *, belegpflicht=False,
                 value = meta.get(key)
                 if not isinstance(value, str) or not value.strip():
                     raise Formatfehler(f"{key} muss ausgefüllt sein.")
-            urls = meta.get("quellen")
-            if not isinstance(urls, list) or not urls or not all(ist_beleg_url(u) for u in urls):
-                raise Formatfehler("quellen braucht mindestens einen gültigen öffentlichen Link.")
+            if ("quellen",) in felder:
+                urls = meta.get("quellen")
+                if not isinstance(urls, list) or not urls or not all(ist_beleg_url(u) for u in urls):
+                    raise Formatfehler("quellen braucht mindestens einen gültigen öffentlichen Link.")
             parent = meta.get("uebergeordnet_stellen_id")
             if parent is not None and (not isinstance(parent, str) or not STELLEN_ID.fullmatch(parent)):
                 raise Formatfehler("uebergeordnet_stellen_id braucht eine gültige BS-ID.")
@@ -935,7 +1009,7 @@ def neue_regelwerte_pruefen(meta, alt):
         raise Formatfehler("heutige_geltung ohne Beleg weglassen; nicht „ungeprüft“ eintragen.")
 
 
-def regeltyp_aus_gruppengeltung(meta, folder, mapping, targets, gruppennetz):
+def regeltyp_aus_gruppengeltung(meta, folder, mapping, targets, gruppennetz, *, kanonisch_stelle=False):
     """Erfasst einen belegten Typ an einer Stelle, niemals Gesamtgeltung."""
     if meta.get("regeltyp_sicherheit") != "sicher":
         return []
@@ -943,18 +1017,11 @@ def regeltyp_aus_gruppengeltung(meta, folder, mapping, targets, gruppennetz):
     if not isinstance(typ, str) or mapping.get(typ) != KATEGORIEN[folder.parts[0]]:
         raise Formatfehler("gilt_fuer: Regeltyp fehlt oder passt nicht zur Ablage.")
     regeltyp_nachweis_pruefen(meta, kanonisch=True)
-    sources = {}
-    for row in meta.get("feldbelege", []):
-        if not isinstance(row, dict) or not ist_beleg_url(row.get("fundstelle")):
-            continue
-        if not isinstance(row.get("bemerkung"), str) or not row["bemerkung"].strip():
-            continue
-        for field in row.get("felder", []):
-            sources.setdefault(field, row["fundstelle"])
     result = []
     for i, gid in enumerate(meta["gilt_fuer"], 1):
-        source = sources.get(f"gilt_fuer[{i}]")
-        if source:
+        proof = kanonischer_beleg(meta, f"gilt_fuer[{i}]")
+        if proof:
+            source = proof if kanonisch_stelle else proof["fundstelle"]
             result.extend((sid, typ, source, folder.name) for sid in targets[gid]
                           if gruppennetz.belegter_stellenpfad(gid, sid, ist_beleg_url))
     return result
@@ -1127,7 +1194,9 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 if group_scope:
                     targets = gruppennetz.geltung(meta)
                     if is_new or changed_scope or status_changed:
-                        candidates.extend(regeltyp_aus_gruppengeltung(meta, folder, mapping, targets, gruppennetz))
+                        candidates.extend(regeltyp_aus_gruppengeltung(
+                            meta, folder, mapping, targets, gruppennetz,
+                            kanonisch_stelle=("hat_regeltypen", "quelle") not in schema["Stelle"]))
                 if not group_scope and (changed_scope or status_changed) and isinstance(old_rows, list) and any(isinstance(r, dict) and "fragdenstaat_id" in r for r in old_rows):
                     if aliases is None:
                         aliases = alte_stellen_ids(root)
@@ -1142,7 +1211,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                     pure_migration = not is_new and bool(rows) and rows == canonical_old.get("gilt_fuer")
                     for number in (zuordnungen(meta, strict=True) if pure_migration else geltungsbelege(meta)):
                         references[number].add(folder.name)
-                if not group_scope:
+                if not group_scope and ("hat_regeltypen", "quelle") in schema["Stelle"]:
                     candidates.extend(regeltyp_aus_geltung(canonical_meta, canonical_old, folder, mapping,
                                                            kanonisch=gruppenaktiv))
             js = folder / "dokument.json"
@@ -1178,10 +1247,13 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 if number not in references:
                     errors.append(f"{rule}: Für Stellen-ID {number} gibt es keine eindeutige Stelle unter Stellen/.")
                 continue
-            inferred[targets[0]].setdefault(typ, {
-                "regeltyp": typ, "regeltyp_sicherheit": "sicher", "quelle": source,
-                "bemerkung": f"Abgeleitet aus der belegten Geltung von {rule}.",
-            })
+            proof = {"regeltyp": typ, "regeltyp_sicherheit": "sicher"}
+            note = f"Abgeleitet aus der belegten Geltung von {rule}."
+            if isinstance(source, dict):
+                proof["feldbeleg"] = {**source, "bemerkung": f"{note} {source['bemerkung']}"}
+            else:
+                proof.update(quelle=source, bemerkung=note)
+            inferred[targets[0]].setdefault(typ, proof)
     if not errors:
         errors.extend(fehlende_stellen_pruefen(root, base, folders))
     if not errors:
