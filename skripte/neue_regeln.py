@@ -194,8 +194,22 @@ def stellen_index(root):
     return index
 
 
+def gruppenherausgabe_pruefen(root, meta):
+    gruppe = meta.get("gruppen_id")
+    if not isinstance(gruppe, str) or not GRUPPEN_ID.fullmatch(gruppe):
+        raise Formatfehler("gruppen_id braucht eine vorhandene Gruppen-ID (g…).")
+    pfad = PurePosixPath(f"Gruppen/{gruppe}.md")
+    if not (root / pfad).is_file() or lesen_md(lesen(root, pfad))[0].get("gruppen_id") != gruppe:
+        raise Formatfehler(f"Herausgebende Gruppe {gruppe} wurde nicht gefunden.")
+
+
 def bereitstellung_pruefen(root, meta, stellen):
     bs = meta.get("bereitgestellt_von")
+    if "gruppen_id" in meta:
+        if bs is not None:
+            raise Formatfehler("Herausgebende Gruppe oder bereitstellende Stelle angeben, nicht beides.")
+        gruppenherausgabe_pruefen(root, meta)
+        return
     if not isinstance(bs, str) or not STELLEN_ID.fullmatch(bs):
         raise Formatfehler("bereitgestellt_von braucht eine BS-ID (z. B. bs62), keine FragDenStaat-ID.")
     matches = stellen.get(bs, [])
@@ -938,7 +952,11 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 felder_pruefen(meta, old_for_fields, schema["Betriebsregel"])
                 if belegpflicht:
                     feldbelege_pruefen(meta, old_for_fields, "Betriebsregel", ist_beleg_url)
-                changed_scope = is_new or meta.get("gilt_fuer") != old.get("gilt_fuer")
+                if meta.get("gruppen_id") is not None:
+                    bereitstellung_pruefen(root, meta, stellen)
+                changed_scope = (is_new or meta.get("gilt_fuer") != old.get("gilt_fuer")) and not (
+                    meta.get("gruppen_id") is not None and meta.get("gilt_fuer") in (None, [])
+                )
                 old_rows = old.get("gilt_fuer")
                 canonical_old = old
                 canonical_meta = meta
