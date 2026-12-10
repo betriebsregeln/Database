@@ -34,13 +34,16 @@ einerseits
 
 und
 
-dem Deutschen Beamtenbund  
+dem Deutschen Beamtenbund
+
 \- Landesbund Hamburg -
 
-der Deutschen Angestellten-Gewerkschaft  
+der Deutschen Angestellten-Gewerkschaft
+
 \- Landesverband Hamburg -
 
-dem Deutschen Gewerkschaftsbund  
+dem Deutschen Gewerkschaftsbund
+
 \- Landesbezirk Nordmark -
 
 als Spitzenorganisationen der Gewerkschaften und Berufsverbände des Öffentlichen Dienstes
