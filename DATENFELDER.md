@@ -273,6 +273,105 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 
 ## Stellen
 
+Einrückung und Pfeile zeigen, welche Felder zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML. Bei FragDenStaat und Wikidata bleiben die Originalschlüssel erhalten; `letzter_abgleich` ist unser eigenes Feld.
+
+**Stand:** Das ist die neue Lesefassung. Für Importe gilt weiterhin die aufklappbare Feldliste. Speicherformat, GitHub-Check und vorhandene Datensätze bleiben unverändert.
+
+| Datenfeld | Was kommt rein? |
+| --- | --- |
+| `stellen_id` | Unsere eindeutige `bs…`-ID. Kein Beleg nötig. |
+| **`name`** | Name, den Betriebsregeln anzeigt |
+| ↳ `fundstelle` | Link zur Quelle, die den Namen belegt |
+| ↳ `abrufdatum` | Datum des Abrufs |
+| ↳ `bemerkung` | Wo der Name steht oder warum diese Namensform gewählt wurde |
+| **`fragdenstaat`** | Angaben aus der FragDenStaat-Behördenliste |
+| ↳ `id` | Numerische Behörden-ID. Den FragDenStaat-Profillink erzeugen wir daraus. |
+| ↳ `name` | Name laut FragDenStaat |
+| ↳ `address` | Anschrift als Text |
+| ↳ `url` | Website der Stelle selbst |
+| ↳ `email` | Öffentliches Funktionspostfach, falls hinterlegt |
+| ↳ `jurisdiction` | Zuständigkeit laut FragDenStaat |
+| ↳ `laws` | Verweise auf zugeordnete Informationszugangsregeln |
+| ↳ `parent` | API-Link zur übergeordneten Stelle, falls hinterlegt |
+| ↳ `wikidata_item` | Verknüpfter Wikidata-Eintrag, falls hinterlegt |
+| ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
+| **`wikidata`** | Angaben aus Wikidata |
+| ↳ `id` | Wikidata-Q-ID |
+| ↳ `P31` | Stellenart, z. B. Schule, Unternehmen oder Gewerkschaft |
+| ↳ `P1454` | Rechtsform, z. B. GmbH oder eingetragener Verein |
+| ↳ `P749` | Übergeordnete Organisation |
+| ↳ `P127` | Eigentümer |
+| ↳ `P797` | Aufsichtsbehörde |
+| ↳ `P159` | Sitz der Stelle |
+| ↳ `P6744` | FragDenStaat-ID laut Wikidata, zum Rückabgleich |
+| ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
+| **`regeltypen`** | **Liste:** ein Eintrag pro belegtem Regeltyp, der für diese Stelle selbst gilt |
+| ↳ `regeltyp` | Z. B. `dienstvereinbarung` oder `rahmendienstvereinbarung` |
+| ↳ `fundstelle` | Beleg dafür, dass dieser Typ für die Stelle gilt |
+| ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
+| ↳ `bemerkung` | Was der Beleg zeigt |
+| ↳ **`namensliste`** | Optionaler Block direkt unter diesem Regeltyp |
+| │ ↳ `status` | `vollstaendig`, `teilweise` oder `unbekannt`. Gemeint sind Titel, nicht Volltexte. |
+| │ ↳ `fundstelle` | Link zur Liste oder Antwort, die den Titelstand belegt |
+| │ ↳ `abrufdatum` | Wann wir die Fundstelle geöffnet haben |
+| │ ↳ `eingegangen_am` | Wann die Liste angekommen ist, falls bekannt |
+| │ ↳ `bemerkung` | Z. B. welche Titel fehlen oder welchen Stand die Liste abbildet |
+| │ ↳ **`anfragen`** | Optionale **Liste:** ein Eintrag pro Anfrage zu dieser Namensliste |
+| │  ↳ `url` | Link zur Anfrage |
+| │  ↳ `reaktion` | Z. B. Liste geliefert, Eingrenzung erbeten, Kosten angekündigt, abgelehnt. Sichtbar in Redaktion und GitHub-Markdown, nicht auf der öffentlichen Website. |
+| │  ↳ `antwort` | Link zur konkreten Antwort als Beleg |
+| ↳ **`gilt_auch_fuer`** | Optionale **Liste:** ein Eintrag pro weiterer Stelle |
+|   ↳ `stellen_id` | Genau eine weitere `bs…`-ID pro Eintrag |
+|   ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
+|   ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
+|   ↳ `bemerkung` | Warum diese weitere Stelle erfasst ist |
+| **`tarifbereiche`** | Optionale **Liste:** ein Eintrag pro belegter Zuordnung. Kein zusätzliches Branchen- oder Tarifgebietsfeld bei der Stelle. |
+| ↳ `tarifbereich` | Z. B. „Metall- und Elektroindustrie in Bayern“ |
+| ↳ `fundstelle` | Beleg für die Zuordnung der Stelle zu diesem Tarifbereich |
+| ↳ `abrufdatum` | Datum des Abrufs |
+| ↳ `bemerkung` | Warum die Zuordnung passt, ggf. für welchen Standort |
+
+Datumsformat: `JJJJ-MM-TT`. Der letzte Abgleich ist unser Prüfdatum, kein Änderungsdatum der Quelle. Eine Zuordnung zum Tarifbereich belegt nicht, dass ein bestimmter Tarifvertrag gilt.
+
+### Kopierbares Beispiel: Regeltypen einer Stelle
+
+Die Beispiel-IDs und Links sind Platzhalter. Jeder Bindestrich unter `regeltypen` beginnt einen neuen Regeltyp; unter `gilt_auch_fuer` beginnt er eine weitere Stelle mit eigenem Beleg. Die Einrückung ordnet die Namensliste ihrem Regeltyp zu.
+
+```markdown
+---
+stellen_id: bs100
+regeltypen:
+  - regeltyp: dienstvereinbarung
+    fundstelle: https://example.org/namensliste
+    abrufdatum: '2026-12-10'
+    bemerkung: Die Liste belegt geltende Dienstvereinbarungen.
+    namensliste:
+      status: vollstaendig
+      fundstelle: https://example.org/namensliste
+      abrufdatum: '2026-12-10'
+      eingegangen_am: '2026-12-09'
+      bemerkung: Die Antwort nennt alle Titel.
+  - regeltyp: rahmendienstvereinbarung
+    fundstelle: https://example.org/rahmen-dv
+    abrufdatum: '2026-12-10'
+    bemerkung: Das Original belegt den Regeltyp beim Ministerium.
+    gilt_auch_fuer:
+      - stellen_id: bs200
+        fundstelle: https://example.org/geltung-bsi
+        abrufdatum: '2026-12-10'
+        bemerkung: Beleg für die Weitergeltung fürs BSI.
+      - stellen_id: bs300
+        fundstelle: https://example.org/geltung-bva
+        abrufdatum: '2026-12-10'
+        bemerkung: Beleg für die Weitergeltung fürs Bundesverwaltungsamt.
+---
+
+# Innenministerium
+```
+
+<details>
+<summary>Aktives Speicherformat und Feldliste für GitHub</summary>
+
 Eine Stelle ist eine Behörde, ein Unternehmen oder eine andere eigenständige Organisation. Sie hat eine interne `bs…`-ID. Eine Wikidata-Klasse oder FragDenStaat-ID hilft beim Abgleich, ersetzt aber keinen Geltungsnachweis.
 
 ### Feldpfade: Stelle
@@ -372,3 +471,5 @@ Nur öffentliche Reaktionen zur kanonischen Anfrage-URL erfassen. Keine persönl
 | `auskunft` | Auskunft erteilt |
 | `dokumente` | Dokumente bereitgestellt |
 | `sonstiges` | Sonstige öffentlich belegte Reaktion |
+
+</details>
