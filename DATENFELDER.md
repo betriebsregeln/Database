@@ -216,10 +216,30 @@ anfrage_reaktionen:
 
 Ein Punkt trennt verschachtelte Felder. `*` steht in den Namenslisten für einen Listenschlüssel oder den Regeltyp unter `nachweise`, nicht für beliebige zusätzliche Felder. Die Prüfung verwendet immer die Erlaubnisliste aus `main`. Soll ein neues Feld eingeführt werden, zuerst die Freigabe in einem eigenen Doku-PR übernehmen, danach die Daten ändern.
 
+### Belegpflicht je Datenfeld
+
+Jeder neue oder geänderte inhaltliche YAML-Wert in einer Betriebsregel, Stelle oder Gruppe braucht eine öffentlich zugängliche **Fundstelle** und das tatsächliche **Abrufdatum** (`JJJJ-MM-TT`). Ein Beleg kann mehrere Felder abdecken, aber nur, wenn die Fundstelle jede dieser Angaben tatsächlich stützt. Pro Feld sind mehrere Belege möglich. Die Action prüft Zuordnung, URL-Format und Datum; ob die Quelle den Inhalt tatsächlich belegt, prüft die Redaktion.
+
+```yaml
+ist_eine:
+  - Q896375
+feldbelege:
+  - felder: ['ist_eine[1]']
+    fundstelle: https://www.wikidata.org/wiki/Q498251#P31
+    abrufdatum: '2026-12-10'
+```
+
+- Feldpfade sind konkret: verschachtelte Felder mit Punkt, Listenpositionen ab 1, beispielsweise `gilt_fuer[1].stellen_id`. Nach einer Umsortierung prüfen, dass die Belege noch zum richtigen Eintrag zeigen.
+- Fehlende oder unbekannte Werte nicht erfinden. `null`, leere Listen und leere Objekte sind keine Aussagen. `false` und `0` sind dagegen Werte und brauchen einen Beleg.
+- Interne Kennungen (`dokument_id`, `stellen_id`, `gruppen_id` nur auf oberster Ebene), das bei Regeln erzeugte `art`, automatisch erzeugte Werte der Action und die Belege selbst brauchen keinen zusätzlichen Beleg. Externe IDs, verlinkte interne IDs und die Gruppenart sind inhaltliche Angaben.
+- Unveränderte Altwerte werden nicht auf Vorrat nachbelegt. Ein bereits belegter Wert darf nicht durch Entfernen seines letzten Belegs unbelegt werden. Bisherige fachspezifische Belegfelder bleiben vorerst erhalten: Die Belegpflicht ändert ihre Bedeutung nicht und fehlende Abrufdaten werden nicht ergänzt, ohne die Quelle tatsächlich zu prüfen.
+- Bei Wikidata übernimmt der Import direkte P31-Werte, keine aus Oberklassen abgeleiteten Typen. Die Klassifikation belegt weder einen Regeltyp noch die Geltung einer Regel. Der [P31-Importer](skripte/wikidata_p31_import.py) liest den Abgleich `ist-eine.json`, zeigt standardmäßig nur vorgeschlagene Dateien an und verändert sie erst lokal mit `--schreiben`. Er überspringt mehrdeutige Wikidata-Zuordnungen und überschreibt keine vorhandene Klassifikation.
+
 ### Feldpfade: Betriebsregel
 
 | Feldpfade | Bedeutung |
 | --- | --- |
+| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum` | Einheitliche Fundstelle und Abrufdatum für konkret benannte Datenfelder. |
 | `dokument_id`, `titel`, `sprache`, `art`, `website_dokument_id` | Kennung, Anzeige und Ablage; `art` wird bei neuen Regeln erzeugt. |
 | `regeltyp`, `regeltyp_sicherheit`, `regeltyp_beleg.quelle`, `regeltyp_beleg.art`, `regeltyp_beleg.rechtsgrundlage` | Typ und Beleg. |
 | `bereitgestellt_von`, `titelquelle.url`, `titelquelle.art`, `titelquelle.bezeichnung`, `titelquelle.fragdenstaat_id`, `titelquelle.fundstelle`, `titelquelle.listenposition`, `titelquelle.stand`, `titelquelle.stelle` | Bereitstellende Stelle und Fundstelle zum Titel. |
@@ -240,6 +260,7 @@ Ein Punkt trennt verschachtelte Felder. `*` steht in den Namenslisten für einen
 
 | Feldpfade | Bedeutung |
 | --- | --- |
+| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum` | Einheitliche Fundstelle und Abrufdatum für konkret benannte Datenfelder. |
 | `stellen_id`, `name`, `zustaendigkeit`, `fragdenstaat_id`, `wikidata_id`, `wikidata_kandidaten`, `ist_eine`, `zuordnung`, `zuletzt_abgeglichen` | Identität und Wikidata-Abgleich. |
 | `kontakt_url`, `tarif_gewerkschaften.stellen_id`, `tarif_gewerkschaften.bereich`, `tarif_gewerkschaften.quelle`, `tarif_gewerkschaften.stand` | Offizieller Kontakt und belegte Gewerkschaftszuordnung für Tarifauskünfte. |
 | `hat_regeltypen.regeltyp`, `hat_regeltypen.regeltyp_sicherheit`, `hat_regeltypen.quelle`, `hat_regeltypen.bemerkung` | Erfasste Regeltypen und ihre Belege. |
@@ -251,6 +272,7 @@ Ein Punkt trennt verschachtelte Felder. `*` steht in den Namenslisten für einen
 
 | Feldpfade | Bedeutung |
 | --- | --- |
+| `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum` | Einheitliche Fundstelle und Abrufdatum für konkret benannte Datenfelder. |
 | `gruppen_id`, `name`, `art`, `quellen`, `uebergeordnet_stellen_id` | Kennung, Bezeichnung, Art, Belege und optionale Zugehörigkeit zu einer Stelle. |
 
 ### Feldpfade: JSON-Hülle

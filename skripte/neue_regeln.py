@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 
 import yaml
 
-from datenfelder import feldschema, felder_pruefen
+from datenfelder import aussagen, belegpflicht_aktiv, feldbelege_pruefen, feldschema, felder_pruefen
 
 
 KATEGORIEN = {"Vereinbarungen": "vereinbarung", "Weisungen": "weisung"}
@@ -671,7 +671,7 @@ def scope_migrieren(rows, aliases):
 
 
 
-def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None):
+def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None, *, belegpflicht=False, vorlage=None):
     zu_ergaenzen = zu_ergaenzen or {}
     if felder is None:
         felder = feldschema((root / "DATENFELDER.md").read_text(encoding="utf-8"))["Stelle"]
@@ -696,6 +696,24 @@ def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None):
                 continue  # Nur umgezogen: keine neue inhaltliche Anforderung.
             old = lesen_md(previous_raw)[0] if previous_raw else {}
             felder_pruefen(now, old, felder)
+            if belegpflicht:
+                # Nur von einem verifizierten Bot-Commit tatsächlich erzeugte
+                # Blätter übernehmen. Spätere Änderungen daran sind Handarbeit.
+                automatisch = {}
+                if vorlage:
+                    try:
+                        erzeugt = lesen_md(git_blob(root, vorlage, path))[0]
+                        manuell = lesen_md(git_blob(root, vorlage + "^1", path))[0]
+                    except subprocess.CalledProcessError:
+                        pass
+                    else:
+                        before = aussagen(manuell, "Stelle")
+                        automatisch = {
+                            field: value for field, value in aussagen(erzeugt, "Stelle").items()
+                            if field.startswith(("hat_regeltypen[", "namenslisten."))
+                            and (type(value) is not type(before.get(field)) or value != before.get(field))
+                        }
+                feldbelege_pruefen(now, old, "Stelle", ist_beleg_url, automatisch=automatisch)
             combined = now
             if inferred:
                 current_types, old_types = typen_index(now), typen_index(old)
@@ -777,7 +795,7 @@ def fehlende_stellen_pruefen(root, base, folders):
     return errors
 
 
-def gruppen_aenderungen_pruefen(root, base, felder):
+def gruppen_aenderungen_pruefen(root, base, felder, *, belegpflicht=False):
     """Prüft neue und bearbeitete Gruppendateien ohne Alt-Feld-Ausnahmen."""
     errors = []
     paths = git_paths(root, "diff", "--diff-filter=AMTUC", "--name-only",
@@ -792,6 +810,10 @@ def gruppen_aenderungen_pruefen(root, base, felder):
                 raise Formatfehler("Gruppenfelder zuerst in DATENFELDER.md auf main freigeben.")
             meta, _ = lesen_md(lesen(root, path))
             felder_pruefen(meta, {}, felder)
+            if belegpflicht:
+                existing = set(git_paths(root, "ls-tree", "-r", "--name-only", "-z", base, "--", str(path)))
+                old = lesen_md(git_blob(root, base, path))[0] if path in existing else {}
+                feldbelege_pruefen(meta, old, "Gruppe", ist_beleg_url)
             if meta.get("gruppen_id") != path.stem:
                 raise Formatfehler("gruppen_id muss zum Dateinamen passen.")
             for key in ("name", "art"):
@@ -809,10 +831,11 @@ def gruppen_aenderungen_pruefen(root, base, felder):
     return errors
 
 
-def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
+def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, trusted_generated_head=None):
     # Auch beim lokalen Lauf gilt die Basis, nie eine im PR geänderte Erlaubnisliste.
     doc = git_blob(root, base, PurePosixPath("DATENFELDER.md"))
     schema = feldschema(doc)
+    belegpflicht = belegpflicht_aktiv(schema)
     if mapping is None:
         mapping = typen_aus_tabelle(doc)
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
@@ -852,6 +875,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
                         old = meta
                 # Ein unlesbarer Altstand ist keine Erlaubnis für neue Felder.
                 felder_pruefen(meta, old_for_fields, schema["Betriebsregel"])
+                if belegpflicht:
+                    feldbelege_pruefen(meta, old_for_fields, "Betriebsregel", ist_beleg_url)
                 changed_scope = is_new or meta.get("gilt_fuer") != old.get("gilt_fuer")
                 old_rows = old.get("gilt_fuer")
                 canonical_old = old
@@ -909,16 +934,18 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
     if not errors:
         errors.extend(fehlende_stellen_pruefen(root, base, folders))
     if not errors:
-        updates, place_errors = stellen_aenderungen(root, base, inferred, schema["Stelle"])
+        updates, place_errors = stellen_aenderungen(root, base, inferred, schema["Stelle"],
+            belegpflicht=belegpflicht, vorlage=trusted_generated_head or generated_from)
         result.update(updates)
         errors.extend(place_errors)
-    errors.extend(gruppen_aenderungen_pruefen(root, base, schema.get("Gruppe")))
+    errors.extend(gruppen_aenderungen_pruefen(root, base, schema.get("Gruppe"), belegpflicht=belegpflicht))
     if not errors:
         schema_path = PurePosixPath("DATENFELDER.md")
         if git_paths(root, "diff", "--name-only", "-z", base, "--", str(schema_path)):
             try:
                 proposed = lesen(root, schema_path)
-                feldschema(proposed, gruppe_erforderlich="Gruppe" in schema)
+                if not belegpflicht_aktiv(feldschema(proposed, gruppe_erforderlich="Gruppe" in schema)) and belegpflicht:
+                    raise ValueError("Belegpflicht nicht durch Entfernen der Feldpfade deaktivieren.")
                 typen_aus_tabelle(proposed)
             except (ValueError, OSError) as ex:
                 errors.append(f"DATENFELDER.md: {ex}")

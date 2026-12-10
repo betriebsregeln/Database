@@ -141,7 +141,7 @@ def process(event):
             try:
                 anchor = None if generated else letzter_bot_commit(base, head)
                 changes = pruefen(checkout, base, generated_ok=generated, mapping=mapping,
-                                   generated_from=anchor)
+                                   generated_from=anchor, trusted_generated_head=head if generated else None)
             finally:
                 git("worktree", "remove", "--force", str(checkout))
         if generated and changes:
