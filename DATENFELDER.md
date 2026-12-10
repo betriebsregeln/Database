@@ -5,6 +5,7 @@ Diese Seite ist die Referenz für die Datenbank. [IMPORT.md](IMPORT.md) erklärt
 - [Regeltyp und Ablage](#betriebsregeln-ablage-und-regeltyp)
 - [Quellen, Geltung, Volltext und Anlagen](#weitere-felder-für-betriebsregeln)
 - [Stellen und Namenslisten](#stellen-und-namenslisten)
+- [Gruppen](#gruppen)
 - [Erlaubte Feldpfade für GitHub](#erlaubte-feldpfade-für-den-import)
 
 ## Vier Fragen zu einer Regel
@@ -163,6 +164,22 @@ anfrage_reaktionen:
   - anfrage_url: https://fragdenstaat.de/anfrage/beispiel-zuerst/
     reaktionen: [kosten]
 ```
+
+## Gruppen
+
+[Gruppen](Gruppen/README.md) ergänzen das Stellenverzeichnis. Eine bereits erfasste Behörde, ein Unternehmen oder eine andere Stelle behält ihre `bs…`-ID. Eine Gruppe bekommt eine `g…`-ID, wenn kein passender eigener Stelleneintrag vorhanden ist, etwa für ein Referat, einen Personalrat, einen regionalen Verband oder eine belegte Beschäftigtengruppe. Keine einzelnen Beschäftigten erfassen.
+
+| Feld in `Gruppen/gN.md` | Was gehört hinein? |
+| --- | --- |
+| `gruppen_id` | Dauerhafte ID der Gruppe, z. B. `g4`. Sie entspricht dem Dateinamen und bleibt bei einer Namensänderung gleich. |
+| `name` | Belegter Name der Gruppe; für eine Geltungsgruppe eine verständliche Bezeichnung, die den belegten Umfang nicht erweitert. |
+| `art` | `arbeitgeber`, `gewerkschaftsgliederung`, `geltungsgruppe`, `organisationseinheit` oder `personalvertretung`. Dieses Feld ist nicht die Ablagekategorie einer Betriebsregel. |
+| `quellen` | Liste mit mindestens einer öffentlichen URL, die die Gruppe oder ihre im Dokument beschriebene Rolle belegt. |
+| `uebergeordnet_stellen_id` | Optionaler Verweis auf eine vorhandene `bs…`-ID, wenn die Zugehörigkeit belegt ist. Keine Geltungszuordnung. |
+
+**Verhandlung und Geltung sind getrennt.** Eine Vertragspartei oder ihre Vertretung kann im Abschnitt „Verhandlungspartner“ verlinkt werden. Der „Geltungsbereich“ verweist dagegen auf die tatsächlich erfasste Gruppe und übernimmt Bedingungen und Ausnahmen aus der konkreten Fassung. Beispiel: Bei [BACom II](Vereinbarungen/br1709/dokument.md#2-geltungsbereich) erfasst [g4](Gruppen/g4.md) Beschäftigte nur, soweit sie BACom II oder seine Fachverfahren für ihre Aufgaben nutzen; daraus folgt keine pauschale Zuordnung aller Hamburger Dienststellen.
+
+**Stand des Piloten:** Die Gruppen stehen in eigenen Markdown-Dateien und sind im Regeltext verlinkt. Sie sind noch keine eigenen Felder an der Betriebsregel. `gilt_fuer.stellen_id` akzeptiert weiterhin ausschließlich `bs…`-IDs. Die folgenden Importtabellen und ihre Validierung ändern sich dadurch nicht.
 
 ## Erlaubte Feldpfade für den Import
 
