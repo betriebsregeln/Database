@@ -45,6 +45,8 @@ Die GitHub-Prüfung verlangt den Beleg für neue oder in ihrer Einstufung bzw. B
 | `begleitmaterial` | Ergänzende Dokumente außerhalb der formellen Anlagen, z. B. eine FAQ. Je Eintrag `titel`, `art`, `status`; ohne bestätigten öffentlichen Volltext `status: fehlt` und `titelquelle`. `beleg_zur_einordnung` kann einen ergänzenden Verweis dokumentieren; er ist kein Volltextlink. | 
 | `haupttext_status` | Immer setzen: `nur_titel`, `nur_original`, `teilweise_transkribiert` oder `transkribiert`. Gilt nur für den Haupttext. Unter `transkription` stehen bei Bedarf Hinweise zum Abgleich, kein zweiter Status. |
 | Weitere Felder | `website_dokument_id` erhält eine alte Website-Zuordnung. Unterzeichnung, Inkrafttreten, Fundstelle und Evaluationen nur mit Beleg eintragen; Planung und Durchführung trennen. `heutige_geltung` sonst `ungeprüft`. Datumswerte als Zeichenketten im Format `'JJJJ-MM-TT'`. |
+| `inkrafttreten`, `gueltig_bis` | Beginn und Ende der Geltung, wie im Dokument oder einer ausdrücklichen Aufhebungs-/Ablösungsregel angegeben. Datum im Format `JJJJ-MM-TT`. Ist kein genaues Datum belegt, Feld weglassen; ein leeres Ende bedeutet nicht „unbefristet“. Nicht aus Unterzeichnung, PDF-Stand oder Abrufdatum ableiten. |
+| `geltung_bestaetigt_am`, `geltung_bestaetigt_quelle` | Datum einer ausdrücklichen Bestätigung der Geltung dieser Fassung und öffentlicher Link zur konkreten Bestätigung. Beide Felder zusammen erfassen. Nicht mit Inkrafttreten, Abrufdatum oder Titelquelle verwechseln. |
 | `quellenmetadaten` | Optionale Angaben zur amtlichen Fundstelle: `portal`, `externe_dokument_id`, `normgeber`, `aktenzeichen`, `fundstelle`, `fassung_vom`, `fassung_gueltig_ab` und ggf. `fassung_gueltig_bis`. Die Fassungsdaten beschreiben die konkrete verlinkte Fassung, nicht automatisch das ursprüngliche Inkrafttreten. |
 
 ## Stellen und Namenslisten
@@ -167,7 +169,7 @@ in dieser Datei auf `main`.
 | `bestandteile.titel`, `bestandteile.quelle`, `bestandteile.listenposition` | Abschnitte im selben Original. |
 | `begleitmaterial.titel`, `begleitmaterial.art`, `begleitmaterial.status`, `begleitmaterial.titelquelle.listenposition`, `begleitmaterial.titelquelle.url`, `begleitmaterial.beleg_zur_einordnung` | Zusätzliches Material und sein Beleg. |
 | `anfragen.url`, `anfragen.gestellt_am`, `anfragen.geprueft_am`, `anfragen.fundstelle`, `anfragen.ziele.ziel`, `anfragen.ziele.ergebnis`, `anfragen.ziele.geprueft_am`, `anfragen.ziele.fundstelle` | Anfrageverlauf je Hauptdokument oder Anlage; siehe [IMPORT.md](IMPORT.md#3-wie-verlinke-ich-anfragen). |
-| `fassung`, `unterzeichnet_am`, `inkrafttreten`, `fundstelle_inkrafttreten`, `heutige_geltung` | Belegte Fassung und zeitliche Geltung. |
+| `fassung`, `unterzeichnet_am`, `inkrafttreten`, `gueltig_bis`, `geltung_bestaetigt_am`, `geltung_bestaetigt_quelle`, `fundstelle_inkrafttreten`, `heutige_geltung` | Belegte Fassung und zeitliche Geltung. |
 | `evaluationen.gegenstand`, `evaluationen.nach_monaten`, `evaluationen.fristbeginn`, `evaluationen.rhythmus`, `evaluationen.fundstelle`, `evaluationen.durchführung` | Geplante und durchgeführte Evaluationen getrennt erfassen. |
 | `transkription.hinweis`, `transkription.redaktionelle_hinweise`, `themen` | Hinweise zur Transkription und Schlagwörter für die Themensuche. |
 
