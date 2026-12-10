@@ -1,6 +1,22 @@
 # Datenfelder
 
-Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachschlagen; die Daten selbst bleiben in den bestehenden Markdown- und JSON-Dateien. Der Ablauf steht in [IMPORT.md](IMPORT.md).
+Diese Seite ist die Referenz für die Datenbank. [IMPORT.md](IMPORT.md) erklärt, wie neue Einträge aufgenommen werden. Wenn du nur ein Feld nachschlagen willst, starte hier:
+
+- [Regeltyp und Ablage](#betriebsregeln-ablage-und-regeltyp)
+- [Quellen, Geltung, Volltext und Anlagen](#weitere-felder-für-betriebsregeln)
+- [Stellen und Namenslisten](#stellen-und-namenslisten)
+- [Erlaubte Feldpfade für GitHub](#erlaubte-feldpfade-für-den-import)
+
+## Vier Fragen zu einer Regel
+
+| Frage | Feld | Nicht daraus ableiten |
+| --- | --- | --- |
+| Welche Stelle hat den Titel oder die Fassung bereitgestellt? | `bereitgestellt_von` | Dass die Regel dort gilt. |
+| Wo ist der Titel belegt? | `titelquelle` | Dass die konkrete Fassung öffentlich lesbar ist. |
+| Wo ist die konkrete Fassung lesbar? | `original`; ohne Original ggf. `freigabequelle` für den öffentlichen Vorgang | Dass die Fassung heute noch gilt. |
+| Für welche Stelle gilt die Fassung laut Beleg? | `gilt_fuer` | Dass jede nachgeordnete Stelle oder jede Beschäftigtengruppe erfasst ist. |
+
+Ob ein Haupttext transkribiert wurde, steht separat in `haupttext_status`. Wann der Originalwortlaut zuletzt vollständig abgeglichen wurde, steht in `transkription.zuletzt_geprueft_am`.
 
 ## Betriebsregeln: Ablage und Regeltyp
 
@@ -27,9 +43,9 @@ Hier steht, was in die Felder gehört. Die Tabellen sind die Referenz zum Nachsc
 - `geschaeftsanweisung` steht für **Geschäftsanweisung**, wenn die herausgebende Stelle das Dokument so bezeichnet.
 - Sagt die Quelle nur „Vereinbarung“ oder „Weisung“, reicht das für die grobe Ablage, nicht für den genauen Typ. Nicht vom Thema, Dateinamen oder Regeltyp eines zitierten Dokuments auf den Typ schließen.
 - Rechtsgrundlagen aus Gesetze im Internet, etwa die Arbeitsstättenverordnung, sind keine Weisungen im Katalog. Für Tarifverträge gibt es noch keinen Importpfad. Weitere Typen erst nach belegtem Bedarf ergänzen.
-- Passt der belegte Typ nicht zum Ordner oder zur Ablagekategorie, den Eintrag prüfen. Bei einer Korrektur Markdown und JSON gemeinsam ändern, die `br`-ID beibehalten und bestehende Links berücksichtigen.
+- Passt der belegte Typ nicht zum Ordner oder zur Ablagekategorie, den Eintrag prüfen. Bei einer Korrektur Markdown bearbeiten und JSON durch die Action synchronisieren lassen. Die `br`-ID beibehalten und bestehende Links berücksichtigen.
 
-Die GitHub-Prüfung verlangt den Beleg für neue oder in ihrer Einstufung bzw. Belegquelle geänderte Einträge. Unveränderte Altbestände werden nicht rückwirkend blockiert. Die Prüfung kontrolliert das Linkformat; ob die Quelle die Einstufung tatsächlich belegt, bleibt Teil der redaktionellen Prüfung.
+Bei `regeltyp_sicherheit: sicher` verlangt die GitHub-Prüfung für neue oder in ihrer Einstufung bzw. Belegquelle geänderte Einträge einen Beleg. Unveränderte Altbestände werden nicht rückwirkend blockiert. Die Prüfung kontrolliert das Linkformat; ob die Quelle die Einstufung tatsächlich belegt, bleibt Teil der redaktionellen Prüfung.
 
 ## Weitere Felder für Betriebsregeln
 
@@ -37,7 +53,7 @@ Die GitHub-Prüfung verlangt den Beleg für neue oder in ihrer Einstufung bzw. B
 | --- | --- |
 | `gilt_fuer` | Mindestens eine belegte Regel-Stellen-Zuordnung pro Regel. Bei neuen Regeln und Änderungen von `gilt_fuer` prüft die Action die Zuordnungen; unbearbeitete Altzuordnungen werden nicht nachträglich gefüllt. Pro Stelle: interne `stellen_id` (z. B. `bs62`), `begruendung`, eine Pflicht-URL in `fundstelle` und bei Bedarf weitere eindeutige URLs als Liste `weitere_fundstellen`. Die Belege müssen zusammen zeigen, dass die konkrete Fassung für die Stelle (oder den in der Begründung genannten Teil) gilt. Bereitstellung, bloße Titelnennung, Regeltyp und Organisationsbaum reichen nicht. Ohne Geltungsbeleg bleibt die Zuordnung offen und die Regel zunächst ein redaktioneller Vorschlag. Die Quellstelle bleibt unter `bereitgestellt_von` und `titelquelle`. |
 | `bereitgestellt_von` | Pflicht bei neuen Regeln: interne `stellen_id` der bereitstellenden Stelle, z. B. `bs62`. Die Stelle muss unter `Stellen/` existieren. Keine FragDenStaat-ID und kein Nachweis der Geltung. |
-| `titelquelle` | url |
+| `titelquelle` | Öffentliche Quelle, in der der Titel eindeutig genannt wird, zum Beispiel die konkrete Nachricht mit der Namensliste oder die amtliche Dokumentseite. Eine URL als Text ist zulässig. Verwende ein Objekt mit `url`, wenn du Zusatzangaben wie `stand`, `bezeichnung`, `listenposition` oder `fundstelle` erfassen willst. Die Titelquelle ist kein Nachweis für das Vorliegen des Volltexts. |
 | `original`, `original_status`, `original_abrufdatum` | `original` verlinkt die exakte öffentlich zugängliche Fassung. Status `nur_verlinkt` für einen direkten Quellenlink oder `nur_vorgang`, wenn nur der öffentliche Vorgang verlinkt werden kann. Im zweiten Fall `original` weglassen und `freigabequelle` als Beleg zum Vorgang verwenden. Das tatsächliche Abrufdatum unter `original_abrufdatum` angeben. |
 | `quellenkandidaten`, `hinweis_zur_quelle` | Mögliche öffentliche Fundstellen (`titel`, `url`) und ein Hinweis zur Identifizierung der Fassung. Quellkandidaten sind kein belegtes Original und ändern den Haupttextstatus nicht. |
 | `anlagen` | Je Anlage: `nummer` als Zeichenkette und `name`. Erlaubte Statuswerte: `transkribiert`, `teilweise_transkribiert`, `nur_verlinkt`, `fehlt`. Bei vorliegenden Anlagen auch `quelle` als direkten Link, `abrufdatum` und `art` erfassen. Bei `fehlt` keinen Quellenlink oder Abruf erfinden. Eine leere oder fehlende Liste bedeutet nur, dass keine Anlagen erfasst sind. |
