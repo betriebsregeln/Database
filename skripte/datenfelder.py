@@ -73,10 +73,10 @@ def felder_pruefen(data, old, allowed, **options):
 
 def belegpflicht_aktiv(schema):
     keys = {("feldbelege", name) for name in ("felder", "fundstelle", "abrufdatum")}
-    types = ("Betriebsregel", "Stelle", "Gruppe")
+    types = ("Betriebsregel", "Stelle") + (("Gruppe",) if "Gruppe" in schema else ())
     if any(("feldbelege",) in schema.get(typ, ()) for typ in types):
         if not all(keys <= schema.get(typ, set()) for typ in types):
-            raise ValueError("DATENFELDER.md: Feldbelege für Betriebsregel, Stelle und Gruppe vollständig definieren.")
+            raise ValueError("DATENFELDER.md: Feldbelege für alle aktiven Datensatztypen vollständig definieren.")
         return True
     return False
 
