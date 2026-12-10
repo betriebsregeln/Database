@@ -253,6 +253,13 @@ anfrage_reaktionen:
 | Gruppe | `stellen_ids` für direkte Zuordnungen oder `teilgruppe_von` für eine belegte Obergruppe. Die Beziehung steht nur an der Gruppe. Eine Stelle kann mehrere Gruppen haben und eine Gruppe mehreren Stellen zugeordnet sein. |
 | Website | Zeigt die Regel je zugeordneter Stelle einmal. Eine Teilgruppe ohne eigene Stellenliste übernimmt eine eindeutige einzelne Stelle ihrer Obergruppe. Hat die Obergruppe mehrere Stellen, werden diese nicht pauschal übernommen; die Teilgruppe braucht dann eine eigene belegte Zuordnung. Die Anzeige nennt Umfang und Ausnahmen, ohne daraus Geltung für die ganze Stelle oder Tochterunternehmen abzuleiten. |
 
+#### Eindeutige Ein- und Ausschlüsse
+
+- `gilt_fuer` muss mindestens eine gültige Gruppe enthalten. `gilt_nicht_fuer` kann fehlen oder leer sein. Doppelte IDs, nicht vorhandene Gruppen und dieselbe ID in beiden Listen sind unzulässig.
+- Eine Ausnahme muss über mindestens einen `teilgruppe_von`-Schritt zu einer eingeschlossenen Gruppe führen. Der Ausschluss erfasst auch sämtliche Untergruppen dieser Ausnahme und hat Vorrang. Eine Untergruppe, die unter einer Ausnahme liegt, darf nicht zugleich ausdrücklich in `gilt_fuer` stehen.
+- Obergruppenketten müssen auch nach einer Änderung oder Löschung gültig bleiben. Wenn eine Gruppenbeziehung geändert wird, sind die Regeln, die von dieser Beziehung abhängen, erneut zu prüfen. Aus zwei Gruppen mit unterschiedlichen Namen folgt nicht, dass sie sich personell nicht überschneiden.
+- Eine ausgeschlossene Gruppe erzeugt keine zusätzliche Stellenseite. Kann eine Stellengeltung aus den Gruppen nicht eindeutig abgeleitet werden, bleibt sie offen. Weder die bereitstellende Stelle noch Wikidata ergänzen stillschweigend den Geltungsbereich.
+
 #### Durchgehendes Beispiel: Beschäftigte bei BMW, ohne Auszubildende
 
 Die folgenden drei **Ausschnitte** zeigen das Format. Die kurzen Gruppennamen werden in der Anzeige durch die zugehörige Stelle ergänzt. IDs, Links und Geltung sind nur ein Beispiel, keine Aussage über eine tatsächliche BMW-Vereinbarung.
@@ -305,7 +312,7 @@ feldbelege:
 | `regeltyp` | `vereinssatzung` für die Satzung eines Vereins, `verhaltenskodex` für einen Code of Conduct. |
 | `gruppen_id` | Vorhandene `g…`-ID der herausgebenden Gruppe. Das Feld sagt nicht, für welche Personen, Räume oder Veranstaltungen die Regel gilt. |
 | `original`, `original_status` | Öffentlicher Originallink und `nur_verlinkt`. Das Original bleibt bei der Quelle; hier werden Titel und Metadaten erfasst. |
-| `feldbelege` | Fundstelle und Abrufdatum für alle inhaltlichen Werte. Der Link auf eine Satzung oder Wiki-Fassung bestätigt nicht automatisch deren heutige Geltung. |
+| `feldbelege` | Fundstelle, Abrufdatum und Bemerkung für alle inhaltlichen Werte. Der Link auf eine Satzung oder Wiki-Fassung bestätigt nicht automatisch deren heutige Geltung. |
 
 `dokument.md` ist die Quelle innerhalb des Repos. `dokument.json` enthält dieselben Metadaten, den redaktionellen Hinweis im Markdown-Text und keine Kopie des Originalwortlauts. Beim ersten Import wird dieses getrennte Schema zusammen mit den Beispielen geprüft und freigegeben. Danach liest die Action die erlaubten Feldpfade und Typen aus der Basis auf `main`.
 
