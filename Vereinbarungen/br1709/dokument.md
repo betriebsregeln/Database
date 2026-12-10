@@ -32,7 +32,7 @@ gilt_fuer:
 
 zwischen
 
-[der Freien und Hansestadt Hamburg](../../Gruppen/bg1.md)\
+[der Freien und Hansestadt Hamburg](../../Gruppen/g1.md)\
 vertreten durch den Senat\
 \- [Personalamt](../../Stellen/02001-02400/bs2161.md) -
 
@@ -40,10 +40,10 @@ einerseits
 
 und
 
-[dem dbb hamburg](../../Gruppen/bg2.md)\
+[dem dbb hamburg](../../Gruppen/g2.md)\
 \- beamtenbund und tarifunion –
 
-[dem Deutschen Gewerkschaftsbund](../../Gruppen/bg3.md)\
+[dem Deutschen Gewerkschaftsbund](../../Gruppen/g3.md)\
 \- Bezirk Nord –
 
 andererseits
@@ -70,7 +70,7 @@ Gegenstand dieser Vereinbarung ist der laufende Betrieb von BACom II sowie die E
 
 ## 2. Geltungsbereich
 
-Diese Vereinbarung gilt für [alle Beschäftigten in den Dienststellen der Freien und Hansestadt Hamburg, soweit diese das Verfahren BACom II und BACom II - Fachverfahren für ihre Aufgabenwahrnehmung einsetzen](../../Gruppen/bg4.md).
+Diese Vereinbarung gilt für [alle Beschäftigten in den Dienststellen der Freien und Hansestadt Hamburg, soweit diese das Verfahren BACom II und BACom II - Fachverfahren für ihre Aufgabenwahrnehmung einsetzen](../../Gruppen/g4.md).
 
 [^1]: Baugenehmigung und Aufgrabescheine
 
