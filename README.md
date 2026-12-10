@@ -23,3 +23,5 @@ Die [Prüfanleitung](PRUEFEN.md) erklärt den Ablauf. In [DATENFELDER.md](DATENF
 ## Mitmachen
 
 Bitte prüfe Stellen und Regeln und schlage Korrekturen mit einem öffentlichen Beleg vor. Du kannst ein [Issue eröffnen](https://github.com/betriebsregeln/Database/issues/new) oder einen Pull Request einreichen. Die [Später-Liste mit Prüfhilfe](FUER-SPAETER.md) sammelt offene Vorhaben und erklärt, was in einen Vorschlag gehört.
+
+Die [Umstellung der Regel-IDs](REGEL-ID-UMSTELLUNG.md) beschreibt den Wechsel von `br…` zu `r…`.

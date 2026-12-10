@@ -16,6 +16,7 @@ class PrTest(unittest.TestCase):
         self.latest = {**self.pr, "head": {**self.pr["head"], "sha": self.generated}}
         self.md = PurePosixPath("Vereinbarungen/br99999/dokument.md")
         self.addCleanup(patch.stopall)
+        patch.object(app, "namenswechsel_pruefen", return_value=False).start()
         self.state = patch.object(app, "pr_state", side_effect=[self.pr, self.latest]).start()
         self.status = patch.object(app, "status").start()
         patch.object(app, "main_tip", return_value=self.base).start()

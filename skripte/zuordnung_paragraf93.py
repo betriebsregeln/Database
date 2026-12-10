@@ -64,13 +64,13 @@ def inventory(root):
             raise ValueError(f"{p}: Fehlende/doppelte ID oder mehrfacher Regeltyp")
         stellen[fds] = (m, tag[0])
     for folder in ("Vereinbarungen", "Weisungen"):
-        for p in sorted((root / folder).glob("br*/dokument.json")):
+        for p in sorted((root / folder).glob("*/dokument.json")):
             d = json.loads(p.read_text(encoding="utf-8"))
             m = d.get("metadaten", {})
             if m.get("regeltyp") != TYP:
                 continue
             bid = m.get("dokument_id")
-            if bid != p.parent.name or not re.fullmatch(r"br[0-9]+", bid) or bid in regeln:
+            if bid != p.parent.name or not re.fullmatch(r"(?:br|r)[1-9][0-9]*", bid) or bid in regeln:
                 raise ValueError(f"{p}: Ungültige oder doppelte Regel-ID")
             existing = m.get("gilt_fuer") or []
             if not isinstance(existing, list) or not all(isinstance(z, dict) and (recorded_stelle(z, stellen) or integer(z.get("fragdenstaat_id"))) for z in existing):
