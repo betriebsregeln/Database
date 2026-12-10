@@ -3,7 +3,7 @@
 Diese Seite ist die Referenz für die Datenbank. [IMPORT.md](IMPORT.md) erklärt, wie neue Einträge aufgenommen werden. Wenn du nur ein Feld nachschlagen willst, starte hier:
 
 - [Regeltyp und Ablage](#betriebsregeln-ablage-und-regeltyp)
-- [Quellen, Geltung, Volltext und Anlagen](#weitere-felder-für-betriebsregeln)
+- Regeln: [Quellen](#quelle-und-bereitstellung), [Geltung](#geltungsbereich-und-fassungsstand), [Volltext und Anlagen](#haupttext-transkription-und-anlagen)
 - [Stellen und Namenslisten](#stellen-und-namenslisten)
 - [Gruppen](#gruppen)
 - [Erlaubte Feldpfade für GitHub](#erlaubte-feldpfade-für-den-import)
@@ -50,40 +50,69 @@ Bei `regeltyp_sicherheit: sicher` verlangt die GitHub-Prüfung für neue oder in
 
 ## Weitere Felder für Betriebsregeln
 
+### Quelle und Bereitstellung
+
 | Feld | Inhalt |
 | --- | --- |
-| `gilt_fuer` | Mindestens eine belegte Regel-Stellen-Zuordnung pro Regel. Bei neuen Regeln und Änderungen von `gilt_fuer` prüft die Action die Zuordnungen; unbearbeitete Altzuordnungen werden nicht nachträglich gefüllt. Pro Stelle: interne `stellen_id` (z. B. `bs62`), `begruendung`, eine Pflicht-URL in `fundstelle` und bei Bedarf weitere eindeutige URLs als Liste `weitere_fundstellen`. Die Belege müssen zusammen zeigen, dass die konkrete Fassung für die Stelle (oder den in der Begründung genannten Teil) gilt. Bereitstellung, bloße Titelnennung, Regeltyp und Organisationsbaum reichen nicht. Ohne Geltungsbeleg bleibt die Zuordnung offen und die Regel zunächst ein redaktioneller Vorschlag. Die Quellstelle bleibt unter `bereitgestellt_von` und `titelquelle`. |
 | `bereitgestellt_von` | Pflicht bei neuen Regeln: interne `stellen_id` der bereitstellenden Stelle, z. B. `bs62`. Die Stelle muss unter `Stellen/` existieren. Keine FragDenStaat-ID und kein Nachweis der Geltung. |
 | `titelquelle` | Öffentliche Quelle, in der der Titel eindeutig genannt wird, zum Beispiel die konkrete Nachricht mit der Namensliste oder die amtliche Dokumentseite. Eine URL als Text ist zulässig. Verwende ein Objekt mit `url`, wenn du Zusatzangaben wie `stand`, `bezeichnung`, `listenposition` oder `fundstelle` erfassen willst. Die Titelquelle ist kein Nachweis für das Vorliegen des Volltexts. |
 | `original`, `original_status`, `original_abrufdatum` | `original` verlinkt die exakte öffentlich zugängliche Fassung. Status `nur_verlinkt` für einen direkten Quellenlink oder `nur_vorgang`, wenn nur der öffentliche Vorgang verlinkt werden kann. Im zweiten Fall `original` weglassen und `freigabequelle` als Beleg zum Vorgang verwenden. Das tatsächliche Abrufdatum unter `original_abrufdatum` angeben. |
 | `quellenkandidaten`, `hinweis_zur_quelle` | Mögliche öffentliche Fundstellen (`titel`, `url`) und ein Hinweis zur Identifizierung der Fassung. Quellkandidaten sind kein belegtes Original und ändern den Haupttextstatus nicht. |
+| `quellenmetadaten` | Optionale Angaben zur amtlichen Fundstelle: `portal`, `externe_dokument_id`, `normgeber`, `aktenzeichen`, `fundstelle`, `fassung_vom`, `fassung_gueltig_ab` und ggf. `fassung_gueltig_bis`. Die Fassungsdaten beschreiben die konkrete verlinkte Fassung, nicht automatisch das ursprüngliche Inkrafttreten. |
+
+### Geltungsbereich und Fassungsstand
+
+| Feld | Inhalt |
+| --- | --- |
+| `gilt_fuer` | Mindestens eine belegte Regel-Stellen-Zuordnung pro Regel. Bei neuen Regeln und Änderungen von `gilt_fuer` prüft die Action die Zuordnungen; unbearbeitete Altzuordnungen werden nicht nachträglich gefüllt. Pro Stelle: interne `stellen_id` (z. B. `bs62`), `begruendung`, eine Pflicht-URL in `fundstelle` und bei Bedarf weitere eindeutige URLs als Liste `weitere_fundstellen`. Die Belege müssen zusammen zeigen, dass die konkrete Fassung für die Stelle (oder den in der Begründung genannten Teil) gilt. Bereitstellung, bloße Titelnennung, Regeltyp und Organisationsbaum reichen nicht. Ohne Geltungsbeleg bleibt die Zuordnung offen und die Regel zunächst ein redaktioneller Vorschlag. Die Quellstelle bleibt unter `bereitgestellt_von` und `titelquelle`. |
+| `inkrafttreten`, `gueltig_bis` | Beginn und Ende der Geltung, wie im Dokument oder einer ausdrücklichen Aufhebungs-/Ablösungsregel angegeben. Datum im Format `JJJJ-MM-TT`. Ist kein genaues Datum belegt, Feld weglassen; ein leeres Ende bedeutet nicht „unbefristet“. Nicht aus Unterzeichnung, PDF-Stand oder Abrufdatum ableiten. |
+| `geltung_bestaetigt_am`, `geltung_bestaetigt_quelle` | Datum einer ausdrücklichen Bestätigung der Geltung dieser Fassung und öffentlicher Link zur konkreten Bestätigung. Beide Felder zusammen erfassen. Nicht mit Inkrafttreten, Abrufdatum oder Titelquelle verwechseln. |
+
+Unterzeichnung und Evaluation nur mit Beleg eintragen. Bei Evaluationen Planung und Durchführung trennen. Ohne bestätigte heutige Geltung `heutige_geltung: ungeprüft` setzen. Datumswerte in YAML als Zeichenketten im Format `JJJJ-MM-TT`. `website_dokument_id` erhält eine alte Website-Zuordnung.
+
+### Haupttext, Transkription und Anlagen
+
+| Feld | Inhalt |
+| --- | --- |
+| `haupttext_status` | Immer setzen: `nur_titel`, `nur_original`, `teilweise_transkribiert` oder `transkribiert`. Gilt nur für den Haupttext. Unter `transkription` stehen bei Bedarf Hinweise zum Abgleich, kein zweiter Status. |
 | `anlagen` | Je Anlage: `nummer` als Zeichenkette und `name`. Erlaubte Statuswerte: `transkribiert`, `teilweise_transkribiert`, `nur_verlinkt`, `fehlt`. Bei vorliegenden Anlagen auch `quelle` als direkten Link, `abrufdatum` und `art` erfassen. Bei `fehlt` keinen Quellenlink oder Abruf erfinden. Eine leere oder fehlende Liste bedeutet nur, dass keine Anlagen erfasst sind. |
 | `bestandteile` | Benannte Abschnitte im selben Original, keine separaten Regeln oder formellen Anlagen. Je Eintrag `titel`, `quelle` mit Sprung zur Fundstelle und optional `listenposition` als Nummer in der Namensliste. | 
 | `begleitmaterial` | Ergänzende Dokumente außerhalb der formellen Anlagen, z. B. eine FAQ. Je Eintrag `titel`, `art`, `status`; ohne bestätigten öffentlichen Volltext `status: fehlt` und `titelquelle`. `beleg_zur_einordnung` kann einen ergänzenden Verweis dokumentieren; er ist kein Volltextlink. | 
-| `haupttext_status` | Immer setzen: `nur_titel`, `nur_original`, `teilweise_transkribiert` oder `transkribiert`. Gilt nur für den Haupttext. Unter `transkription` stehen bei Bedarf Hinweise zum Abgleich, kein zweiter Status. |
-| Weitere Felder | `website_dokument_id` erhält eine alte Website-Zuordnung. Unterzeichnung, Inkrafttreten, Fundstelle und Evaluationen nur mit Beleg eintragen; Planung und Durchführung trennen. `heutige_geltung` sonst `ungeprüft`. Datumswerte als Zeichenketten im Format `'JJJJ-MM-TT'`. |
-| `inkrafttreten`, `gueltig_bis` | Beginn und Ende der Geltung, wie im Dokument oder einer ausdrücklichen Aufhebungs-/Ablösungsregel angegeben. Datum im Format `JJJJ-MM-TT`. Ist kein genaues Datum belegt, Feld weglassen; ein leeres Ende bedeutet nicht „unbefristet“. Nicht aus Unterzeichnung, PDF-Stand oder Abrufdatum ableiten. |
-| `geltung_bestaetigt_am`, `geltung_bestaetigt_quelle` | Datum einer ausdrücklichen Bestätigung der Geltung dieser Fassung und öffentlicher Link zur konkreten Bestätigung. Beide Felder zusammen erfassen. Nicht mit Inkrafttreten, Abrufdatum oder Titelquelle verwechseln. |
-| `quellenmetadaten` | Optionale Angaben zur amtlichen Fundstelle: `portal`, `externe_dokument_id`, `normgeber`, `aktenzeichen`, `fundstelle`, `fassung_vom`, `fassung_gueltig_ab` und ggf. `fassung_gueltig_bis`. Die Fassungsdaten beschreiben die konkrete verlinkte Fassung, nicht automatisch das ursprüngliche Inkrafttreten. |
+
+`transkription.zuletzt_geprueft_am` ist das Datum des vollständigen Abgleichs des **Haupttexts** mit dem Original. Kein Prüfdatum für einen PDF-Link, einen OCR-Entwurf oder eine Teiltranskription eintragen. Anlagen separat bewerten.
 
 ## Stellen und Namenslisten
 
-| Feld | Was gehört hinein? |
+### Identität und Abgleich
+
+| Feld | Inhalt |
 | --- | --- |
 | `stellen_id` | Dauerhafte Projekt-ID, z. B. `bs62`. |
 | `name`, `zustaendigkeit` | Name der Stelle und Zuständigkeit laut Behördenverzeichnis. |
 | `fragdenstaat_id`, `wikidata_id` | Numerische FragDenStaat-ID und eindeutige Wikidata-Q-ID. Fehlt ein eindeutiger Treffer, bleibt die Wikidata-ID leer. |
-| `ist_eine` | Optionale redaktionelle Liste eindeutiger Wikidata-Q-IDs für die Art der Stelle, z. B. `Q99935030` (Oberste Bundesbehörde). Sie wird nicht nach Wikidata zurückgeschrieben. Die Redaktion zeigt direkt aus Wikidata gelesene P31-Klassen getrennt an; der wöchentliche Abgleich speichert sie nur im Datenzweig `wikidata-klassen`. Weder manuelle noch synchronisierte Klassen belegen einen Regeltyp, eine Namensliste oder die Geltung einer Regel. Die wöchentliche Aktion speichert zusätzlich unter `stellenfelder` amtlichen Namen, Kurzname, Rechtsform, Sitz, Website, Land, Überordnung, Aufsicht, Mitgliedschaften, Eigentümer samt expliziten Anteilsangaben, Auflösungsdatum und FragDenStaat-ID. Der Datenzweig hält Wikidata-Quellen und Zeitqualifikatoren fest; er ändert keine Stellendatei. `tarif_gewerkschaften` und `kontakt_url` bleiben belegpflichtige redaktionelle Angaben und werden nicht aus Wikidata-Links oder Branchen geraten. |
+| `ist_eine` | Optionale redaktionelle Liste von Wikidata-Klassen (Q-IDs), etwa `Q99935030` für oberste Bundesbehörden. Die Klassifikation belegt keinen Regeltyp und keine heutige Geltung. |
 | `zuordnung`, `zuletzt_abgeglichen` | Ergebnis und Datum des Wikidata-Abgleichs. |
+
+Der wöchentliche Abgleich hält automatisch gelesene Namen, Klassen, Rechtsformen, Orts- und Organisationsbezüge, Beteiligungen und weitere Wikidata-Angaben getrennt im Datenzweig `wikidata-klassen` fest. Er ändert keine Stellendateien und schreibt nichts nach Wikidata zurück. Kontakt und Gewerkschaftszuordnung werden nicht aus Wikidata-Links oder Branchen geraten.
+
+### Kontakt und Transparenz
+
+| Feld | Inhalt |
+| --- | --- |
 | `kontakt_url` | Optionaler offizieller Kontakt oder Tarifauskunft der Stelle (öffentliche HTTPS-Seite). Kein Ersatz für ein FragDenStaat-Profil. |
 | `tarif_gewerkschaften` | Optionale Liste belegter Anlaufstellen für Tarifauskünfte. Pro Eintrag: `stellen_id` der Gewerkschaft als eigener Stellendatensatz, `bereich` (Betrieb, Region oder Beschäftigtengruppe), `quelle` (öffentlicher HTTPS-Beleg) und optional `stand` (`JJJJ-MM-TT`). Kein Verweis auf Mitgliedschaft, Eigentum oder Geltung eines bestimmten Tarifvertrags. Mehrere Einträge möglich. |
-| `namenslisten` | Objekt mit einer Zeile pro Namensliste. Jede Liste braucht `regeltypen` mit mindestens einem Regeltyp. `nachweise` ordnet Quellen und Stand einzelnen erfassten Regeltypen zu. Keine einzelnen Dokumenttitel speichern. |
-| `anfrage_reaktionen` | Optional. Liste öffentlicher FragDenStaat-Anfragen mit `anfrage_url` und festen `reaktionen`. Im öffentlichen Markdown lesbar, auf Betriebsregeln.org nicht angezeigt. Nur ohne Anmeldung belegte Reaktionen aufnehmen. |
 | `transparenzvorschriften` | Von FragDenStaat für diese Stelle hinterlegte Rechtsgrundlagen für Informationsanfragen. Keine Zuordnung nur nach Bund oder Bundesland und keine Aussage dazu, ob im Einzelfall ein Anspruch besteht. Fehlt der Block, wurde die Stelle noch nicht abgeglichen. |
 | `transparenzvorschriften.quelle` | Öffentliches FragDenStaat-Behördenprofil als Beleg für die Zuordnung; technisch gelesen aus `laws` in der [Behörden-API](https://fragdenstaat.de/api/v1/publicbody/). |
 | `transparenzvorschriften.abgerufen_am` | Datum des Datenabrufs (`JJJJ-MM-TT`), kein Inkrafttretensdatum. |
 | `transparenzvorschriften.vorschriften` | Liste der konkreten Vorschriften. Je Eintrag: numerische `fragdenstaat_gesetz_id`, `tag` als Bezeichnung bei FragDenStaat, optional `art` (z. B. `IFG`, `UIG`, `Satzung`) und `quelle` als verlinkte FragDenStaat-Gesetzesseite. Eine leere Liste heißt: Beim Abruf war keine konkrete Vorschrift hinterlegt. Reine Sammelvorlagen, Kontaktangaben und Brieftexte werden nicht übernommen. |
+
+### Regeltypen, Namenslisten und Anfragen
+
+| Feld | Inhalt |
+| --- | --- |
 | `hat_regeltypen` | **Hat Regeltypen**: Liste der für die Stelle belegten oder vorläufig erfassten Regeltypen. Bei neu angelegten oder inhaltlich bearbeiteten Stellen ist mindestens ein Eintrag Pflicht. `hat_regeltypen: []` im nicht bearbeiteten Altbestand heißt, dass noch kein Typ erfasst ist. Je Eintrag `regeltyp`, `regeltyp_sicherheit` (`sicher` oder `unsicher`), `quelle` und optional `bemerkung`. Pro Regeltyp nur einen Eintrag. Bei `sicher` muss `quelle` einen HTTP(S)-Link zum Beleg enthalten. Ohne Beleg heißt der Status `unsicher`. Bei bestehenden Stellen kann das Feld fehlen. Weder ein fehlendes Feld noch eine leere Liste ist eine Negativaussage. Nicht aus `gilt_fuer` abschreiben: Daraus kann das Frontend bereits belegte Typen ergänzen und doppelte Typen zusammenführen. `hat_regeltypen` sagt nicht, dass eine konkrete Regel für die Stelle gilt. |
+| `namenslisten` | Objekt mit einer Zeile pro Namensliste. Jede Liste braucht `regeltypen` mit mindestens einem Regeltyp. `nachweise` ordnet Quellen und Stand einzelnen erfassten Regeltypen zu. Keine einzelnen Dokumenttitel speichern. |
+| `anfrage_reaktionen` | Optional. Liste öffentlicher FragDenStaat-Anfragen mit `anfrage_url` und festen `reaktionen`. Im öffentlichen Markdown lesbar, auf Betriebsregeln.org nicht angezeigt. Nur ohne Anmeldung belegte Reaktionen aufnehmen. |
 
 Mehr zum [Stellenverzeichnis](Stellen/README.md).
 
@@ -179,15 +208,13 @@ anfrage_reaktionen:
 
 **Verhandlung und Geltung sind getrennt.** Eine Vertragspartei oder ihre Vertretung kann im Abschnitt „Verhandlungspartner“ verlinkt werden. Der „Geltungsbereich“ verweist dagegen auf die tatsächlich erfasste Gruppe und übernimmt Bedingungen und Ausnahmen aus der konkreten Fassung. Beispiel: Bei [BACom II](Vereinbarungen/br1709/dokument.md#2-geltungsbereich) erfasst [g4](Gruppen/g4.md) Beschäftigte nur, soweit sie BACom II oder seine Fachverfahren für ihre Aufgaben nutzen; daraus folgt keine pauschale Zuordnung aller Hamburger Dienststellen.
 
-**Stand des Piloten:** Die Gruppen stehen in eigenen Markdown-Dateien und sind im Regeltext verlinkt. Sie sind noch keine eigenen Felder an der Betriebsregel. `gilt_fuer.stellen_id` akzeptiert weiterhin ausschließlich `bs…`-IDs. Die folgenden Importtabellen und ihre Validierung ändern sich dadurch nicht.
+**Stand des Piloten:** Die Gruppen stehen in eigenen Markdown-Dateien und sind im Regeltext verlinkt. Sie sind noch keine eigenen Felder an der Betriebsregel. `gilt_fuer.stellen_id` akzeptiert weiterhin ausschließlich `bs…`-IDs. Gruppendateien selbst werden gegen die [erlaubten Gruppenfelder](#feldpfade-gruppe) geprüft.
 
 ## Erlaubte Feldpfade für den Import
 
-Diese Tabellen sind die maschinenlesbare Referenz für den PR-Check. Ein Punkt
-trennt verschachtelte Felder, auch innerhalb von Listen. `*` steht nur für
-einen Namenslisten-Schlüssel oder den Regeltyp unter `nachweise`, nicht für
-beliebige zusätzliche Felder. Ein neuer Feldpfad braucht zuerst eine Ergänzung
-in dieser Datei auf `main`.
+**Diese Tabellen sind die Erlaubnisliste für die GitHub Action.** Sie prüft neue und bearbeitete Datensätze von Regeln, Stellen und Gruppen. Neue oder geänderte Felder müssen hier mit ihrem vollständigen Feldpfad stehen, auch innerhalb von Listen. Ein Feld, das im Altbestand bereits vorhanden war, darf bei Regeln und Stellen unverändert bleiben. Neue oder geänderte Alt-Felder werden abgelehnt. Bei Gruppendateien gibt es diese Ausnahme nicht.
+
+Ein Punkt trennt verschachtelte Felder. `*` steht in den Namenslisten für einen Listenschlüssel oder den Regeltyp unter `nachweise`, nicht für beliebige zusätzliche Felder. Die Prüfung verwendet immer die Erlaubnisliste aus `main`. Soll ein neues Feld eingeführt werden, zuerst die Freigabe in einem eigenen Doku-PR übernehmen, danach die Daten ändern.
 
 ### Feldpfade: Betriebsregel
 
@@ -219,6 +246,12 @@ in dieser Datei auf `main`.
 | `namenslisten.*.regeltypen`, `namenslisten.*.anfrage_url`, `namenslisten.*.alte_anfragen`, `namenslisten.*.nachweise.*.alle_titel_bekannt`, `namenslisten.*.nachweise.*.bekannt_seit`, `namenslisten.*.nachweise.*.quelle`, `namenslisten.*.nachweise.*.bemerkung` | Namenslisten und Belege je Typ. |
 | `anfrage_reaktionen.anfrage_url`, `anfrage_reaktionen.reaktionen` | Öffentliche Reaktion zur jeweiligen Anfrage. |
 | `transparenzvorschriften.quelle`, `transparenzvorschriften.abgerufen_am`, `transparenzvorschriften.vorschriften.fragdenstaat_gesetz_id`, `transparenzvorschriften.vorschriften.tag`, `transparenzvorschriften.vorschriften.art`, `transparenzvorschriften.vorschriften.quelle` | Transparenzvorschriften laut FragDenStaat. |
+
+### Feldpfade: Gruppe
+
+| Feldpfade | Bedeutung |
+| --- | --- |
+| `gruppen_id`, `name`, `art`, `quellen`, `uebergeordnet_stellen_id` | Kennung, Bezeichnung, Art, Belege und optionale Zugehörigkeit zu einer Stelle. |
 
 ### Feldpfade: JSON-Hülle
 

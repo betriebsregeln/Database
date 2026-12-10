@@ -64,6 +64,51 @@ class NeueRegelnTest(unittest.TestCase):
             f"fundstelle: '{fundstelle}', weitere_fundstellen: [https://example.org/behörde]}}]\n"
         ))
 
+    def test_transkriptionspruefdatum_wird_an_markdown_text_geprueft(self):
+        self.rule(extra="haupttext_status: transkribiert\noriginal: https://example.org/regel.pdf\n"
+                        "transkription: {zuletzt_geprueft_am: '2026-12-10'}\n")
+        result = app.pruefen(self.root, self.base)
+        self.assertIn("2026-12-10", str(result))
+        path = self.root / "Weisungen/br2/dokument.md"
+        self.put("Weisungen/br2/dokument.md", path.read_text().replace("## Text\n", ""))
+        with self.assertRaisesRegex(app.Formatfehler, "vollständig"):
+            app.pruefen(self.root, self.base)
+
+    def test_gruppe_prueft_felder_aus_main(self):
+        record = ("---\ngruppen_id: g1\nname: Arbeitsgruppe\nart: organisationseinheit\n"
+                  "quellen: [https://example.org/beleg]\n---\n\n# Arbeitsgruppe\n")
+        self.put("Gruppen/g1.md", record)
+        self.git("add", ".")
+        self.assertEqual(app.pruefen(self.root, self.base), {})
+        self.put("DATENFELDER.md", (self.root / "DATENFELDER.md").read_text()
+                 .replace("`gruppen_id`,", "`gruppen_id`, `neues_feld`,"))
+        self.put("Gruppen/g1.md", record.replace("art: organisationseinheit", "art: organisationseinheit\nneues_feld: wert"))
+        with self.assertRaisesRegex(app.Formatfehler, "Gruppen/g1.md:.*neues_feld"):
+            app.pruefen(self.root, self.base)
+
+    def test_neues_gruppenfeld_wird_nach_doku_freigabe_dynamisch_erlaubt(self):
+        p = self.root / "DATENFELDER.md"
+        self.put("DATENFELDER.md", p.read_text().replace("`gruppen_id`,", "`gruppen_id`, `freigegebener_zusatz`,"))
+        self.git("add", "DATENFELDER.md")
+        self.git("commit", "-qm", "Dokumentiertes Feld auf main")
+        approved = self.git("rev-parse", "HEAD").strip()
+        self.put("Gruppen/g1.md", "---\ngruppen_id: g1\nname: Arbeitsgruppe\nart: organisationseinheit\n"
+                 "quellen: [https://example.org/beleg]\nfreigegebener_zusatz: Nachweis\n---\n")
+        self.git("add", "Gruppen/g1.md")
+        self.assertEqual(app.pruefen(self.root, approved), {})
+
+    def test_gruppen_id_muss_zur_datei_passen(self):
+        self.put("Gruppen/g1.md", "---\ngruppen_id: g2\nname: Team\nart: organisationseinheit\nquellen: [https://example.org]\n---\n")
+        self.git("add", ".")
+        with self.assertRaisesRegex(app.Formatfehler, "gruppen_id muss"):
+            app.pruefen(self.root, self.base)
+
+    def test_dokumentations_pr_darf_feldtabelle_nicht_entfernen(self):
+        p = self.root / "DATENFELDER.md"
+        self.put("DATENFELDER.md", p.read_text().replace("### Feldpfade: Gruppe", "### Gruppenbeispiel"))
+        with self.assertRaisesRegex(app.Formatfehler, "DATENFELDER.md:.*Gruppe"):
+            app.pruefen(self.root, self.base)
+
     def test_unbekannte_neue_felder_in_regel(self):
         for contents, key in [
             ("extra_feld: null\n", "extra_feld"),

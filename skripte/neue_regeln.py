@@ -16,6 +16,7 @@ from datenfelder import feldschema, felder_pruefen
 KATEGORIEN = {"Vereinbarungen": "vereinbarung", "Weisungen": "weisung"}
 ID = re.compile(r"br[1-9][0-9]*")
 STELLEN_ID = re.compile(r"bs[1-9][0-9]*")
+GRUPPEN_ID = re.compile(r"g[1-9][0-9]*")
 FRONTMATTER = re.compile(r"\A---\r?\n(.*?)\r?\n---(?:\r?\n|\Z)(.*)\Z", re.S)
 BILDER = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif"}
 
@@ -776,6 +777,38 @@ def fehlende_stellen_pruefen(root, base, folders):
     return errors
 
 
+def gruppen_aenderungen_pruefen(root, base, felder):
+    """Prüft neue und bearbeitete Gruppendateien ohne Alt-Feld-Ausnahmen."""
+    errors = []
+    paths = git_paths(root, "diff", "--diff-filter=AMTUC", "--name-only",
+                      "--no-renames", "-z", base, "--", "Gruppen")
+    for path in sorted(set(paths)):
+        if path == PurePosixPath("Gruppen/README.md"):
+            continue
+        try:
+            if len(path.parts) != 2 or path.suffix != ".md" or not GRUPPEN_ID.fullmatch(path.stem):
+                raise Formatfehler("Gruppendatei muss unter Gruppen/gN.md liegen.")
+            if felder is None:
+                raise Formatfehler("Gruppenfelder zuerst in DATENFELDER.md auf main freigeben.")
+            meta, _ = lesen_md(lesen(root, path))
+            felder_pruefen(meta, {}, felder)
+            if meta.get("gruppen_id") != path.stem:
+                raise Formatfehler("gruppen_id muss zum Dateinamen passen.")
+            for key in ("name", "art"):
+                value = meta.get(key)
+                if not isinstance(value, str) or not value.strip():
+                    raise Formatfehler(f"{key} muss ausgefüllt sein.")
+            urls = meta.get("quellen")
+            if not isinstance(urls, list) or not urls or not all(ist_beleg_url(u) for u in urls):
+                raise Formatfehler("quellen braucht mindestens einen gültigen öffentlichen Link.")
+            parent = meta.get("uebergeordnet_stellen_id")
+            if parent is not None and (not isinstance(parent, str) or not STELLEN_ID.fullmatch(parent)):
+                raise Formatfehler("uebergeordnet_stellen_id braucht eine gültige BS-ID.")
+        except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
+            errors.append(f"{path}: {ex}")
+    return errors
+
+
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
     # Auch beim lokalen Lauf gilt die Basis, nie eine im PR geänderte Erlaubnisliste.
     doc = git_blob(root, base, PurePosixPath("DATENFELDER.md"))
@@ -808,8 +841,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
                 result.update(vorhandene_dateien(root, base, folder, members, prior[folder]))
             md = folder / "dokument.md"
             if md in changed:
-                meta, text = lesen_md(lesen(root, md))
-                transkriptionsdatum_pruefen(meta, text)
+                meta, marker = lesen_md(lesen(root, md))
+                transkriptionsdatum_pruefen(meta, body_markdown(marker))
                 old = old_for_fields = {}
                 if md in prior.get(folder, ()):
                     try:
@@ -879,6 +912,16 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
         updates, place_errors = stellen_aenderungen(root, base, inferred, schema["Stelle"])
         result.update(updates)
         errors.extend(place_errors)
+    errors.extend(gruppen_aenderungen_pruefen(root, base, schema.get("Gruppe")))
+    if not errors:
+        schema_path = PurePosixPath("DATENFELDER.md")
+        if git_paths(root, "diff", "--name-only", "-z", base, "--", str(schema_path)):
+            try:
+                proposed = lesen(root, schema_path)
+                feldschema(proposed, gruppe_erforderlich="Gruppe" in schema)
+                typen_aus_tabelle(proposed)
+            except (ValueError, OSError) as ex:
+                errors.append(f"DATENFELDER.md: {ex}")
     if errors:
         raise Formatfehler("\n".join(errors))
     return result
