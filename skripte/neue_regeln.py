@@ -15,6 +15,7 @@ from datenfelder import aussagen, belegpflicht_aktiv, feldbelege_pruefen, feldsc
 
 KATEGORIEN = {"Vereinbarungen": "vereinbarung", "Weisungen": "weisung"}
 ID = re.compile(r"(?:br|r)[1-9][0-9]*")
+NEW_ID = re.compile(r"r[1-9][0-9]*")
 
 def regel_id_schluessel(value):
     """Altes und neues Präfix reservieren dieselbe Nummer."""
@@ -167,8 +168,8 @@ def regeltyp_nachweis_pruefen(meta, alt=None):
 
 
 def feldformat(meta, folder, mapping):
-    if not ID.fullmatch(folder.name) or meta.get("dokument_id") != folder.name:
-        raise Formatfehler("dokument_id muss eine Regel-ID (r… oder br…) sein und zum Ordnernamen passen.")
+    if not NEW_ID.fullmatch(folder.name) or meta.get("dokument_id") != folder.name:
+        raise Formatfehler("dokument_id: Neue Regeln brauchen eine r-ID, die dem Ordnernamen entspricht; br-IDs sind nicht erlaubt.")
     title = meta.get("titel")
     if not isinstance(title, str) or not title.strip():
         raise Formatfehler("titel fehlt oder ist leer.")

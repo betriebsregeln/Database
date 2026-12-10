@@ -2,23 +2,23 @@
 
 Ziel: `br123` wird `r123`, die Nummer und die Kategorie bleiben gleich. `bs…`, `g…`, `gr…` sowie externe FragDenStaat-, Wikidata- und Website-IDs bleiben unverändert.
 
-## 1. Beide Schreibweisen erkennen
+## 1. Nur r für neue Regeln
 
-Dieser Vorbereitungsschritt passt die GitHub-Prüfung und das §-93-Skript an. `br123` und `r123` sind dieselbe reservierte Nummer, auch über beide Kategorien hinweg. Der Prüfplan schreibt nichts:
+Neue Regeln müssen `r…` heißen. Der alte Präfix wird vorübergehend nur gelesen, um vorhandene Datensätze zu migrieren. `br123` und `r123` dürfen nicht gleichzeitig existieren; es gibt keine gespeicherten Alias-Regeln. Der Prüfplan schreibt nichts:
 
 ```sh
 python3 skripte/regel_ids_migrationsplan.py
 ```
 
-Der Schritt verschiebt keine Regeln und lässt noch keine Umbenennung bestehender Ordner durch die reguläre Neuanlagenprüfung zu. Ein Altbestand würde dabei fälschlich als Neuanlage behandelt.
+In einer isolierten lokalen Kopie: `python3 skripte/regel_ids_migrieren.py --schreiben`. Der Befehl überprüft vorab alle Zielpfade und ändert die ID im Ordner, Markdown-YAML und JSON, ohne Text oder andere Metadaten zu verändern. `--nur-r` lehnt jeden übrig gebliebenen Altordner ab. Der Ablauf wurde auf allen 1.767 Regeln einer Kopie getestet. Der reguläre PR-Check würde die Umbenennung von Altbeständen noch als Neuanlage behandeln; für den Daten-PR ist die geprüfte Migration noch anzubinden.
 
 ## 2. Umstellung vorbereiten und prüfen
 
-- Betriebsregeln 3.0 und Redaktion vor dem Datenwechsel mit beiden Schreibweisen testen. Alte Chat- und Website-Links über einen Alias auf die neue ID führen.
+- Betriebsregeln 3.0 und Redaktion vor dem Datenwechsel mit beiden Schreibweisen testen. Alte externe Links gelten nicht als neue IDs. Falls alte Links unterstützt werden sollen, darf eine Umleitung keine Alias-Datensätze anlegen.
 - Offene Vorschläge und Drafts, Zuordnungen, Indizes, zählende Jobs und Importer überprüfen. Browserlokale Entwürfe mit ihrer bisherigen Git-Basis nicht still überschreiben; Konflikte anzeigen.
 - Die eigentliche Migration in einem eigenen PR vorbereiten. Ordner, `dokument_id` in Markdown und JSON, interne Verweise und ggf. Bildpfade gemeinsam wechseln. Quell-URLs und Originalwortlaut erhalten. Vorher und nachher dieselben Regeln und Belege nachweisen. Altbestand nur als Migration behandeln, wenn der Datenvergleich außer ID und internen Verweisen keine Inhaltsänderung zeigt.
 - Alte direkte GitHub-Dateilinks auf `main` kann die Website nicht umleiten. Bei Bedarf alte GitHub-Links über eine Zuordnung oder einen vor der Migration fixierten Commit auflösen; keine doppelt indizierten Regeldateien als Platzhalter anlegen.
 
 ## 3. Umschalten
 
-Erst nach Prüfung und Freigabe den Daten-PR übernehmen, den Katalog neu bauen und auf `r…` als kanonische Schreibweise umstellen. Alte Website-Links als Alias behalten. Nach der Umstellung Stichproben über Suche, direkten Link, Vorschlag, Quellenanzeige und GitHub-Check durchführen. Keine neue `br…`-Nummer mehr vergeben.
+Erst nach Prüfung und Freigabe den Daten-PR übernehmen, den Katalog neu bauen und auf `r…` als kanonische Schreibweise umstellen. Nach der Umstellung Stichproben über Suche, direkten Link, Vorschlag, Quellenanzeige und GitHub-Check durchführen. Keine neue `br…`-Nummer mehr vergeben.

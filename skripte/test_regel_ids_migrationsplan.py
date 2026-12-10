@@ -3,7 +3,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from neue_regeln import ID, regel_id_schluessel
+from neue_regeln import Formatfehler, ID, feldformat, regel_id_schluessel
 from regel_ids_migrationsplan import plan
 from regeln_im_pr import RULE_PATH
 
@@ -47,3 +47,7 @@ class MigrationsplanTests(unittest.TestCase):
             self.assertEqual(regel_id_schluessel(rule_id), "r1")
         for rule_id in ("gr1", "bs1", "g1", "r01"):
             self.assertFalse(ID.fullmatch(rule_id))
+
+    def test_br_fuer_neue_regeln_verboten(self):
+        with self.assertRaisesRegex(Formatfehler, "br-IDs sind nicht erlaubt"):
+            feldformat({"dokument_id": "br1"}, Path("Vereinbarungen/br1"), {})
