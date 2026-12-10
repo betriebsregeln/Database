@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 import yaml
 
 from datenfelder import aussagen, belegpflicht_aktiv, feldbelege_pruefen, feldschema, felder_pruefen
+from stellengeltung import regelgeltung, stellenmodell, weitergeltung
 from gruppengeltung import Gruppennetz, bemerkung_aktiv, gruppenmodell
 
 
@@ -195,7 +196,7 @@ def regeltyp_nachweis_pruefen(meta, alt=None, *, kanonisch=False):
                        "oder einen Original-Link bei Belegart dokument. Ohne Beleg: unsicher.")
 
 
-def feldformat(meta, folder, mapping):
+def feldformat(meta, folder, mapping, *, stellenaktiv=False):
     if not NEW_ID.fullmatch(folder.name) or meta.get("dokument_id") != folder.name:
         raise Formatfehler("dokument_id: Neue Regeln brauchen eine r-ID, die dem Ordnernamen entspricht; br-IDs sind nicht erlaubt.")
     title = meta.get("titel")
@@ -204,7 +205,7 @@ def feldformat(meta, folder, mapping):
     typ = meta.get("regeltyp")
     if not isinstance(typ, str) or typ not in mapping:
         raise Formatfehler("regeltyp fehlt oder steht nicht in DATENFELDER.md.")
-    if meta.get("regeltyp_sicherheit") not in ("sicher", "unsicher"):
+    if not stellenaktiv and meta.get("regeltyp_sicherheit") not in ("sicher", "unsicher"):
         raise Formatfehler("regeltyp_sicherheit muss sicher oder unsicher sein.")
     art = mapping[typ]
     if art != KATEGORIEN[folder.parts[0]]:
@@ -287,15 +288,16 @@ def json_datei(result, path, current, expected):
         result[path] = json.dumps(expected, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
 
 
-def neue_dateien(root, folder, members, mapping, generated_ok, stellen, generated_from, *, kanonisch=False):
+def neue_dateien(root, folder, members, mapping, generated_ok, stellen, generated_from, *, kanonisch=False, stellenaktiv=False):
     md, js = (folder / f"dokument.{ext}" for ext in ("md", "json"))
     if md not in members:
         raise Formatfehler("dokument.md fehlt; sie ist die Quelle für dokument.json.")
     source = lesen(root, md)
     meta, marker = lesen_md(source)
-    art = feldformat(meta, folder, mapping)
+    art = feldformat(meta, folder, mapping, stellenaktiv=stellenaktiv)
     regeltyp_nachweis_pruefen(meta, kanonisch=kanonisch)
-    bereitstellung_pruefen(root, meta, stellen)
+    if not stellenaktiv or "bereitgestellt_von" in meta:
+        bereitstellung_pruefen(root, meta, stellen)
     has_art = "art" in meta
     prior_json = None
     if generated_from:
@@ -1108,7 +1110,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     doc = git_blob(root, base, PurePosixPath("DATENFELDER.md"))
     schema = feldschema(doc)
     belegpflicht = belegpflicht_aktiv(schema)
-    gruppenaktiv = gruppenmodell(schema)
+    stellenaktiv = stellenmodell(schema)
+    gruppenaktiv = not stellenaktiv and gruppenmodell(schema)
     bemerkungspflicht = bemerkung_aktiv(schema)
     if mapping is None:
         mapping = typen_aus_tabelle(doc)
@@ -1124,7 +1127,9 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
         gruppenpfade = set(git_paths(root, "diff", "--name-only", "--no-renames", "-z", base, "--", "Gruppen"))
         stellenloeschungen = [p for p in git_paths(root, "diff", "--diff-filter=D", "--name-only",
                                "--no-renames", "-z", base, "--", "Stellen") if ist_stellendatei(p)]
-    stellen = stellen_index(root) if changed or gruppenpfade or stellenloeschungen else {}
+    stellenpfade = [p for p in git_paths(root, "diff", "--name-only", "--no-renames",
+                   "-z", base, "--", "Stellen") if ist_stellendatei(p)] if stellenaktiv else []
+    stellen = stellen_index(root) if changed or gruppenpfade or stellenloeschungen or stellenpfade else {}
     gruppe_meta = {}
     if gruppenaktiv and (changed or gruppenpfade or stellenloeschungen):
         for path in git_paths(root, "ls-files", "-z", "--", "Gruppen"):
@@ -1134,14 +1139,18 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError):
                     pass  # Fehlende/ungültige Referenzen werden bei Verwendung gemeldet.
 
-    def valid_stelle(sid):
+    def read_stelle(sid):
         paths = stellen.get(sid, [])
         if len(paths) != 1:
-            return False
+            return {}
         try:
-            return lesen_md(lesen(root, paths[0]))[0].get("stellen_id") == sid
+            meta = lesen_md(lesen(root, paths[0]))[0]
+            return meta if meta.get("stellen_id") == sid else {}
         except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError):
-            return False
+            return {}
+
+    def valid_stelle(sid):
+        return bool(read_stelle(sid))
 
     gruppennetz = Gruppennetz(gruppe_meta.get, valid_stelle)
     aliases = None
@@ -1157,10 +1166,10 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 raise Formatfehler(f"dokument_id {folder.name} ist doppelt: {matches}.")
             if is_new:
                 result.update(neue_dateien(root, folder, members, mapping, generated_ok, stellen,
-                                           generated_from, kanonisch=gruppenaktiv))
+                                           generated_from, kanonisch=gruppenaktiv or stellenaktiv, stellenaktiv=stellenaktiv))
             else:
                 result.update(vorhandene_dateien(root, base, folder, members, prior[folder],
-                                                  kanonisch=gruppenaktiv))
+                                                  kanonisch=gruppenaktiv or stellenaktiv))
             md = folder / "dokument.md"
             if md in changed:
                 meta, marker = lesen_md(lesen(root, md))
@@ -1188,6 +1197,15 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 canonical_old = old
                 canonical_meta = meta
                 status_changed = (meta.get("regeltyp"), meta.get("regeltyp_sicherheit")) != (old.get("regeltyp"), old.get("regeltyp_sicherheit"))
+                if stellenaktiv:
+                    scope_fields = ("gilt_fuer", "gilt_nicht_fuer", "geltung_einschraenkungen")
+                    scope_edit = is_new or any(meta.get(k) != old.get(k) for k in scope_fields)
+                    rows = meta.get("gilt_fuer")
+                    modern = isinstance(rows, list) and any(isinstance(v, str) and v.startswith("bs") for v in rows)
+                    if scope_edit or (modern and status_changed):
+                        regelgeltung(meta, mapping, read_stelle, valid_stelle)
+                    if "bereitgestellt_von" in meta and (is_new or meta.get("bereitgestellt_von") != old.get("bereitgestellt_von")):
+                        bereitstellung_pruefen(root, meta, stellen)
                 group_scope = gruppenaktiv and (is_new or any(
                     meta.get(k) != old.get(k) or (k in meta) != (k in old)
                     for k in ("gilt_fuer", "gilt_nicht_fuer")) or gruppengeltung_vorhanden(meta))
@@ -1197,7 +1215,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                         candidates.extend(regeltyp_aus_gruppengeltung(
                             meta, folder, mapping, targets, gruppennetz,
                             kanonisch_stelle=("hat_regeltypen", "quelle") not in schema["Stelle"]))
-                if not group_scope and (changed_scope or status_changed) and isinstance(old_rows, list) and any(isinstance(r, dict) and "fragdenstaat_id" in r for r in old_rows):
+                if not stellenaktiv and not group_scope and (changed_scope or status_changed) and isinstance(old_rows, list) and any(isinstance(r, dict) and "fragdenstaat_id" in r for r in old_rows):
                     if aliases is None:
                         aliases = alte_stellen_ids(root)
                     old_canonical = scope_migrieren(old_rows, aliases)
@@ -1206,12 +1224,12 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                         # Unveränderte Altverweise werden nur für die Leselogik abgebildet.
                         if not changed_scope:
                             canonical_meta = {**meta, "gilt_fuer": old_canonical}
-                if changed_scope and not group_scope:
+                if changed_scope and not group_scope and not stellenaktiv:
                     rows = meta.get("gilt_fuer")
                     pure_migration = not is_new and bool(rows) and rows == canonical_old.get("gilt_fuer")
                     for number in (zuordnungen(meta, strict=True) if pure_migration else geltungsbelege(meta)):
                         references[number].add(folder.name)
-                if not group_scope and ("hat_regeltypen", "quelle") in schema["Stelle"]:
+                if not stellenaktiv and not group_scope and ("hat_regeltypen", "quelle") in schema["Stelle"]:
                     candidates.extend(regeltyp_aus_geltung(canonical_meta, canonical_old, folder, mapping,
                                                            kanonisch=gruppenaktiv))
             js = folder / "dokument.json"
@@ -1256,6 +1274,53 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
             inferred[targets[0]].setdefault(typ, proof)
     if not errors:
         errors.extend(fehlende_stellen_pruefen(root, base, folders))
+    if stellenaktiv:
+        affected_defaults = set()
+        deleted_ids = set()
+        for path in stellenpfade:
+            try:
+                if not (root / path).is_file():
+                    if not valid_stelle(path.stem):
+                        deleted_ids.add(path.stem)
+                    continue
+                meta = lesen_md(lesen(root, path))[0]
+                links = weitergeltung(meta, mapping, valid_stelle)
+                if links:
+                    affected_defaults.add(path.stem)
+                try:
+                    old_stelle = lesen_md(git_blob(root, base, path))[0]
+                    if old_stelle.get("geltung_auch_fuer"):
+                        affected_defaults.add(path.stem)
+                except subprocess.CalledProcessError:
+                    pass
+            except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
+                errors.append(f"{path}: {ex}")
+        if deleted_ids:
+            for sid, paths in stellen.items():
+                if len(paths) != 1 or "geltung_auch_fuer" not in lesen(root, paths[0]):
+                    continue
+                try:
+                    weitergeltung(read_stelle(sid), mapping, valid_stelle)
+                except ValueError as ex:
+                    errors.append(f"{paths[0]}: {ex}")
+        if affected_defaults or deleted_ids:
+            for folder, members in folders.items():
+                path = folder / "dokument.md"
+                if path not in members:
+                    continue
+                try:
+                    meta = lesen_md(lesen(root, path))[0]
+                except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError):
+                    continue
+                scope = meta.get("gilt_fuer")
+                if isinstance(scope, list) and all(isinstance(sid, str) for sid in scope):
+                    if (affected_defaults | deleted_ids).intersection(scope):
+                        try:
+                            regelgeltung(meta, mapping, read_stelle, valid_stelle)
+                        except ValueError as ex:
+                            errors.append(f"{path}: {ex}")
+        if git_paths(root, "diff", "--name-only", "-z", base, "--", "Gruppen", "Gruppenregeln"):
+            errors.append("Gruppen-Altdaten bleiben bis zur gesonderten Migration unverändert.")
     if not errors:
         updates, place_errors = stellen_aenderungen(root, base, inferred, schema["Stelle"],
             belegpflicht=belegpflicht, vorlage=trusted_generated_head or generated_from,
@@ -1270,8 +1335,18 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
         if git_paths(root, "diff", "--name-only", "-z", base, "--", str(schema_path)):
             try:
                 proposed = lesen(root, schema_path)
-                proposed_schema = feldschema(proposed, gruppe_erforderlich="Gruppe" in schema,
-                                              gruppenregel_erforderlich="Gruppenregel" in schema)
+                proposed_schema = feldschema(proposed)
+                proposed_stellen = stellenmodell(proposed_schema)
+                if proposed_stellen and not stellenaktiv:
+                    data_changes = changed or git_paths(root, "diff", "--name-only", "-z", base,
+                                                         "--", "Stellen", "Gruppen", "Gruppenregeln")
+                    if data_changes:
+                        raise ValueError("Schemaschritt und Änderungen am Datenbestand getrennt einreichen.")
+                elif not proposed_stellen:
+                    proposed_schema = feldschema(proposed, gruppe_erforderlich="Gruppe" in schema,
+                                                  gruppenregel_erforderlich="Gruppenregel" in schema)
+                    if stellenaktiv:
+                        raise ValueError("Stellen-Geltungsprüfung nicht über die Feldliste abschalten.")
                 if "Gruppenregel" in proposed_schema:
                     gruppenregel_typen(proposed)
                     # Nur die Einführung eines separaten Datensatztyps. Bereits
@@ -1280,9 +1355,10 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                         gruppen_schema, gruppen_doc = proposed_schema["Gruppenregel"], proposed
                 if not belegpflicht_aktiv(proposed_schema) and belegpflicht:
                     raise ValueError("Belegpflicht nicht durch Entfernen der Feldpfade deaktivieren.")
-                if gruppenaktiv and not gruppenmodell(proposed_schema):
+                if gruppenaktiv and not proposed_stellen and not gruppenmodell(proposed_schema):
                     raise ValueError("Gruppen-Geltungsprüfung nicht über die Feldliste abschalten.")
-                gruppenmodell(proposed_schema)
+                if not proposed_stellen:
+                    gruppenmodell(proposed_schema)
                 if bemerkungspflicht and not bemerkung_aktiv(proposed_schema):
                     raise ValueError("Beleg-Bemerkung nicht über die Feldliste abschalten.")
                 bemerkung_aktiv(proposed_schema)
