@@ -9,6 +9,10 @@ from urllib.parse import urlparse
 
 import yaml
 
+from datenfelder import feldschema
+from gruppengeltung import gruppenmodell
+from neue_regeln import kanonischer_beleg
+
 
 TYP = "hamburger_regelung_paragraf_93"
 WARNUNG = "Kandidaten, keine geprüften Geltungszuordnungen. Nicht veröffentlichen."
@@ -73,6 +77,10 @@ def inventory(root):
             if bid != p.parent.name or not re.fullmatch(r"(?:br|r)[1-9][0-9]*", bid) or bid in regeln:
                 raise ValueError(f"{p}: Ungültige oder doppelte Regel-ID")
             existing = m.get("gilt_fuer") or []
+            # Dieser Entwurf arbeitet noch mit Stellenpaaren. Eine bereits
+            # als Gruppen-Geltung erfasste Regel nicht zurückmigrieren.
+            if isinstance(existing, list) and existing and all(isinstance(z, str) for z in existing):
+                continue
             if not isinstance(existing, list) or not all(isinstance(z, dict) and (recorded_stelle(z, stellen) or integer(z.get("fragdenstaat_id"))) for z in existing):
                 raise ValueError(f"{p}: Ungültiges gilt_fuer")
             existing_ids = [recorded_stelle(z, stellen) or z.get("fragdenstaat_id") for z in existing]
@@ -84,12 +92,19 @@ def inventory(root):
     return stellen, regeln
 
 
+def tag_quelle(meta, tag):
+    pos = meta["hat_regeltypen"].index(tag) + 1
+    proof = kanonischer_beleg(meta, f"hat_regeltypen[{pos}].regeltyp",
+                              f"hat_regeltypen[{pos}].regeltyp_sicherheit")
+    return proof["fundstelle"] if proof else tag.get("quelle")
+
+
 def draft(stellen, regeln):
     kandid = []
     for fds, (m, tag) in sorted(stellen.items()):
         kandid.append(dict(fragdenstaat_id=fds, stellen_id=m["stellen_id"], name=m["name"],
             profil=f"https://fragdenstaat.de/behoerde/{fds}/", status="ungepruefter_kandidat",
-            tag_sicherheit=tag.get("regeltyp_sicherheit"), tag_quelle=tag.get("quelle")))
+            tag_sicherheit=tag.get("regeltyp_sicherheit"), tag_quelle=tag_quelle(m, tag)))
     rows = []
     for bid, (_, d, existing) in sorted(regeln.items(), key=lambda k: int(k[0][2:])):
         m = d["metadaten"]
@@ -111,6 +126,9 @@ def local_output(root, target):
 
 def export(root, target, proofs, stellen, regeln):
     """Output complete MD/JSON pairs only for manually checked rows."""
+    schema = root / "DATENFELDER.md"
+    if schema.is_file() and gruppenmodell(feldschema(schema.read_text(encoding="utf-8"))):
+        raise ValueError("Stellenpaare sind nur Entwürfe. Nach Gruppen-Umstellung nur belegte Gruppen zuordnen.")
     rows = json.loads(proofs.read_text(encoding="utf-8"))
     if not isinstance(rows, list) or not rows:
         raise ValueError("Belegdatei muss eine nichtleere JSON-Liste sein.")
@@ -135,7 +153,12 @@ def export(root, target, proofs, stellen, regeln):
         if not isinstance(more, list):
             raise ValueError(f"{bid}, {fds}: weitere_fundstellen muss eine Liste sein.")
         urls = [x["fundstelle"], *more]
-        blocked = {stellen[fds][1].get("quelle"), (m.get("titelquelle") or {}).get("url")}
+        title = m.get("titelquelle")
+        if isinstance(title, dict):
+            title = title.get("url")
+        source = kanonischer_beleg(m, "titel")
+        stelle_meta, tag = stellen[fds]
+        blocked = {tag_quelle(stelle_meta, tag), title, source["fundstelle"] if source else None}
         unique = set()
         for url in urls:
             if not isinstance(url, str) or not url or any(c.isspace() for c in url):
