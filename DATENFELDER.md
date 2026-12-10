@@ -9,7 +9,7 @@ Vereinbarungen, Weisungen und Regeln mit einer Gruppe als Herausgeberin verwende
 
 ### Belegpflicht je Datenfeld
 
-Jeder neue oder geänderte **inhaltliche Wert** braucht eine öffentliche Quelle, das tatsächliche Abrufdatum und eine kurze Bemerkung. Die Belege stehen in `feldbelege`. Dieselbe Quelle kann mehrere Werte belegen, wenn sie alle Aussagen stützt. Die eigenen Projekt-IDs und automatisch erzeugte Werte wie `art` brauchen keinen eigenen Beleg. Eine ID, die auf einen anderen Datensatz verweist, ist dagegen zu belegen.
+Jeder neue oder geänderte **inhaltliche Wert** braucht eine öffentliche Quelle, das tatsächliche Abrufdatum und eine kurze Bemerkung. Belege werden ausschließlich in `feldbelege` eingetragen. Dieselbe Quelle kann mehrere Werte belegen, wenn sie alle Aussagen stützt. Links zum Original, zu einer Anlage, einer Anfrage oder einem verknüpften Profil sind weiterhin eigene Datenwerte: Sie führen zur Ressource und sind nicht als zweiter Beleg gedacht. Die eigenen Projekt-IDs und automatisch erzeugte Werte wie `art` brauchen keinen eigenen Beleg. Eine ID, die auf einen anderen Datensatz verweist, ist dagegen zu belegen.
 
 Unbekannte Werte nicht erfinden. Leere Listen, leere Objekte und `null` behaupten nichts; `false` oder `0` sind Werte. Daten als `JJJJ-MM-TT` schreiben. Punkte in Feldpfaden stehen für verschachtelte Felder, `*` für den jeweiligen Schlüssel in einer Namensliste; in `feldbelege.felder` immer den konkreten Pfad verwenden. Unveränderte Altdaten nicht ohne Prüfung nachbelegen.
 
@@ -38,27 +38,17 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `titel` | Wortlaut des Titels; am Dokumentkopf oder an der konkreten Namensliste prüfen. |
 | `sprache` | Sprachcode; aus der Sprache des Dokuments, nicht aus der Website-Sprache bestimmen. |
 | `art` | Ablagekategorie oder Gruppenart. Bei Regeln erzeugt die Action sie aus `regeltyp`; nicht von Hand setzen. |
-| `website_dokument_id` | Historische Webseiten-ID; gegen die frühere Seite oder den Importbeleg prüfen. |
 | `regeltyp` | Pflicht bei neuen Betriebsregeln; nur Werte aus [Werte für den Regeltyp](#werte-für-den-regeltyp). Konkrete Dokumentart; Selbstbezeichnung im Original oder amtliche Auskunft prüfen. |
-| `regeltyp_sicherheit` | Pflicht: `sicher` nur mit eindeutiger Quelle; andernfalls `unsicher`. |
-| `regeltyp_beleg.quelle` | Spezifischer Altbeleg oder Zusatzkontext zum Regeltyp. Maßgeblich für neue Werte ist der Beleg zu `regeltyp` in `feldbelege`. |
-| `regeltyp_beleg.art` | Art des Typbelegs; etwa Originaldokument von einer Auskunft unterscheiden. |
-| `regeltyp_beleg.rechtsgrundlage` | Genannte Rechtsgrundlage; die einschlägige, ggf. historische Fassung prüfen. |
+| `regeltyp_sicherheit` | Pflicht: `sicher` nur mit eindeutigem Standardbeleg zu `regeltyp`; andernfalls `unsicher`. Wenn der Titel den Typ nennt, darf derselbe Beleg beide Werte abdecken. |
 
 <a id="quelle-und-bereitstellung"></a>
 
-#### Herausgabe und Namenslistenkontext
+#### Bereitstellung und Herausgabe
 
 | Feld | Inhalt |
 | --- | --- |
 | `bereitgestellt_von` | Text: genau eine vorhandene `bs…`-ID. Pflicht bei neuen Regeln ohne `gruppen_id`. Interne ID der bereitstellenden Stelle; Absender bzw. Veröffentlichende prüfen, keine Geltung ableiten. |
 | `gruppen_id` | Text: `g…` einer vorhandenen herausgebenden Gruppe, statt `bereitgestellt_von`. Nachweis bei der Originalquelle prüfen; nicht als Geltungsbereich behandeln. |
-| `titelquelle.art` | Gattung der Namensliste oder Titelnennung. Die Titel-URL selbst steht nur in `feldbelege`. |
-| `titelquelle.bezeichnung` | Bezeichnung der Titelquelle; am Kopf oder an der Überschrift prüfen. |
-| `titelquelle.fragdenstaat_id` | FragDenStaat-ID im Kontext der Titelquelle; mit dem referenzierten Profil abgleichen. |
-| `titelquelle.listenposition` | Position des Eintrags; die Nummer in der ursprünglichen Namensliste prüfen. |
-| `titelquelle.stand` | Stand der Titelquelle; aus der Liste oder Veröffentlichung, nicht vom Abrufdatum übernehmen. |
-| `titelquelle.stelle` | Stelle laut Titelquelle; den dort genannten Bezug prüfen. |
 
 <a id="geltungsbereich-und-fassungsstand"></a>
 
@@ -74,11 +64,11 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `gueltig_bis` | Belegtes Ende der Geltung; Befristung, Ablösung oder Aufhebung direkt prüfen. |
 | `geltung_bestaetigt_am` | Datum einer ausdrücklichen Bestätigung genau dieser Fassung. Der Bestätigungslink steht in `feldbelege`. |
 | `heutige_geltung` | Belegter aktueller Status. Ohne Beleg weglassen; die Anzeige lautet „Nicht geprüft“. |
+| `rechtsgrundlage` | Optionale kurze Rechtsgrundlagenangabe als Text, so wie sie für diese Regel belegt ist. Keine Beleg-URL und keine aus dem Regeltyp geratene Vorschrift. |
 | `evaluationen.gegenstand` | Gegenstand der Evaluation; im Wortlaut der Evaluationsklausel prüfen. |
 | `evaluationen.nach_monaten` | Zahl der Monate bis zur Evaluation; nicht ohne belegten Fristbeginn in ein Datum umrechnen. |
 | `evaluationen.fristbeginn` | Belegter Auslöser bzw. Beginn der Evaluationsfrist. |
 | `evaluationen.rhythmus` | Vorgesehener Wiederholungsrhythmus laut Klausel. |
-| `evaluationen.fundstelle` | Öffentlicher Beleg für Planung oder Durchführung. |
 | `evaluationen.durchführung` | Erfasste tatsächliche Durchführung; nicht allein aus einer Soll-Klausel ableiten. |
 
 #### Original, Recherche und amtliche Fundstelle
@@ -87,7 +77,6 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | --- | --- |
 | `original` | Öffentliches Original; konkrete Fassung öffnen, bei FragDenStaat Vorschau statt Download. |
 | `original_status` | Bei Betriebsregeln `nur_verlinkt` oder `nur_vorgang`; bei Gruppenregeln `nur_verlinkt`. Status des Originallinks; konkrete Fassung und bloßen Vorgang unterscheiden. |
-| `original_abrufdatum` | Tatsächliches Abrufdatum des konkreten Originals. |
 | `freigabequelle` | Öffentlicher Beleg für den Vorgang, nicht Ersatz für eine lesbare Originalfassung. |
 | `online_recherche_am` | Datum der tatsächlich durchgeführten Online-Recherche; keine Aussage über Nichtvorhandensein. |
 | `quellenkandidaten.titel` | Titel eines ungeprüften Quellenkandidaten; noch nicht als bestätigten Originaltitel werten. |
@@ -122,7 +111,6 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `anlagen.name` | Name der Anlage; Überschrift der konkreten Anlage prüfen. |
 | `anlagen.status` | `transkribiert`, `teilweise_transkribiert`, `nur_verlinkt` oder `fehlt`. Verfügbarkeit der einzelnen Anlage; getrennt vom Haupttext prüfen. |
 | `anlagen.quelle` | Öffentlicher Link zur Anlage oder ihrer Seite im Original. |
-| `anlagen.abrufdatum` | Tatsächliches Abrufdatum der Anlage. |
 | `anlagen.art` | Art der Anlage; etwa Vordruck von Lesetext unterscheiden. |
 | `bestandteile.titel` | Titel eines Abschnitts im selben Original; nicht automatisch als eigene Regel behandeln. |
 | `bestandteile.quelle` | Fundstelle des Abschnitts, möglichst mit Seitenangabe. |
@@ -130,9 +118,6 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `begleitmaterial.titel` | Titel des ergänzenden Materials; im Material oder der öffentlichen Liste prüfen. |
 | `begleitmaterial.art` | Art des Materials; etwa FAQ, nicht ohne Nachweis als formelle Anlage einstufen. |
 | `begleitmaterial.status` | Verfügbarkeit des Materials; Titelbeleg und Volltext unterscheiden. |
-| `begleitmaterial.titelquelle.listenposition` | Position in der Liste, die das ergänzende Material nennt. |
-| `begleitmaterial.titelquelle.url` | Öffentliche Quelle zum Titel des Begleitmaterials. |
-| `begleitmaterial.beleg_zur_einordnung` | Beleg, warum das Material zu dieser Regel gehört; kein Ersatz für sein Original. |
 
 #### Anfragen und Ergebnisse
 
@@ -141,11 +126,9 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `anfragen.url` | Kanonische öffentliche URL der Anfrage; Identität und Empfänger prüfen. |
 | `anfragen.gestellt_am` | Datum der Antragstellung; anhand der öffentlichen Chronologie prüfen. |
 | `anfragen.geprueft_am` | Datum der tatsächlich erfolgten Prüfung des Anfrageverlaufs. |
-| `anfragen.fundstelle` | Öffentliche Fundstelle für den erfassten Anfrageverlauf. |
 | `anfragen.ziele.ziel` | Angefragtes Ziel; Hauptdokument bzw. konkrete Anlage anhand der Anfrage identifizieren. |
 | `anfragen.ziele.ergebnis` | Ergebnis je Ziel; tatsächliche Antwort oder bereitgestelltes Dokument prüfen. |
 | `anfragen.ziele.geprueft_am` | Datum der Prüfung dieses einzelnen Ziels. |
-| `anfragen.ziele.fundstelle` | Öffentliche Nachricht oder Anlage, die das Ergebnis des Ziels belegt. |
 
 #### Belege je Feld
 
@@ -154,7 +137,7 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `feldbelege.felder` | Welche Werte belegt werden. Konkrete Feldpfade angeben, bei Listen ab 1, z. B. `gilt_fuer[1]`. |
 | `feldbelege.fundstelle` | Öffentliche URL zur konkreten Quelle, möglichst mit Seite oder Absatz. Bei FragDenStaat die Vorschau verlinken. |
 | `feldbelege.abrufdatum` | Tatsächlicher Abruf der Quelle (`JJJJ-MM-TT`), nicht das Datum des Dokuments. |
-| `feldbelege.bemerkung` | Kurz und konkret: Wie stützt die Quelle den Wert? Beispiel: „Titel laut Deckblatt“. |
+| `feldbelege.bemerkung` | Kurz erklären, wie die Quelle den Wert belegt, z. B. „Titel laut Namensliste, Nr. 12“. |
 
 ### Feldpfade: JSON-Hülle
 
@@ -224,15 +207,12 @@ Eine Stelle ist eine Behörde, ein Unternehmen oder eine andere eigenständige O
 | `kontakt_url` | Offizielle Kontakt- oder Tarifauskunftsseite; Zuordnung zur Stelle verifizieren. |
 | `tarif_gewerkschaften.stellen_id` | Interne bs-Kennung der belegten gewerkschaftlichen Anlaufstelle. |
 | `tarif_gewerkschaften.bereich` | Belegter Zuständigkeitsbereich der Gewerkschaft; keine Mitgliedschaft ableiten. |
-| `tarif_gewerkschaften.quelle` | Öffentlicher Beleg für die Gewerkschaft und ihren Bereich. |
 | `tarif_gewerkschaften.stand` | Datum/Stand der Zuordnung, sofern aus der Quelle nachvollziehbar. |
 
 #### Transparenzvorschriften
 
 | Feld | Inhalt |
 | --- | --- |
-| `transparenzvorschriften.quelle` | FragDenStaat-Profil, von dem die Transparenzzuordnung stammt. |
-| `transparenzvorschriften.abgerufen_am` | Tatsächliches Abrufdatum der Transparenzdaten. |
 | `transparenzvorschriften.vorschriften.fragdenstaat_gesetz_id` | ID der konkreten Vorschrift im FragDenStaat-Profil. |
 | `transparenzvorschriften.vorschriften.tag` | Bezeichnung des Gesetzestags bei FragDenStaat. |
 | `transparenzvorschriften.vorschriften.art` | Kategorie der Vorschrift; nicht aus der Zuständigkeit ableiten. |
@@ -243,9 +223,7 @@ Eine Stelle ist eine Behörde, ein Unternehmen oder eine andere eigenständige O
 | Feld | Inhalt |
 | --- | --- |
 | `hat_regeltypen.regeltyp` | Regeltyp der Stelle; Existenz oder nachvollziehbaren Hinweis prüfen. |
-| `hat_regeltypen.regeltyp_sicherheit` | `sicher` oder `unsicher`; `sicher` nur mit öffentlicher Beleg-URL. Sicherheit dieses Regeltyps; sicher nur mit eindeutiger Quelle. |
-| `hat_regeltypen.quelle` | Quelle für den Regeltyp bei genau dieser Stelle. |
-| `hat_regeltypen.bemerkung` | Erläuterung zur Einordnung oder verbleibenden Unsicherheit. |
+| `hat_regeltypen.regeltyp_sicherheit` | `sicher` nur mit eindeutigem Beleg zum konkreten Eintrag, andernfalls `unsicher`. Fundstelle und Erklärung im Standardbeleg hinterlegen. |
 
 #### Namenslisten und Nachweise
 
@@ -256,8 +234,6 @@ Eine Stelle ist eine Behörde, ein Unternehmen oder eine andere eigenständige O
 | `namenslisten.*.alte_anfragen` | Frühere öffentliche Anfragelinks als Liste, ohne Datum und ohne Duplikate. |
 | `namenslisten.*.nachweise.*.alle_titel_bekannt` | `true`: alle Titel belegt; `false`: nachweislich unvollständig; `null`: unbekannt. Gilt nur für diesen Typ im Bündel. |
 | `namenslisten.*.nachweise.*.bekannt_seit` | Datum der belegten Auskunft oder Veröffentlichung für diesen Typ. |
-| `namenslisten.*.nachweise.*.quelle` | Öffentliche Fundstelle des typbezogenen Nachweises. |
-| `namenslisten.*.nachweise.*.bemerkung` | Erläuterung zu Umfang, Ausnahmen oder offenen Teilen des Nachweises. |
 
 #### Reaktionen auf Anfragen
 
@@ -312,7 +288,6 @@ Eine Gruppe ist ein wiederverwendbarer Personenkreis oder eine Einheit. Sie hat 
 | `gruppen_id` | Dauerhafte interne `g…`-ID. Entspricht dem Dateinamen und bleibt bei Umbenennung gleich. |
 | `name` | Belegter Gruppenname; bei Geltungsgruppen den erfassten Personenkreis nicht ausweiten. |
 | `art` | Gruppenart. Die möglichen Werte stehen oberhalb dieser Tabelle. |
-| `quellen` | Liste öffentlicher URLs. Öffentliche Quellen für Gruppe und Rolle. |
 
 #### Stellen und Obergruppe
 

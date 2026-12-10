@@ -8,7 +8,7 @@ Suche zuerst auf offiziellen Seiten und bei FragDenStaat nach dem Volltext und b
 
 | Was du hast | Was du einträgst | Beispiel |
 | --- | --- | --- |
-| Nur den Titel | `haupttext_status: nur_titel`, `titelquelle` und `online_recherche_am`. Markdown enthält nur YAML, `text_markdown` in JSON bleibt leer. Kein Quellenlink auf ein nicht verfügbares Original und keine erfundene Transkription. | [r3: Protokollkleidung](Vereinbarungen/r3/dokument.md) |
+| Nur den Titel | `haupttext_status: nur_titel`, `feldbelege` zum `titel` und `online_recherche_am`. Markdown enthält nur YAML, `text_markdown` in JSON bleibt leer. Kein Quellenlink auf ein nicht verfügbares Original und keine erfundene Transkription. | [r3: Protokollkleidung](Vereinbarungen/r3/dokument.md) |
 | Das Original, aber keinen abgeglichenen Text | `haupttext_status: nur_original` und die Originalquelle erfassen. Den Textbereich leer lassen. | Eine verlinkte PDF ist kein Transkript. |
 | Einen geprüften Lesetext | Wortgetreuen Text unter dem YAML eintragen. `haupttext_status: transkribiert` oder `teilweise_transkribiert` setzen. Anlagen haben eigene Statuswerte. | [r1: Ortsflexibles Arbeiten](Vereinbarungen/r1/dokument.md) |
 
@@ -41,7 +41,7 @@ Technisch: [PR-Workflow](.github/workflows/neue-regeln.yml) → [PR-Verarbeitung
 Die [Datenfelder](DATENFELDER.md) erklären die Ablagekategorie, den konkreten Regeltyp und die übrigen Felder.
 
 Für neue oder geänderte Felder in Regeln und Stellen prüft der PR-Check die
-[Feldpfade in DATENFELDER.md](DATENFELDER.md#erlaubte-feldpfade-für-den-import).
+[Feldpfade in DATENFELDER.md](DATENFELDER.md#belegpflicht-je-datenfeld).
 Unbekannte Felder blockieren den Check; Datei und Feld stehen im Actions-Log.
 Unveränderte unbekannte Altfelder werden nicht gelöscht und blockieren andere
 Korrekturen nicht. Der Check liest die Feldpfade aus der PR-Basis auf `main`:
@@ -57,19 +57,18 @@ die Prüfung ändert keine Datensätze.
 **Eine Anfrage einmal erfassen, Ergebnisse je Ziel.** Unter `anfragen` steht jede öffentliche FragDenStaat-Anfrage mit Vorgangslink und, wenn bekannt, `gestellt_am`. `ziele` nennt das `hauptdokument` und/oder einzelne Anlagen, z. B. `anlage-2` oder `anlage-2a`. Die Nummer entspricht der Anlage in `anlagen` oder einer eindeutig belegten, fehlenden Anlage.
 
 - Pro Ziel das Ergebnis festhalten: `offen`, `geliefert`, `teilweise_geliefert`, `nicht_mitgeliefert`, `abgelehnt` oder `ungeklaert`. Bei einer Antwort erst prüfen, welche Teile wirklich enthalten sind. Eine reine Empfangsbestätigung lässt das Ziel offen. Ohne klare Zuordnung nichts raten.
-- `geprueft_am` und `fundstelle` einmal auf Anfrageebene angeben, wenn sie für alle Ziele gleich sind. Nur bei Abweichungen direkt am Ziel notieren; der Wert am Ziel hat Vorrang. `fundstelle` kann zur konkreten Antwort oder Dokumentvorschau führen. Gekürzte Vorgangslinks und Weiterleitungen nicht doppelt erfassen. Eine Namensliste bleibt `titelquelle`, nicht Volltextanfrage.
+- `geprueft_am` einmal auf Anfrageebene angeben, wenn es für alle Ziele gleich ist. Nur bei Abweichungen direkt am Ziel notieren. Die konkrete Antwort oder Dokumentvorschau, Abrufdatum und Erklärung zum Ergebnis kommen in `feldbelege`, z. B. für `anfragen[1].ziele[1].ergebnis`. Eine Namensliste belegt den Titel, gilt aber nicht als Volltextanfrage.
 - **Verfügbarkeit und Antwort sind getrennt.** Eine Ablehnung oder eine laufende Anfrage nimmt einem anderswo öffentlich verfügbaren Original nicht seinen Status. Eine Lieferung allein ist noch kein öffentlich lesbarer Volltext: Erst die verifizierte, öffentlich zugängliche Fassung als Original verlinken. Keine private Anfrage oder nichtöffentliche Antwort importieren. Beim Import nichts absenden.
 
 ### Beispiel: Zwei Anfragen, unterschiedliche Ergebnisse
 
-Fiktive Vorgänge: Erst wird nur das Hauptdokument mitgeschickt, später auch Anlage 2.
+Fiktiver Ausschnitt: Erst wird nur das Hauptdokument mitgeschickt, später auch Anlage 2. Die Belege für weitere Angaben sind hier nicht ausgeschrieben.
 
 ```yaml
 anfragen:
 - url: https://example.invalid/anfrage/1/
   gestellt_am: '2026-01-10'
   geprueft_am: '2026-02-20'
-  fundstelle: https://example.invalid/anfrage/1/#antwort
   ziele:
   - ziel: hauptdokument
     ergebnis: geliefert
@@ -80,6 +79,15 @@ anfragen:
   ziele:
   - ziel: anlage-2
     ergebnis: geliefert
+feldbelege:
+- felder: ['anfragen[1].ziele[1].ergebnis', 'anfragen[1].ziele[2].ergebnis']
+  fundstelle: https://example.invalid/anfrage/1/#antwort
+  abrufdatum: '2026-02-20'
+  bemerkung: "Die erste Antwort enthält das Hauptdokument, aber nicht Anlage 2."
+- felder: ['anfragen[2].ziele[1].ergebnis']
+  fundstelle: https://example.invalid/anfrage/2/#antwort
+  abrufdatum: '2026-02-20'
+  bemerkung: "Die zweite Antwort enthält Anlage 2."
 ```
 
 [Realer Eintrag mit offener Anfrage: r3](Vereinbarungen/r3/dokument.md). Das alte Feld `volltext_anfrage` durch einen Eintrag unter `anfragen` mit Ziel `hauptdokument` ersetzen. Unbekannte Ergebnisse als `ungeklaert` behandeln.

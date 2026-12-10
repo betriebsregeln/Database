@@ -5,7 +5,7 @@ Das Verzeichnis ergänzt [Stellen](../Stellen), ersetzt sie aber nicht. Bereits 
 ## IDs und Beziehungen
 
 - Pro Gruppe eine Datei `Gruppen/gN.md`; `gruppen_id` ist dauerhaft und entspricht dem Dateinamen. Namen können sich ändern, die ID bleibt.
-- Erforderlich sind `gruppen_id`, `name`, `art` und mindestens eine öffentliche URL in `quellen`. Für den Pilot verwendete Arten: `arbeitgeber`, `gewerkschaftsgliederung`, `geltungsgruppe`. Für weitere Einträge: `organisationseinheit` (etwa ein Referat) und `personalvertretung` (etwa der Personalrat einer Stelle).
+- Erforderlich sind `gruppen_id`, `name` und `art`. Die inhaltlichen Werte und jede Beziehung erhalten ihren Nachweis unter `feldbelege` (Quelle, Abrufdatum, Bemerkung). Für den Pilot verwendete Arten: `arbeitgeber`, `gewerkschaftsgliederung`, `geltungsgruppe`. Für weitere Einträge: `organisationseinheit` (etwa ein Referat) und `personalvertretung` (etwa der Personalrat einer Stelle).
 - `stellen_ids` verknüpft eine Gruppe belegt mit vorhandenen `bs…`-IDs. `teilgruppe_von` verweist auf eine belegte Obergruppe. Die Zugehörigkeit zur Stelle ersetzt keinen Geltungsbeleg. [Felder und Beispiel](../DATENFELDER.md#geltung-über-gruppen).
 - Im Dokument Verhandlungspartner und Geltungsbereich getrennt verlinken. Vertretung durch eine Stelle bedeutet nicht, dass die Stelle selbst Vertragspartei ist oder dass die Vereinbarung für ihre gesamte Belegschaft gilt. Maßgeblich ist die belegte Fassung. Ein- und Ausschlüsse werden an der Regel, nicht an der Gruppe erfasst.
 
