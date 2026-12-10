@@ -36,12 +36,13 @@ Ob ein Haupttext transkribiert wurde, steht separat in `haupttext_status`. Wann 
 
 | `art` | Zulässige Werte für `regeltyp` (wenn belegt) |
 | --- | --- |
-| `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93` |
-| `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift` |
+| `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93`, `satzung`, `verhaltenskodex`, `leitbild` |
+| `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift`, `hausordnung`, `schulordnung` |
 
 - [BMJV, r1](Vereinbarungen/r1/dokument.md): `art` ist **Vereinbarung**, der genaue Typ **Dienstvereinbarung**.
 - [Deutsche Bahn, r1283](Vereinbarungen/r1283/dokument.md): ebenfalls `art` **Vereinbarung**, aber der genaue Typ ist **Konzernbetriebsvereinbarung**.
 - `hamburger_regelung_paragraf_93` wird als **§ 93 Hamburger Regelung** angezeigt. Die Hamburger Namensliste führt die als §-93-Regelungen bezeichneten oder amtlich als solche naheliegenden Einträge vorläufig als `unsicher`. Belegte Vereinbarungen nach **§ 94 HmbPersVG a. F.** gehören ebenfalls zu diesem Typ. Die historische Rechtsgrundlage bleibt im Beleg stehen. Der **heutige § 94**, FAQs und bloße Verweise reichen dafür nicht. [Gesetzesbegründung, Zu § 93](https://www.buergerschaft-hh.de/parldok/tcl/PDDocView.tcl?doknum=10838&lp=20&mode=get#page=66).
+- Satzung, Code of Conduct (Verhaltenskodex) und Leitbild werden unter **Vereinbarungen** abgelegt; Hausordnung und Schulordnung unter **Weisungen**. Die Ablage ist eine Katalogkategorie, keine rechtliche Einordnung.
 - `geschaeftsanweisung` steht für **Geschäftsanweisung**, wenn die herausgebende Stelle das Dokument so bezeichnet.
 - Sagt die Quelle nur „Vereinbarung“ oder „Weisung“, reicht das für die grobe Ablage, nicht für den genauen Typ. Nicht vom Thema, Dateinamen oder Regeltyp eines zitierten Dokuments auf den Typ schließen.
 - Rechtsgrundlagen aus Gesetze im Internet, etwa die Arbeitsstättenverordnung, sind keine Weisungen im Katalog. Für Tarifverträge gibt es noch keinen Importpfad. Weitere Typen erst nach belegtem Bedarf ergänzen.
@@ -55,7 +56,8 @@ Bei `regeltyp_sicherheit: sicher` verlangt die GitHub-Prüfung für neue oder in
 
 | Feld | Inhalt |
 | --- | --- |
-| `bereitgestellt_von` | Pflicht bei neuen Regeln: interne `stellen_id` der bereitstellenden Stelle, z. B. `bs62`. Die Stelle muss unter `Stellen/` existieren. Keine FragDenStaat-ID und kein Nachweis der Geltung. |
+| `bereitgestellt_von` | Pflicht bei neuen Regeln ohne `gruppen_id`: interne `stellen_id` der bereitstellenden Stelle, z. B. `bs62`. Die Stelle muss unter `Stellen/` existieren. Keine FragDenStaat-ID und kein Nachweis der Geltung. |
+| `gruppen_id` | Interne `g…`-ID der herausgebenden Gruppe. Anstelle von `bereitgestellt_von` verwenden. Belegt keine Geltung; `gilt_fuer` bleibt ohne eigenständigen Nachweis leer. |
 | `titelquelle` | Öffentliche Quelle, in der der Titel eindeutig genannt wird, zum Beispiel die konkrete Nachricht mit der Namensliste oder die amtliche Dokumentseite. Eine URL als Text ist zulässig. Verwende ein Objekt mit `url`, wenn du Zusatzangaben wie `stand`, `bezeichnung`, `listenposition` oder `fundstelle` erfassen willst. Die Titelquelle ist kein Nachweis für das Vorliegen des Volltexts. |
 | `original`, `original_status`, `original_abrufdatum` | `original` verlinkt die exakte öffentlich zugängliche Fassung. Status `nur_verlinkt` für einen direkten Quellenlink oder `nur_vorgang`, wenn nur der öffentliche Vorgang verlinkt werden kann. Im zweiten Fall `original` weglassen und `freigabequelle` als Beleg zum Vorgang verwenden. Das tatsächliche Abrufdatum unter `original_abrufdatum` angeben. |
 | `quellenkandidaten`, `hinweis_zur_quelle` | Mögliche öffentliche Fundstellen (`titel`, `url`) und ein Hinweis zur Identifizierung der Fassung. Quellkandidaten sind kein belegtes Original und ändern den Haupttextstatus nicht. |
@@ -254,7 +256,8 @@ Die Tabellen erklären jeden erlaubten Pfad einzeln. Feldnamen im YAML exakt wie
 | `regeltyp_beleg.quelle` | Öffentlichen Nachweis für die Dokumentart öffnen und konkrete Fassung abgleichen. |
 | `regeltyp_beleg.art` | Art des Typbelegs; etwa Originaldokument von einer Auskunft unterscheiden. |
 | `regeltyp_beleg.rechtsgrundlage` | Genannte Rechtsgrundlage; die einschlägige, ggf. historische Fassung prüfen. |
-| `bereitgestellt_von` | Text: genau eine vorhandene `bs…`-ID. Pflicht bei neuen Regeln. Interne ID der bereitstellenden Stelle; Absender bzw. Veröffentlichende prüfen, keine Geltung ableiten. |
+| `bereitgestellt_von` | Text: genau eine vorhandene `bs…`-ID. Pflicht bei neuen Regeln ohne `gruppen_id`. Interne ID der bereitstellenden Stelle; Absender bzw. Veröffentlichende prüfen, keine Geltung ableiten. |
+| `gruppen_id` | Text: `g…` einer vorhandenen herausgebenden Gruppe, statt `bereitgestellt_von`. Nachweis bei der Originalquelle prüfen; nicht als Geltungsbereich behandeln. |
 | `titelquelle.url` | Öffentliche Fundstelle zum Titel; exakten Eintrag suchen. |
 | `titelquelle.art` | Gattung der Titelquelle; Art der geöffneten Quelle überprüfen. |
 | `titelquelle.bezeichnung` | Bezeichnung der Titelquelle; am Kopf oder an der Überschrift prüfen. |
@@ -435,7 +438,7 @@ feldbelege:
 | `feldbelege.felder`, `feldbelege.fundstelle`, `feldbelege.abrufdatum` | Einheitliche Fundstelle und Abrufdatum für konkret benannte Datenfelder. |
 | `dokument_id`, `titel`, `sprache`, `art`, `website_dokument_id` | Kennung, Anzeige und Ablage; `art` wird bei neuen Regeln erzeugt. |
 | `regeltyp`, `regeltyp_sicherheit`, `regeltyp_beleg.quelle`, `regeltyp_beleg.art`, `regeltyp_beleg.rechtsgrundlage` | Typ und Beleg. |
-| `bereitgestellt_von`, `titelquelle.url`, `titelquelle.art`, `titelquelle.bezeichnung`, `titelquelle.fragdenstaat_id`, `titelquelle.fundstelle`, `titelquelle.listenposition`, `titelquelle.stand`, `titelquelle.stelle` | Bereitstellende Stelle und Fundstelle zum Titel. |
+| `bereitgestellt_von`, `gruppen_id`, `titelquelle.url`, `titelquelle.art`, `titelquelle.bezeichnung`, `titelquelle.fragdenstaat_id`, `titelquelle.fundstelle`, `titelquelle.listenposition`, `titelquelle.stand`, `titelquelle.stelle` | Bereitstellende Stelle oder herausgebende Gruppe und Fundstelle zum Titel. |
 | `gilt_fuer.stellen_id`, `gilt_fuer.begruendung`, `gilt_fuer.fundstelle`, `gilt_fuer.weitere_fundstellen` | Belegte Zuordnung; Freitext zum belegten Umfang gehört in `begruendung`. |
 | `haupttext_status`, `original`, `original_status`, `original_abrufdatum`, `freigabequelle`, `online_recherche_am` | Verfügbarkeit, verlinktes Original und Recherchezeitpunkt. |
 | `quellenkandidaten.titel`, `quellenkandidaten.url`, `hinweis_zur_quelle` | Mögliche Fundstellen und Hinweise. |
