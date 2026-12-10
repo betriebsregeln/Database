@@ -6,6 +6,19 @@ from pathlib import Path
 
 import neue_regeln as app
 
+class TranskriptionsdatumTest(unittest.TestCase):
+    def test_gueltig_nur_mit_volltext_und_original(self):
+        meta = {"haupttext_status": "transkribiert", "original": "https://example.org/doc.pdf",
+                "transkription": {"zuletzt_geprueft_am": "2024-02-29"}}
+        app.transkriptionsdatum_pruefen(meta, "Originaltext")
+        app.transkriptionsdatum_pruefen({}, "")
+        for ungueltig in (None, "2025-02-29", "2024-2-29", "gestern"):
+            with self.assertRaisesRegex(app.Formatfehler, "JJJJ-MM-TT"):
+                app.transkriptionsdatum_pruefen({**meta, "transkription": {"zuletzt_geprueft_am": ungueltig}}, "Text")
+        for aenderung, inhalt in (({}, " "), ({"original": None}, "Text"), ({"haupttext_status": "teilweise_transkribiert"}, "Text")):
+            with self.assertRaisesRegex(app.Formatfehler, "vollständig"):
+                app.transkriptionsdatum_pruefen({**meta, **aenderung}, inhalt)
+
 
 class NeueRegelnTest(unittest.TestCase):
     def setUp(self):

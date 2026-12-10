@@ -4,6 +4,7 @@ import json
 import re
 import subprocess
 from collections import defaultdict
+from datetime import date
 from pathlib import Path, PurePosixPath
 from urllib.parse import urlsplit
 
@@ -21,6 +22,27 @@ BILDER = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif"}
 
 class Formatfehler(ValueError):
     pass
+
+
+def transkriptionsdatum_pruefen(meta, text):
+    tr = meta.get("transkription")
+    if not isinstance(tr, dict) or "zuletzt_geprueft_am" not in tr:
+        return
+    wert = tr["zuletzt_geprueft_am"]
+    try:
+        if not isinstance(wert, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", wert):
+            raise ValueError()
+        date.fromisoformat(wert)
+    except ValueError as ex:
+        raise Formatfehler("transkription.zuletzt_geprueft_am braucht ein gültiges Datum (JJJJ-MM-TT).") from ex
+    original = meta.get("original")
+    try:
+        url = urlsplit(original) if isinstance(original, str) else None
+        original_ok = url is not None and url.scheme == "https" and bool(url.hostname)
+    except ValueError:
+        original_ok = False
+    if meta.get("haupttext_status") != "transkribiert" or not text.strip() or not original_ok:
+        raise Formatfehler("Ein Transkriptionsprüfdatum braucht einen vollständig transkribierten Haupttext und einen HTTPS-Originallink.")
 
 
 class Loader(getattr(yaml, "CSafeLoader", yaml.SafeLoader)):
@@ -786,7 +808,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None):
                 result.update(vorhandene_dateien(root, base, folder, members, prior[folder]))
             md = folder / "dokument.md"
             if md in changed:
-                meta = lesen_md(lesen(root, md))[0]
+                meta, text = lesen_md(lesen(root, md))
+                transkriptionsdatum_pruefen(meta, text)
                 old = old_for_fields = {}
                 if md in prior.get(folder, ()):
                     try:
