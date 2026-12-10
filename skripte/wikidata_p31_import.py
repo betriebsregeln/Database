@@ -4,13 +4,16 @@ from collections import Counter
 import json
 from pathlib import Path, PurePosixPath
 
-from datenfelder import feldbelege_pruefen
+from datenfelder import feldbelege_pruefen, feldschema
+from gruppengeltung import bemerkung_aktiv
 from neue_regeln import ist_beleg_url, ist_stellendatei, lesen, lesen_md, yaml_abschnitte_setzen
 from wikidata_ist_eine import qid
 
 
 def importieren(root, snapshot, auswahl=(), limit=100):
     day, entities = snapshot["abgerufen_am"], snapshot["stellen"]
+    schema = root / "DATENFELDER.md"
+    bemerkungspflicht = schema.is_file() and bemerkung_aktiv(feldschema(schema.read_text(encoding="utf-8")))
     entries, counts = [], Counter()
     for path in sorted((root / "Stellen").rglob("bs*.md")):
         relative = PurePosixPath(path.relative_to(root).as_posix())
@@ -49,9 +52,12 @@ def importieren(root, snapshot, auswahl=(), limit=100):
             "feldbelege": list(meta.get("feldbelege", [])) + [{
                 "felder": [f"ist_eine[{i}]" for i in range(1, len(classes) + 1)],
                 "fundstelle": url, "abrufdatum": day,
+                **({"bemerkung": "Die verlinkte Wikidata-Fassung nennt diese direkten Klassen unter P31."}
+                   if bemerkungspflicht else {}),
             }],
         }
-        feldbelege_pruefen({**meta, **updates}, meta, "Stelle", ist_beleg_url)
+        feldbelege_pruefen({**meta, **updates}, meta, "Stelle", ist_beleg_url,
+                           bemerkungspflicht=bemerkungspflicht)
         changes[relative] = yaml_abschnitte_setzen(raw, meta, marker, updates)
     return changes, dict(skipped)
 

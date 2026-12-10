@@ -6,6 +6,7 @@ import tempfile
 import unittest
 
 import neue_regeln as app
+from schema_testhilfe import klassischer_stand
 
 
 class GruppenregelnTest(unittest.TestCase):
@@ -14,7 +15,7 @@ class GruppenregelnTest(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name)
         repo = Path(__file__).resolve().parents[1]
-        shutil.copy(repo / "DATENFELDER.md", self.root)
+        (self.root / "DATENFELDER.md").write_text(klassischer_stand((repo / "DATENFELDER.md").read_text()))
         (self.root / "Gruppen").mkdir()
         shutil.copy(repo / "Gruppen/g8.md", self.root / "Gruppen")
         self.git("init", "-q")
