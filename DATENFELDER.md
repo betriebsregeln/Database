@@ -24,6 +24,8 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 
 ### Geltung über Gruppen
 
+**Rahmendienstvereinbarung für alle Beschäftigten einer Behörde:** Eine belegte Gruppe „Alle Beschäftigten“ mit beispielsweise `stellen_ids: [bs123]` anlegen oder wiederverwenden. Bei der Regel steht `regeltyp: rahmendienstvereinbarung` und unter `gilt_fuer` diese Gruppen-ID. Die konkrete Geltungsklausel muss den Personenkreis belegen. `gilt_nicht_fuer` nur bei ausdrücklich belegten Ausnahmen setzen. „Rahmen“ erweitert die Geltung nicht automatisch auf weitere Behörden.
+
 `gilt_fuer` und `gilt_nicht_fuer` sind zwei getrennte Listen. Beispiel: `gilt_fuer: [g1]` und `gilt_nicht_fuer: [g2]`. Die Ausnahme ist nur zulässig, wenn `g2` über `teilgruppe_von` direkt oder indirekt zu einer eingeschlossenen Gruppe gehört. Der Ausschluss erfasst deren Untergruppen. Keine Duplikate, fehlenden IDs oder ausdrückliche Wiedereinschlüsse unterhalb eines Ausschlusses. Bei geänderten Gruppenbeziehungen werden betroffene Regeln erneut geprüft. Die Website zeigt nur belegbar zugeordnete Stellen an, nicht automatisch die gesamte Belegschaft oder Tochterunternehmen.
 
 <a id="betriebsregeln-ablage-und-regeltyp"></a>
@@ -38,8 +40,7 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 | `titel` | Wortlaut des Titels; am Dokumentkopf oder an der konkreten Namensliste prüfen. |
 | `sprache` | Sprachcode; aus der Sprache des Dokuments, nicht aus der Website-Sprache bestimmen. |
 | `art` | Ablagekategorie oder Gruppenart. Bei Regeln erzeugt die Action sie aus `regeltyp`; nicht von Hand setzen. |
-| `regeltyp` | Pflicht bei neuen Betriebsregeln; nur Werte aus [Werte für den Regeltyp](#werte-für-den-regeltyp). Konkrete Dokumentart; Selbstbezeichnung im Original oder amtliche Auskunft prüfen. |
-| `regeltyp_sicherheit` | Pflicht: `sicher` nur mit eindeutigem Standardbeleg zu `regeltyp`; andernfalls `unsicher`. Wenn der Titel den Typ nennt, darf derselbe Beleg beide Werte abdecken. |
+| `regeltyp` | Pflicht. Nur einen belegten Wert aus [Werte für den Regeltyp](#werte-für-den-regeltyp) eintragen. Der Standardbeleg zeigt, warum der Typ passt, etwa „Dienstvereinbarung laut Deckblatt“. Ohne ausreichenden Beleg bleibt der Eintrag ein redaktioneller Vorschlag. |
 
 <a id="quelle-und-bereitstellung"></a>
 
@@ -47,8 +48,7 @@ Die Tabellen unter **Feldpfade** sind zugleich die Erlaubnisliste für die GitHu
 
 | Feld | Inhalt |
 | --- | --- |
-| `bereitgestellt_von` | Text: genau eine vorhandene `bs…`-ID. Pflicht bei neuen Regeln ohne `gruppen_id`. Interne ID der bereitstellenden Stelle; Absender bzw. Veröffentlichende prüfen, keine Geltung ableiten. |
-| `gruppen_id` | Text: `g…` einer vorhandenen herausgebenden Gruppe, statt `bereitgestellt_von`. Nachweis bei der Originalquelle prüfen; nicht als Geltungsbereich behandeln. |
+| `bereitgestellt_von` | Optionale belegte `bs…`-ID der Stelle, die die Regel bereitgestellt hat. Weglassen, wenn keine Stelle eindeutig belegt ist. Nicht mit dem Geltungsbereich verwechseln und nicht aus `gilt_fuer` ableiten. |
 
 <a id="geltungsbereich-und-fassungsstand"></a>
 
