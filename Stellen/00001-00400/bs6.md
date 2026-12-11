@@ -1,18 +1,24 @@
 ---
-stellen_id: "bs6"
-fragdenstaat_id: 10
-name: "Alexander-von-Humboldt-Stiftung"
-zustaendigkeit: "Bund"
-wikidata_id: "Q590267"
-zuordnung: "zugeordnet"
-zuletzt_abgeglichen: "2026-12-08"
-hat_regeltypen:
-- regeltyp: tarifvertrag
-  regeltyp_sicherheit: unsicher
-  quelle: null
-namenslisten:
-  tarifvertraege:
-    regeltypen:
-    - tarifvertrag
-    nachweise: {}
+stellen_id: bs6
+name: Alexander-von-Humboldt-Stiftung
+fragdenstaat:
+  id: 10
+  name: Alexander-von-Humboldt-Stiftung
+  letzter_abgleich: '2026-12-11'
+  jurisdiction:
+    id: 1
+    name: Bund
+  url: http://www.avh.de
+  laws:
+  - https://fragdenstaat.de/api/v1/law/2/
+  - https://fragdenstaat.de/api/v1/law/175/
+  - https://fragdenstaat.de/api/v1/law/1/
+  - https://fragdenstaat.de/api/v1/law/4/
+  - https://fragdenstaat.de/api/v1/law/3/
+  - https://fragdenstaat.de/api/v1/law/125/
+name.fundstelle: https://fragdenstaat.de/behoerde/10/alexander-von-humboldt-stiftung/
+name.abrufdatum: '2026-12-11'
+name.bemerkung: Name laut FragDenStaat-API, direkt abgerufen am 11. Dezember 2026.
+wikidata:
+  id: Q590267
 ---
