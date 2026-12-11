@@ -1,0 +1,11 @@
+name: Copilot-Review eingegangen
+on:
+  pull_request_review:
+    types: [submitted]
+permissions: {}
+jobs:
+  melden:
+    if: github.event.review.user.login == 'copilot-pull-request-reviewer[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Review zur Verarbeitung vorgemerkt."

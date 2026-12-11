@@ -1,0 +1,29 @@
+name: Copilot-Ablehnungen in Vorschläge übernehmen
+on:
+  workflow_run:
+    workflows: ["Copilot-Review eingegangen"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Nummer des offenen Daten-PR
+        required: true
+permissions: {}
+jobs:
+  uebernehmen:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' || github.event.workflow_run.event == 'pull_request_review' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: read
+      statuses: write
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 -m pip install --no-deps PyYAML==6.0.2
+      - run: python3 skripte/copilot_vorschlaege.py
+        env:
+          GH_TOKEN: ${{ github.token }}
