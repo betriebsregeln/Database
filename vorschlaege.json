@@ -691,6 +691,1296 @@
         "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13251.md"
       ],
       "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4332",
+      "art": "stelle",
+      "stellen_id": "bs4332",
+      "titel": "Amt für Bundesbau: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4332: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt das Amt ausdrücklich als zugeordnetes Amt des Landes. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4332.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4333",
+      "art": "stelle",
+      "stellen_id": "bs4333",
+      "titel": "Amt für Informationstechnik: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4333: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt das Amt ausdrücklich als zugeordnetes Amt des Landes. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4333.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4387",
+      "art": "stelle",
+      "stellen_id": "bs4387",
+      "titel": "Amtsgericht Ahrensburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4387: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4387.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4388",
+      "art": "stelle",
+      "stellen_id": "bs4388",
+      "titel": "Amtsgericht Bad Segeberg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4388: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4388.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4389",
+      "art": "stelle",
+      "stellen_id": "bs4389",
+      "titel": "Amtsgericht Eckernförde: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4389: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4389.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4390",
+      "art": "stelle",
+      "stellen_id": "bs4390",
+      "titel": "Amtsgericht Elmshorn: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4390: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4390.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4391",
+      "art": "stelle",
+      "stellen_id": "bs4391",
+      "titel": "Amtsgericht Eutin: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4391: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4391.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4392",
+      "art": "stelle",
+      "stellen_id": "bs4392",
+      "titel": "Amtsgericht Flensburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4392: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4392.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4393",
+      "art": "stelle",
+      "stellen_id": "bs4393",
+      "titel": "Amtsgericht Husum: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4393: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4393.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4394",
+      "art": "stelle",
+      "stellen_id": "bs4394",
+      "titel": "Amtsgericht Itzehoe: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4394: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4394.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4395",
+      "art": "stelle",
+      "stellen_id": "bs4395",
+      "titel": "Amtsgericht Kiel: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4395: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4395.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4396",
+      "art": "stelle",
+      "stellen_id": "bs4396",
+      "titel": "Amtsgericht Lübeck: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4396: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4396.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4397",
+      "art": "stelle",
+      "stellen_id": "bs4397",
+      "titel": "Amtsgericht Meldorf: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4397: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4397.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4398",
+      "art": "stelle",
+      "stellen_id": "bs4398",
+      "titel": "Amtsgericht Neumünster: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4398: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4398.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4399",
+      "art": "stelle",
+      "stellen_id": "bs4399",
+      "titel": "Amtsgericht Niebüll: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4399: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4399.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4400",
+      "art": "stelle",
+      "stellen_id": "bs4400",
+      "titel": "Amtsgericht Norderstedt: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4400: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4400.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4402",
+      "art": "stelle",
+      "stellen_id": "bs4402",
+      "titel": "Amtsgericht Pinneberg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4402: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4402.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4403",
+      "art": "stelle",
+      "stellen_id": "bs4403",
+      "titel": "Amtsgericht Plön: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4403: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4403.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4404",
+      "art": "stelle",
+      "stellen_id": "bs4404",
+      "titel": "Amtsgericht Ratzeburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4404: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4404.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4405",
+      "art": "stelle",
+      "stellen_id": "bs4405",
+      "titel": "Amtsgericht Reinbek: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4405: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4405.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4406",
+      "art": "stelle",
+      "stellen_id": "bs4406",
+      "titel": "Amtsgericht Rendsburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4406: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4406.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4407",
+      "art": "stelle",
+      "stellen_id": "bs4407",
+      "titel": "Amtsgericht Schleswig: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4407: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4407.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4408",
+      "art": "stelle",
+      "stellen_id": "bs4408",
+      "titel": "Amtsgericht Schwarzenbek: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4408: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4408.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4420",
+      "art": "stelle",
+      "stellen_id": "bs4420",
+      "titel": "Der Ministerpräsident - Staatskanzlei Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4420: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. Bei der als Ministerpräsident und Staatskanzlei bezeichneten Stelle bezieht sich die Einordnung auf das Amt des Ministerpräsidenten. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4420.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4446",
+      "art": "stelle",
+      "stellen_id": "bs4446",
+      "titel": "Ministerium für Inneres, Kommunales, Wohnen und Sport: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4446: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4446.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4452",
+      "art": "stelle",
+      "stellen_id": "bs4452",
+      "titel": "Landesarbeitsgericht Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4452: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Justizstelle als Landesoberbehörde. Die Einordnung sagt nichts über den Geltungsbereich einer Vereinbarung aus. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4452.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4454",
+      "art": "stelle",
+      "stellen_id": "bs4454",
+      "titel": "Landesbetrieb für Küstenschutz, Nationalpark und Meeresschutz des Landes Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4454: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4454.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4456",
+      "art": "stelle",
+      "stellen_id": "bs4456",
+      "titel": "Landeskriminalamt Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4456: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan nennt die Stelle als dem Innenministerium zugeordnetes Amt. Die Landespolizei bestätigt den Status als obere Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4456.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4457",
+      "art": "stelle",
+      "stellen_id": "bs4457",
+      "titel": "Landeslabor des Landes Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4457: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4457.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4458",
+      "art": "stelle",
+      "stellen_id": "bs4458",
+      "titel": "Landespolizeiamt: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4458: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan nennt die Stelle als dem Innenministerium zugeordnetes Amt. Die Landespolizei bestätigt den Status als obere Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4458.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4459",
+      "art": "stelle",
+      "stellen_id": "bs4459",
+      "titel": "Landesrechnungshof Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4459: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4459.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4460",
+      "art": "stelle",
+      "stellen_id": "bs4460",
+      "titel": "Landgericht Flensburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4460: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4460.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4461",
+      "art": "stelle",
+      "stellen_id": "bs4461",
+      "titel": "Landgericht Itzehoe: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4461: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4461.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4462",
+      "art": "stelle",
+      "stellen_id": "bs4462",
+      "titel": "Landgericht Kiel: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4462: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4462.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4463",
+      "art": "stelle",
+      "stellen_id": "bs4463",
+      "titel": "Landgericht Lübeck: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4463: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4463.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4465",
+      "art": "stelle",
+      "stellen_id": "bs4465",
+      "titel": "Ministerium für Energiewende, Klimaschutz, Umwelt und Natur: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4465: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4465.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4466",
+      "art": "stelle",
+      "stellen_id": "bs4466",
+      "titel": "Ministerium für Justiz und Gesundheit Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4466: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4466.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4467",
+      "art": "stelle",
+      "stellen_id": "bs4467",
+      "titel": "Ministerium für Soziales, Jugend, Familie, Senioren, Integration und Gleichstellung: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4467: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4467.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4468",
+      "art": "stelle",
+      "stellen_id": "bs4468",
+      "titel": "Ministerium für Wirtschaft, Verkehr, Arbeit, Technologie und Tourismus: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4468: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4468.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4469",
+      "art": "stelle",
+      "stellen_id": "bs4469",
+      "titel": "Präsident des Schleswig-Holsteinischen Landtages: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4469: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4469.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4876",
+      "art": "stelle",
+      "stellen_id": "bs4876",
+      "titel": "Ministerium für Allgemeine und Berufliche Bildung, Wissenschaft, Forschung und Kultur: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4876: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4876.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4877",
+      "art": "stelle",
+      "stellen_id": "bs4877",
+      "titel": "Finanzministerium Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4877: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4877.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs4892",
+      "art": "stelle",
+      "stellen_id": "bs4892",
+      "titel": "Schleswig-Holsteinisches Oberlandesgericht: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs4892: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Justizstelle als Landesoberbehörde. Die Einordnung sagt nichts über den Geltungsbereich einer Vereinbarung aus. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4892.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs12160",
+      "art": "stelle",
+      "stellen_id": "bs12160",
+      "titel": "Polizeidirektion Bad Segeberg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs12160: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Polizeidirektionen als untere Landesbehörden. Die Landespolizei bestätigt diese Direktion. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12160.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs12789",
+      "art": "stelle",
+      "stellen_id": "bs12789",
+      "titel": "Polizeidirektion Lübeck: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs12789: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Polizeidirektionen als untere Landesbehörden. Die Landespolizei bestätigt diese Direktion. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12401-12800/bs12789.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs12874",
+      "art": "stelle",
+      "stellen_id": "bs12874",
+      "titel": "Polizeidirektion Ratzeburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs12874: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Polizeidirektionen als untere Landesbehörden. Die Landespolizei bestätigt diese Direktion. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs12874.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs13004",
+      "art": "stelle",
+      "stellen_id": "bs13004",
+      "titel": "Polizeidirektion Kiel: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs13004: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Polizeidirektionen als untere Landesbehörden. Die Landespolizei bestätigt diese Direktion. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs13004.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs13272",
+      "art": "stelle",
+      "stellen_id": "bs13272",
+      "titel": "Schleswig-Holsteinisches Verwaltungsgericht: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs13272: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13272.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs13273",
+      "art": "stelle",
+      "stellen_id": "bs13273",
+      "titel": "Oberverwaltungsgericht Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs13273: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Justizstelle als Landesoberbehörde. Die Einordnung sagt nichts über den Geltungsbereich einer Vereinbarung aus. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13273.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs13305",
+      "art": "stelle",
+      "stellen_id": "bs13305",
+      "titel": "Polizeidirektion Neumünster: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs13305: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Polizeidirektionen als untere Landesbehörden. Die Landespolizei bestätigt diese Direktion. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13305.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs14002",
+      "art": "stelle",
+      "stellen_id": "bs14002",
+      "titel": "Justizvollzugsanstalt Flensburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs14002: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14002.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs14003",
+      "art": "stelle",
+      "stellen_id": "bs14003",
+      "titel": "Justizvollzugsanstalt Itzehoe: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs14003: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14003.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs14004",
+      "art": "stelle",
+      "stellen_id": "bs14004",
+      "titel": "Justizvollzugsanstalt Kiel: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs14004: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14004.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs14005",
+      "art": "stelle",
+      "stellen_id": "bs14005",
+      "titel": "Justizvollzugsanstalt Lübeck: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs14005: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14005.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs14006",
+      "art": "stelle",
+      "stellen_id": "bs14006",
+      "titel": "Justizvollzugsanstalt Neumünster: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs14006: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14006.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs14007",
+      "art": "stelle",
+      "stellen_id": "bs14007",
+      "titel": "Jugendanstalt Schleswig: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs14007: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14007.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs14008",
+      "art": "stelle",
+      "stellen_id": "bs14008",
+      "titel": "Jugendarrestanstalt Moltsfelde: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs14008: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14008.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs14217",
+      "art": "stelle",
+      "stellen_id": "bs14217",
+      "titel": "Schleswig-Holsteinisches Finanzgericht: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs14217: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Justizstelle als Landesoberbehörde. Die Einordnung sagt nichts über den Geltungsbereich einer Vereinbarung aus. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14217.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39373",
+      "art": "stelle",
+      "stellen_id": "bs39373",
+      "titel": "Sozialgericht Schleswig: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39373: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39373.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39374",
+      "art": "stelle",
+      "stellen_id": "bs39374",
+      "titel": "Sozialgericht Lübeck: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39374: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39374.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39375",
+      "art": "stelle",
+      "stellen_id": "bs39375",
+      "titel": "Sozialgericht Itzehoe: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39375: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39375.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39376",
+      "art": "stelle",
+      "stellen_id": "bs39376",
+      "titel": "Sozialgericht Kiel: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39376: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39376.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39445",
+      "art": "stelle",
+      "stellen_id": "bs39445",
+      "titel": "Arbeitsgericht Elmshorn: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39445: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39445.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39446",
+      "art": "stelle",
+      "stellen_id": "bs39446",
+      "titel": "Arbeitsgericht Flensburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39446: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39446.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39447",
+      "art": "stelle",
+      "stellen_id": "bs39447",
+      "titel": "Arbeitsgericht Kiel: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39447: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39447.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39448",
+      "art": "stelle",
+      "stellen_id": "bs39448",
+      "titel": "Arbeitsgericht Lübeck: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39448: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39448.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39449",
+      "art": "stelle",
+      "stellen_id": "bs39449",
+      "titel": "Arbeitsgericht Neumünster: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39449: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39449.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39470",
+      "art": "stelle",
+      "stellen_id": "bs39470",
+      "titel": "Polizeidirektion Flensburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39470: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Polizeidirektionen als untere Landesbehörden. Die Landespolizei bestätigt diese Direktion. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39470.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs39564",
+      "art": "stelle",
+      "stellen_id": "bs39564",
+      "titel": "Schulamt in der Hansestadt Lübeck: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs39564: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Schulämter unter den unteren Landesbehörden. Die Schulaufsicht des Landes nennt die zuständige Stelle einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulverwaltung/schulaufsicht",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39564.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40080",
+      "art": "stelle",
+      "stellen_id": "bs40080",
+      "titel": "Staatsanwaltschaft Itzehoe: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40080: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40080.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40081",
+      "art": "stelle",
+      "stellen_id": "bs40081",
+      "titel": "Generalstaatsanwaltschaft Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40081: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Justizstelle als Landesoberbehörde. Die Einordnung sagt nichts über den Geltungsbereich einer Vereinbarung aus. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40081.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40291",
+      "art": "stelle",
+      "stellen_id": "bs40291",
+      "titel": "Schulamt Neumünster: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40291: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Schulämter unter den unteren Landesbehörden. Die Schulaufsicht des Landes nennt die zuständige Stelle einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulverwaltung/schulaufsicht",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40291.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40325",
+      "art": "stelle",
+      "stellen_id": "bs40325",
+      "titel": "Ministerium für Landwirtschaft, ländliche Räume, Europa und Verbraucherschutz: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40325: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40325.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40433",
+      "art": "stelle",
+      "stellen_id": "bs40433",
+      "titel": "Landesamt für Denkmalpflege: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40433: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40433.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40434",
+      "art": "stelle",
+      "stellen_id": "bs40434",
+      "titel": "Landesarchiv Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40434: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40434.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40435",
+      "art": "stelle",
+      "stellen_id": "bs40435",
+      "titel": "Amt für Planfeststellung Verkehr: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40435: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt das Amt ausdrücklich als zugeordnetes Amt des Landes. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40435.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40436",
+      "art": "stelle",
+      "stellen_id": "bs40436",
+      "titel": "Archäologisches Landesamt Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40436: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40436.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40437",
+      "art": "stelle",
+      "stellen_id": "bs40437",
+      "titel": "Schleswig-Holsteinische Landesbibliothek: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40437: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40437.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40505",
+      "art": "stelle",
+      "stellen_id": "bs40505",
+      "titel": "Staatsanwaltschaft bei dem Landgericht Kiel: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40505: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40505.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40506",
+      "art": "stelle",
+      "stellen_id": "bs40506",
+      "titel": "Staatsanwaltschaft bei dem Landgericht Lübeck: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40506: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40506.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs40562",
+      "art": "stelle",
+      "stellen_id": "bs40562",
+      "titel": "Landessozialgericht Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs40562: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Justizstelle als Landesoberbehörde. Die Einordnung sagt nichts über den Geltungsbereich einer Vereinbarung aus. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40562.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41076",
+      "art": "stelle",
+      "stellen_id": "bs41076",
+      "titel": "Finanzamt Bad Segeberg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41076: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41076.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41091",
+      "art": "stelle",
+      "stellen_id": "bs41091",
+      "titel": "Finanzamt Dithmarschen: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41091: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41091.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41095",
+      "art": "stelle",
+      "stellen_id": "bs41095",
+      "titel": "Finanzamt Elmshorn: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41095: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41095.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41100",
+      "art": "stelle",
+      "stellen_id": "bs41100",
+      "titel": "Finanzamt Flensburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41100: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41100.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41143",
+      "art": "stelle",
+      "stellen_id": "bs41143",
+      "titel": "Finanzamt Itzehoe: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41143: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41143.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41148",
+      "art": "stelle",
+      "stellen_id": "bs41148",
+      "titel": "Finanzamt Kiel: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41148: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41148.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41166",
+      "art": "stelle",
+      "stellen_id": "bs41166",
+      "titel": "Finanzamt Neumünster: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41166: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41166.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41171",
+      "art": "stelle",
+      "stellen_id": "bs41171",
+      "titel": "Finanzamt Nordfriesland: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41171: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41171.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41187",
+      "art": "stelle",
+      "stellen_id": "bs41187",
+      "titel": "Finanzamt Ostholstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41187: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41187.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41190",
+      "art": "stelle",
+      "stellen_id": "bs41190",
+      "titel": "Finanzamt Pinneberg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41190: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41190.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41192",
+      "art": "stelle",
+      "stellen_id": "bs41192",
+      "titel": "Finanzamt Plön: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41192: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41192.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41195",
+      "art": "stelle",
+      "stellen_id": "bs41195",
+      "titel": "Finanzamt Rendsburg: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41195: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41195.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41209",
+      "art": "stelle",
+      "stellen_id": "bs41209",
+      "titel": "Finanzamt Stormarn: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41209: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41209.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41224",
+      "art": "stelle",
+      "stellen_id": "bs41224",
+      "titel": "Finanzamt Zentrale Prüfungsdienste: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41224: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41224.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41288",
+      "art": "stelle",
+      "stellen_id": "bs41288",
+      "titel": "Polizeidirektion für Aus- und Fortbildung und für die Bereitschaftspolizei Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41288: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Polizeidirektionen als untere Landesbehörden. Die Landespolizei bestätigt diese Direktion. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41288.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41483",
+      "art": "stelle",
+      "stellen_id": "bs41483",
+      "titel": "Dienstleistungszentrum Personal Schleswig-Holstein: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41483: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41483.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41590",
+      "art": "stelle",
+      "stellen_id": "bs41590",
+      "titel": "Amtsgericht Oldenburg i.H.: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41590: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41590.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41734",
+      "art": "stelle",
+      "stellen_id": "bs41734",
+      "titel": "Polizeidirektion Itzehoe: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41734: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Polizeidirektionen als untere Landesbehörden. Die Landespolizei bestätigt diese Direktion. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41601-42000/bs41734.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs41919",
+      "art": "stelle",
+      "stellen_id": "bs41919",
+      "titel": "Schleswig-Holsteinisches Institut für Berufliche Bildung: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs41919: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41601-42000/bs41919.md"
+      ],
+      "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "landesbehoerde-sh-bs42033",
+      "art": "stelle",
+      "stellen_id": "bs42033",
+      "titel": "Landesamt für Arbeitsschutz, Soziales und Gesundheit: als Landesbehörde einordnen",
+      "bemerkung": "Vorschlag für bs42033: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/42001-42400/bs42033.md"
+      ],
+      "abrufdatum": "2026-12-11"
     }
   ]
 }
