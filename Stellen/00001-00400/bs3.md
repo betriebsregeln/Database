@@ -1,18 +1,12 @@
 ---
-stellen_id: "bs3"
-fragdenstaat_id: 6
-name: "Zentrum Informationsarbeit Bundeswehr"
-zustaendigkeit: "Bund"
-wikidata_id: null
-zuordnung: "kein_p6744_treffer"
-zuletzt_abgeglichen: "2026-12-08"
-hat_regeltypen:
-- regeltyp: tarifvertrag
-  regeltyp_sicherheit: unsicher
-  quelle: null
-namenslisten:
-  tarifvertraege:
-    regeltypen:
-    - tarifvertrag
-    nachweise: {}
+stellen_id: bs3
+name: Zentrum Informationsarbeit Bundeswehr
+fragdenstaat:
+  id: 6
+  name: Zentrum Informationsarbeit Bundeswehr
+  jurisdiction: Bund
+  letzter_abgleich: '2026-12-07'
+name.fundstelle: https://fragdenstaat.de/behoerde/6/akademie-der-bundeswehr-fur-information-und-kommunikation/
+name.abrufdatum: '2026-12-07'
+name.bemerkung: Name laut FragDenStaat-Behördenverzeichnis, Datenstand vom 7. Dezember 2026.
 ---
