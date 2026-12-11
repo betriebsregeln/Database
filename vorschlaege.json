@@ -81,6 +81,46 @@
           }
         ]
       }
+    },
+    {
+      "id": "bs181-regeltypen-bsi-bescheid",
+      "art": "namensliste",
+      "stellen_id": "bs181",
+      "titel": "BSI: belegte Regeltypen und Stand der Namensliste",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/272673-20250917-bescheid-dienstvereinbarungen-bsi_geschwaerztpdf/?page=1#page-2",
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-bsi/#nachricht-1133776"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Der Bescheid unterscheidet eigene Dienstvereinbarungen und Rahmenregelungen für den Geschäftsbereich des BMI. Die Quelle belegt keine pauschale Geltung ministeriumsintern abgeschlossener Vereinbarungen.",
+      "aenderungen": {
+        "regeltypen": [
+          {
+            "regeltyp": "dienstvereinbarung",
+            "fundstelle": "https://fragdenstaat.de/dokumente/272673-20250917-bescheid-dienstvereinbarungen-bsi_geschwaerztpdf/?page=1#page-2",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Der BSI-Bescheid nennt BSI-eigene Dienstvereinbarungen.",
+            "namensliste": {
+              "status": "teilweise",
+              "fundstelle": "https://fragdenstaat.de/dokumente/272673-20250917-bescheid-dienstvereinbarungen-bsi_geschwaerztpdf/?page=1#page-2",
+              "abrufdatum": "2026-12-11",
+              "bemerkung": "Der Bescheid nennt sieben Themen, aber keine vollständige Liste exakter Titel. Die verlinkte Folgeantwort belegt einzelne Dokumente."
+            }
+          },
+          {
+            "regeltyp": "rahmendienstvereinbarung",
+            "fundstelle": "https://fragdenstaat.de/dokumente/272673-20250917-bescheid-dienstvereinbarungen-bsi_geschwaerztpdf/?page=1#page-2",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Laut BSI gelten gemeinsam mit dem Hauptpersonalrat für den Geschäftsbereich des BMI abgeschlossene Rahmendienstvereinbarungen auch beim BSI."
+          },
+          {
+            "regeltyp": "einzelrahmendienstvereinbarung",
+            "fundstelle": "https://fragdenstaat.de/dokumente/272673-20250917-bescheid-dienstvereinbarungen-bsi_geschwaerztpdf/?page=1#page-2",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Der Bescheid nennt dieselbe Geltung für Einzelrahmendienstvereinbarungen für den Geschäftsbereich des BMI."
+          }
+        ]
+      }
     }
   ]
 }
