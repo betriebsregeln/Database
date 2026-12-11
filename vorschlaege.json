@@ -577,6 +577,45 @@
         "inkrafttreten.abrufdatum": "2026-12-11",
         "inkrafttreten.bemerkung": "Die Schlussbestimmung auf PDF-Seite 7 ordnet sofortige Wirkung an; das Datum folgt aus der Unterzeichnung auf Seite 8."
       }
+    },
+    {
+      "id": "alt-r1567",
+      "art": "regel",
+      "dokument_id": "r1567",
+      "titel": "Fachliche Weisungen – Sozialversicherung der Leistungsbezieher: Arbeitslosengeld – Kranken- und Pflegeversicherung – Zuständige Krankenkasse",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-kv-pv-zustaendig_ba035230.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1567/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Original nennt die fachlichen Weisungen und den Geltungsbeginn 01.01.2022. Eigenständige ältere Fassung, nicht das andere Original von r1537. Keine Aussage zur heutigen Geltung oder zu einzelnen Stellen."
+    },
+    {
+      "id": "alt-r1569",
+      "art": "regel",
+      "dokument_id": "r1569",
+      "titel": "Fachliche Weisungen – Sozialversicherung der Leistungsbezieher: Arbeitslosengeld – Rentenversicherung – Zuständiger RV-Zweig",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-rv-zustaendig_ba024885.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1569/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Original nennt die fachlichen Weisungen und den Geltungsbeginn 01.11.2018. Eigenständige ältere Fassung, nicht das andere Original von r1544. Keine Aussage zur heutigen Geltung oder zu einzelnen Stellen."
+    },
+    {
+      "id": "alt-r1343",
+      "art": "regel",
+      "dokument_id": "r1343",
+      "titel": "Dienstvereinbarung über die Mitbestimmung bei Abordnungen aus dem Bereich der Schulen in den Bereich der Verwaltung und der Hochschulen",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulrecht/Downloads/Rechtsquellen/Dienstvereinbarung_Mitbestimmung_Abordnungen.pdf?__blob=publicationFile&v=1#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1343/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Original des Landes nennt den vollständigen Titel und bezeichnet das Dokument als Dienstvereinbarung. Der Archivtitel ist gekürzt und der Regeltyp dort nicht sicher bestätigt. Keine Aussage zur heutigen Geltung oder zu einzelnen Stellen."
     }
   ]
 }
