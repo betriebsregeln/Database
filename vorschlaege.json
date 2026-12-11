@@ -720,6 +720,19 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Die Titelseite der Hamburger Veröffentlichung weist § 94 HmbPersVG a. F. und die Fassung der Änderungsvereinbarung vom 15. Juni 2018 aus. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1411",
+      "art": "regel",
+      "dokument_id": "r1411",
+      "titel": "Anwendung der Bagatellgrenze nach § 40 Absatz 1 und § 41a Absatz 6 sowie der Verfahrensvorschriften nach § 40 Absätze 9 (Minderjährigenhaftung) und 10 (Ratenzahlung)",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/anwendung-der-bagatellgrenze-nach-paragraf-40-absatz-1-und-paragraf-41a-absatz-6_ba042634.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1411/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Deckblatt der Bundesagentur bezeichnet die Fassung mit Stand 28.04.2023 ausdrücklich als Fachliche Weisungen. Der Stand ist kein Inkrafttretensdatum. Aus der Veröffentlichung folgt weder eine heutige Geltung noch eine Zuordnung zu einzelnen Stellen."
     }
   ]
 }
