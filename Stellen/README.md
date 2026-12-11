@@ -9,7 +9,7 @@ Eine Markdown-Datei pro Stelle, mit maschinenlesbaren YAML-Metadaten. Die **42.2
 - `stellen_id` ist die dauerhafte Projekt-ID (`bs1`, `bs2`, …). Für den Erstimport wurden die Stellen nach FragDenStaat-ID sortiert und durchnummeriert.
 - Neue Stellen bekommen die nächste freie ID. Bestehende IDs nicht umnummerieren oder wiederverwenden.
 - Die Unterordner fassen jeweils 400 fortlaufende IDs zusammen, damit die Dateien auf GitHub erreichbar bleiben. `bs401.md` liegt beispielsweise in `00401-00800/`.
-- `fragdenstaat_id` ist die ID bei FragDenStaat und bleibt separat. Das Profil öffnet sich unter `https://fragdenstaat.de/behoerde/<fragdenstaat_id>/`. Ohne belegtes Profil bleibt das Feld bei Wikidata-Unternehmen weg; daraus entsteht kein Anfrage-Link. Siehe [Unternehmensimport](../Importe/Wikidata-Unternehmen/README.md).
+- `fragdenstaat_id` ist die ID bei FragDenStaat und bleibt separat. Das Profil öffnet sich unter `https://fragdenstaat.de/behoerde/<fragdenstaat_id>/`. Ohne belegtes Profil bleibt das Feld bei Wikidata-Unternehmen weg; daraus entsteht kein Anfrage-Link. Siehe [Unternehmensimport](https://github.com/betriebsregeln/Database/blob/57ebf4406f87a8de1c2478b53446dc4825ead2b6/Importe/Wikidata-Unternehmen/README.md).
 
 ## Wikidata-Abgleich
 
