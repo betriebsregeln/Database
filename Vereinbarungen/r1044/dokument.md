@@ -1,20 +1,15 @@
 ---
-dokument_id: "r1044"
-website_dokument_id: "dienstvereinbarungen-ministerium-fuer-finanzen-baden-wuerttemberg-8-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über die Einführung und den Einsatz elektronischer Mitarbeiterbefragungen vom 10. März 2006"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-finanzen-baden-wuerttemberg/"
-  art: "namensliste"
-  stelle: "Ministerium für Finanzen Baden-Württemberg"
-  fragdenstaat_id: 8974
+dokument_id: r1044
+titel: Dienstvereinbarung über die Einführung und den Einsatz elektronischer Mitarbeiterbefragungen vom 10. März 2006
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-finanzen-baden-wuerttemberg/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-finanzen-baden-wuerttemberg/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 8974
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-finanzen-baden-wuerttemberg/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs6161
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-finanzen-baden-wuerttemberg/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

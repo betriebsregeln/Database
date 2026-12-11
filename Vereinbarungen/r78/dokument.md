@@ -1,30 +1,20 @@
 ---
 dokument_id: r78
-website_dokument_id: ifg-namen-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh-1-v
-art: vereinbarung
 titel: Betriebsvereinbarung „Betriebliches Eingliederungsmanagement“ der GMH gem. § 167 Abs. 2 SGB IX
-sprache: de
-haupttext_status: nur_original
-gilt_fuer:
-  - fragdenstaat_id: 5103
-    begruendung: Der öffentliche Betriebsregeln-Katalog ordnet dieses Dokument der Stelle GMH | Gebäudemanagement Hamburg GmbH zu; die verlinkte FragDenStaat-Quelle belegt die Fassung.
-    fundstelle: https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/1143228/anhang/gmhbv-bemfinalunterschr.pdf
-    hinweis: Persönlicher Geltungsbereich und heutige Geltung sind nicht geprüft.
-heutige_geltung: ungeprüft
-original: https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/1143228/anhang/gmhbv-bemfinalunterschr.pdf
-original_abrufdatum: '2026-12-08'
-freigabequelle: https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/#nachricht-1143228
-original_status: nur_verlinkt
-anfragen:
-  - url: https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/#nachricht-1143228
-    ziele:
-      - ziel: hauptdokument
-        ergebnis: geliefert
-    gestellt_am: '2026-07-09'
+titel.fundstelle: https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/1143228/anhang/gmhbv-bemfinalunterschr.pdf
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 regeltyp: betriebsvereinbarung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/1143228/anhang/gmhbv-bemfinalunterschr.pdf
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/1143228/anhang/gmhbv-bemfinalunterschr.pdf
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs3131
+  fundstelle: https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/1143228/anhang/gmhbv-bemfinalunterschr.pdf
+  bemerkung: Der öffentliche Betriebsregeln-Katalog ordnet dieses Dokument der Stelle GMH | Gebäudemanagement Hamburg GmbH
+    zu; die verlinkte FragDenStaat-Quelle belegt die Fassung. Persönlicher Geltungsbereich und heutige Geltung sind nicht
+    geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
+volltext.fundstelle: https://fragdenstaat.de/anfrage/ifg-anfrage-betriebsvereinbarungen-gebaeudemanagement-hamburg-gmbh/1143228/anhang/gmhbv-bemfinalunterschr.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 ---

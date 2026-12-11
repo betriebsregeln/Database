@@ -1,20 +1,15 @@
 ---
-dokument_id: "r933"
-website_dokument_id: "dienstvereinbarungen-109-6-v"
-art: "vereinbarung"
-titel: "Rahmendienstvereinbarung BEM"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-109/"
-  art: "namensliste"
-  stelle: "Ministerium für Wissenschaft, Energie, Klimaschutz und Umwelt Sachsen-Anhalt-Anhalt"
-  fragdenstaat_id: 7497
+dokument_id: r933
+titel: Rahmendienstvereinbarung BEM
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-109/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: rahmendienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-109/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 7497
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-109/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs4716
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-109/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

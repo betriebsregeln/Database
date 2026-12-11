@@ -1,24 +1,15 @@
 ---
-dokument_id: "r1108"
-website_dokument_id: "fds-public-jc-halle-sanktionen-2017"
-art: "weisung"
-titel: "Geschäftsanweisung der ARGE SGB II Halle GmbH - Sanktionen"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/"
-  art: "behoerdenauskunft"
-  stelle: "Jobcenter Halle (Saale)"
-  fragdenstaat_id: 14133
-gilt_fuer:
-  - fragdenstaat_id: 14133
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+dokument_id: r1108
+titel: Geschäftsanweisung der ARGE SGB II Halle GmbH - Sanktionen
+titel.fundstelle: https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
 regeltyp: geschaeftsanweisung
-regeltyp_sicherheit: sicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs11147
+  fundstelle: https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

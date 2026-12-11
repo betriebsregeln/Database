@@ -1,20 +1,16 @@
 ---
-dokument_id: "r1071"
-website_dokument_id: "betriebsvereinbarungen-2-12-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über die Erstellung, Anwendung und Fortführung von Entwicklungsplänen als Personalentwicklungsinstrument bei Dataport"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/betriebsvereinbarungen-2/"
-  art: "namensliste"
-  stelle: "Dataport"
-  fragdenstaat_id: 12896
+dokument_id: r1071
+titel: Dienstvereinbarung über die Erstellung, Anwendung und Fortführung von Entwicklungsplänen als Personalentwicklungsinstrument
+  bei Dataport
+titel.fundstelle: https://fragdenstaat.de/anfrage/betriebsvereinbarungen-2/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/betriebsvereinbarungen-2/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 12896
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/betriebsvereinbarungen-2/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs10001
+  fundstelle: https://fragdenstaat.de/anfrage/betriebsvereinbarungen-2/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

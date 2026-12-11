@@ -1,45 +1,41 @@
 ---
 dokument_id: r1311
-website_dokument_id: fds-public-charite-suchtpraevention
-art: vereinbarung
 titel: Dienstvereinbarung zur betrieblichen Suchtprävention
-sprache: de
-haupttext_status: transkribiert
-gilt_fuer:
-  - fragdenstaat_id: 3829
-    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-    fundstelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf
-    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
-heutige_geltung: ungeprüft
-original: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-fassung: '2008'
-transkription:
-  hinweis: Der Haupttext und die drei Anlagen stammen aus der auf der Charité-Website veröffentlichten Fassung von 2008. Logo und Unterschriftsblöcke sind weggelassen; Zeilenumbrüche sind angepasst. Die heutige Geltung wurde nicht geprüft.
-anlagen:
-  - nummer: '1'
-    name: Interventionsleitfaden für Gespräche bei Auffälligkeiten am Arbeitsplatz
-    quelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf#page=9
-    abrufdatum: '2026-12-08'
-    art: lesetext
-    status: transkribiert
-  - nummer: '2'
-    name: Die Unfallverhütungsvorschriften
-    quelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf#page=19
-    abrufdatum: '2026-12-08'
-    art: lesetext
-    status: transkribiert
-  - nummer: '3'
-    name: Symptomliste
-    quelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf#page=20
-    abrufdatum: '2026-12-08'
-    art: lesetext
-    status: transkribiert
+titel.fundstelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 regeltyp: dienstvereinbarung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf
+regeltyp.fundstelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs1982
+  fundstelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf
+  bemerkung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet. Genauer Geltungsbereich
+    und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+sprache: de
+sprache.fundstelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf
+sprache.abrufdatum: '2026-12-08'
+sprache.bemerkung: Sprache des vorhandenen Markdown-Volltexts laut Bestand.
+volltext.transkriptionsstatus: vollstaendig
+volltext.fundstelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+anlagen:
+- bezeichnung: 'Anlage 1: Interventionsleitfaden für Gespräche bei Auffälligkeiten am Arbeitsplatz'
+  transkriptionsstatus: vollstaendig
+  fundstelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf#page=9
+  abrufdatum: '2026-12-08'
+  bemerkung: Im Bestand als Transkription geführt.
+- bezeichnung: 'Anlage 2: Die Unfallverhütungsvorschriften'
+  transkriptionsstatus: vollstaendig
+  fundstelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf#page=19
+  abrufdatum: '2026-12-08'
+  bemerkung: Im Bestand als Transkription geführt.
+- bezeichnung: 'Anlage 3: Symptomliste'
+  transkriptionsstatus: vollstaendig
+  fundstelle: https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf#page=20
+  abrufdatum: '2026-12-08'
+  bemerkung: Im Bestand als Transkription geführt.
 ---
 
 [Fundstelle anzeigen](https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2008DVSuchtpr%C3%A4vention.pdf)

@@ -1,20 +1,15 @@
 ---
-dokument_id: "r605"
-website_dokument_id: "betriebsvereinbarungen-8-12-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über Langzeitkonten bei der Deutschen Bundesbank"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/betriebsvereinbarungen-8/"
-  art: "namensliste"
-  stelle: "Deutsche Bundesbank - Hauptverwaltung Berlin"
-  fragdenstaat_id: 318
+dokument_id: r605
+titel: Dienstvereinbarung über Langzeitkonten bei der Deutschen Bundesbank
+titel.fundstelle: https://fragdenstaat.de/anfrage/betriebsvereinbarungen-8/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/betriebsvereinbarungen-8/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 318
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/betriebsvereinbarungen-8/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs221
+  fundstelle: https://fragdenstaat.de/anfrage/betriebsvereinbarungen-8/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

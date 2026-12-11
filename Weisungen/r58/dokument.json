@@ -2,29 +2,25 @@
   "schema_version": 1,
   "metadaten": {
     "dokument_id": "r58",
-    "website_dokument_id": "fds-public-essen-aktenordnung-2023",
-    "art": "weisung",
     "titel": "Dienstanweisung Aktenordnung",
-    "sprache": "de",
-    "haupttext_status": "nur_original",
+    "titel.fundstelle": "https://fragdenstaat.de/anfrage/dienstanweisung-aktenordnung/807487/anhang/230531-dienstanweisung-aktenordnung.pdf",
+    "titel.abrufdatum": "2026-12-08",
+    "titel.bemerkung": "Im Bestand verlinktes Original der erfassten Fassung.",
+    "regeltyp": "dienstanweisung",
+    "regeltyp.fundstelle": "https://fragdenstaat.de/anfrage/dienstanweisung-aktenordnung/807487/anhang/230531-dienstanweisung-aktenordnung.pdf",
+    "regeltyp.bemerkung": "Regeltypbeleg aus dem Bestandsdatensatz.",
     "gilt_fuer": [
       {
-        "fragdenstaat_id": 3309,
-        "begruendung": "Der öffentliche Betriebsregeln-Katalog ordnet dieses Dokument der Stelle Kommunalverwaltung Essen zu; die verlinkte FragDenStaat-Quelle belegt die Fassung.",
+        "stellen_id": "bs1512",
         "fundstelle": "https://fragdenstaat.de/anfrage/dienstanweisung-aktenordnung/807487/anhang/230531-dienstanweisung-aktenordnung.pdf",
-        "hinweis": "Persönlicher Geltungsbereich und heutige Geltung sind nicht geprüft."
+        "bemerkung": "Der öffentliche Betriebsregeln-Katalog ordnet dieses Dokument der Stelle Kommunalverwaltung Essen zu; die verlinkte FragDenStaat-Quelle belegt die Fassung. Persönlicher Geltungsbereich und heutige Geltung sind nicht geprüft."
       }
     ],
-    "heutige_geltung": "ungeprüft",
-    "original": "https://fragdenstaat.de/anfrage/dienstanweisung-aktenordnung/807487/anhang/230531-dienstanweisung-aktenordnung.pdf",
-    "original_abrufdatum": "2026-12-08",
-    "freigabequelle": "https://fragdenstaat.de/anfrage/dienstanweisung-aktenordnung/#nachricht-807487",
-    "original_status": "nur_verlinkt",
-    "regeltyp": "dienstanweisung",
-    "regeltyp_sicherheit": "unsicher",
-    "regeltyp_beleg": {
-      "quelle": "https://fragdenstaat.de/anfrage/dienstanweisung-aktenordnung/807487/anhang/230531-dienstanweisung-aktenordnung.pdf"
-    }
+    "volltext.transkriptionsstatus": "nicht_transkribiert",
+    "volltext.fundstelle": "https://fragdenstaat.de/anfrage/dienstanweisung-aktenordnung/807487/anhang/230531-dienstanweisung-aktenordnung.pdf",
+    "volltext.abrufdatum": "2026-12-08",
+    "volltext.bemerkung": "Im Bestand verlinktes Original der erfassten Fassung.",
+    "art": "weisung"
   },
   "text_markdown": "",
   "bilder": []

@@ -1,20 +1,15 @@
 ---
-dokument_id: "r216"
-website_dokument_id: "namen-dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz-13-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über Langzeitkonten im Bundesministerium der Justiz"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/"
-  art: "namensliste"
-  stelle: "Bundesministerium der Justiz und für Verbraucherschutz"
-  fragdenstaat_id: 85
+dokument_id: r216
+titel: Dienstvereinbarung über Langzeitkonten im Bundesministerium der Justiz
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 85
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs62
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

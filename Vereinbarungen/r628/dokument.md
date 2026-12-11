@@ -1,20 +1,15 @@
 ---
-dokument_id: "r628"
-website_dokument_id: "namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen-2-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung zum betrieblichen Eingliederungsmanagement (BEM)"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen/"
-  art: "namensliste"
-  stelle: "Ministerium für Arbeit, Gesundheit und Soziales des Landes Nordrhein-Westfalen"
-  fragdenstaat_id: 3003
+dokument_id: r628
+titel: Dienstvereinbarung zum betrieblichen Eingliederungsmanagement (BEM)
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 3003
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs1214
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

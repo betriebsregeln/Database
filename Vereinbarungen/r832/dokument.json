@@ -2,27 +2,21 @@
   "schema_version": 1,
   "metadaten": {
     "dokument_id": "r832",
-    "website_dokument_id": "ifg-namen-betriebsvereinbarungen-hamburger-krematorium-gmbh-3-v",
-    "art": "vereinbarung",
     "titel": "Betriebsvereinbarung über den Einsatz von Videoüberwachungsanlagen in den Krematorien Hamburg Ohlsdorf und Hamburg Öjendorf",
-    "sprache": "de",
-    "haupttext_status": "nur_titel",
-    "titelquelle": {
-      "url": "https://fragdenstaat.de/anfrage/ifg-namen-betriebsvereinbarungen-hamburger-krematorium-gmbh/",
-      "art": "namensliste",
-      "stelle": "Hamburger Krematorium GmbH",
-      "fragdenstaat_id": 5083
-    },
+    "titel.fundstelle": "https://fragdenstaat.de/anfrage/ifg-namen-betriebsvereinbarungen-hamburger-krematorium-gmbh/",
+    "titel.bemerkung": "Titelnachweis aus der vorhandenen Quelle.",
+    "regeltyp": "betriebsvereinbarung",
+    "regeltyp.fundstelle": "https://fragdenstaat.de/anfrage/ifg-namen-betriebsvereinbarungen-hamburger-krematorium-gmbh/",
+    "regeltyp.bemerkung": "Der belegte Titel nennt den Regeltyp.",
     "gilt_fuer": [
       {
-        "fragdenstaat_id": 5083,
-        "begruendung": "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt.",
+        "stellen_id": "bs3111",
         "fundstelle": "https://fragdenstaat.de/anfrage/ifg-namen-betriebsvereinbarungen-hamburger-krematorium-gmbh/",
-        "hinweis": "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
+        "bemerkung": "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
       }
     ],
-    "heutige_geltung": "ungeprüft",
-    "online_recherche_am": "2026-12-08"
+    "volltext.transkriptionsstatus": "nicht_transkribiert",
+    "art": "vereinbarung"
   },
   "text_markdown": "",
   "bilder": []

@@ -1,26 +1,25 @@
 ---
 dokument_id: r1328
-website_dokument_id: fds-public-namelist-uhh-konflikte
-art: vereinbarung
 titel: Dienstvereinbarung zum Umgang mit Konflikten
-sprache: de
-haupttext_status: transkribiert
-gilt_fuer:
-  - fragdenstaat_id: 4020
-    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-    fundstelle: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
-    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
-heutige_geltung: ungeprüft
-original: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-transkription:
-  hinweis: Transkription der unterschriebenen Fassung vom 28. April 2023. Logo und Unterschriftsblöcke sind weggelassen; auf der Unterschriftsseite ist nur das Datum übernommen. Zeilenumbrüche wurden angepasst. Das Original enthält keine Anlagen. Die heutige Geltung wurde nicht geprüft.
-anlagen: []
+titel.fundstelle: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 regeltyp: dienstvereinbarung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
+regeltyp.fundstelle: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs2167
+  fundstelle: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
+  bemerkung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet. Genauer Geltungsbereich
+    und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+sprache: de
+sprache.fundstelle: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
+sprache.abrufdatum: '2026-12-08'
+sprache.bemerkung: Sprache des vorhandenen Markdown-Volltexts laut Bestand.
+volltext.transkriptionsstatus: vollstaendig
+volltext.fundstelle: https://www.fid.uni-hamburg.de/dv-konflikte.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 ---
 
 [Fundstelle anzeigen](https://www.fid.uni-hamburg.de/dv-konflikte.pdf)

@@ -1,20 +1,15 @@
 ---
-dokument_id: "r977"
-website_dokument_id: "dienstvereinbarungen-31-7-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über Studentische Lehrveranstaltungsbewertung der TUHH"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-31/"
-  art: "namensliste"
-  stelle: "Technische Universität Hamburg"
-  fragdenstaat_id: 7672
+dokument_id: r977
+titel: Dienstvereinbarung über Studentische Lehrveranstaltungsbewertung der TUHH
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-31/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-31/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 7672
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-31/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs4880
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-31/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

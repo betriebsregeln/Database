@@ -1,20 +1,15 @@
 ---
-dokument_id: "r970"
-website_dokument_id: "dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur-39-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über die vorweggenommenen Mitbestimmungen bei Personalmaßnahmen mit dem ÖPR"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/"
-  art: "namensliste"
-  stelle: "Ministerium für Allgemeine und Berufliche Bildung, Wissenschaft, Forschung und Kultur"
-  fragdenstaat_id: 7666
+dokument_id: r970
+titel: Dienstvereinbarung über die vorweggenommenen Mitbestimmungen bei Personalmaßnahmen mit dem ÖPR
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 7666
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs4876
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

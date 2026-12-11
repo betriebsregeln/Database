@@ -2,28 +2,25 @@
   "schema_version": 1,
   "metadaten": {
     "dokument_id": "r1324",
-    "website_dokument_id": "dienstvereinbarungen-fu-berlin-3-v",
-    "art": "vereinbarung",
     "titel": "Dienstvereinbarung über das Tragen von  Dienstkleidung im Besucherservice der Zentraleinrichtung Botanischer Garten und Botanisches Museum der Freien Universität Berlin",
-    "sprache": "de",
-    "haupttext_status": "nur_original",
+    "titel.fundstelle": "https://bgbm-web.bgbm.fu-berlin.de/sites/default/files/2023-09/DV_Dienstkleidung_unterschrieben_%20Scan_0.pdf",
+    "titel.abrufdatum": "2026-12-08",
+    "titel.bemerkung": "Im Bestand verlinktes Original der erfassten Fassung.",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp.fundstelle": "https://bgbm-web.bgbm.fu-berlin.de/sites/default/files/2023-09/DV_Dienstkleidung_unterschrieben_%20Scan_0.pdf",
+    "regeltyp.bemerkung": "Regeltypbeleg aus dem Bestandsdatensatz.",
     "gilt_fuer": [
       {
-        "fragdenstaat_id": 3862,
-        "begruendung": "Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.",
+        "stellen_id": "bs2014",
         "fundstelle": "https://bgbm-web.bgbm.fu-berlin.de/sites/default/files/2023-09/DV_Dienstkleidung_unterschrieben_%20Scan_0.pdf",
-        "hinweis": "Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet."
+        "bemerkung": "Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet. Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet."
       }
     ],
-    "heutige_geltung": "ungeprüft",
-    "original": "https://bgbm-web.bgbm.fu-berlin.de/sites/default/files/2023-09/DV_Dienstkleidung_unterschrieben_%20Scan_0.pdf",
-    "original_status": "nur_verlinkt",
-    "original_abrufdatum": "2026-12-08",
-    "regeltyp": "dienstvereinbarung",
-    "regeltyp_sicherheit": "unsicher",
-    "regeltyp_beleg": {
-      "quelle": "https://bgbm-web.bgbm.fu-berlin.de/sites/default/files/2023-09/DV_Dienstkleidung_unterschrieben_%20Scan_0.pdf"
-    }
+    "volltext.transkriptionsstatus": "nicht_transkribiert",
+    "volltext.fundstelle": "https://bgbm-web.bgbm.fu-berlin.de/sites/default/files/2023-09/DV_Dienstkleidung_unterschrieben_%20Scan_0.pdf",
+    "volltext.abrufdatum": "2026-12-08",
+    "volltext.bemerkung": "Im Bestand verlinktes Original der erfassten Fassung.",
+    "art": "vereinbarung"
   },
   "text_markdown": "",
   "bilder": []

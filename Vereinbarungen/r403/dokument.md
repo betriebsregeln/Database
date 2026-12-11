@@ -1,20 +1,15 @@
 ---
-dokument_id: "r403"
-website_dokument_id: "dienstvereinbarungen-73-7-v"
-art: "vereinbarung"
-titel: "Rahmendienstvereinbarung zwischen BMELV und dem HPR zum Schutz der nicht rauchenden Beschäftigten"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-73/"
-  art: "namensliste"
-  stelle: "Bundessortenamt"
-  fragdenstaat_id: 124
+dokument_id: r403
+titel: Rahmendienstvereinbarung zwischen BMELV und dem HPR zum Schutz der nicht rauchenden Beschäftigten
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-73/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: rahmendienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-73/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 124
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-73/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs97
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-73/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

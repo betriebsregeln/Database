@@ -1,20 +1,15 @@
 ---
-dokument_id: "r386"
-website_dokument_id: "dienstvereinbarungen-71-11-v"
-art: "vereinbarung"
-titel: "Rahmendienstvereinbarung zur IT-Konsolidierung Bund"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-71/"
-  art: "namensliste"
-  stelle: "Bundespatentgericht"
-  fragdenstaat_id: 101
+dokument_id: r386
+titel: Rahmendienstvereinbarung zur IT-Konsolidierung Bund
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-71/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: rahmendienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-71/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 101
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-71/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs77
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-71/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

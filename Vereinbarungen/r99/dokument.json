@@ -2,32 +2,28 @@
   "schema_version": 1,
   "metadaten": {
     "dokument_id": "r99",
-    "website_dokument_id": "fds-public-namelist-hessischer-landtag-mobil",
-    "art": "vereinbarung",
     "titel": "Dienstvereinbarung über Formen des mobilen Arbeitens bei der Kanzlei des Hessischen Landtages vom 26. Juli 2022",
-    "sprache": "de",
-    "haupttext_status": "nur_original",
+    "titel.fundstelle": "https://fragdenstaat.de/dokumente/274470-dienstvereinbarung-mobile-arbeit/?page=1",
+    "titel.abrufdatum": "2026-12-08",
+    "titel.bemerkung": "Im Bestand verlinktes Original der erfassten Fassung.",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp.fundstelle": "https://fragdenstaat.de/dokumente/274470-dienstvereinbarung-mobile-arbeit/?page=1",
+    "regeltyp.bemerkung": "Regeltypbeleg aus dem Bestandsdatensatz.",
     "gilt_fuer": [
       {
-        "fragdenstaat_id": 9920,
-        "begruendung": "Der öffentliche Betriebsregeln-Katalog ordnet dieses Dokument der Stelle Hessischer Landtag zu; die verlinkte FragDenStaat-Quelle belegt die Fassung.",
+        "stellen_id": "bs7102",
         "fundstelle": "https://fragdenstaat.de/dokumente/274470-dienstvereinbarung-mobile-arbeit/?page=1",
-        "hinweis": "Persönlicher Geltungsbereich und heutige Geltung sind nicht geprüft."
+        "bemerkung": "Der öffentliche Betriebsregeln-Katalog ordnet dieses Dokument der Stelle Hessischer Landtag zu; die verlinkte FragDenStaat-Quelle belegt die Fassung. Persönlicher Geltungsbereich und heutige Geltung sind nicht geprüft."
       }
     ],
-    "heutige_geltung": "ungeprüft",
-    "fassung": "26. Juli 2022",
-    "original": "https://fragdenstaat.de/dokumente/274470-dienstvereinbarung-mobile-arbeit/?page=1",
-    "original_abrufdatum": "2026-12-08",
-    "original_status": "nur_verlinkt",
-    "themen": [
+    "volltext.transkriptionsstatus": "nicht_transkribiert",
+    "volltext.fundstelle": "https://fragdenstaat.de/dokumente/274470-dienstvereinbarung-mobile-arbeit/?page=1",
+    "volltext.abrufdatum": "2026-12-08",
+    "volltext.bemerkung": "Im Bestand verlinktes Original der erfassten Fassung.",
+    "verwandte_themen": [
       "mobiles-arbeiten"
     ],
-    "regeltyp": "dienstvereinbarung",
-    "regeltyp_sicherheit": "unsicher",
-    "regeltyp_beleg": {
-      "quelle": "https://fragdenstaat.de/dokumente/274470-dienstvereinbarung-mobile-arbeit/?page=1"
-    }
+    "art": "vereinbarung"
   },
   "text_markdown": "",
   "bilder": []
