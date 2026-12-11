@@ -258,7 +258,6 @@
                     "felder": {
                       "ist_eine": "text",
                       "fragdenstaat.jurisdiction": "text",
-                      "name": "text",
                       "tarifbereiche.tarifbereich": "text",
                       "regeltypen.regeltyp": "regeltyp"
                     }

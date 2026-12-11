@@ -38,7 +38,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | `dokument_id` | Eindeutige interne `r…`-ID, passend zum Ordnernamen. **Kein Beleg nötig.** |
 | **`gilt_fuer`** | **Liste:** Ein Eintrag pro direkt genannter Stelle. |
 | ↳ `stellen_id` | Interne `bs…`-ID der Stelle, nicht ihre FragDenStaat-ID. |
-| ↳ `fundstelle` | Link zum Beleg für die Stelle oder für den ausdrücklich genannten Typ und die Zuständigkeit, z. B. zum Geltungsabschnitt |
+| ↳ `fundstelle` | Link zum Beleg, dass die Regel für die direkt genannte Stelle gilt, z. B. zum Geltungsabschnitt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Warum die Stelle erfasst ist |
 | **`gilt_nicht_fuer`** | **Optionale Liste:** Ein Eintrag pro `bs…`-ID, die die Regel ausdrücklich ausnimmt. |

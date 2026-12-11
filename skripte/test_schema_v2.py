@@ -212,7 +212,7 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
 
     def test_feldbeschraenkungen_und_eindeutigkeit(self):
         check = lambda: pruefen_v2(self.holder, {}, "stelle", self.schema, self.mapping, **self.opts)
-        for field in ("wikidata.P31", "fragdenstaat.parent", "namensliste.status", "regeltypen_unbelegt"):
+        for field in ("name", "wikidata.P31", "fragdenstaat.parent", "namensliste.status", "regeltypen_unbelegt"):
             with self.subTest(field=field):
                 self.selector[field] = "Beispiel"
                 with self.assertRaisesRegex(ValueError, "nicht im Prüfschema"):
@@ -224,7 +224,7 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
             check()
 
     def test_fachwerte_und_keine_ableitung_aus_unbelegten_tags(self):
-        selection = {"name": "Landesamt", "tarifbereiche.tarifbereich":"Beispiel",
+        selection = {"ist_eine": "Landesbehörde", "tarifbereiche.tarifbereich":"Beispiel",
                      "regeltypen.regeltyp": "dienstvereinbarung"}
         candidate = {**self.place,
                      "tarifbereiche":[{"tarifbereich":"Beispiel", **BELEG}],
@@ -233,8 +233,10 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
         self.assertFalse(match())
         candidate["regeltypen"]=[{"regeltyp":"dienstvereinbarung", **BELEG}]
         self.assertTrue(match())
-        candidate["name.fundstelle"] = ""
+        candidate["ist_eine"] = []
         self.assertFalse(match())
+        self.assertFalse(trifft_geltungsauswahl_zu(
+            {"name": "Landesamt"}, self.place, self.opts["url_ok"]))
 
     def test_nur_passender_regeltyp_und_ausnahmen(self):
         self.rule["gilt_nicht_fuer"] = [{"stellen_id": "bs2", **BELEG}]

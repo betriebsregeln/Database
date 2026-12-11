@@ -143,9 +143,6 @@ def trifft_geltungsauswahl_zu(auswahl, stelle, url_ok):
             return False
         if feld == "fragdenstaat.jurisdiction":
             passt = wert == auswahlwert(fragdenstaat_zustaendigkeit(stelle))
-        elif feld == "name":
-            beleg = {k: stelle.get("name." + k) for k in ("fundstelle", "abrufdatum", "bemerkung")}
-            passt = wert == auswahlwert(stelle.get("name")) and belegt(beleg)
         elif feld in listen:
             liste, schluessel = listen[feld]
             rows = stelle.get(liste)
