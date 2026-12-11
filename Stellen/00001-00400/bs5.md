@@ -1,18 +1,24 @@
 ---
-stellen_id: "bs5"
-fragdenstaat_id: 8
-name: "Akademie für Raumforschung und Landesplanung"
-zustaendigkeit: "Bund"
-wikidata_id: "Q414327"
-zuordnung: "zugeordnet"
-zuletzt_abgeglichen: "2026-12-08"
-hat_regeltypen:
-- regeltyp: tarifvertrag
-  regeltyp_sicherheit: unsicher
-  quelle: null
-namenslisten:
-  tarifvertraege:
-    regeltypen:
-    - tarifvertrag
-    nachweise: {}
+stellen_id: bs5
+name: Akademie für Raumforschung und Landesplanung
+name.fundstelle: https://fragdenstaat.de/behoerde/8/akademie-fur-raumforschung-und-landesplanung/
+name.abrufdatum: '2026-12-11'
+name.bemerkung: Name laut FragDenStaat-Behördenprofil.
+fragdenstaat:
+  id: 8
+  name: Akademie für Raumforschung und Landesplanung
+  letzter_abgleich: '2026-12-11'
+  jurisdiction:
+    id: 1
+    name: Bund
+  url: https://www.arl-net.de/
+  laws:
+  - https://fragdenstaat.de/api/v1/law/2/
+  - https://fragdenstaat.de/api/v1/law/1/
+  - https://fragdenstaat.de/api/v1/law/175/
+  - https://fragdenstaat.de/api/v1/law/4/
+  - https://fragdenstaat.de/api/v1/law/3/
+  - https://fragdenstaat.de/api/v1/law/125/
+wikidata:
+  id: Q414327
 ---

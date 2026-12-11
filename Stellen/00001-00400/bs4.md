@@ -1,18 +1,24 @@
 ---
-stellen_id: "bs4"
-fragdenstaat_id: 7
-name: "Akademie der Künste"
-zustaendigkeit: "Bund"
-wikidata_id: "Q414110"
-zuordnung: "zugeordnet"
-zuletzt_abgeglichen: "2026-12-08"
-hat_regeltypen:
-- regeltyp: tarifvertrag
-  regeltyp_sicherheit: unsicher
-  quelle: null
-namenslisten:
-  tarifvertraege:
-    regeltypen:
-    - tarifvertrag
-    nachweise: {}
+stellen_id: bs4
+name: Akademie der Künste
+name.fundstelle: https://fragdenstaat.de/behoerde/7/akademie-der-kunste/
+name.abrufdatum: '2026-12-11'
+name.bemerkung: Name laut FragDenStaat-Behördenprofil.
+fragdenstaat:
+  id: 7
+  name: Akademie der Künste
+  letzter_abgleich: '2026-12-11'
+  jurisdiction:
+    id: 1
+    name: Bund
+  url: http://www.adk.de/
+  laws:
+  - https://fragdenstaat.de/api/v1/law/2/
+  - https://fragdenstaat.de/api/v1/law/175/
+  - https://fragdenstaat.de/api/v1/law/1/
+  - https://fragdenstaat.de/api/v1/law/4/
+  - https://fragdenstaat.de/api/v1/law/3/
+  - https://fragdenstaat.de/api/v1/law/125/
+wikidata:
+  id: Q414110
 ---
