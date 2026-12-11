@@ -10,7 +10,8 @@ from urllib.parse import urlsplit
 
 import yaml
 
-from datenfelder import aussagen, belegpflicht_aktiv, feldbelege_pruefen, feldschema, felder_pruefen
+from datenfelder import (LESEFASSUNG, PRUEFSCHEMA, aussagen, belegpflicht_aktiv,
+                         feldbelege_pruefen, feldschema, felder_pruefen, pruefschema_datei)
 from stellengeltung import regelgeltung, stellenmodell, weitergeltung
 from gruppengeltung import Gruppennetz, bemerkung_aktiv, gruppenmodell
 
@@ -761,7 +762,7 @@ def scope_migrieren(rows, aliases):
 def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None, *, belegpflicht=False, vorlage=None, bemerkungspflicht=False):
     zu_ergaenzen = zu_ergaenzen or {}
     if felder is None:
-        felder = feldschema((root / "DATENFELDER.md").read_text(encoding="utf-8"))["Stelle"]
+        felder = feldschema(pruefschema_datei(root).read_text(encoding="utf-8"))["Stelle"]
     changed = {p for p in git_paths(root, "diff", "--diff-filter=AM", "--name-only",
                                    "--no-renames", "-z", base, "--", "Stellen")
                if ist_stellendatei(p)} | zu_ergaenzen.keys()
@@ -1107,7 +1108,10 @@ def gruppenbezuege_pruefen(root, base, folders, gruppen, graph, changed, deleted
 
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, trusted_generated_head=None):
     # Auch beim lokalen Lauf gilt die Basis, nie eine im PR geänderte Erlaubnisliste.
-    doc = git_blob(root, base, PurePosixPath("DATENFELDER.md"))
+    schema_path = PurePosixPath(LESEFASSUNG)
+    if git_paths(root, "ls-tree", "--name-only", "-z", base, "--", PRUEFSCHEMA):
+        schema_path = PurePosixPath(PRUEFSCHEMA)
+    doc = git_blob(root, base, schema_path)
     schema = feldschema(doc)
     belegpflicht = belegpflicht_aktiv(schema)
     stellenaktiv = stellenmodell(schema)
@@ -1329,7 +1333,6 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
         errors.extend(place_errors)
     errors.extend(gruppen_aenderungen_pruefen(root, base, schema.get("Gruppe"), belegpflicht=belegpflicht,
                                           bemerkungspflicht=bemerkungspflicht, gruppenaktiv=gruppenaktiv))
-    schema_path = PurePosixPath("DATENFELDER.md")
     gruppen_schema, gruppen_doc = schema.get("Gruppenregel"), doc
     if not errors:
         if git_paths(root, "diff", "--name-only", "-z", base, "--", str(schema_path)):
@@ -1364,7 +1367,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 bemerkung_aktiv(proposed_schema)
                 typen_aus_tabelle(proposed)
             except (ValueError, OSError) as ex:
-                errors.append(f"DATENFELDER.md: {ex}")
+                errors.append(f"{schema_path}: {ex}")
     if not errors:
         errors.extend(gruppenregeln_pruefen(root, base, gruppen_schema, gruppen_doc,
                                            gruppenaktiv=gruppenaktiv, bemerkungspflicht=bemerkungspflicht))

@@ -9,6 +9,7 @@ import time
 from pathlib import Path
 from urllib.request import Request, urlopen
 
+from datenfelder import pruefschema_datei
 from neue_regeln import Formatfehler, pruefen, typen_aus_tabelle
 from regel_ids_migration_pr import namenswechsel_pruefen
 
@@ -117,7 +118,7 @@ def process(event):
         return
     head, base = pr["head"]["sha"], main_tip()
     # Vertrautes Schema verwenden, auch wenn der PR DATENFELDER.md ändert.
-    mapping = typen_aus_tabelle(Path("DATENFELDER.md").read_text(encoding="utf-8"))
+    mapping = typen_aus_tabelle(pruefschema_datei(Path.cwd()).read_text(encoding="utf-8"))
     generated = already_normalized(head)
     if not generated:
         status(head, "pending", "Regeldateien werden geprüft.")
