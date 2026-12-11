@@ -3,11 +3,15 @@
 [Regeln](#regeln) · [Stellen](#stellen)  
 [Importanleitung](IMPORT.md) · [Prüfanleitung](PRUEFEN.md)
 
+Diese Seite beschreibt alle Eingabefelder des **neuen Markdown-Formats**. Der GitHub-Check prüft dieses Format anhand von [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json). Noch nicht umgestellte Datensätze können das [Altformat](PRUEFSCHEMA.md) verwenden. Die dort aufgeführten Altfelder gehören nicht in neue Datensätze.
+
+Optionale, unbekannte Angaben weglassen und nicht mit `null` auffüllen. Ein neuer Beleg besteht aus der öffentlich zugänglichen Fundstelle, dem tatsächlichen Abrufdatum (`JJJJ-MM-TT`) und einer Bemerkung dazu, was die Quelle zeigt. Bei einem bereits im Altdatensatz vorhandenen Beleg darf ein unbekanntes Abrufdatum fehlen. Der Check prüft das Format, nicht die Aussage der Quelle.
+
+Einzelwerte bleiben einfache YAML-Felder: Der Titel steht unter `titel`, sein Beleg in drei eigenen Schlüsseln daneben: `titel.fundstelle`, `titel.abrufdatum` und `titel.bemerkung`. Bei Listen gehören Wert und Beleg eingerückt in denselben Eintrag.
+
 ## Regeln
 
-Die Tabelle zeigt den vereinbarten Aufbau für neue Regel-Datensätze. Unbekannte Angaben bleiben leer. Nur die interne Dokument-ID und redaktionell vergebene Themen brauchen keinen Beleg. `art` wird aus dem Regeltyp abgeleitet.
-
-**Stand:** Das ist die neue Lesefassung. Bis zur technischen Umstellung bleiben das bisherige Speicherformat mit `feldbelege` und der GitHub-Check unverändert. Die unten aufklappbare Feldliste ist maßgeblich für Importe. Bestehende Anfrage-Daten werden nicht gelöscht.
+`dokument_id`, `titel` und `regeltyp` sind Pflicht. `art` wird für die JSON-Datei aus dem Regeltyp abgeleitet und nicht ins Markdown eingetragen.
 
 Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML.
 
@@ -17,7 +21,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `fundstelle` | Link zum Original oder zur Namensliste |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wo der Titel steht, z. B. „Seite 1, Überschrift“ |
-| **`regeltyp`** | Dokumenttyp, z. B. `rahmendienstvereinbarung` |
+| **`regeltyp`** | Dokumenttyp, z. B. `rahmendienstvereinbarung`. Siehe [zulässige Regeltypen](#zulässige-regeltypen). |
 | ↳ `fundstelle` | Link zur Quelle, die den Typ belegt. Kann dieselbe wie beim Titel sein. |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Woran der Typ erkennbar ist |
@@ -31,10 +35,12 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `bemerkung` | Wie die Bereitstellung erkennbar ist |
 | `dokument_id` | Eindeutige interne `r…`-ID, passend zum Ordnernamen. **Kein Beleg nötig.** |
 | **`gilt_fuer`** | **Liste:** Ein Eintrag pro `bs…`-ID, für die die Regel direkt gilt. |
+| ↳ `stellen_id` | Interne `bs…`-ID der Stelle, nicht ihre FragDenStaat-ID. |
 | ↳ `fundstelle` | Link zum Beleg für die jeweilige Stelle, z. B. zum Geltungsabschnitt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Warum die Stelle erfasst ist |
 | **`gilt_nicht_fuer`** | **Optionale Liste:** Ein Eintrag pro `bs…`-ID, die die Regel ausdrücklich ausnimmt. |
+| ↳ `stellen_id` | Interne `bs…`-ID einer Stelle, die nur über „Gilt auch für“ hinzukäme. Eine direkt unter `gilt_fuer` genannte Stelle kann hier nicht noch einmal stehen. |
 | ↳ `fundstelle` | Link zum Beleg für die jeweilige Ausnahme |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Warum die Stelle ausgenommen ist |
@@ -58,12 +64,12 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `fundstelle` | Link zum Beleg für den Status genau dieser Fassung |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Was die Quelle bestätigt |
-| **`volltext`** | Transkribierter Wortlaut des Hauptdokuments in Markdown |
-| ↳ `fundstelle` | Link zum Original der erfassten Fassung, auch wenn noch keine Transkription vorliegt |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Was transkribiert oder nur verlinkt ist |
-| ↳ `link_zum_dokument_im_repo` | Optional: Dateiname der vorhandenen PDF-Kopie in `dokumente/`, z. B. `original.pdf` |
-| ↳ `transkriptionsstatus` | `nicht_transkribiert`, `teilweise` oder `vollstaendig`. Gilt nur für das Hauptdokument. |
+| **Volltext** | Transkribierter Wortlaut im Markdown-Text unter dem YAML-Kopf. Es gibt keinen YAML-Schlüssel `volltext`; die folgenden Angaben stehen als Schlüssel mit Punkt im YAML-Kopf. |
+| ↳ `volltext.fundstelle` | Link zum Original der erfassten Fassung, auch wenn noch keine Transkription vorliegt |
+| ↳ `volltext.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `volltext.bemerkung` | Was transkribiert oder nur verlinkt ist |
+| ↳ `volltext.link_zum_dokument_im_repo` | Optional: Dateiname der vorhandenen PDF-Kopie in `dokumente/`, z. B. `original.pdf` |
+| ↳ `volltext.transkriptionsstatus` | `nicht_transkribiert`, `teilweise` oder `vollstaendig`. Gilt nur für das Hauptdokument. |
 | **`anlagen`** | **Liste:** Ein eigener Eintrag pro Anlage, in der Reihenfolge des Originals. |
 | ↳ `bezeichnung` | Bezeichnung laut Original, z. B. „Anlage 1: Antragsformular“ |
 | ↳ `fundstelle` | Link zum Original dieser Anlage |
@@ -73,26 +79,34 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `transkriptionsstatus` | Derselbe Status wie beim Volltext, aber nur für diese Anlage |
 | **`verwandte_themen`** | **Liste:** Redaktionelle Schlagwörter, z. B. „Homeoffice“ oder „Datenschutz“. **Kein Beleg nötig.** |
 | **`ersetzt`** | **Optionale Liste:** Ein Eintrag pro `r…`-ID einer abgelösten Regel. |
+| ↳ `dokument_id` | `r…`-ID der vorhandenen Vorgängerregel. |
 | ↳ `fundstelle` | Link zur Quelle, die die Ablösung nennt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wo die Ablösung steht |
 | **`ersetzt_durch`** | **Optionale Liste:** Ein Eintrag pro `r…`-ID einer Nachfolgeregel. |
+| ↳ `dokument_id` | `r…`-ID der vorhandenen Nachfolgeregel. |
 | ↳ `fundstelle` | Link zur Quelle, die die Nachfolgeregel nennt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wo steht, dass die neuere Regel diese Regel ablöst |
+
+### Zulässige Regeltypen
+
+| Abgeleitete Art | Werte für `regeltyp` |
+| --- | --- |
+| `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93`, `satzung`, `verhaltenskodex`, `leitbild`, `tarifvertrag` |
+| `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift`, `hausordnung`, `schulordnung` |
 
 ### Hinweise zur Anwendung
 
 - **Geltung:** Die Website soll die belegten weiteren Stellen beim Regeltyp ergänzen und danach die Ausnahmen dieser Regel abziehen. Bloße Unterstellung oder ein passendes Tarifgebiet belegen nicht, dass die Regel für eine Stelle gilt.
 - **Original und Kopie:** Bei FragDenStaat führt die Fundstelle zur Vorschau, nicht zum Direktdownload. Für eine vorhandene PDF-Kopie in `dokumente/` reicht im Feld `link_zum_dokument_im_repo` der Dateiname. Bilder liegen in `bilder/` und werden nur im Markdown-Transkript eingebunden.
-- **Fehlende Anlage:** Fundstelle und Abrufdatum der Anlage bleiben leer. In der Bemerkung kann die Stelle im Hauptdokument stehen, an der die Anlage genannt wird. Anfragen sind nicht Teil des vorgeschlagenen Regel-Datensatzes.
-
-<details>
-<summary>Aktives Speicherformat und Feldliste für GitHub</summary>
+- **Fehlende Anlage:** Fundstelle und Abrufdatum der Anlage bleiben leer. In der Bemerkung kann die Stelle im Hauptdokument stehen, an der die Anlage genannt wird. Anfragen gehören nicht in den Regel-Datensatz.
 
 ## Stellen
 
-Einrückung und Pfeile zeigen, welche Felder zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML. Bei FragDenStaat und Wikidata bleiben die Originalschlüssel erhalten; `letzter_abgleich` ist unser eigenes Feld.
+`stellen_id` und der belegte Anzeigename `name` sind Pflicht. `name.fundstelle`, `name.abrufdatum` und `name.bemerkung` stehen daneben als eigene YAML-Schlüssel. Als Namensbeleg reicht die Quelle, aus der der Anzeigename tatsächlich stammt, etwa das FragDenStaat-Profil oder der Wikidata-Eintrag. Der FragDenStaat-Name steht zusätzlich unter `fragdenstaat.name`. Ein separates Feld `wikidata.name` ist im aktuellen Format noch nicht vorgesehen.
+
+Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben den Stand der jeweiligen Quelle wieder. `letzter_abgleich` ist unser Abrufdatum, nicht das Datum der letzten Änderung an der Quelle.
 
 | Datenfeld | Was kommt rein? |
 | --- | --- |
@@ -107,20 +121,22 @@ Einrückung und Pfeile zeigen, welche Felder zusammengehören. Bei **Liste** wir
 | ↳ `address` | Anschrift als Text |
 | ↳ `url` | Website der Stelle selbst |
 | ↳ `email` | Öffentliches Funktionspostfach, falls hinterlegt |
-| ↳ `jurisdiction` | Zuständigkeit laut FragDenStaat |
-| ↳ `laws` | Verweise auf zugeordnete Informationszugangsregeln |
+| ↳ **`jurisdiction`** | Zuständigkeit laut FragDenStaat, entweder als Text oder als Objekt mit den folgenden Feldern. |
+| │ ↳ `id` | Numerische ID der Zuständigkeit, nicht die ID der Behörde. |
+| │ ↳ `name` | Name der Zuständigkeit, z. B. „Bund“. |
+| ↳ `laws` | **Liste** öffentlicher URLs zu den bei FragDenStaat zugeordneten Informationszugangsregeln. |
 | ↳ `parent` | API-Link zur übergeordneten Stelle, falls hinterlegt |
-| ↳ `wikidata_item` | Verknüpfter Wikidata-Eintrag, falls hinterlegt |
+| ↳ `wikidata_item` | Q-ID des verknüpften Wikidata-Eintrags laut FragDenStaat, falls hinterlegt. |
 | ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
 | **`wikidata`** | Angaben aus Wikidata |
 | ↳ `id` | Wikidata-Q-ID |
-| ↳ `P31` | Stellenart, z. B. Schule, Unternehmen oder Gewerkschaft |
-| ↳ `P1454` | Rechtsform, z. B. GmbH oder eingetragener Verein |
-| ↳ `P749` | Übergeordnete Organisation |
-| ↳ `P127` | Eigentümer |
-| ↳ `P797` | Aufsichtsbehörde |
-| ↳ `P159` | Sitz der Stelle |
-| ↳ `P6744` | FragDenStaat-ID laut Wikidata, zum Rückabgleich |
+| ↳ `P31` | **Liste** von Q-IDs: Stellenarten, z. B. Schule, Unternehmen oder Gewerkschaft. |
+| ↳ `P1454` | **Liste** von Q-IDs: Rechtsformen, z. B. GmbH oder eingetragener Verein. |
+| ↳ `P749` | **Liste** von Q-IDs: Übergeordnete Organisationen. |
+| ↳ `P127` | **Liste** von Q-IDs: Eigentümer. |
+| ↳ `P797` | **Liste** von Q-IDs: Aufsichtsbehörden. |
+| ↳ `P159` | **Liste** von Q-IDs: Sitze der Stelle. |
+| ↳ `P6744` | **Liste** numerischer FragDenStaat-IDs laut Wikidata, zum Rückabgleich. |
 | ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
 | **`regeltypen`** | **Liste:** ein Eintrag pro belegtem Regeltyp, der für diese Stelle selbst gilt |
 | ↳ `regeltyp` | Z. B. `dienstvereinbarung` oder `rahmendienstvereinbarung` |
@@ -136,18 +152,14 @@ Einrückung und Pfeile zeigen, welche Felder zusammengehören. Bei **Liste** wir
 | │ ↳ **`anfragen`** | Optionale **Liste:** ein Eintrag pro Anfrage zu dieser Namensliste |
 | │  ↳ `url` | Link zur Anfrage |
 | │  ↳ `reaktion` | Z. B. Liste geliefert, Eingrenzung erbeten, Kosten angekündigt, abgelehnt. Sichtbar in Redaktion und GitHub-Markdown, nicht auf der öffentlichen Website. |
-| │  ↳ `antwort` | Link zur konkreten Antwort als Beleg |
+| │  ↳ `antwort` | Link zur konkreten Antwort. Pflicht, wenn eine `reaktion` eingetragen wird. |
 | ↳ **`gilt_auch_fuer`** | Optionale **Liste:** ein Eintrag pro weiterer Stelle |
-|   ↳ `stellen_id` | Genau eine weitere `bs…`-ID pro Eintrag |
-|   ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
-|   ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
-|   ↳ `bemerkung` | Warum diese weitere Stelle erfasst ist |
+| │ ↳ `stellen_id` | Genau eine weitere `bs…`-ID pro Eintrag |
+| │ ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
+| │ ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
+| │ ↳ `bemerkung` | Warum diese weitere Stelle erfasst ist |
 | **`tarifbereiche`** | Optionale **Liste:** ein Eintrag pro belegter Zuordnung. Kein zusätzliches Branchen- oder Tarifgebietsfeld bei der Stelle. |
 | ↳ `tarifbereich` | Z. B. „Metall- und Elektroindustrie in Bayern“ |
 | ↳ `fundstelle` | Beleg für die Zuordnung der Stelle zu diesem Tarifbereich |
 | ↳ `abrufdatum` | Datum des Abrufs |
 | ↳ `bemerkung` | Warum die Zuordnung passt, ggf. für welchen Standort |
-
-<details>
-<summary>Aktive Feldliste für GitHub (nicht löschen)</summary>
-
