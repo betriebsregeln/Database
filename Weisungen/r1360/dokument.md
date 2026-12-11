@@ -17,4 +17,9 @@ volltext.abrufdatum: '2026-12-08'
 volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 verwandte_themen:
 - sozialversicherung-verwaltung
+inkrafttreten: '2019-12-09'
+inkrafttreten.fundstelle: https://www.arbeitsagentur.de/datei/fw-sgb-i-53_ba023360.pdf#page=1
+inkrafttreten.abrufdatum: '2026-12-11'
+inkrafttreten.bemerkung: 'Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung,
+  nicht auf ihre heutige Geltung.'
 ---

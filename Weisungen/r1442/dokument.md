@@ -17,4 +17,9 @@ volltext.abrufdatum: '2026-12-08'
 volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 verwandte_themen:
 - arbeitsfoerderung
+inkrafttreten: '2024-05-01'
+inkrafttreten.fundstelle: https://www.arbeitsagentur.de/datei/fw-sgb-iii-24_ba037190.pdf#page=1
+inkrafttreten.abrufdatum: '2026-12-11'
+inkrafttreten.bemerkung: 'Deckblatt, Seite 1: Geltungsbeginn laut Original 01.05.2024. Das Datum bezieht sich auf diese Fassung,
+  nicht auf ihre heutige Geltung.'
 ---

@@ -18,4 +18,9 @@ volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 verwandte_themen:
 - rehabilitation-teilhabe
 - arbeitsfoerderung
+inkrafttreten: '2022-08-23'
+inkrafttreten.fundstelle: https://www.arbeitsagentur.de/datei/fw-sgb-iii-22_ba034085.pdf#page=1
+inkrafttreten.abrufdatum: '2026-12-11'
+inkrafttreten.bemerkung: 'Deckblatt, Seite 1: Geltungsbeginn laut Original 23.08.2022. Das Datum bezieht sich auf diese Fassung,
+  nicht auf ihre heutige Geltung.'
 ---
