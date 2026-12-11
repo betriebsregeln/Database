@@ -681,6 +681,19 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das Original des Hamburger Personalamts belegt Titel, Dokumentdatum und § 94 HmbPersVG a. F. als historische Rechtsgrundlage. Der Archivtitel nennt zusätzlich Richtlinien, die hier nicht als Teil der Vereinbarung behauptet werden. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1706",
+      "art": "regel",
+      "dokument_id": "r1706",
+      "titel": "Vereinbarung nach § 94 HmbPersVG zur Einführung von PaulaGO (!)",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/PaulaGO.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1706/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Die Titelseite nennt PaulaGO und § 94 HmbPersVG als historische Rechtsgrundlage. Der Archivname ist nur ein Kurztitel. Keine Aussage zur heutigen Geltung."
     }
   ]
 }
