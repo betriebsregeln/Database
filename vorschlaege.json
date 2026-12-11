@@ -642,6 +642,45 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das Original nennt die Gleitzeitvereinbarung und § 94 HmbPersVG a. F. als historische Rechtsgrundlage. Einordnung in die Hamburger Regelungen wie bei anderen historischen Fassungen; keine Aussage zur Geltung heute."
+    },
+    {
+      "id": "alt-r1707",
+      "art": "regel",
+      "dokument_id": "r1707",
+      "titel": "Vereinbarung nach § 94 HmbPersVG über das Betriebliche Vorschlagwesen in der hamburgischen Verwaltung",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/8ee3f738-ceb8-428c-a213-731117e52f88/Akte_FB1a.058.15-1_1.0001.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1707/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Die Titelseite nennt das Betriebliche Vorschlagwesen und § 94 HmbPersVG als historische Rechtsgrundlage. Der längere Archivtitel nennt zusätzlich eine Richtlinie; der Vorschlag bezeichnet die Vereinbarung selbst. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1708",
+      "art": "regel",
+      "dokument_id": "r1708",
+      "titel": "Vereinbarung nach § 94 HmbPersVG über die Gestaltung der alternierenden Telearbeit in der hamburgischen Verwaltung",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/dbd01aa2-f7b3-46ed-ae31-bb71be5f895a/Akte_FB6a.800.00-11.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1708/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Die Titelseite belegt die Vereinbarung zur alternierenden Telearbeit unter § 94 HmbPersVG a. F. Das ist nicht die jüngere Vereinbarung zum Dienst an einem anderen Ort. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1742",
+      "art": "regel",
+      "dokument_id": "r1742",
+      "titel": "Vereinbarung nach § 94 des Hamburgischen Personalvertretungsgesetzes (HmbPersVG) zum Beurteilungswesen vom 22.03.2013",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.hamburg.de/resource/blob/216604/2f5f9d465a5e8413fde5a51a23e6998f/beurteilungswesen-94er-vereinbarung-data.pdf#page=2",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1742/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Original des Hamburger Personalamts belegt Titel, Dokumentdatum und § 94 HmbPersVG a. F. als historische Rechtsgrundlage. Der Archivtitel nennt zusätzlich Richtlinien, die hier nicht als Teil der Vereinbarung behauptet werden. Keine Aussage zur heutigen Geltung."
     }
   ]
 }
