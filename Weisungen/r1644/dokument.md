@@ -1,21 +1,21 @@
 ---
 dokument_id: r1644
-website_dokument_id: ba-fachliche-weisung-verlangerung-sodeg-bis-30-06-2022-rechtskreis-sgb-ii-fachliche-weisung-zur-um-ba036435
-art: weisung
 titel: Fachliche Weisung Verlängerung SodEG bis 30.06.2022 (Rechtskreis SGB II) – Fachliche Weisung zur Umsetzung des Sozialdienstleister-Einsatzgesetzes
   – SodEG in den gemeinsamen Einrichtungen
-sprache: de
-haupttext_status: nur_original
-bereitgestellt_von: 250
-gilt_fuer:
-- fragdenstaat_id: 250
-  begruendung: Die Bundesagentur für Arbeit veröffentlicht diese fachliche Weisung in ihrer amtlichen Sammlung.
-  fundstelle: https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen
-  hinweis: Die Zuordnung bezeichnet die herausgebende Stelle. Adressatenkreis und heutige Geltung sind nicht pauschal geprüft.
-heutige_geltung: ungeprüft
-original: https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-themen:
+titel.fundstelle: https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+regeltyp: fachliche_weisung
+regeltyp.fundstelle: https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf
+regeltyp.abrufdatum: '2026-12-08'
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
+bereitgestellt_von: bs158
+bereitgestellt_von.fundstelle: https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf
+bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
+volltext.transkriptionsstatus: nicht_transkribiert
+volltext.fundstelle: https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+verwandte_themen:
 - sozialversicherung-verwaltung
 ---

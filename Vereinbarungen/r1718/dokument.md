@@ -1,28 +1,16 @@
 ---
 dokument_id: r1718
-art: vereinbarung
 titel: 3. Ergänzungsvereinbarung NGN und einzelne Leistungsmerkmale Videokonferenz
-sprache: de
-haupttext_status: nur_original
-bereitgestellt_von: 3989
-titelquelle:
-  url: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361
-  art: namensliste
-  stelle: Behörde für Wissenschaft, Forschung und Gleichstellung
-  fragdenstaat_id: 3989
-  stand: '2026-12-08'
-  listenposition: 49
-  bezeichnung: 3. Ergänzungsvereinbarung NGN und einzelne Leistungsmerkmale Videokonferenz
-heutige_geltung: ungeprüft
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
 regeltyp: hamburger_regelung_paragraf_93
-regeltyp_sicherheit: unsicher
-online_recherche_am: '2026-12-08'
-quellenkandidaten:
-  - titel: 3. Ergänzungsvereinbarung zur §93-Vereinbarung Telekommunikation - NGN - Videokonferenzen - Änderung
-    url: https://suche.transparenz.hamburg.de/dataset/3-ergaenzungsvereinbarung-zur-93-vereinbarung-telekommunikation-ngn-videokonferenzen-aenderung
-  - titel: Vereinbarung nach § 93 HmbPersVG - 3. Ergänzung NGN - Videokonferenzen - Neufassung 25.02.2021
-    url: https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-3-ergaenzung-ngn-videokonferenzen-neufassung-25-02-2021
-original: https://suche.transparenz.hamburg.de/dataset/3-ergaenzungsvereinbarung-zur-93-vereinbarung-telekommunikation-ngn-videokonferenzen-aenderung
+regeltyp.fundstelle: https://suche.transparenz.hamburg.de/dataset/3-ergaenzungsvereinbarung-zur-93-vereinbarung-telekommunikation-ngn-videokonferenzen-aenderung
+regeltyp.abrufdatum: '2026-12-11'
+regeltyp.bemerkung: Das Hamburger Transparenzportal weist diese Fassung als Vereinbarung nach § 93 HmbPersVG aus.
+volltext.transkriptionsstatus: nicht_transkribiert
+volltext.fundstelle: https://suche.transparenz.hamburg.de/dataset/3-ergaenzungsvereinbarung-zur-93-vereinbarung-telekommunikation-ngn-videokonferenzen-aenderung
+volltext.abrufdatum: '2026-12-11'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 ---
 
 # Vereinbarung nach § 93 des Hamburgischen Personalvertretungsgesetzes (HmbPersVG) zur 3. Ergänzung der Vereinbarung nach § 94 HmbPersVG a.F. auf dem Gebiet der Telekommunikation vom 10. Februar 1993 / 7. April 1993

@@ -1,20 +1,20 @@
 ---
 dokument_id: r1423
-website_dokument_id: ba-fachliche-weisungen-zu-57-sgb-ii-arbeitsbescheinigung-und-auskunftspflicht-ba030225
-art: weisung
 titel: Fachliche Weisungen zu § 57 SGB II – Arbeitsbescheinigung und Auskunftspflicht
-sprache: de
-haupttext_status: nur_original
-bereitgestellt_von: 250
-gilt_fuer:
-- fragdenstaat_id: 250
-  begruendung: Die Bundesagentur für Arbeit veröffentlicht diese fachliche Weisung in ihrer amtlichen Sammlung.
-  fundstelle: https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung
-  hinweis: Die Zuordnung bezeichnet die herausgebende Stelle. Adressatenkreis und heutige Geltung sind nicht pauschal geprüft.
-heutige_geltung: ungeprüft
-original: https://www.arbeitsagentur.de/datei/dok_ba030225.pdf
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-themen:
+titel.fundstelle: https://www.arbeitsagentur.de/datei/dok_ba030225.pdf
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+regeltyp: fachliche_weisung
+regeltyp.fundstelle: https://www.arbeitsagentur.de/datei/dok_ba030225.pdf
+regeltyp.abrufdatum: '2026-12-08'
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
+bereitgestellt_von: bs158
+bereitgestellt_von.fundstelle: https://www.arbeitsagentur.de/datei/dok_ba030225.pdf
+bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
+volltext.transkriptionsstatus: nicht_transkribiert
+volltext.fundstelle: https://www.arbeitsagentur.de/datei/dok_ba030225.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+verwandte_themen:
 - grundsicherung
 ---
