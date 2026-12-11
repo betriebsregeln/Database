@@ -155,6 +155,35 @@ TRACKING_URL = re.compile(r"""https?://[^\s<>"'`\[\]{}]+""", re.IGNORECASE)
 CLICK_TRACKER = {"gclid", "dclid", "fbclid", "msclkid", "gbraid", "wbraid", "ttclid", "twclid", "yclid"}
 
 
+FDS_TEXTDATEIEN = {".md", ".markdown", ".json", ".jsonl", ".yaml", ".yml", ".txt",
+                   ".csv", ".tsv", ".html", ".htm", ".xml"}
+FDS_DIREKTLINK = re.compile(
+    r"""(?:(?:https?:)?//)(?:media\.(?:frag-den-staat\.de|fragdenstaat\.de|fds)\.?(?=[/:?#\s<>"'\x60)\],;]|$)"""
+    r"""|(?:www\.)?fragdenstaat\.de\.?/files(?:/|[?#]|$))""",
+    re.IGNORECASE,
+)
+ASCII_JSON_ESCAPE = re.compile(r"\\(?:/|u00([0-7][0-9a-f]{1}))", re.IGNORECASE)
+
+
+def fds_direktlinks_pruefen(root, base):
+    """Prüft FragDenStaat-Links in allen geänderten Textdaten, auch in Vorschlägen."""
+    paths = git_paths(root, "diff", "--diff-filter=ACMT", "--name-only", "--no-renames", "-z", base, "--")
+    for path in sorted(paths):
+        if path.suffix.lower() not in FDS_TEXTDATEIEN:
+            continue
+        file = root / path
+        if file.is_symlink():
+            raise Formatfehler(f"{path}: Textdaten dürfen keine symbolischen Links sein.")
+        for zeile, line in enumerate(lesen(root, path).splitlines(), 1):
+            # JSON kann Schrägstriche und ASCII-Zeichen als Escapes schreiben.
+            decoded = ASCII_JSON_ESCAPE.sub(lambda match: chr(int(match[1], 16)) if match[1] else "/", line)
+            if FDS_DIREKTLINK.search(unescape(decoded)):
+                raise Formatfehler(
+                    f"{path}:{zeile}: FragDenStaat-Direktlink entfernen; "
+                    "die öffentliche Dokument- oder Anhangsvorschau auf fragdenstaat.de verlinken."
+                )
+
+
 def tracking_links(text):
     """Erfasst HTTP(S)-Links in YAML und Markdown einschließlich HTML-Entities."""
     for zeile, line in enumerate(text.splitlines(), 1):
@@ -1230,6 +1259,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     stellenpfade = [p for p in git_paths(root, "diff", "--name-only", "--no-renames",
                    "-z", base, "--", "Stellen") if ist_stellendatei(p)] if stellenaktiv or v2 else []
     regel_markdown = {p for members in regel_ordner(changed).values() for p in members if p.suffix == ".md"}
+    fds_direktlinks_pruefen(root, base)
     tracking_links_pruefen(root, base, regel_markdown | set(stellenpfade))
     stellen = stellen_index(root) if changed or gruppenpfade or stellenloeschungen or stellenpfade else {}
     gruppe_meta = {}

@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 from datenfelder import pruefschema_datei
-from neue_regeln import Formatfehler, pruefen, typen_aus_tabelle
+from neue_regeln import Formatfehler, fds_direktlinks_pruefen, pruefen, typen_aus_tabelle
 from regel_ids_migration_pr import namenswechsel_pruefen
 
 REPO = "betriebsregeln/Database"
@@ -143,6 +143,7 @@ def process(event):
             try:
                 anchor = None if generated else letzter_bot_commit(base, head)
                 if namenswechsel_pruefen(checkout, base, merged):
+                    fds_direktlinks_pruefen(checkout, base)
                     changes = {}
                 else:
                     changes = pruefen(checkout, base, generated_ok=generated, mapping=mapping,
