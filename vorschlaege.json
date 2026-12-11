@@ -2,56 +2,20 @@
   "schema_version": 1,
   "vorschlaege": [
     {
-      "id": "alt-r1723",
+      "id": "r1760-zweite-ergaenzung-buchhalterqualifizierung",
       "art": "regel",
-      "dokument_id": "r1723",
-      "titel": "Vereinbarung nach § 93 des Hamburgischen Personalvertretungsgesetzes (HmbPersVG) zur Änderung der Vereinbarung nach § 94 HmbPersVG (a. F.) über die Einführung, Anpassung und den laufenden Betrieb des IT-Verfahrens Herakles",
-      "regeltyp": "hamburger_regelung_paragraf_93",
-      "fundstellen": [
-        "https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1723/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Das Deckblatt belegt Titel und Regeltyp; die Änderungsvereinbarung ist auf PDF-Seite 6 auf den 15.06.2018 datiert. Sie ermächtigt zur separaten Veröffentlichung einer Neufassung; diese Neufassung ist bereits r1722 und nicht mit der Änderungsvereinbarung gleichzusetzen. Keine heutige Geltung abgeleitet."
-    },
-    {
-      "id": "alt-r1762",
-      "art": "regel",
-      "dokument_id": "r1762",
-      "titel": "Zweite Ergänzungsvereinbarung über das Auswahlverfahren und die Einführung eines Qualifizierungslehrgangs „Hamburger Bilanzbuchhalterin/Hamburger Bilanzbuchhalter“ und „Hamburger Finanzbuchhalterin/Hamburger Finanzbuchhalter“",
-      "regeltyp": "hamburger_regelung_paragraf_93",
+      "dokument_id": "r1760",
+      "titel": "Buchhalterqualifizierung: zweite Ergänzung der Grundvereinbarung zuordnen",
       "fundstellen": [
         "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-2-ergaenzung-buchhalterqualifizierung",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1760/dokument.md",
         "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1762/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
-      "bemerkung": "Die amtliche Fassung bezeichnet das Dokument auf Seite 1 als zweite Ergänzung nach § 93 HmbPersVG. Auf Seite 3 endet die Ergänzung mit Abschluss der einschlägigen Lehrgänge aus 2016, nicht an einem kalendarischen Stichtag; die Grundvereinbarung bleibt unberührt. Der amtliche Scan trägt 28.08.2015, der Archiveintrag und der DGB-Dateiname nennen 16.09.2015. Kein einheitliches Unterzeichnungsdatum vorgeschlagen."
-    },
-    {
-      "id": "alt-r1728",
-      "art": "regel",
-      "dokument_id": "r1728",
-      "titel": "3. Ergänzungsvereinbarung zur Vereinbarung nach § 94 HmbPersVG über die Einführung einer bildschirmunterstützten IuK-Anwendung im Rahmen des automatisierten Verfahrens für das Anordnungs-, Kassen- und Rechnungswesen der Freien und Hansestadt Hamburg (Projekt Kassen- und Rechnungswesen-Automation – PROKURA)",
-      "regeltyp": "hamburger_regelung_paragraf_93",
-      "fundstellen": [
-        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_3._Ergaenzung.pdf#page=1",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1728/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "PDF-Seite 1 bezeichnet das Original als dritte PROKURA-Ergänzung nach § 94 HmbPersVG a. F. PDF-Seite 3 nennt den 14.03.1995; der Text bezieht sich ausdrücklich auf die zweite Ergänzung vom 12.12.1994. Keine Aussage zur heutigen Geltung."
-    },
-    {
-      "id": "alt-r1729",
-      "art": "regel",
-      "dokument_id": "r1729",
-      "titel": "2. Ergänzungsvereinbarung zur Vereinbarung nach § 94 HmbPersVG über die Einführung einer bildschirmunterstützten IuK-Anwendung im Rahmen des automatisierten Verfahrens für das Anordnungs-, Kassen- und Rechnungswesen der Freien und Hansestadt Hamburg (PROKURA)",
-      "regeltyp": "hamburger_regelung_paragraf_93",
-      "fundstellen": [
-        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_2._Ergaenzung.pdf#page=1",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1729/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "PDF-Seite 1 bestätigt die zweite Ergänzung nach § 94 HmbPersVG a. F.; PDF-Seite 3 nennt den 12.12.1994. Die Regelung zur Kosten- und Leistungsrechnung ist Teil dieser Änderung und kein Nachweis für eine separat gelistete Vereinbarung. Keine Aussage zur heutigen Geltung."
+      "bemerkung": "Die amtliche zweite Ergänzung r1762 nennt auf PDF-Seite 3 die Grundvereinbarung r1760 vom 25. Juli 2011 ausdrücklich und lässt sie im Übrigen unberührt. Die Titelfundstelle von r1760 verweist bereits indirekt auf diese Ergänzung: Die Änderung macht den Querverweis in der Bemerkung ausdrücklich und klickbar. Die Ergänzung ist kein Volltext der Grundvereinbarung. Das Datum der Ergänzung bleibt wegen widersprüchlicher Datumsangaben offen.",
+      "aenderungen": {
+        "titel.bemerkung": "Grundvereinbarung vom 25. Juli 2011 (r1760). Die separat veröffentlichte zweite Ergänzung (Archiv r1762) nennt die Grundvereinbarung auf PDF-Seite 3 ausdrücklich mit Titel, Datum und § 94 HmbPersVG a. F. und lässt sie im Übrigen unverändert: https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-2-ergaenzung-buchhalterqualifizierung . Die Ergänzung ist nur ein indirekter Beleg für den Titel und nicht der Volltext der Grundvereinbarung. Ein Unterzeichnungsdatum der Ergänzung und eine heutige Geltung sind nicht belegt."
+      }
     },
     {
       "id": "alt-r1731",
@@ -70,16 +34,17 @@
       "id": "r1722-herakles-aenderung-zuordnen",
       "art": "regel",
       "dokument_id": "r1722",
-      "titel": "Herakles: Änderungsvereinbarung an der Neufassung belegen",
+      "titel": "Herakles: Änderungsvereinbarung zur Neufassung verlinken",
       "fundstellen": [
         "https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles",
         "https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-it-herakles-neufassung-vom-15-6-2018",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1722/dokument.md",
         "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1723/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
-      "bemerkung": "Ziel ist die aktive Herakles-Neufassung r1722. Die Änderungsvereinbarung vom 15.06.2018 (Archiv r1723) ändert laut Original die Grundvereinbarung vom 15.01.2014. r1722 ist der separat veröffentlichte eingearbeitete Text. Der Vorschlag ergänzt den Querverweis und lässt Hauptdokument, Stellen und Geltung unverändert.",
+      "bemerkung": "Die Hamburger Veröffentlichungen unterscheiden zwei Dokumente vom 15. Juni 2018: die Neufassung (r1722) und den sie vorbereitenden Änderungsvertrag (Archiv r1723). Nur die Bemerkung zur Titelfundstelle der Neufassung erhält einen klickbaren Querverweis auf den Änderungsvertrag; der Haupttextlink und die Geltung bleiben unverändert.",
       "aenderungen": {
-        "titel.bemerkung": "Die Titelseite der Hamburger Veröffentlichung weist § 94 HmbPersVG a. F. und die Fassung der Änderungsvereinbarung vom 15. Juni 2018 aus. Keine Aussage zur heutigen Geltung. Der amtliche Katalogeintrag verlinkt den Download dieser Fassung. Zugehöriger Änderungsvertrag vom 15.06.2018 (Archiv: r1723): https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles . Er ändert die Grundvereinbarung vom 15.01.2014; der hier verlinkte Haupttext ist die eingearbeitete Neufassung."
+        "titel.bemerkung": "Die Hamburger Titelseite nennt § 94 HmbPersVG a. F. und bezeichnet den Text als Neufassung vom 15. Juni 2018. Die separat veröffentlichte Änderungsvereinbarung, mit der die Grundvereinbarung vom 15. Januar 2014 geändert wurde, ist unter https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles veröffentlicht (Archiv r1723). Sie ist nicht der hier verlinkte Haupttext. Keine Aussage zur heutigen Geltung."
       }
     },
     {
@@ -89,7 +54,7 @@
       "titel": "Vereinbarung nach § 94 HmbPersVG über die Einführung einer bildschirmunterstützten IuK-Anwendung im Rahmen des automatisierten Verfahrens für das Anordnungs-, Kassen- und Rechnungswesen der Freien und Hansestadt Hamburg",
       "regeltyp": "hamburger_regelung_paragraf_93",
       "fundstellen": [
-        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_Einfuehrung_1991.pdf#page=2",
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_Einfuehrung_1991.pdf",
         "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_2._Ergaenzung.pdf#page=1",
         "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_3._Ergaenzung.pdf#page=1",
         "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1731/dokument.md",
@@ -97,20 +62,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1728/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
-      "bemerkung": "Gemeinsame Vorlage für die PROKURA-Grundvereinbarung r1731 vom 01.08.1991 und ihre zweite und dritte Ergänzung. Das Original der zweiten Ergänzung (r1729, 12.12.1994, PDF-S. 1/3) nennt die Grundvereinbarung; die dritte (r1728, 14.03.1995, PDF-S. 1–3) nennt zusätzlich die zweite. Die beiden Ergänzungen sind separat verlinkt, nicht als Ersatz und nicht als eigenständige Wiederaufnahme vorgeschlagen. Die erste Ergänzung ist in diesem Vorschlag nicht neu belegt. Keine Aussage zur heutigen Geltung."
-    },
-    {
-      "id": "alt-r13",
-      "art": "regel",
-      "dokument_id": "r13",
-      "titel": "Dienstvereinbarung zum Betrieblichen Eingliederungsmanagement im BMBF (DV BEM)",
-      "regeltyp": "dienstvereinbarung",
-      "fundstellen": [
-        "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbem_geschwaerzt.pdf",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r13/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "§ 1 auf PDF-Seite 1 nennt alle Beschäftigten des damaligen BMBF. Das heutige BMFTR (bs66) hat die Fassung über FragDenStaat herausgegeben; die Übermittlung belegt nicht automatisch eine Geltung im heutigen Ressort. § 9 nennt sofortiges Inkrafttreten, aber das Datumsfeld des Originals ist geschwärzt. Kein Datum, keine heutige Geltung ergänzt."
+      "bemerkung": "PROKURA als ein Redaktionsvorgang: Der erste Link führt zum vollständigen PDF der Grundvereinbarung r1731 vom 1. August 1991 (Vereinbarung ab PDF-Seite 2). Die zweite Ergänzung r1729 vom 12. Dezember 1994 nennt die Grundvereinbarung ausdrücklich; die dritte Ergänzung r1728 vom 14. März 1995 nennt auch die zweite. Beide Ergänzungen bleiben als gesonderte amtliche Fassungen zum Vergleich verlinkt; sie ersetzen den Grundtext nicht. Die erste Ergänzung vom 22. Juni 1992 wird in der zweiten erwähnt, liegt hier aber nicht als eigenständig geprüftes Original vor. Keine Aussage zur heutigen Geltung."
     },
     {
       "id": "landesbehoerde-sh-bs40616",
