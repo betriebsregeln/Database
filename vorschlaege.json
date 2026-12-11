@@ -2556,6 +2556,358 @@
           }
         ]
       }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs40291",
+      "art": "stelle",
+      "stellen_id": "bs40291",
+      "titel": "Schulamt Neumünster · Schulamt",
+      "fundstellen": [
+        "https://www.neumuenster.de/gesellschaft-soziales/schulen-sport-2/schulamt",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40291.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Schulamt als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Schulamt",
+            "fundstelle": "https://www.neumuenster.de/gesellschaft-soziales/schulen-sport-2/schulamt",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Schulamt geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4387",
+      "art": "stelle",
+      "stellen_id": "bs4387",
+      "titel": "Amtsgericht Ahrensburg · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4387.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4388",
+      "art": "stelle",
+      "stellen_id": "bs4388",
+      "titel": "Amtsgericht Bad Segeberg · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4388.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4389",
+      "art": "stelle",
+      "stellen_id": "bs4389",
+      "titel": "Amtsgericht Eckernförde · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4389.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4390",
+      "art": "stelle",
+      "stellen_id": "bs4390",
+      "titel": "Amtsgericht Elmshorn · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4390.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4391",
+      "art": "stelle",
+      "stellen_id": "bs4391",
+      "titel": "Amtsgericht Eutin · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4391.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4392",
+      "art": "stelle",
+      "stellen_id": "bs4392",
+      "titel": "Amtsgericht Flensburg · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4392.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4393",
+      "art": "stelle",
+      "stellen_id": "bs4393",
+      "titel": "Amtsgericht Husum · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4393.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4394",
+      "art": "stelle",
+      "stellen_id": "bs4394",
+      "titel": "Amtsgericht Itzehoe · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4394.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4395",
+      "art": "stelle",
+      "stellen_id": "bs4395",
+      "titel": "Amtsgericht Kiel · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4395.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4396",
+      "art": "stelle",
+      "stellen_id": "bs4396",
+      "titel": "Amtsgericht Lübeck · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4396.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4397",
+      "art": "stelle",
+      "stellen_id": "bs4397",
+      "titel": "Amtsgericht Meldorf · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4397.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4398",
+      "art": "stelle",
+      "stellen_id": "bs4398",
+      "titel": "Amtsgericht Neumünster · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4398.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4399",
+      "art": "stelle",
+      "stellen_id": "bs4399",
+      "titel": "Amtsgericht Niebüll · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4399.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4400",
+      "art": "stelle",
+      "stellen_id": "bs4400",
+      "titel": "Amtsgericht Norderstedt · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4400.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "landesbehoerde-sh-fachtyp-bs4402",
+      "art": "stelle",
+      "stellen_id": "bs4402",
+      "titel": "Amtsgericht Pinneberg · Amtsgericht",
+      "fundstellen": [
+        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4402.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
+          }
+        ]
+      }
     }
   ]
 }
