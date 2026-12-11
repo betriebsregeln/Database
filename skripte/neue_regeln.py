@@ -12,6 +12,7 @@ import yaml
 
 from datenfelder import (LESEFASSUNG, PRUEFSCHEMA, aussagen, belegpflicht_aktiv,
                          feldbelege_pruefen, feldschema, felder_pruefen, pruefschema_datei)
+from schema_v2 import SCHEMA_V2, format_v2, pruefen_v2, schema_laden
 from stellengeltung import regelgeltung, stellenmodell, weitergeltung
 from gruppengeltung import Gruppennetz, bemerkung_aktiv, gruppenmodell
 
@@ -759,13 +760,14 @@ def scope_migrieren(rows, aliases):
 
 
 
-def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None, *, belegpflicht=False, vorlage=None, bemerkungspflicht=False):
+def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None, *, belegpflicht=False, vorlage=None, bemerkungspflicht=False, ausgelassen=()):
     zu_ergaenzen = zu_ergaenzen or {}
     if felder is None:
         felder = feldschema(pruefschema_datei(root).read_text(encoding="utf-8"))["Stelle"]
     changed = {p for p in git_paths(root, "diff", "--diff-filter=AM", "--name-only",
                                    "--no-renames", "-z", base, "--", "Stellen")
                if ist_stellendatei(p)} | zu_ergaenzen.keys()
+    changed -= set(ausgelassen)
     output, errors = {}, []
     if not changed:
         return output, errors
@@ -1119,6 +1121,15 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     bemerkungspflicht = bemerkung_aktiv(schema)
     if mapping is None:
         mapping = typen_aus_tabelle(doc)
+    v2_path = PurePosixPath(SCHEMA_V2)
+    v2 = (schema_laden(git_blob(root, base, v2_path))
+          if git_paths(root, "ls-tree", "--name-only", "-z", base, "--", SCHEMA_V2) else None)
+    if v2:
+        if git_paths(root, "diff", "--diff-filter=D", "--name-only", "-z", base, "--", SCHEMA_V2):
+            raise Formatfehler(f"{SCHEMA_V2}: aktives Prüfschema darf nicht gelöscht werden.")
+        if git_paths(root, "diff", "--name-only", "-z", base, "--", SCHEMA_V2):
+            schema_laden(lesen(root, v2_path))
+        mapping = {**mapping, **v2.get("typen_ergaenzung", {})}
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
     prior = regel_ordner(git_paths(root, "ls-tree", "-r", "--name-only", "-z", base, "--", *KATEGORIEN))
     changed = set(git_paths(root, "diff", "--name-only", "--no-renames", "-z", base, "--", *KATEGORIEN))
@@ -1132,7 +1143,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
         stellenloeschungen = [p for p in git_paths(root, "diff", "--diff-filter=D", "--name-only",
                                "--no-renames", "-z", base, "--", "Stellen") if ist_stellendatei(p)]
     stellenpfade = [p for p in git_paths(root, "diff", "--name-only", "--no-renames",
-                   "-z", base, "--", "Stellen") if ist_stellendatei(p)] if stellenaktiv else []
+                   "-z", base, "--", "Stellen") if ist_stellendatei(p)] if stellenaktiv or v2 else []
     stellen = stellen_index(root) if changed or gruppenpfade or stellenloeschungen or stellenpfade else {}
     gruppe_meta = {}
     if gruppenaktiv and (changed or gruppenpfade or stellenloeschungen):
@@ -1160,6 +1171,45 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     aliases = None
     result, errors, candidates = {}, [], []
     references = defaultdict(set)
+    places_v2 = set()
+    v2_defaults_changed = set()
+    live_ids = defaultdict(int)
+    for folder in folders:
+        live_ids[folder.name] += 1
+
+    def v2_stelle_ok(sid):
+        return valid_stelle(sid)
+
+    def v2_regel_ok(rid):
+        return live_ids[rid] == 1
+
+    def altmeta(path):
+        try:
+            return lesen_md(git_blob(root, base, path))[0]
+        except (subprocess.CalledProcessError, Formatfehler, yaml.YAMLError):
+            return {}
+
+    if v2:
+        for path in stellenpfade:
+            if not (root / path).is_file():
+                continue
+            try:
+                meta = lesen_md(lesen(root, path))[0]
+                old = altmeta(path)
+                if format_v2(meta, "stelle"):
+                    if meta.get("stellen_id") != path.stem:
+                        raise Formatfehler("stellen_id muss zum Dateinamen passen.")
+                    pruefen_v2(meta, old, "stelle", v2, mapping, url_ok=ist_beleg_url,
+                               stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok)
+                    places_v2.add(path)
+                    if (meta.get("regeltypen") != old.get("regeltypen")
+                            or old.get("geltung_auch_fuer")):
+                        v2_defaults_changed.add(path.stem)
+                elif not old or format_v2(old, "stelle"):
+                    raise Formatfehler("Neue oder bereits umgestellte Stellen brauchen das neue Datenformat.")
+            except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
+                errors.append(f"{path}: {ex}")
+
     for folder, members in sorted(folders.items()):
         is_new = folder not in prior
         if not is_new and not (changed & (members | prior[folder])):
@@ -1168,6 +1218,35 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
             if len(owners[regel_id_schluessel(folder.name)]) > 1:
                 matches = ", ".join(str(p) for p in sorted(owners[regel_id_schluessel(folder.name)]))
                 raise Formatfehler(f"dokument_id {folder.name} ist doppelt: {matches}.")
+            if v2:
+                md, js = (folder / f"dokument.{ext}" for ext in ("md", "json"))
+                if md not in members:
+                    raise Formatfehler("dokument.md fehlt.")
+                meta, marker = lesen_md(lesen(root, md))
+                old = altmeta(md)
+                if format_v2(meta, "regel"):
+                    if meta.get("dokument_id") != folder.name:
+                        raise Formatfehler("dokument_id muss zum Ordnernamen passen.")
+                    pruefen_v2(meta, old, "regel", v2, mapping, url_ok=ist_beleg_url,
+                               stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok, read_stelle=read_stelle)
+                    pdfs = [meta.get("volltext.link_zum_dokument_im_repo"),
+                            *(a.get("link_zum_dokument_im_repo") for a in meta.get("anlagen", []))]
+                    for pdf in filter(None, pdfs):
+                        if folder / "dokumente" / pdf not in members:
+                            raise Formatfehler(f"PDF-Kopie dokumente/{pdf} fehlt im Regelordner.")
+                    art = mapping[meta["regeltyp"]]
+                    if KATEGORIEN[folder.parts[0]] != art:
+                        raise Formatfehler("Regeltyp passt nicht zur Ablage.")
+                    previous = json_lesen(git_blob(root, base, js)) if js in prior.get(folder, ()) else None
+                    existing = json_lesen(lesen(root, js)) if js in members else None
+                    expected = json_erzeugen({**meta, "art": art}, body_markdown(marker), folder,
+                                             members, previous, prior.get(folder, ()))
+                    if existing is not None and existing not in (previous, expected) and not generated_ok:
+                        raise Formatfehler("Nur dokument.md bearbeiten. JSON wird automatisch erzeugt.")
+                    json_datei(result, js, existing, expected)
+                    continue
+                if is_new or format_v2(old, "regel"):
+                    raise Formatfehler("Neue oder bereits umgestellte Regeln brauchen das neue Datenformat.")
             if is_new:
                 result.update(neue_dateien(root, folder, members, mapping, generated_ok, stellen,
                                            generated_from, kanonisch=gruppenaktiv or stellenaktiv, stellenaktiv=stellenaktiv))
@@ -1278,11 +1357,48 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
             inferred[targets[0]].setdefault(typ, proof)
     if not errors:
         errors.extend(fehlende_stellen_pruefen(root, base, folders))
+    if v2:
+        deleted_new = {p.stem for p in stellenpfade if not valid_stelle(p.stem)}
+        if v2_defaults_changed or deleted_new:
+            # Betroffene unveränderte Regeln dürfen durch Änderungen an Stellen
+            # keine ungültigen Referenzen oder entfallenen Ausnahmen bekommen.
+            impact = v2_defaults_changed | deleted_new
+            for folder, members in folders.items():
+                path = folder / "dokument.md"
+                if path not in members or path in changed:
+                    continue
+                try:
+                    raw = lesen(root, path)
+                    marker = FRONTMATTER.fullmatch(raw)
+                    if not marker or not any(re.search(rf"(?<![\w]){sid}(?![\w])", marker[1]) for sid in impact):
+                        continue
+                    meta = lesen_md(raw)[0]
+                    if format_v2(meta, "regel"):
+                        pruefen_v2(meta, meta, "regel", v2, mapping, url_ok=ist_beleg_url,
+                                   stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok, read_stelle=read_stelle)
+                except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
+                    errors.append(f"{path}: {ex}")
+        if deleted_new:
+            for sid, paths in stellen.items():
+                if len(paths) != 1 or paths[0] in places_v2:
+                    continue
+                body = lesen(root, paths[0])
+                if "gilt_auch_fuer" not in body or not any(x in body for x in deleted_new):
+                    continue
+                try:
+                    place = read_stelle(sid)
+                    if format_v2(place, "stelle"):
+                        pruefen_v2(place, place, "stelle", v2, mapping, url_ok=ist_beleg_url,
+                                   stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok)
+                except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
+                    errors.append(f"{paths[0]}: {ex}")
     if stellenaktiv:
         affected_defaults = set()
         deleted_ids = set()
         for path in stellenpfade:
             try:
+                if path in places_v2:
+                    continue
                 if not (root / path).is_file():
                     if not valid_stelle(path.stem):
                         deleted_ids.add(path.stem)
@@ -1328,7 +1444,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     if not errors:
         updates, place_errors = stellen_aenderungen(root, base, inferred, schema["Stelle"],
             belegpflicht=belegpflicht, vorlage=trusted_generated_head or generated_from,
-            bemerkungspflicht=bemerkungspflicht)
+            bemerkungspflicht=bemerkungspflicht, ausgelassen=places_v2)
         result.update(updates)
         errors.extend(place_errors)
     errors.extend(gruppen_aenderungen_pruefen(root, base, schema.get("Gruppe"), belegpflicht=belegpflicht,

@@ -1,0 +1,67 @@
+import unittest
+from pathlib import Path
+
+from schema_v2 import pruefen_v2, schema_laden
+
+URL="https://example.org/beleg"
+BELEG={"fundstelle":URL,"abrufdatum":"2020-01-01","bemerkung":"Fund in § 1."}
+
+class NeueForm(unittest.TestCase):
+    def setUp(self):
+        self.schema=schema_laden((Path(__file__).resolve().parents[1]/"PRUEFSCHEMA-V2.json").read_text())
+        self.stelle={"stellen_id":"bs1","name":"Stelle","name.fundstelle":URL,
+                     "name.abrufdatum":"2020-01-01","name.bemerkung":"Behördenprofil.",
+                     "regeltypen":[{"regeltyp":"dienstvereinbarung",**BELEG,
+                                    "gilt_auch_fuer":[{"stellen_id":"bs2",**BELEG}]}]}
+        self.rule={"dokument_id":"r1","regeltyp":"dienstvereinbarung","titel":"Regel",
+                   "gilt_fuer":[{"stellen_id":"bs1",**BELEG}],
+                   "gilt_nicht_fuer":[{"stellen_id":"bs2",**BELEG}]}
+        for field in ("titel","regeltyp"):
+            self.rule.update({field+"."+k:v for k,v in BELEG.items()})
+
+    def pruefe(self, data, typ, alt=None):
+        pruefen_v2(data, alt or {}, typ, self.schema, {"dienstvereinbarung":"vereinbarung"},
+                   url_ok=lambda u:u.startswith("https://"), stelle_ok={"bs1","bs2"}.__contains__,
+                   regel_ok={"r1","r2"}.__contains__, read_stelle=lambda x:self.stelle)
+
+    def test_stelle_und_regel_mit_ausnahme(self):
+        self.pruefe(self.stelle,"stelle")
+        self.pruefe(self.rule,"regel")
+
+    def test_unbekannte_tiefe_felder(self):
+        self.stelle["regeltypen"][0]["gilt_auch_fuer"][0]["quelle_alt"]=URL
+        with self.assertRaisesRegex(ValueError,"nicht im Prüfschema"):
+            self.pruefe(self.stelle,"stelle")
+
+    def test_neuer_beleg_ohne_datum(self):
+        del self.stelle["regeltypen"][0]["gilt_auch_fuer"][0]["abrufdatum"]
+        with self.assertRaisesRegex(ValueError,"Abrufdatum"):
+            self.pruefe(self.stelle,"stelle")
+
+    def test_altbeleg_ohne_datum(self):
+        del self.rule["titel.abrufdatum"]
+        self.pruefe(self.rule,"regel",{"titelquelle":{"url":URL}})
+
+    def test_ausnahme_ohne_weitergeltung(self):
+        self.stelle["regeltypen"][0]["gilt_auch_fuer"]=[]
+        with self.assertRaisesRegex(ValueError,"sonst erfasste"):
+            self.pruefe(self.rule,"regel")
+
+    def test_title_only_not_automatically_valid(self):
+        del self.rule["gilt_fuer"]
+        del self.rule["gilt_nicht_fuer"]
+        self.pruefe(self.rule,"regel")
+
+    def test_copy_path_is_not_a_filename(self):
+        self.rule["volltext.link_zum_dokument_im_repo"]="../archiv/original.pdf"
+        with self.assertRaisesRegex(ValueError,"kein Pfad"):
+            self.pruefe(self.rule,"regel")
+
+    def test_transkribierte_anlage_braucht_beleg(self):
+        self.rule["anlagen"]=[{"bezeichnung":"Anlage 1","transkriptionsstatus":"vollstaendig"}]
+        with self.assertRaisesRegex(ValueError,"Fundstelle"):
+            self.pruefe(self.rule,"regel")
+
+
+if __name__=="__main__":
+    unittest.main()
