@@ -2,32 +2,18 @@
   "schema_version": 1,
   "metadaten": {
     "dokument_id": "r1710",
-    "art": "vereinbarung",
     "titel": "Ergänzungsvereinbarung zu BACom II Fachverfahren „DigiBau mit DigEPlan\"",
-    "sprache": "de",
-    "haupttext_status": "nur_original",
-    "bereitgestellt_von": 3989,
-    "titelquelle": {
-      "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
-      "art": "namensliste",
-      "stelle": "Behörde für Wissenschaft, Forschung und Gleichstellung",
-      "fragdenstaat_id": 3989,
-      "stand": "2026-12-08",
-      "listenposition": 41,
-      "bezeichnung": "Ergänzungsvereinbarung zu BACom II Fachverfahren „DigiBau mit DigEPlan\""
-    },
-    "heutige_geltung": "ungeprüft",
+    "titel.fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
+    "titel.bemerkung": "Titelnachweis aus der vorhandenen Quelle.",
     "regeltyp": "hamburger_regelung_paragraf_93",
-    "regeltyp_sicherheit": "unsicher",
-    "online_recherche_am": "2026-12-08",
-    "quellenkandidaten": [
-      {
-        "titel": "Vereinbarung nach § 93 HmbPersVG zur Ergänzung der Vereinbarung nach § 94 HmbPersVG (a.F.) für den laufenden Betrieb von BACom II sowie die Einführung und den laufenden Betrieb von BACom II Fachverfahren vom 26.10.2005",
-        "url": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-ergaenzung-der-vereinbarung-nach-94-hmbpersvg-a-f-fu-10-2005"
-      }
-    ],
-    "hinweis_zur_quelle": "BACom II mit amtlicher Benennung vereinheitlichen; Zuordnung der ausdrücklich genannten DigiBau/DigEPlan-Fassung prüfen.",
-    "original": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-ergaenzung-der-vereinbarung-nach-94-hmbpersvg-a-f-fu-10-2005"
+    "regeltyp.fundstelle": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-ergaenzung-der-vereinbarung-nach-94-hmbpersvg-a-f-fu-10-2005",
+    "regeltyp.abrufdatum": "2026-12-11",
+    "regeltyp.bemerkung": "Das Hamburger Transparenzportal weist diese Fassung als Vereinbarung nach § 93 HmbPersVG aus.",
+    "volltext.transkriptionsstatus": "nicht_transkribiert",
+    "volltext.fundstelle": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-zur-ergaenzung-der-vereinbarung-nach-94-hmbpersvg-a-f-fu-10-2005",
+    "volltext.abrufdatum": "2026-12-11",
+    "volltext.bemerkung": "Im Bestand verlinktes Original der erfassten Fassung.",
+    "art": "vereinbarung"
   },
   "text_markdown": "",
   "bilder": []

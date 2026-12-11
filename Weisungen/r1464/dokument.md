@@ -1,21 +1,21 @@
 ---
 dokument_id: r1464
-website_dokument_id: ba-berufsausbildungsbeihilfe-fachliche-weisungen-56-sgb-iii-ba030710
-art: weisung
 titel: Berufsausbildungsbeihilfe – Fachliche Weisungen § 56 SGB III
-sprache: de
-haupttext_status: nur_original
-bereitgestellt_von: 250
-gilt_fuer:
-- fragdenstaat_id: 250
-  begruendung: Die Bundesagentur für Arbeit veröffentlicht diese fachliche Weisung in ihrer amtlichen Sammlung.
-  fundstelle: https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbiii-arbeitsfoerderung
-  hinweis: Die Zuordnung bezeichnet die herausgebende Stelle. Adressatenkreis und heutige Geltung sind nicht pauschal geprüft.
-heutige_geltung: ungeprüft
-original: https://www.arbeitsagentur.de/datei/fw-sgb-iii-56_ba030710.pdf
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-themen:
+titel.fundstelle: https://www.arbeitsagentur.de/datei/fw-sgb-iii-56_ba030710.pdf
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+regeltyp: fachliche_weisung
+regeltyp.fundstelle: https://www.arbeitsagentur.de/datei/fw-sgb-iii-56_ba030710.pdf
+regeltyp.abrufdatum: '2026-12-08'
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
+bereitgestellt_von: bs158
+bereitgestellt_von.fundstelle: https://www.arbeitsagentur.de/datei/fw-sgb-iii-56_ba030710.pdf
+bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
+volltext.transkriptionsstatus: nicht_transkribiert
+volltext.fundstelle: https://www.arbeitsagentur.de/datei/fw-sgb-iii-56_ba030710.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+verwandte_themen:
 - aus-weiterbildung
 - arbeitsfoerderung
 ---
