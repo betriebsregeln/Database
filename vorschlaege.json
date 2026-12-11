@@ -1246,6 +1246,20 @@
         "https://github.com/betriebsregeln/Database/blob/main/Stellen/42001-42400/bs42033.md"
       ],
       "abrufdatum": "2026-12-11"
+    },
+    {
+      "id": "alt-r148",
+      "art": "regel",
+      "dokument_id": "r148",
+      "titel": "IA Dienstvereinbarung zur Regelung des Stellenbesetzungsverfahrens",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-regelung-des-stellenbesetzungsverfahrens/1175118/anhang/07-1-2_geschwaerzt.pdf",
+        "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-regelung-des-stellenbesetzungsverfahrens/#nachricht-1175118",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r148/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das geschwärzte Original bezeichnet IA 7.1.2 auf Seite 1 ausdrücklich als Dienstvereinbarung zwischen Präsidium und Personalrat des BIBB, Stand 31.01.2020. Nr. 5.1 auf Seite 5 nennt das Inkrafttreten mit Unterzeichnung und den Ersatz der Fassung vom 01.07.2015. Das BIBB hat diese Fassung in seiner Antwort als aktuell geltend übersandt. Keine Geltung außerhalb des BIBB abgeleitet."
     }
   ]
 }
