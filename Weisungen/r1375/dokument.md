@@ -17,4 +17,9 @@ volltext.abrufdatum: '2026-12-08'
 volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 verwandte_themen:
 - grundsicherung
+inkrafttreten: '2026-01-23'
+inkrafttreten.fundstelle: https://www.arbeitsagentur.de/datei/vermittlungsbudget_ba056012.pdf#page=1
+inkrafttreten.abrufdatum: '2026-12-11'
+inkrafttreten.bemerkung: 'Deckblatt, Seite 1: Geltungsbeginn laut Original 23.01.2026. Das Datum bezieht sich auf diese Fassung,
+  nicht auf ihre heutige Geltung.'
 ---

@@ -18,4 +18,9 @@ volltext.abrufdatum: '2026-12-08'
 volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 verwandte_themen:
 - grundsicherung
+inkrafttreten: '2026-06-02'
+inkrafttreten.fundstelle: https://www.arbeitsagentur.de/datei/fw-sgb-ii-16-mat_ba035035.pdf#page=1
+inkrafttreten.abrufdatum: '2026-12-11'
+inkrafttreten.bemerkung: 'Deckblatt, Seite 1: Geltungsbeginn laut Original 02.06.2026. Das Datum bezieht sich auf diese Fassung,
+  nicht auf ihre heutige Geltung.'
 ---

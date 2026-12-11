@@ -46,4 +46,13 @@ volltext.transkriptionsstatus: nicht_transkribiert
 volltext.fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/b085f248-4ff1-48bb-8c20-b3bb28fb6f77/Akte__102.70-10.0068.pdf
 volltext.abrufdatum: '2026-12-08'
 volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+unterzeichnet_am: '2022-02-04'
+unterzeichnet_am.fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/b085f248-4ff1-48bb-8c20-b3bb28fb6f77/Akte__102.70-10.0068.pdf#page=9
+unterzeichnet_am.abrufdatum: '2026-12-11'
+unterzeichnet_am.bemerkung: Datumszeile im Unterschriftsabschnitt auf PDF-Seite 9.
+inkrafttreten: '2022-01-01'
+inkrafttreten.fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/b085f248-4ff1-48bb-8c20-b3bb28fb6f77/Akte__102.70-10.0068.pdf#page=8
+inkrafttreten.abrufdatum: '2026-12-11'
+inkrafttreten.bemerkung: Der Abschnitt zum Inkrafttreten nennt ausdrücklich den 1. Januar 2022. Das ist nicht das spätere
+  Unterzeichnungsdatum.
 ---

@@ -18,4 +18,13 @@ volltext.transkriptionsstatus: nicht_transkribiert
 volltext.fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/3ec76778-d8ba-49bb-ba00-7469f97a0c73/Akte__102.70-10.0072.pdf
 volltext.abrufdatum: '2026-12-08'
 volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+unterzeichnet_am: '2021-09-22'
+unterzeichnet_am.fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/3ec76778-d8ba-49bb-ba00-7469f97a0c73/Akte__102.70-10.0072.pdf#page=8
+unterzeichnet_am.abrufdatum: '2026-12-11'
+unterzeichnet_am.bemerkung: Datumszeile im Unterschriftsabschnitt auf PDF-Seite 8.
+inkrafttreten: '2021-09-22'
+inkrafttreten.fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/3ec76778-d8ba-49bb-ba00-7469f97a0c73/Akte__102.70-10.0072.pdf#page=8
+inkrafttreten.abrufdatum: '2026-12-11'
+inkrafttreten.bemerkung: Die Schlussbestimmung auf PDF-Seite 8 ordnet sofortige Wirkung an; das Datum folgt aus der Unterzeichnung
+  auf Seite 8.
 ---
