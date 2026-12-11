@@ -3,10 +3,11 @@ import argparse
 import json
 import re
 import subprocess
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date
+from html import unescape
 from pathlib import Path, PurePosixPath
-from urllib.parse import urlsplit
+from urllib.parse import parse_qsl, urlsplit
 
 import yaml
 
@@ -148,6 +149,48 @@ def ist_beleg_url(wert):
                     and (parts.port is None or 1 <= parts.port <= 65535))
     except ValueError:
         return False
+
+
+TRACKING_URL = re.compile(r"""https?://[^\s<>"'`\[\]{}]+""", re.IGNORECASE)
+CLICK_TRACKER = {"gclid", "dclid", "fbclid", "msclkid", "gbraid", "wbraid", "ttclid", "twclid", "yclid"}
+
+
+def tracking_links(text):
+    """Erfasst HTTP(S)-Links in YAML und Markdown einschließlich HTML-Entities."""
+    for zeile, line in enumerate(text.splitlines(), 1):
+        for match in TRACKING_URL.finditer(unescape(line)):
+            url = match[0].rstrip(".,;:!?")
+            # Markdown umschließt Links häufig mit Klammern; URL-interne Paare bleiben erhalten.
+            while url.endswith(")") and url.count(")") > url.count("("):
+                url = url[:-1]
+            try:
+                keys = {key.lower() for key, _ in parse_qsl(urlsplit(url).query, keep_blank_values=True)}
+            except ValueError:
+                continue  # Ungültige Beleg-URLs meldet die separate Formatprüfung.
+            tracker = sorted(key for key in keys if key.startswith("utm_") or key in CLICK_TRACKER)
+            if tracker:
+                yield zeile, url, tracker
+
+
+def tracking_links_pruefen(root, base, paths):
+    for path in sorted(paths):
+        try:
+            aktuell = lesen(root, path)
+        except FileNotFoundError:
+            continue
+        try:
+            vorher = git_blob(root, base, path)
+        except subprocess.CalledProcessError:
+            vorher = ""
+        bestand = Counter(url for _, url, _ in tracking_links(vorher))
+        for zeile, url, tracker in tracking_links(aktuell):
+            if bestand[url]:
+                bestand[url] -= 1
+            else:
+                raise Formatfehler(
+                    f"{path}:{zeile}: Tracking-Parameter ({', '.join(tracker)}) aus dem Link entfernen; "
+                    "fachlich nötige Parameter (z. B. page) beibehalten."
+                )
 
 
 def kanonischer_beleg(meta, *feldpfade):
@@ -1186,6 +1229,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                                "--no-renames", "-z", base, "--", "Stellen") if ist_stellendatei(p)]
     stellenpfade = [p for p in git_paths(root, "diff", "--name-only", "--no-renames",
                    "-z", base, "--", "Stellen") if ist_stellendatei(p)] if stellenaktiv or v2 else []
+    regel_markdown = {p for members in regel_ordner(changed).values() for p in members if p.suffix == ".md"}
+    tracking_links_pruefen(root, base, regel_markdown | set(stellenpfade))
     stellen = stellen_index(root) if changed or gruppenpfade or stellenloeschungen or stellenpfade else {}
     gruppe_meta = {}
     if gruppenaktiv and (changed or gruppenpfade or stellenloeschungen):
