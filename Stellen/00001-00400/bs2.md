@@ -22,5 +22,5 @@ fragdenstaat:
   - https://fragdenstaat.de/api/v1/law/125/
 regeltypen_unbelegt:
   - regeltyp: hausanordnung
-    bemerkung: FragDenStaat führt das BMLEH als übergeordnete Stelle. Hausanordnungen dieser Stelle sind damit nicht belegt.
+    bemerkung: Hausanordnungen gelten im Ministerium, dem die Stelle untersteht, deshalb ist die Wahrscheinlichkeit hoch, dass sie hier auch gelten.
 ---
