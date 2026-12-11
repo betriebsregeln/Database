@@ -65,6 +65,19 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "PDF-Seite 1 des geschwärzt veröffentlichten Originals nennt Titel, Regeltyp und HAW Hamburg als Dienststelle. Der Bezug auf ältere Vorschriften belegt keine heutige Geltung."
+    },
+    {
+      "id": "alt-r1289",
+      "art": "regel",
+      "dokument_id": "r1289",
+      "titel": "Dienstvereinbarung zur Vorgehensweise bei vermuteter Suchtmittelgefährdung oder Suchtmittelabhängigkeit",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dv-umgang-sucht.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1289/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt und Unterschriftsseite des geschwärzt veröffentlichten Originals belegen Titel, Regeltyp und Stand: Version 1.3, unterzeichnet am 24.03.2017. Die Fundstelle öffnet die FragDenStaat-Anhangsvorschau. Keine Aussage zur heutigen Geltung."
     }
   ]
 }
