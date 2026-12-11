@@ -2,84 +2,6 @@
   "schema_version": 1,
   "vorschlaege": [
     {
-      "id": "alt-r1748",
-      "art": "regel",
-      "dokument_id": "r1748",
-      "titel": "Vereinbarung zur Neuregelung der Gleitzeit",
-      "regeltyp": "hamburger_regelung_paragraf_93",
-      "fundstellen": [
-        "https://personalrat-bsb.hamburg.de/wp-content/uploads/sites/228/2015/12/Vereinbarung-zur-Neurregelung-der-Gleitzeit.pdf#page=1",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1748/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Das Original nennt die Gleitzeitvereinbarung und § 94 HmbPersVG a. F. als historische Rechtsgrundlage. Einordnung in die Hamburger Regelungen wie bei anderen historischen Fassungen; keine Aussage zur Geltung heute."
-    },
-    {
-      "id": "alt-r4",
-      "art": "regel",
-      "dokument_id": "r4",
-      "titel": "Dienstvereinbarung Flexible Arbeit im BMBF",
-      "regeltyp": "dienstvereinbarung",
-      "fundstellen": [
-        "https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/1131044/anhang/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r4/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Das öffentlich freigegebene, geschwärzte Original belegt auf dem Deckblatt den Titel, den Regeltyp und die erste geänderte Fassung vom 12.09.2024. Das Datum der ersten Vereinbarung ist der 23.11.2023. Kein Schluss auf heutige Geltung oder spätere Ressortzuschnitte."
-    },
-    {
-      "id": "alt-r11",
-      "art": "regel",
-      "dokument_id": "r11",
-      "titel": "Dienstvereinbarung über den Einsatz und die Nutzung von Informations- und Kommunikationstechnik im BMBF (DV-IKT)",
-      "regeltyp": "dienstvereinbarung",
-      "fundstellen": [
-        "https://fragdenstaat.de/dokumente/243561-dv-ikt_geschwaerzt/?page=1",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r11/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "PDF-Seite 1 des geschwärzt veröffentlichten Originals nennt den vollständigen Titel und den Regeltyp. § 1 nennt die Beschäftigten des damaligen BMBF; keine Weitergeltung nach einer Ressortänderung oder heutige Geltung abgeleitet."
-    },
-    {
-      "id": "alt-r12",
-      "art": "regel",
-      "dokument_id": "r12",
-      "titel": "Dienstvereinbarung über die Beurteilung der Mitarbeiterinnen und Mitarbeiter des Bundesministeriums für Forschung, Technologie und Raumfahrt (DV Beurteilung)",
-      "regeltyp": "dienstvereinbarung",
-      "fundstellen": [
-        "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbeurteilungmitanlagen_geschwaerzt.pdf",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r12/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Das Deckblatt des geschwärzt veröffentlichten Originals nennt den vollständigen Titel, den Regeltyp und die beiden Vertragsseiten. Keine heutige Geltung abgeleitet."
-    },
-    {
-      "id": "alt-r76",
-      "art": "regel",
-      "dokument_id": "r76",
-      "titel": "Dienstvereinbarung zum Umgang mit Hitze am Arbeitsplatz an der Hochschule für Angewandte Wissenschaften Hamburg – HAW Hamburg",
-      "regeltyp": "dienstvereinbarung",
-      "fundstellen": [
-        "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r76/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "PDF-Seite 1 des geschwärzt veröffentlichten Originals nennt Titel, Regeltyp und HAW Hamburg als Dienststelle. Der Bezug auf ältere Vorschriften belegt keine heutige Geltung."
-    },
-    {
-      "id": "alt-r1289",
-      "art": "regel",
-      "dokument_id": "r1289",
-      "titel": "Dienstvereinbarung zur Vorgehensweise bei vermuteter Suchtmittelgefährdung oder Suchtmittelabhängigkeit",
-      "regeltyp": "dienstvereinbarung",
-      "fundstellen": [
-        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dv-umgang-sucht.pdf",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1289/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Deckblatt und Unterschriftsseite des geschwärzt veröffentlichten Originals belegen Titel, Regeltyp und Stand: Version 1.3, unterzeichnet am 24.03.2017. Die Fundstelle öffnet die FragDenStaat-Anhangsvorschau. Keine Aussage zur heutigen Geltung."
-    },
-    {
       "id": "alt-r1723",
       "art": "regel",
       "dokument_id": "r1723",
@@ -93,19 +15,6 @@
       "bemerkung": "Das Deckblatt belegt Titel und Regeltyp; die Änderungsvereinbarung ist auf PDF-Seite 6 auf den 15.06.2018 datiert. Sie ermächtigt zur separaten Veröffentlichung einer Neufassung; diese Neufassung ist bereits r1722 und nicht mit der Änderungsvereinbarung gleichzusetzen. Keine heutige Geltung abgeleitet."
     },
     {
-      "id": "alt-r1737",
-      "art": "regel",
-      "dokument_id": "r1737",
-      "titel": "Vereinbarung nach § 93 Hamburgisches Personalvertretungsgesetz (HmbPersVG) über die Einführung und Nutzung des integrierten Personalmanagementverfahrens (KoPers)",
-      "regeltyp": "hamburger_regelung_paragraf_93",
-      "fundstellen": [
-        "https://suche.transparenz.hamburg.de/dataset/vereinbarung-ueber-die-einfuehrung-und-nutzung-des-integrierten-neuen-personalmanagemen-04-2018",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1737/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Vorgeschlagen ist ausdrücklich die belegte Fassung vom 09.04.2018 (PDF-Seiten 1 und 7). § 9 nennt den 31.12.2018 als frühesten Kündigungstermin, nicht als Ablaufdatum. Der zweite Quellenkandidat im Archiv ist eine eigenständige Fassung vom 09.03.2020. Der undatierte Listentitel allein unterscheidet beide nicht; bitte die Fassung bei der Übernahme prüfen."
-    },
-    {
       "id": "alt-r1762",
       "art": "regel",
       "dokument_id": "r1762",
@@ -117,32 +26,6 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Die amtliche Fassung bezeichnet das Dokument auf Seite 1 als zweite Ergänzung nach § 93 HmbPersVG. Auf Seite 3 endet die Ergänzung mit Abschluss der einschlägigen Lehrgänge aus 2016, nicht an einem kalendarischen Stichtag; die Grundvereinbarung bleibt unberührt. Der amtliche Scan trägt 28.08.2015, der Archiveintrag und der DGB-Dateiname nennen 16.09.2015. Kein einheitliches Unterzeichnungsdatum vorgeschlagen."
-    },
-    {
-      "id": "alt-r1752",
-      "art": "regel",
-      "dokument_id": "r1752",
-      "titel": "Vereinbarung nach § 93 des Hamburgischen Personalvertretungsgesetzes (HmbPersVG) zur Regelung des betrieblichen Eingliederungsmanagements (BEM)",
-      "regeltyp": "hamburger_regelung_paragraf_93",
-      "fundstellen": [
-        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/__93-Vereinbarung_BEM__Gesamtfassung.pdf#page=2",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1752/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Die Vertragspartei dbb hamburg stellt diese Fassung als PDF bereit. Der ähnlich benannte Link im dbb-Verzeichnis führt zu einer älteren Fassung. Auf PDF-Seite 2 steht der vollständige Titel. PDF-Seite 12 belegt die Unterzeichnung am 30.06.2025 und das Inkrafttreten am 01.08.2025. § 6 behält eine gesonderte Vereinbarung über BEM-Software vor. Nicht mit der älteren BEM-Fassung verwechseln; keine Aussage zur heutigen Geltung."
-    },
-    {
-      "id": "alt-r1763",
-      "art": "regel",
-      "dokument_id": "r1763",
-      "titel": "Vereinbarung nach § 93 des Hamburgischen Personalvertretungsgesetzes zur Erprobung eines 360°-Feedbacks",
-      "regeltyp": "hamburger_regelung_paragraf_93",
-      "fundstellen": [
-        "https://suche.transparenz.hamburg.de/dataset/vereinbarung-zur-erprobung-eines-360feedbacks-vom-29-5-2018",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1763/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Das Deckblatt des amtlichen Scans bestätigt Titel und § 93 HmbPersVG. Das Original und der amtliche Katalog belegen für diese Fassung den 29.05.2018; im Archiveintrag steht 20.05.2018. § 7 auf PDF-Seite 6 nennt das Inkrafttreten mit Unterzeichnung und das Ende nach Erprobung und Evaluation, spätestens am 31.12.2019. Keine Aussage zu einer Anschlussvereinbarung."
     },
     {
       "id": "alt-r1728",
@@ -215,20 +98,6 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Gemeinsame Vorlage für die PROKURA-Grundvereinbarung r1731 vom 01.08.1991 und ihre zweite und dritte Ergänzung. Das Original der zweiten Ergänzung (r1729, 12.12.1994, PDF-S. 1/3) nennt die Grundvereinbarung; die dritte (r1728, 14.03.1995, PDF-S. 1–3) nennt zusätzlich die zweite. Die beiden Ergänzungen sind separat verlinkt, nicht als Ersatz und nicht als eigenständige Wiederaufnahme vorgeschlagen. Die erste Ergänzung ist in diesem Vorschlag nicht neu belegt. Keine Aussage zur heutigen Geltung."
-    },
-    {
-      "id": "alt-r1760-buchhalterqualifizierung-mit-ergaenzung",
-      "art": "regel",
-      "dokument_id": "r1760",
-      "titel": "Vereinbarung über das Auswahlverfahren und die Einführung eines Qualifizierungslehrgangs „Hamburger Bilanzbuchhalterin/Hamburger Bilanzbuchhalter“ und „Hamburger Finanzbuchhalterin/Hamburger Finanzbuchhalter“",
-      "regeltyp": "hamburger_regelung_paragraf_93",
-      "fundstellen": [
-        "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-2-ergaenzung-buchhalterqualifizierung",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1760/dokument.md",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1762/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ziel ist die Grundvereinbarung vom 25.07.2011 (r1760). Die amtlich veröffentlichte zweite Ergänzung (Archiv r1762) nennt die Grundvereinbarung auf PDF-S. 3 ausdrücklich mit Titel, Datum und § 94 HmbPersVG a. F. und lässt sie im Übrigen unberührt. Die Fundstelle ist der Originaltext der Ergänzung und nur ein indirekter Beleg für die Grundvereinbarung, kein Volltext von r1760. Für die Ergänzung widersprechen sich das Datum im amtlichen Scan und in der Titelliste; kein neues Datum und keine heutige Geltung übernommen."
     }
   ]
 }
