@@ -298,7 +298,19 @@
             "bezeichnung": "text",
             "fundstelle": "url",
             "abrufdatum": "datum",
-            "bemerkung": "text"
+            "bemerkung": "text",
+            "zugeordnet_zu": {
+              "typ": "liste",
+              "eintrag": {
+                "typ": "objekt",
+                "felder": {
+                  "stellen_id": "stellenid",
+                  "fundstelle": "url",
+                  "abrufdatum": "datum",
+                  "bemerkung": "text"
+                }
+              }
+            }
           }
         }
       }

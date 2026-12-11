@@ -1503,7 +1503,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 if len(paths) != 1 or paths[0] in places_v2:
                     continue
                 body = lesen(root, paths[0])
-                if "gilt_auch_fuer" not in body or not any(x in body for x in deleted_new):
+                if not any(k in body for k in ("gilt_auch_fuer", "zugeordnet_zu")) or not any(x in body for x in deleted_new):
                     continue
                 try:
                     place = read_stelle(sid)

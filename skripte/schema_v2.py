@@ -208,6 +208,14 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
             if not row.get("abrufdatum"):
                 raise ValueError(f"{p}: Abrufdatum für Stellenart fehlt.")
             belegt(row, p)
+            for ref, q in eintraege(row, "zugeordnet_zu", "stellen_id", p + ".zugeordnet_zu"):
+                if not ref.get("abrufdatum"):
+                    raise ValueError(f"{q}: Abrufdatum für Zuordnung fehlt.")
+                belegt(ref, q)
+                if ref["stellen_id"] == meta["stellen_id"]:
+                    raise ValueError(f"{q}: Eine Stelle kann sich nicht selbst zugeordnet sein.")
+                if not stelle_ok(ref["stellen_id"]):
+                    raise ValueError(f"{q}: Stelle {ref['stellen_id']} fehlt oder ist nicht eindeutig.")
         for row,p in eintraege(meta,"regeltypen","regeltyp","regeltypen"):
             belegt(row,p)
             targets, selections = set(), set()

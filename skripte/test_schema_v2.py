@@ -265,6 +265,34 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
                 pruefen_v2(self.holder, self.holder, "stelle", self.schema, self.mapping, **self.opts)
             self.row[field] = value
 
+    def test_organisatorische_zuordnung_hat_eigenen_beleg_und_interne_ziel_id(self):
+        def check():
+            pruefen_v2(self.place, self.place, "stelle", self.schema, self.mapping, **self.opts)
+        self.typ["bezeichnung"] = "Untere Landesbehörde"
+        ref = {"stellen_id": "bs1", **BELEG}
+        self.typ["zugeordnet_zu"] = [ref]
+        check()
+        for field in ("fundstelle", "abrufdatum", "bemerkung"):
+            v = ref.pop(field)
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "zugeordnet_zu"):
+                check()
+            ref[field] = v
+        for bad in ("bs2", "bs999"):
+            ref["stellen_id"] = bad
+            with self.subTest(id=bad), self.assertRaisesRegex(ValueError, "zugeordnet_zu"):
+                check()
+        ref["stellen_id"] = "bs1"
+        self.typ["zugeordnet_zu"].append(dict(ref))
+        with self.assertRaisesRegex(ValueError, "doppelt"):
+            check()
+
+    def test_organisatorische_zuordnung_erzeugt_keine_regelgeltung(self):
+        self.holder["ist_eine"] = [{**self.typ, "zugeordnet_zu":[{"stellen_id":"bs2", **BELEG}]}]
+        self.holder["regeltypen"] = []
+        self.rule["gilt_nicht_fuer"] = [{"stellen_id":"bs2", **BELEG}]
+        with self.assertRaisesRegex(ValueError, "nur weitere"):
+            pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+
 
 if __name__=="__main__":
     unittest.main()
