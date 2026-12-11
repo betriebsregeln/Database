@@ -98,6 +98,145 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Gemeinsame Vorlage für die PROKURA-Grundvereinbarung r1731 vom 01.08.1991 und ihre zweite und dritte Ergänzung. Das Original der zweiten Ergänzung (r1729, 12.12.1994, PDF-S. 1/3) nennt die Grundvereinbarung; die dritte (r1728, 14.03.1995, PDF-S. 1–3) nennt zusätzlich die zweite. Die beiden Ergänzungen sind separat verlinkt, nicht als Ersatz und nicht als eigenständige Wiederaufnahme vorgeschlagen. Die erste Ergänzung ist in diesem Vorschlag nicht neu belegt. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r13",
+      "art": "regel",
+      "dokument_id": "r13",
+      "titel": "Dienstvereinbarung zum Betrieblichen Eingliederungsmanagement im BMBF (DV BEM)",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbem_geschwaerzt.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r13/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "§ 1 auf PDF-Seite 1 nennt alle Beschäftigten des damaligen BMBF. Das heutige BMFTR (bs66) hat die Fassung über FragDenStaat herausgegeben; die Übermittlung belegt nicht automatisch eine Geltung im heutigen Ressort. § 9 nennt sofortiges Inkrafttreten, aber das Datumsfeld des Originals ist geschwärzt. Kein Datum, keine heutige Geltung ergänzt."
+    },
+    {
+      "id": "alt-r45",
+      "art": "regel",
+      "dokument_id": "r45",
+      "titel": "Hausanordnung Nr. 03/2017: Verfahren bei Anfragen durch Dritte zur Erlangung von Umweltinformationen",
+      "regeltyp": "hausanordnung",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r45/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "PDF-Seite 1 nennt Nummer, Titel, Ausfertigungsdatum 13.07.2017 und die Mitarbeiterinnen und Mitarbeiter des Umweltbundesamts (bs636). Seite 14 sieht Inkrafttreten mit Veröffentlichung vor und ersetzt die Hausanordnung 06/2005; das Datum der Veröffentlichung geht daraus nicht hervor. Die Anlage ist die Ablaufgrafik auf Seite 15. Heutige Geltung offen."
+    },
+    {
+      "id": "alt-r48",
+      "art": "regel",
+      "dokument_id": "r48",
+      "titel": "Dienstvereinbarung Mobbing am Arbeitsplatz",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-mobbing.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r48/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das herausgebende NRW-Umweltministerium (bs1218) ist im Original als damaliges Ministerium für Klimaschutz, Umwelt, Landwirtschaft, Natur- und Verbraucherschutz bezeichnet. § 1 nennt dessen Beschäftigte und nachgeordnete Dienststellen; keine heutige Ressort- oder Einzelstellenzuordnung daraus abgeleitet. § 9 nennt den 01.07.2011 als Inkrafttreten. Die Anlage beginnt auf PDF-Seite 7."
+    },
+    {
+      "id": "alt-r49",
+      "art": "regel",
+      "dokument_id": "r49",
+      "titel": "Vereinbarung über ein behördliches Eingliederungsmanagement im Ministerium für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz des Landes Nordrhein-Westfalen",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r49/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Eigenes BEM-Dokument des damaligen NRW-Umweltministeriums und seines Personalrats unter Beteiligung der Schwerbehindertenvertretung (PDF-Seiten 1 und 5); übermittelt vom heutigen NRW-Umweltministerium (bs1218). Seite 5 nennt Inkrafttreten mit Unterzeichnung, ohne lesbares Datum. Nicht mit BEM anderer Behörden oder einer späteren Fassung vermischt."
+    },
+    {
+      "id": "alt-r1724",
+      "art": "regel",
+      "dokument_id": "r1724",
+      "titel": "Prozessvereinbarung zur Einführung eines ergebnis- und ressourcenverbrauchsorientierten Haushalts- und Rechnungswesens",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Doppik_Einfuehrung.pdf#page=1",
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/SAP_RVP_ERP_2015.pdf#page=9",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1724/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "PDF-Seite 1 belegt die Hamburger Prozessvereinbarung nach § 94 HmbPersVG a. F. zur Einführung des Neuen Haushaltswesens. § 10 der separaten SAP-Vereinbarung (PDF-Seite 9) nennt diese Vorgängerregel mit Stand 09.11.2009 und unterscheidet die Aufhebung von einer begrenzten Fortwirkung bei Vorhaltung der betroffenen Verfahren. Kein eigenständiges heutiges Gültigkeitsdatum abgeleitet."
+    },
+    {
+      "id": "alt-r1725",
+      "art": "regel",
+      "dokument_id": "r1725",
+      "titel": "Vereinbarung nach § 94 HmbPersVG über den Einsatz von SAP als Verfahren zur integrierten Ressourcensteuerung",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/SAP_R_3_Dauereinsatz.pdf#page=1",
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/SAP_RVP_ERP_2015.pdf#page=9",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1725/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Vorgeschlagen ist der SAP-Dauereinsatz vom 15.11.2005. Der neue Vertrag nennt diese Fassung auf PDF-Seite 9 ausdrücklich und knüpft die Ablösung an die Außerbetriebnahme der früheren Verfahren. Nicht mit der früheren Prozessvereinbarung zur Einführung oder der späteren SNH-Vereinbarung gleichsetzen. Der Archiveintrag selbst nennt kein Datum."
+    },
+    {
+      "id": "alt-r1727",
+      "art": "regel",
+      "dokument_id": "r1727",
+      "titel": "Vereinbarung nach § 94 HmbPersVG über Einführung von Kosten- und Leistungsrechnung",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/KLR_Einfuehrung.pdf#page=1",
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/SAP_RVP_ERP_2015.pdf#page=9",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1727/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Die dbb-Fassung trägt im Seitenfuß den Stand 11.03.2003; die SAP-Vereinbarung nennt auf PDF-Seite 9 genau diese Fassung. Der älter bezeichnete Verweis im SAP-Einführungsdokument nennt 11.03.1997. Die Fassungen nicht vermischen; kein aus dem Seitenfuß abgeleitetes Unterzeichnungsdatum."
+    },
+    {
+      "id": "alt-r1732",
+      "art": "regel",
+      "dokument_id": "r1732",
+      "titel": "Vereinbarung nach § 93 HmbPersVG über den Einsatz eines Verfahrens zur integrierten Ressourcensteuerung unter Nutzung von SAP",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/SAP_RVP_ERP_2015.pdf#page=1",
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/SAP_RVP_ERP_2015.pdf#page=9",
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/SAP_R_3_Berechtigungskonzept.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1726/dokument.md",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1732/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Die eigenständige SNH-Vereinbarung gilt laut § 10 ab 01.01.2015. Auf PDF-Seite 9 benennt sie den Vorgänger für SAP-Dauereinsatz (r1725), die Prozessvereinbarung zum Haushaltswesen (r1724), die Vergabe von SAP-Zugriffsrechten (r1726) und die Kosten- und Leistungsrechnung (r1727). Die Ablösung und Fortgeltung sind unterschiedlich geregelt; kein pauschales Gültigkeitsende für die Vorgänger erfassen."
+    },
+    {
+      "id": "alt-r1750",
+      "art": "regel",
+      "dokument_id": "r1750",
+      "titel": "Vereinbarung nach § 94 HmbPersVG zur betrieblichen Gesundheitsförderung in der hamburgischen Verwaltung",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Gefaehrdungsbeurteilung.pdf#page=1",
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/BEM.pdf#page=2",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1751/dokument.md",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1750/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Gemeinsame Vorlage für die Grund- und Prozessvereinbarung r1750 und ihre Regelung zur Gefährdungsbeurteilung vom 25.09.2014 (r1751). Die Ergänzung nennt im Haupttext die Grundvereinbarung vom 17.07.2008; die BEM-Präambel nennt dasselbe Datum. In der alten Liste steht dagegen 17.08.2008. Der Volltext der Grundvereinbarung ist noch nicht vorliegend; der PDF-Link öffnet die Ergänzung, nicht das Hauptdokument."
+    },
+    {
+      "id": "alt-r1765",
+      "art": "regel",
+      "dokument_id": "r1765",
+      "titel": "Vereinbarung einer Allgemeinen Verwaltungsvorschrift über Maßnahmen zur Korruptionsbekämpfung (insbesondere Korruptionsprävention) nach § 94 Hamburgisches Personalvertretungsgesetz",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Anti-Korruptionsrichtlinie.pdf#page=1",
+        "https://www.uni-hamburg.de/uhh/organisation/stabsstellen/korruptionsbekaempfung.html",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1765/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Die gemeinsame Vereinbarung von Senat und Spitzenorganisationen ist auf der ersten Seite von der dahinter abgedruckten Verwaltungsvorschrift zu unterscheiden. Die Universität Hamburg benennt die Vereinbarung vom 30.08.2001 eindeutig. Nicht mit einzelnen Dienstanweisungen zur Umsetzung gleichsetzen; keine heutige Geltung unterstellt."
     }
   ]
 }
