@@ -143,6 +143,45 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das Deckblatt des amtlichen Scans bestätigt Titel und § 93 HmbPersVG. Das Original und der amtliche Katalog belegen für diese Fassung den 29.05.2018; im Archiveintrag steht 20.05.2018. § 7 auf PDF-Seite 6 nennt das Inkrafttreten mit Unterzeichnung und das Ende nach Erprobung und Evaluation, spätestens am 31.12.2019. Keine Aussage zu einer Anschlussvereinbarung."
+    },
+    {
+      "id": "alt-r1728",
+      "art": "regel",
+      "dokument_id": "r1728",
+      "titel": "3. Ergänzungsvereinbarung zur Vereinbarung nach § 94 HmbPersVG über die Einführung einer bildschirmunterstützten IuK-Anwendung im Rahmen des automatisierten Verfahrens für das Anordnungs-, Kassen- und Rechnungswesen der Freien und Hansestadt Hamburg (Projekt Kassen- und Rechnungswesen-Automation – PROKURA)",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_3._Ergaenzung.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1728/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "PDF-Seite 1 bezeichnet das Original als dritte PROKURA-Ergänzung nach § 94 HmbPersVG a. F. PDF-Seite 3 nennt den 14.03.1995; der Text bezieht sich ausdrücklich auf die zweite Ergänzung vom 12.12.1994. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1729",
+      "art": "regel",
+      "dokument_id": "r1729",
+      "titel": "2. Ergänzungsvereinbarung zur Vereinbarung nach § 94 HmbPersVG über die Einführung einer bildschirmunterstützten IuK-Anwendung im Rahmen des automatisierten Verfahrens für das Anordnungs-, Kassen- und Rechnungswesen der Freien und Hansestadt Hamburg (PROKURA)",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_2._Ergaenzung.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1729/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "PDF-Seite 1 bestätigt die zweite Ergänzung nach § 94 HmbPersVG a. F.; PDF-Seite 3 nennt den 12.12.1994. Die Regelung zur Kosten- und Leistungsrechnung ist Teil dieser Änderung und kein Nachweis für eine separat gelistete Vereinbarung. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1731",
+      "art": "regel",
+      "dokument_id": "r1731",
+      "titel": "Vereinbarung nach § 94 HmbPersVG über die Einführung einer bildschirmunterstützten IuK-Anwendung im Rahmen des automatisierten Verfahrens für das Anordnungs-, Kassen- und Rechnungswesen der Freien und Hansestadt Hamburg",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_Einfuehrung_1991.pdf#page=2",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1731/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Die Bekanntmachung auf PDF-Seite 1 nennt PROKURA ausdrücklich, der Vereinbarungstext beginnt auf Seite 2 und trägt auf Seite 12 das Datum 01.08.1991. Das ist die Grundvereinbarung nach § 94 HmbPersVG a. F., keine der späteren Ergänzungen. Keine Aussage zur heutigen Geltung."
     }
   ]
 }
