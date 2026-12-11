@@ -733,6 +733,20 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das Deckblatt der Bundesagentur bezeichnet die Fassung mit Stand 28.04.2023 ausdrücklich als Fachliche Weisungen. Der Stand ist kein Inkrafttretensdatum. Aus der Veröffentlichung folgt weder eine heutige Geltung noch eine Zuordnung zu einzelnen Stellen."
+    },
+    {
+      "id": "alt-r1746",
+      "art": "regel",
+      "dokument_id": "r1746",
+      "titel": "Vereinbarung nach § 94 Hamburgisches Personalvertretungsgesetz (HmbPersVG) über das Verfahren zur Bewertung von Dienstposten für Beamtinnen und Beamte",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Dienstpostenbewertung_bis_2004.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1746/dokument.md",
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Dienstpostenbewertung_-_Zustaendigkeitswechsel.pdf#page=5"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das wiedergefundene Original belegt Titel und § 94 HmbPersVG a. F. auf Seite 1 und das Abschlussdatum 06.01.2003 auf Seite 4. § 8 der Nachfolgevereinbarung nennt das Außerkrafttreten zum 01.01.2019 ausdrücklich auch für die zuletzt geänderte Fassung. Vorschlag als historische Regel, nicht als heute geltend."
     }
   ]
 }
