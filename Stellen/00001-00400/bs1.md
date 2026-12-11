@@ -20,4 +20,7 @@ fragdenstaat:
   - https://fragdenstaat.de/api/v1/law/4/
   - https://fragdenstaat.de/api/v1/law/3/
   - https://fragdenstaat.de/api/v1/law/125/
+regeltypen_unbelegt:
+  - regeltyp: hausanordnung
+    bemerkung: Hausanordnungen gelten im Ministerium, dem die Stelle untersteht, deshalb ist die Wahrscheinlichkeit hoch, dass sie hier auch gelten.
 ---
