@@ -1,18 +1,23 @@
 ---
-stellen_id: "bs2"
-fragdenstaat_id: 3
-name: "Absatzförderungsfonds der deutschen Land- und Ernährungswirtschaft - Absatzfonds"
-zustaendigkeit: "Bund"
-wikidata_id: null
-zuordnung: "kein_p6744_treffer"
-zuletzt_abgeglichen: "2026-12-08"
-hat_regeltypen:
-- regeltyp: tarifvertrag
-  regeltyp_sicherheit: unsicher
-  quelle: null
-namenslisten:
-  tarifvertraege:
-    regeltypen:
-    - tarifvertrag
-    nachweise: {}
+stellen_id: bs2
+name: Absatzförderungsfonds der deutschen Land- und Ernährungswirtschaft - Absatzfonds
+name.fundstelle: https://fragdenstaat.de/behoerde/3/absatzforderungsfonds-der-deutschen-land-und-ernahrungswirtschaft-absatzfonds/
+name.abrufdatum: '2026-12-11'
+name.bemerkung: Name laut FragDenStaat-Behördenprofil.
+fragdenstaat:
+  id: 3
+  name: Absatzförderungsfonds der deutschen Land- und Ernährungswirtschaft - Absatzfonds
+  letzter_abgleich: '2026-12-11'
+  jurisdiction:
+    id: 1
+    name: Bund
+  url: http://www.absatzfonds.de
+  parent: https://fragdenstaat.de/api/v1/publicbody/90/
+  laws:
+  - https://fragdenstaat.de/api/v1/law/2/
+  - https://fragdenstaat.de/api/v1/law/1/
+  - https://fragdenstaat.de/api/v1/law/175/
+  - https://fragdenstaat.de/api/v1/law/4/
+  - https://fragdenstaat.de/api/v1/law/3/
+  - https://fragdenstaat.de/api/v1/law/125/
 ---
