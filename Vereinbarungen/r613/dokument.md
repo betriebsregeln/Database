@@ -1,26 +1,15 @@
 ---
-dokument_id: "r613"
-website_dokument_id: "dienstvereinbarung-75-6-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung Konflikt"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarung-75/"
-  art: "namensliste"
-  stelle: "Umweltbundesamt"
-  fragdenstaat_id: 875
+dokument_id: r613
+titel: Dienstvereinbarung Konflikt
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-75/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-75/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 875
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarung-75/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
-anfragen:
-  - url: "https://fragdenstaat.de/anfrage/dienstvereinbarung-konflikt/"
-    gestellt_am: "2026-12-05"
-    ziele:
-      - ziel: "hauptdokument"
-        ergebnis: "offen"
+- stellen_id: bs636
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-75/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

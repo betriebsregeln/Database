@@ -1,20 +1,15 @@
 ---
-dokument_id: "r374"
-website_dokument_id: "dienstvereinbarungen-60-32-v"
-art: "vereinbarung"
-titel: "Rahmendienstvereinbarung zwischen Bundesministerium für Wirtschaft und Hauptpersonalrat für das Ideenmanagement"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-60/"
-  art: "namensliste"
-  stelle: "Bundesnetzagentur"
-  fragdenstaat_id: 99
+dokument_id: r374
+titel: Rahmendienstvereinbarung zwischen Bundesministerium für Wirtschaft und Hauptpersonalrat für das Ideenmanagement
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-60/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: rahmendienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-60/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 99
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-60/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs75
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-60/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

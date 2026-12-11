@@ -1,31 +1,32 @@
 ---
 dokument_id: r6
-website_dokument_id: fds-public-namelist-bmas-fortbildung
-art: vereinbarung
 titel: Dienstvereinbarung zur Fortbildung
-sprache: de
-haupttext_status: transkribiert
-bereitgestellt_von: 88
-gilt_fuer:
-  - fragdenstaat_id: 88
-    fundstelle: § 1
-    begruendung: Die Dienstvereinbarung nennt grundsätzlich alle Beschäftigten des BMAS; § 1 nennt Ausnahmen.
-fassung: Fassung vom 11. Oktober 2018
-heutige_geltung: ungeprüft
-original: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-anlagen: []
-transkription:
-  hinweis: Lesefassung der Vereinbarung vom 11. Oktober 2018. Inhaltsverzeichnis und Unterschriftsblöcke sind nicht übernommen. Die heutige Geltung ist nicht geprüft.
-freigabequelle: https://fragdenstaat.de/anfrage/interne-weisungen-dokumente-zum-umgang-mit-rassismus-110/
-unterzeichnet_am: '2018-10-11'
-inkrafttreten: '2018-10-12'
-fundstelle_inkrafttreten: § 24 und Unterzeichnungsdatum auf PDF-Seite 19
+titel.fundstelle: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 regeltyp: dienstvereinbarung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
+regeltyp.fundstelle: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs65
+  fundstelle: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
+  abrufdatum: '2026-12-08'
+  bemerkung: § 1 Die Dienstvereinbarung nennt grundsätzlich alle Beschäftigten des BMAS; § 1 nennt Ausnahmen.
+bereitgestellt_von: bs65
+bereitgestellt_von.fundstelle: https://fragdenstaat.de/anfrage/interne-weisungen-dokumente-zum-umgang-mit-rassismus-110/
+bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
+sprache: de
+sprache.fundstelle: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
+sprache.abrufdatum: '2026-12-08'
+sprache.bemerkung: Sprache des vorhandenen Markdown-Volltexts laut Bestand.
+inkrafttreten: '2018-10-12'
+inkrafttreten.fundstelle: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
+inkrafttreten.abrufdatum: '2026-12-08'
+inkrafttreten.bemerkung: 'Dokumentstelle laut Bestandsnachweis: § 24 und Unterzeichnungsdatum auf PDF-Seite 19'
+volltext.transkriptionsstatus: vollstaendig
+volltext.fundstelle: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 ---
 
 <!-- Original: Seite 1 von 19 -->

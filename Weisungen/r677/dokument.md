@@ -1,24 +1,15 @@
 ---
-dokument_id: "r677"
-website_dokument_id: "fds-public-landtag-nrw-aga-2017"
-art: "weisung"
-titel: "Allgemeine Geschäftsanweisung für die Verwaltung des Landtags Nordrhein-Westfalen (AGA - LT NRW)"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstanweisungen-allgemeine-dienstanweisung/"
-  art: "behoerdenauskunft"
-  stelle: "Landtag NRW"
-  fragdenstaat_id: 3779
-gilt_fuer:
-  - fragdenstaat_id: 3779
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstanweisungen-allgemeine-dienstanweisung/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+dokument_id: r677
+titel: Allgemeine Geschäftsanweisung für die Verwaltung des Landtags Nordrhein-Westfalen (AGA - LT NRW)
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstanweisungen-allgemeine-dienstanweisung/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
 regeltyp: geschaeftsanweisung
-regeltyp_sicherheit: sicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/anfrage/dienstanweisungen-allgemeine-dienstanweisung/
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstanweisungen-allgemeine-dienstanweisung/
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs1934
+  fundstelle: https://fragdenstaat.de/anfrage/dienstanweisungen-allgemeine-dienstanweisung/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

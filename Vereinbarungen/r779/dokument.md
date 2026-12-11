@@ -1,20 +1,15 @@
 ---
-dokument_id: "r779"
-website_dokument_id: "namen-dienstvereinbarungen-polizei-hamburg-7-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über die Grundsätze der Dienstpostenbewertung für den Polizeivollzug (ProBest) vom 19.07.2017"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-polizei-hamburg/"
-  art: "namensliste"
-  stelle: "Polizei Hamburg"
-  fragdenstaat_id: 4023
+dokument_id: r779
+titel: Dienstvereinbarung über die Grundsätze der Dienstpostenbewertung für den Polizeivollzug (ProBest) vom 19.07.2017
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-polizei-hamburg/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-polizei-hamburg/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 4023
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-polizei-hamburg/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs2170
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-polizei-hamburg/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

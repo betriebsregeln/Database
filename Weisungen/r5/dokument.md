@@ -1,37 +1,32 @@
 ---
 dokument_id: r5
-website_dokument_id: fds-public-bverwg-ki-2026
-art: weisung
 titel: Dienstanweisung für die dienstliche Nutzung von KI-Systemen im Bundesverwaltungsgericht
-sprache: de
-haupttext_status: transkribiert
-bereitgestellt_von: 137
-gilt_fuer:
-  - fragdenstaat_id: 137
-    fundstelle: Ziffer 2 Abs. 1
-    begruendung: Die Dienstanweisung gilt für alle Angehörigen des Bundesverwaltungsgerichts.
-fassung: Juli 2026
-heutige_geltung: ungeprüft
-original: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-anlagen: []
-transkription:
-  hinweis: Transkription der veröffentlichten, geschwärzten Fassung. Seiten- und Zeilenlayout wurden angepasst. Das Logo und der geschwärzte Unterschriftsblock sind nicht übernommen.
-freigabequelle: https://fragdenstaat.de/anfrage/dienstanweisung-fuer-die-dienstliche-nutzung-von-ki-systemen/
-inkrafttreten: '2026-07-15'
-fundstelle_inkrafttreten: Ziffer 9
-anfragen:
-  - url: https://fragdenstaat.de/anfrage/dienstanweisung-fuer-die-dienstliche-nutzung-von-ki-systemen/
-    geprueft_am: '2026-12-08'
-    fundstelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
-    ziele:
-      - ziel: hauptdokument
-        ergebnis: geliefert
+titel.fundstelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 regeltyp: dienstanweisung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
+regeltyp.fundstelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs107
+  fundstelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
+  abrufdatum: '2026-12-08'
+  bemerkung: Ziffer 2 Abs. 1 Die Dienstanweisung gilt für alle Angehörigen des Bundesverwaltungsgerichts.
+bereitgestellt_von: bs107
+bereitgestellt_von.fundstelle: https://fragdenstaat.de/anfrage/dienstanweisung-fuer-die-dienstliche-nutzung-von-ki-systemen/
+bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
+sprache: de
+sprache.fundstelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
+sprache.abrufdatum: '2026-12-08'
+sprache.bemerkung: Sprache des vorhandenen Markdown-Volltexts laut Bestand.
+inkrafttreten: '2026-07-15'
+inkrafttreten.fundstelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
+inkrafttreten.abrufdatum: '2026-12-08'
+inkrafttreten.bemerkung: 'Dokumentstelle laut Bestandsnachweis: Ziffer 9'
+volltext.transkriptionsstatus: vollstaendig
+volltext.fundstelle: https://fragdenstaat.de/dokumente/278191-2026-07-14-dienstanweisung-fuer-die-dienstliche-nutzung-von_geschwaerzt/?page=1
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 ---
 
 <!-- Original: Seite 1 von 5 -->

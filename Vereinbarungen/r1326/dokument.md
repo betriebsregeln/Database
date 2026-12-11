@@ -1,31 +1,28 @@
 ---
 dokument_id: r1326
-website_dokument_id: fds-public-uhh-fort-und-weiterbildung
-art: vereinbarung
 titel: Dienstvereinbarung zur Fort- und Weiterbildung der Beschäftigten des Technischen-, Bibliotheks- und Verwaltungspersonals
-sprache: de
-haupttext_status: transkribiert
-gilt_fuer:
-  - fragdenstaat_id: 4020
-    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-    fundstelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
-    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
-heutige_geltung: ungeprüft
-original: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-fassung: 09.02.2016
-freigabequelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/
-transkription:
-  hinweis: Transkription der geschwärzten Fassung. Logo, Siegel, wiederkehrende Kopfzeilen und Unterschriftsblöcke sind weggelassen; Zeilenumbrüche wurden angepasst. Fußnote 1 und das im Text genannte Antragsformular fehlen in der Vorlage. Die heutige Geltung wurde nicht geprüft.
-anlagen:
-  - nummer: '1'
-    name: Antrag auf Genehmigung einer Fortbildung/Weiterbildung
-    status: fehlt
+titel.fundstelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 regeltyp: dienstvereinbarung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs2167
+  fundstelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
+  bemerkung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet. Genauer Geltungsbereich
+    und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+sprache: de
+sprache.fundstelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
+sprache.abrufdatum: '2026-12-08'
+sprache.bemerkung: Sprache des vorhandenen Markdown-Volltexts laut Bestand.
+volltext.transkriptionsstatus: vollstaendig
+volltext.fundstelle: https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+anlagen:
+- bezeichnung: 'Anlage 1: Antrag auf Genehmigung einer Fortbildung/Weiterbildung'
+  transkriptionsstatus: nicht_transkribiert
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-uni-hamburg/1091429/anhang/dienstvereinbarung-fort-weiterbildung-tvp.pdf)

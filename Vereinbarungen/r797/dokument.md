@@ -1,20 +1,15 @@
 ---
-dokument_id: "r797"
-website_dokument_id: "namen-dienstvereinbarungen-polizei-hamburg-25-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über Mehrarbeit, Schiebedienste und Rufbereitschaften bei der Kriminalpolizei"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-polizei-hamburg/"
-  art: "namensliste"
-  stelle: "Polizei Hamburg"
-  fragdenstaat_id: 4023
+dokument_id: r797
+titel: Dienstvereinbarung über Mehrarbeit, Schiebedienste und Rufbereitschaften bei der Kriminalpolizei
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-polizei-hamburg/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-polizei-hamburg/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 4023
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-polizei-hamburg/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs2170
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-polizei-hamburg/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

@@ -1,20 +1,16 @@
 ---
-dokument_id: "r485"
-website_dokument_id: "dienstvereinbarungen-78-5-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über den Einsatz des elektronischen Personalverwaltungssystems PVSplus bei der Bundesanstalt für Arbeitsschutz und Arbeitsmedizin (DV PVSplus)"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/"
-  art: "namensliste"
-  stelle: "Bundesanstalt für Arbeitsschutz und Arbeitsmedizin"
-  fragdenstaat_id: 283
+dokument_id: r485
+titel: Dienstvereinbarung über den Einsatz des elektronischen Personalverwaltungssystems PVSplus bei der Bundesanstalt für
+  Arbeitsschutz und Arbeitsmedizin (DV PVSplus)
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 283
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs188
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

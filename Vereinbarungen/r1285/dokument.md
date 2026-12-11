@@ -1,35 +1,32 @@
 ---
 dokument_id: r1285
-website_dokument_id: fds-public-bmas-ki-suche
-art: vereinbarung
 titel: Dienstvereinbarung zur KI-Suche
-sprache: de
-haupttext_status: transkribiert
-gilt_fuer:
-  - fragdenstaat_id: 88
-    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-    fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf
-    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
-heutige_geltung: ungeprüft
-original: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-fassung: 2.0 vom 18. Dezember 2025
-freigabequelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/
-transkription:
-  hinweis: Lesefassung der Version 2.0 vom 18. Dezember 2025 einschließlich Anlage 1. Logos und Unterschriftsblöcke sind nicht übernommen. Schwärzungen der Anlage bleiben erhalten. Die heutige Geltung wurde nicht geprüft.
-anlagen:
-  - nummer: '1'
-    name: Auflistung der Zugriffsberechtigten auf die personenbezogenen Protokoll- und Systemdaten und Verfahrensverantwortliche für die KI-Suche gemäß § 2 Abs. 1 und § 7 Abs. 6
-    quelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf
-    abrufdatum: '2026-12-08'
-    art: lesetext
-    status: transkribiert
-    fundstelle: PDF-Seite 14
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 regeltyp: dienstvereinbarung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs65
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf
+  bemerkung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet. Genauer Geltungsbereich
+    und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+sprache: de
+sprache.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf
+sprache.abrufdatum: '2026-12-08'
+sprache.bemerkung: Sprache des vorhandenen Markdown-Volltexts laut Bestand.
+volltext.transkriptionsstatus: vollstaendig
+volltext.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+anlagen:
+- bezeichnung: 'Anlage 1: Auflistung der Zugriffsberechtigten auf die personenbezogenen Protokoll- und Systemdaten und Verfahrensverantwortliche
+    für die KI-Suche gemäß § 2 Abs. 1 und § 7 Abs. 6'
+  transkriptionsstatus: vollstaendig
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf
+  abrufdatum: '2026-12-08'
+  bemerkung: Im Bestand als Transkription geführt.
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/anfrage/dienstvereinbarung-80/1160189/anhang/dienstvereinbarungzurki-suche.pdf)

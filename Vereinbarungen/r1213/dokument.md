@@ -1,28 +1,17 @@
 ---
-dokument_id: "r1213"
-website_dokument_id: "ifg-anfrage-rahmen-und-einzelrahmendienstvereinbarungen-1-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über mobiles Arbeiten im Ministerium für Wirtschaft, Arbeit und Tourismus"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/ifg-anfrage-rahmen-und-einzelrahmendienstvereinbarungen/"
-  art: "namensliste"
-  stelle: "Ministerium für Wirtschaft, Arbeit und Tourismus Baden-Württemberg"
-  fragdenstaat_id: 15163
+dokument_id: r1213
+titel: Dienstvereinbarung über mobiles Arbeiten im Ministerium für Wirtschaft, Arbeit und Tourismus
+titel.fundstelle: https://fragdenstaat.de/anfrage/ifg-anfrage-rahmen-und-einzelrahmendienstvereinbarungen/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/ifg-anfrage-rahmen-und-einzelrahmendienstvereinbarungen/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 15163
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/ifg-anfrage-rahmen-und-einzelrahmendienstvereinbarungen/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
-anfragen:
-  - url: "https://fragdenstaat.de/anfrage/anfrage-dienstvereinbarungen-ministerium-fuer-wirtschaft-arbeit-und-tourismus-baden-wuerttemberg/"
-    gestellt_am: "2026-01-27"
-    ziele:
-      - ziel: "hauptdokument"
-        ergebnis: "ungeklaert"
-themen:
-  - mobiles-arbeiten
+- stellen_id: bs12111
+  fundstelle: https://fragdenstaat.de/anfrage/ifg-anfrage-rahmen-und-einzelrahmendienstvereinbarungen/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
+verwandte_themen:
+- mobiles-arbeiten
 ---

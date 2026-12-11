@@ -1,27 +1,25 @@
 ---
 dokument_id: r1329
-website_dokument_id: fds-public-namelist-uhh-nichtrauchen
-art: vereinbarung
 titel: Dienstvereinbarung zum Schutz der Nichtraucherinnen und Nichtraucher und zur Förderung des Nichtrauchens
-sprache: de
-haupttext_status: transkribiert
-gilt_fuer:
-  - fragdenstaat_id: 4020
-    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-    fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
-    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
-heutige_geltung: ungeprüft
-original: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-fassung: 18. Dezember 2007
-transkription:
-  hinweis: Transkription der historischen Fassung vom 18. Dezember 2007. Logo, Stempel, Unterschriftsblöcke und wiederkehrende Fußzeilen sind weggelassen; Zeilenumbrüche wurden angepasst. Das Original enthält keine Anlagen. Es gibt eine neuere Fassung von 2018; welche Fassung heute gilt, wurde nicht geprüft.
-anlagen: []
+titel.fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 regeltyp: dienstvereinbarung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
+regeltyp.fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs2167
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
+  bemerkung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet. Genauer Geltungsbereich
+    und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+sprache: de
+sprache.fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
+sprache.abrufdatum: '2026-12-08'
+sprache.bemerkung: Sprache des vorhandenen Markdown-Volltexts laut Bestand.
+volltext.transkriptionsstatus: vollstaendig
+volltext.fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 ---
 
 [Fundstelle anzeigen](https://www.tvpr.uni-hamburg.de/dokumente/dv-nichtraucherschutz.pdf)

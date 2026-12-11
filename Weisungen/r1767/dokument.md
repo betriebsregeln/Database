@@ -1,18 +1,13 @@
 ---
 dokument_id: r1767
 titel: Geschäftsanweisung des JC Halle (Saale) Teilnehmer und Absolventenmanagement (TAM)
+titel.fundstelle: https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
 regeltyp: geschaeftsanweisung
-regeltyp_sicherheit: sicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
 bereitgestellt_von: bs11147
-haupttext_status: nur_titel
-online_recherche_am: '2026-12-08'
-titelquelle:
-  url: https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/
-  art: behoerdenauskunft
-  stelle: Jobcenter Halle (Saale)
-  fragdenstaat_id: 14133
-freigabequelle: https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/
-art: weisung
+bereitgestellt_von.fundstelle: https://fragdenstaat.de/anfrage/ubersichtsliste-der-internen-weisungen/
+bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

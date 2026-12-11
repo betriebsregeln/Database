@@ -1,20 +1,15 @@
 ---
-dokument_id: "r1016"
-website_dokument_id: "dienstvereinbarungen-beim-landtag-von-baden-wuerttemberg-1-1-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über die Arbeitszeit in der Landtagsverwaltung"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-beim-landtag-von-baden-wuerttemberg-1/"
-  art: "namensliste"
-  stelle: "Landtag von Baden-Württemberg"
-  fragdenstaat_id: 8968
+dokument_id: r1016
+titel: Dienstvereinbarung über die Arbeitszeit in der Landtagsverwaltung
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-beim-landtag-von-baden-wuerttemberg-1/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-beim-landtag-von-baden-wuerttemberg-1/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 8968
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-beim-landtag-von-baden-wuerttemberg-1/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs6155
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-beim-landtag-von-baden-wuerttemberg-1/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

@@ -1,20 +1,15 @@
 ---
-dokument_id: "r427"
-website_dokument_id: "namen-dienstvereinbarungen-bundesverwaltungsamt-14-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung Zutrittsregelungen im BVA, Stand Mai 2012"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesverwaltungsamt/"
-  art: "namensliste"
-  stelle: "Bundesverwaltungsamt"
-  fragdenstaat_id: 136
+dokument_id: r427
+titel: Dienstvereinbarung Zutrittsregelungen im BVA, Stand Mai 2012
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesverwaltungsamt/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesverwaltungsamt/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 136
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesverwaltungsamt/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs106
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesverwaltungsamt/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

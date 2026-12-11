@@ -1,20 +1,16 @@
 ---
-dokument_id: "r279"
-website_dokument_id: "dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat-11-v"
-art: "vereinbarung"
-titel: "Rahmendienstvereinbarung über den Umgang mit alkohol-, medikamenten- und drogenbedingten Auffälligkeiten im BMEL und in den Dienststellen des Geschäftsbereichs"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat/"
-  art: "namensliste"
-  stelle: "Bundesministerium für Landwirtschaft, Ernährung und Heimat"
-  fragdenstaat_id: 90
+dokument_id: r279
+titel: Rahmendienstvereinbarung über den Umgang mit alkohol-, medikamenten- und drogenbedingten Auffälligkeiten im BMEL und
+  in den Dienststellen des Geschäftsbereichs
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: rahmendienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 90
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs67
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

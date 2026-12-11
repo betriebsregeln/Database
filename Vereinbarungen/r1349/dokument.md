@@ -1,34 +1,30 @@
 ---
 dokument_id: r1349
-website_dokument_id: fds-public-bmds-ki-pilot
-art: vereinbarung
 titel: Dienstvereinbarung über die Pilotierung der KI-Plattform ITZBund im BMDS
-sprache: de
-haupttext_status: transkribiert
-gilt_fuer:
-  - fragdenstaat_id: 51919
-    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-    fundstelle: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
-    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
-heutige_geltung: ungeprüft
-original: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-transkription:
-  hinweis: Transkription des veröffentlichten, geschwärzten Haupttexts. Seiten- und Zeilenlayout wurden angepasst. Die Unterschriftsblöcke sind nicht übernommen. Die beiden im Text genannten Anlagen sind im verlinkten Original nicht enthalten.
-anlagen:
-  - nummer: ''
-    name: Barrierefreiheitserklärung
-    status: fehlt
-    kennung: benannte-anlage-1
-  - nummer: ''
-    name: Datenschutzkonzept
-    status: fehlt
-    kennung: benannte-anlage-2
+titel.fundstelle: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 regeltyp: dienstvereinbarung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
+regeltyp.fundstelle: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs41873
+  fundstelle: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
+  bemerkung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet. Genauer Geltungsbereich
+    und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+sprache: de
+sprache.fundstelle: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
+sprache.abrufdatum: '2026-12-08'
+sprache.bemerkung: Sprache des vorhandenen Markdown-Volltexts laut Bestand.
+volltext.transkriptionsstatus: vollstaendig
+volltext.fundstelle: https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+anlagen:
+- bezeichnung: Barrierefreiheitserklärung
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: Datenschutzkonzept
+  transkriptionsstatus: nicht_transkribiert
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/dokumente/277363-dvkipitzbmdsgez-alnspr_geschwaerzt/)

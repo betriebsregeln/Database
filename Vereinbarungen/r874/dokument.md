@@ -1,20 +1,15 @@
 ---
-dokument_id: "r874"
-website_dokument_id: "dienstvereinbarungen-105-8-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung zur Nutzung des Zeiterfassungssystems und der Zugangsberechtigung zum Dienstgebäude"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-105/"
-  art: "namensliste"
-  stelle: "Ministerium der Finanzen Sachsen-Anhalt"
-  fragdenstaat_id: 7490
+dokument_id: r874
+titel: Dienstvereinbarung zur Nutzung des Zeiterfassungssystems und der Zugangsberechtigung zum Dienstgebäude
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-105/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-105/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 7490
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-105/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs4710
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-105/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

@@ -1,20 +1,15 @@
 ---
-dokument_id: "r137"
-website_dokument_id: "namen-dienstvereinbarungen-auswaertiges-amt-17-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über die Nutzung der digitalen Telekommunikationsanlage im AA"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-auswaertiges-amt/"
-  art: "namensliste"
-  stelle: "Auswärtiges Amt"
-  fragdenstaat_id: 43
+dokument_id: r137
+titel: Dienstvereinbarung über die Nutzung der digitalen Telekommunikationsanlage im AA
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-auswaertiges-amt/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-auswaertiges-amt/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 43
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-auswaertiges-amt/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs28
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-auswaertiges-amt/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

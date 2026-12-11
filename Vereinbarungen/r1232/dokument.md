@@ -1,20 +1,15 @@
 ---
-dokument_id: "r1232"
-website_dokument_id: "dienstvereinbarungen-informationstechnikzentrum-bund-14-v"
-art: "vereinbarung"
-titel: "Rahmendienstvereinbarung über dienst- bzw. arbeitsrechtliche Bedingungen für digitales Lernen"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-informationstechnikzentrum-bund/"
-  art: "namensliste"
-  stelle: "Informationstechnikzentrum Bund"
-  fragdenstaat_id: 15644
+dokument_id: r1232
+titel: Rahmendienstvereinbarung über dienst- bzw. arbeitsrechtliche Bedingungen für digitales Lernen
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-informationstechnikzentrum-bund/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: rahmendienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-informationstechnikzentrum-bund/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 15644
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-informationstechnikzentrum-bund/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs12584
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-informationstechnikzentrum-bund/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

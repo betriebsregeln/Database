@@ -1,20 +1,15 @@
 ---
-dokument_id: "r492"
-website_dokument_id: "dienstvereinbarungen-78-12-v"
-art: "vereinbarung"
-titel: "Rahmendienstvereinbarung über die Gewährung von Leistungsprämien im Geschäftsbereich des BMAS (RDV Leistungsprämien)"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/"
-  art: "namensliste"
-  stelle: "Bundesanstalt für Arbeitsschutz und Arbeitsmedizin"
-  fragdenstaat_id: 283
+dokument_id: r492
+titel: Rahmendienstvereinbarung über die Gewährung von Leistungsprämien im Geschäftsbereich des BMAS (RDV Leistungsprämien)
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: rahmendienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 283
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs188
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

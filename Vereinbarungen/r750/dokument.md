@@ -1,20 +1,15 @@
 ---
-dokument_id: "r750"
-website_dokument_id: "dienstvereinbarungen-29-9-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung „Nutzung des Forschungsinformationssystems (FIS)“"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-29/"
-  art: "namensliste"
-  stelle: "Universität Hamburg"
-  fragdenstaat_id: 4020
+dokument_id: r750
+titel: Dienstvereinbarung „Nutzung des Forschungsinformationssystems (FIS)“
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-29/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-29/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 4020
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-29/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs2167
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-29/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

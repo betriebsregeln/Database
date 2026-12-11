@@ -1,20 +1,16 @@
 ---
-dokument_id: "r1275"
-website_dokument_id: "dienstanweisungen-423-10"
-art: "weisung"
-titel: "Hausordnung des Ministeriums für Infrastruktur und Digitales für das Dienstgebäude Turmschanzenstraße 30 vom 10. März 2026"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstanweisungen-423/"
-  art: "namensliste"
-  stelle: "Ministerium für Infrastruktur und Digitales Sachsen-Anhalt"
-  fragdenstaat_id: 50015
+dokument_id: r1275
+titel: Hausordnung des Ministeriums für Infrastruktur und Digitales für das Dienstgebäude Turmschanzenstraße 30 vom 10. März
+  2026
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstanweisungen-423/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: hausordnung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstanweisungen-423/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 50015
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstanweisungen-423/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs40255
+  fundstelle: https://fragdenstaat.de/anfrage/dienstanweisungen-423/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

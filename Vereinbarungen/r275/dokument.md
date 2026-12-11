@@ -1,20 +1,16 @@
 ---
-dokument_id: "r275"
-website_dokument_id: "dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat-6-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung zum Einsatz von Managementtools im Bereich Informations- und Kommunikationstechnik (IKT) im Bundesministerium für Ernährung und Landwirtschaft"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat/"
-  art: "namensliste"
-  stelle: "Bundesministerium für Landwirtschaft, Ernährung und Heimat"
-  fragdenstaat_id: 90
+dokument_id: r275
+titel: Dienstvereinbarung zum Einsatz von Managementtools im Bereich Informations- und Kommunikationstechnik (IKT) im Bundesministerium
+  für Ernährung und Landwirtschaft
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 90
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs67
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-fuer-landwirtschaft-ernaehrung-und-heimat/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

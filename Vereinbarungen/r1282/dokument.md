@@ -1,20 +1,15 @@
 ---
-dokument_id: "r1282"
-website_dokument_id: "namen-dienstvereinbarungen-bundesministerium-fuer-digitales-und-staatsmodernisierung-1-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung zur Arbeitszeit"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-digitales-und-staatsmodernisierung/"
-  art: "namensliste"
-  stelle: "Bundesministerium für Digitales und Staatsmodernisierung"
-  fragdenstaat_id: 51919
+dokument_id: r1282
+titel: Dienstvereinbarung zur Arbeitszeit
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-digitales-und-staatsmodernisierung/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-digitales-und-staatsmodernisierung/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 51919
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-digitales-und-staatsmodernisierung/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs41873
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-digitales-und-staatsmodernisierung/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

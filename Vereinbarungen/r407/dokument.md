@@ -1,22 +1,17 @@
 ---
-dokument_id: "r407"
-website_dokument_id: "dienstvereinbarungen-73-11-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung für das Pilotprojekt „Mobiles Arbeiten im Bundessortenamt“"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-73/"
-  art: "namensliste"
-  stelle: "Bundessortenamt"
-  fragdenstaat_id: 124
+dokument_id: r407
+titel: Dienstvereinbarung für das Pilotprojekt „Mobiles Arbeiten im Bundessortenamt“
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-73/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-73/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 124
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-73/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
-themen:
-  - mobiles-arbeiten
+- stellen_id: bs97
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-73/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
+verwandte_themen:
+- mobiles-arbeiten
 ---

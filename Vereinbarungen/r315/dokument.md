@@ -1,24 +1,15 @@
 ---
-dokument_id: "r315"
-website_dokument_id: "dienstvereinbarungen-24-18-v"
-art: "vereinbarung"
-titel: "Rahmendienstvereinbarung zum wertschätzenden Verhalten am Arbeitsplatz"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-24/"
-  art: "namensliste"
-  stelle: "Bundesministerium für Gesundheit"
-  fragdenstaat_id: 92
-gilt_fuer:
-  - fragdenstaat_id: 92
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-24/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+dokument_id: r315
+titel: Rahmendienstvereinbarung zum wertschätzenden Verhalten am Arbeitsplatz
+titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-24/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
 regeltyp: rahmendienstvereinbarung
-regeltyp_sicherheit: sicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-24/
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-24/
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs69
+  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-24/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

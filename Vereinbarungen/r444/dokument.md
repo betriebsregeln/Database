@@ -1,26 +1,15 @@
 ---
-dokument_id: "r444"
-website_dokument_id: "namen-dienstvereinbarungen-6-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung Mobilarbeit"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen/"
-  art: "namensliste"
-  stelle: "Bundesagentur für Arbeit"
-  fragdenstaat_id: 250
+dokument_id: r444
+titel: Dienstvereinbarung Mobilarbeit
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 250
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
-anfragen:
-  - url: "https://fragdenstaat.de/anfrage/dienstvereinbarung-78/"
-    gestellt_am: "2026-08-15"
-    ziele:
-      - ziel: "hauptdokument"
-        ergebnis: "abgelehnt"
+- stellen_id: bs158
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

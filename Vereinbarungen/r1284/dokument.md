@@ -1,30 +1,27 @@
 ---
 dokument_id: r1284
-website_dokument_id: fds-public-bmvg-mobiles-arbeiten-ii
-art: vereinbarung
 titel: Dienstvereinbarung über das mobile Arbeiten II im Bundesministerium der Verteidigung
-sprache: de
-haupttext_status: transkribiert
-gilt_fuer:
-  - fragdenstaat_id: 86
-    begruendung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet.
-    fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
-    hinweis: Genauer Geltungsbereich und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
-heutige_geltung: ungeprüft
-original: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-fassung: Mai 2023
-freigabequelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/
-transkription:
-  hinweis: Transkription der geschwärzten Fassung vom Mai 2023. Logo, Unterschriftsblock und wiederkehrende Kopf- und Fußzeilen sind weggelassen; Zeilenumbrüche wurden für die Darstellung angepasst. Die heutige Geltung ist nicht geprüft.
-anlagen: []
-themen:
-  - mobiles-arbeiten
+titel.fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 regeltyp: dienstvereinbarung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
+regeltyp.bemerkung: Regeltypbeleg aus dem Bestandsdatensatz.
+gilt_fuer:
+- stellen_id: bs63
+  fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
+  bemerkung: Die öffentlich verlinkte Fassung ist im Betriebsregeln-Katalog dieser Stelle zugeordnet. Genauer Geltungsbereich
+    und heutige Geltung werden aus der Katalogzuordnung nicht abgeleitet.
+sprache: de
+sprache.fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
+sprache.abrufdatum: '2026-12-08'
+sprache.bemerkung: Sprache des vorhandenen Markdown-Volltexts laut Bestand.
+volltext.transkriptionsstatus: vollstaendig
+volltext.fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+verwandte_themen:
+- mobiles-arbeiten
 ---
 
 [Fundstelle anzeigen](https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-1/1138753/anhang/dvmobarbiibmvg_geschwaerzt.pdf)

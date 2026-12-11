@@ -1,20 +1,15 @@
 ---
-dokument_id: "r801"
-website_dokument_id: "namen-dienstvereinbarungen-ministerium-fuer-heimat-kommunales-bau-und-digitalisierung-des-landes-nordrhein-westfalen-2-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung „Flexible Arbeitszeit“, Hubertusstraße 9"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-heimat-kommunales-bau-und-digitalisierung-des-landes-nordrhein-westfalen/"
-  art: "namensliste"
-  stelle: "Ministerium für Heimat, Kommunales, Bau und Digitalisierung des Landes Nordrhein-Westfalen"
-  fragdenstaat_id: 4043
+dokument_id: r801
+titel: Dienstvereinbarung „Flexible Arbeitszeit“, Hubertusstraße 9
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-heimat-kommunales-bau-und-digitalisierung-des-landes-nordrhein-westfalen/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-heimat-kommunales-bau-und-digitalisierung-des-landes-nordrhein-westfalen/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 4043
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-heimat-kommunales-bau-und-digitalisierung-des-landes-nordrhein-westfalen/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs2188
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-heimat-kommunales-bau-und-digitalisierung-des-landes-nordrhein-westfalen/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

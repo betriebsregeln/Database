@@ -1,164 +1,115 @@
 ---
 dokument_id: r1690
-art: vereinbarung
-titel: Vereinbarung nach § 93 HmbPersVG über den laufenden Betrieb, die Nutzung und
-  die Weiterentwicklung des IT-Verfahrens Cockpit Städtische Infrastrukturen (CoSi)
-sprache: de
-haupttext_status: nur_original
-bereitgestellt_von: 3989
-titelquelle:
-  url: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361
-  art: namensliste
-  stelle: Behörde für Wissenschaft, Forschung und Gleichstellung
-  fragdenstaat_id: 3989
-  stand: '2026-12-08'
-  listenposition: 21
-  bezeichnung: § 93 Vereinbarung CoSi
-heutige_geltung: ungeprüft
+titel: Vereinbarung nach § 93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens
+  Cockpit Städtische Infrastrukturen (CoSi)
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
 regeltyp: hamburger_regelung_paragraf_93
-regeltyp_sicherheit: unsicher
-original: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-- fragdenstaat_id: 3982
+- stellen_id: bs2131
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3984
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2132
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3985
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2133
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3986
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2134
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3987
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2135
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3988
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2136
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3989
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2137
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3990
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2138
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3991
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2139
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3992
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2140
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3993
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2141
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3994
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2142
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 3995
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2143
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 4014
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2161
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 4016
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2163
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 4022
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs2169
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 7806
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs4998
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 14718
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs11719
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 18238
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs15026
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
-- fragdenstaat_id: 52437
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+- stellen_id: bs42243
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=2
-  begruendung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster
-    Dienstbehörde. Für Hochschulen, Landesbetriebe und weitere Einrichtungen gilt
-    zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal
-    einbezogen. Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen:
-    https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+  bemerkung: 'Nr. 2 nennt die Verwaltungseinheiten unter dem Senat als oberster Dienstbehörde. Für Hochschulen, Landesbetriebe
+    und weitere Einrichtungen gilt zusätzlich die Bedingung, dass CoSI eingesetzt wird; sie sind hier nicht pauschal einbezogen.
+    Die Stelle ist in der amtlichen Hamburger Behördenstruktur ausgewiesen: https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310.'
+volltext.transkriptionsstatus: nicht_transkribiert
+volltext.fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 ---

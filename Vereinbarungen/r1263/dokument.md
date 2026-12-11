@@ -1,20 +1,15 @@
 ---
-dokument_id: "r1263"
-website_dokument_id: "namen-dienstvereinbarungen-13-11-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über die Gleitzeit im Amt für Migration"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-13/"
-  art: "namensliste"
-  stelle: "Amt für Migration Hamburg"
-  fragdenstaat_id: 49886
+dokument_id: r1263
+titel: Dienstvereinbarung über die Gleitzeit im Amt für Migration
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-13/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-13/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 49886
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-13/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs40151
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-13/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---

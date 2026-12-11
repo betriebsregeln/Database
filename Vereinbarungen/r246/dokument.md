@@ -1,20 +1,15 @@
 ---
-dokument_id: "r246"
-website_dokument_id: "namen-dienstvereinbarungen-bundesministerium-fuer-arbeit-und-soziales-8-v"
-art: "vereinbarung"
-titel: "Dienstvereinbarung über den Einsatz des IT-Verfahrens Beurteilung"
-sprache: "de"
-haupttext_status: "nur_titel"
-titelquelle:
-  url: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-arbeit-und-soziales/"
-  art: "namensliste"
-  stelle: "Bundesministerium für Arbeit und Soziales"
-  fragdenstaat_id: 88
+dokument_id: r246
+titel: Dienstvereinbarung über den Einsatz des IT-Verfahrens Beurteilung
+titel.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-arbeit-und-soziales/
+titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
+regeltyp: dienstvereinbarung
+regeltyp.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-arbeit-und-soziales/
+regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
-  - fragdenstaat_id: 88
-    begruendung: "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt."
-    fundstelle: "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-arbeit-und-soziales/"
-    hinweis: "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
-heutige_geltung: "ungeprüft"
-online_recherche_am: "2026-12-08"
+- stellen_id: bs65
+  fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-arbeit-und-soziales/
+  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
+    Geltung sind nicht geprüft.
+volltext.transkriptionsstatus: nicht_transkribiert
 ---
