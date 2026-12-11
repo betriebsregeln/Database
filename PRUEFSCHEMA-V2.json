@@ -3,7 +3,8 @@
   "typen_ergaenzung": {
     "tarifvertrag": "vereinbarung",
     "fachliche_weisung": "weisung",
-    "hausanordnung": "weisung"
+    "hausanordnung": "weisung",
+    "belehrungsinhalte": "weisung"
   },
   "regel": {
     "felder": {

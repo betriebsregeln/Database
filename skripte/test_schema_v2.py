@@ -116,5 +116,20 @@ class Hausanordnung(unittest.TestCase):
             pruefen_v2(place, {}, "stelle", schema, mapping, **opts)
 
 
+class Belehrungsinhalte(unittest.TestCase):
+    def test_eigener_weisungstyp_mit_beleg(self):
+        schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
+        mapping = schema["typen_ergaenzung"]
+        self.assertEqual(mapping["belehrungsinhalte"], "weisung")
+        rule = {"dokument_id": "r1", "regeltyp": "belehrungsinhalte", "titel": "Belehrungsinhalte"}
+        for k in ("titel", "regeltyp"):
+            rule.update({f"{k}.{part}": val for part, val in BELEG.items()})
+        opts = dict(url_ok=lambda u: u.startswith("https://"), stelle_ok=lambda x: True, regel_ok=lambda x: True)
+        pruefen_v2(rule, {}, "regel", schema, mapping, **opts)
+        del rule["regeltyp.fundstelle"]
+        with self.assertRaisesRegex(ValueError, "regeltyp: Fundstelle"):
+            pruefen_v2(rule, {}, "regel", schema, mapping, **opts)
+
+
 if __name__=="__main__":
     unittest.main()
