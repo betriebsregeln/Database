@@ -1,5 +1,22 @@
 {
   "version": 2,
+  "stellentypen": [
+    "Oberste Landesbehörde",
+    "Landesoberbehörde",
+    "Untere Landesbehörde",
+    "Landesbehörde",
+    "Amt",
+    "Zugeordnetes Amt",
+    "Gemeinsame Behörde",
+    "Amtsgericht",
+    "Institut",
+    "Justizvollzugsanstalt",
+    "Landesarchiv",
+    "Landeskriminalamt",
+    "Landespolizeiamt",
+    "Polizeidirektion",
+    "Schulamt"
+  ],
   "typen_ergaenzung": {
     "tarifvertrag": "vereinbarung",
     "fachliche_weisung": "weisung",

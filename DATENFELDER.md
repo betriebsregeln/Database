@@ -140,7 +140,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `wikidata_item` | Q-ID des verknüpften Wikidata-Eintrags laut FragDenStaat, falls hinterlegt. |
 | ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
 | **`ist_eine`** | **Optionale Liste:** eine Zeile pro belegter Stellenart, unabhängig von möglicherweise zusätzlichen Wikidata-P31-Angaben. |
-| ↳ `bezeichnung` | Möglichst die genaue belegte Stellenart, z. B. „Oberste Landesbehörde“, „Landesoberbehörde“, „Untere Landesbehörde“, „Zugeordnetes Amt“ oder „Gemeinsame Behörde“. „Landesbehörde“ genügt, wenn die Ebene nicht belegt ist. Nicht allein für dieselbe Eigenschaft zusätzlich den Oberbegriff eintragen. |
+| ↳ `bezeichnung` | Exakte Schreibweise aus der Liste [Zulässige Stellentypen](#zulässige-stellentypen). |
 | ↳ `fundstelle` | Öffentliche Quelle, die die Zuordnung dieser Stelle belegt. |
 | ↳ `abrufdatum` | Abrufdatum des Belegs (`JJJJ-MM-TT`). |
 | ↳ `bemerkung` | Wo und wie die Stellenart belegt ist. |
@@ -178,7 +178,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ **`gilt_auch_fuer`** | Optionale **Liste:** je Eintrag eine weitere Stelle oder eine belegte Auswahl. Die Namensliste selbst wird nicht übertragen. |
 | │ ↳ `stellen_id` | Genau eine weitere `bs…`-ID pro Eintrag |
 | │ ↳ **`auswahl`** | Alternativ zur ID: ein oder mehrere Kriterien. Alle Kriterien eines Eintrags müssen erfüllt sein (UND); mehrere Einträge werden zusammengefasst. |
-| │  ↳ `ist_eine` | Exakte, belegte Stellenart aus `ist_eine[].bezeichnung`. |
+| │  ↳ `ist_eine` | Belegte Stellenart aus `ist_eine[].bezeichnung`, für neue Auswahlen in der Schreibweise aus [Zulässige Stellentypen](#zulässige-stellentypen). |
 | │  ↳ `fragdenstaat.jurisdiction` | Exakte FragDenStaat-Zuständigkeit (Name). Keine anderen FragDenStaat- oder Wikidata-Felder. |
 | │  ↳ `tarifbereiche.tarifbereich` | Exakter belegter Tarifbereich. |
 | │  ↳ `regeltypen.regeltyp` | Einer der direkt belegten Regeltypen. Unbelegte Tags und abgeleitete Geltung zählen nicht. |
@@ -195,3 +195,29 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `bemerkung` | Warum die Zuordnung passt, ggf. für welchen Standort |
         bemerkung: Beispiel für Weitergeltung bei beiden Kriterien.
 ```
+
+### Zulässige Stellentypen
+
+Diese Liste gilt für die redaktionell belegte Stellenart (`ist_eine[].bezeichnung`) und für neue gleichnamige Filterkriterien unter `regeltypen[].gilt_auch_fuer[].auswahl`. Sie ist kein vollständiger Katalog aller deutschen Einrichtungen und beschränkt weder Wikidata-Klassen (`wikidata.P31`) noch Rechtsformen (`wikidata.P1454`).
+
+| Stellentyp (exakte Schreibweise) | Gruppe | Wann verwenden? |
+| --- | --- | --- |
+| `Oberste Landesbehörde` | Allgemeine Verwaltungsebene | Oberste Behörde eines Landes, z. B. ein Landesministerium. |
+| `Landesoberbehörde` | Allgemeine Verwaltungsebene | Landesbehörde, deren Stellung als Landesoberbehörde belegt ist. |
+| `Untere Landesbehörde` | Allgemeine Verwaltungsebene | Untere Verwaltungsebene des Landes laut Quelle. |
+| `Landesbehörde` | Allgemeine Verwaltungsebene | Oberbegriff, wenn keine genauere Verwaltungsebene belegt ist. |
+| `Amt` | Organisation | Amt ohne belegte genauere Stellenart. |
+| `Zugeordnetes Amt` | Organisation | Im amtlichen Organisationsplan ausdrücklich als zugeordnetes Amt ausgewiesen. |
+| `Gemeinsame Behörde` | Organisation | Von mehreren Trägern oder Ländern gemeinsam betriebene Behörde. |
+| `Amtsgericht` | Fachliche Stellenart | Gericht der ordentlichen Gerichtsbarkeit auf Amtsgerichtsebene. |
+| `Institut` | Fachliche Stellenart | Einrichtung, die eine amtliche Quelle ausdrücklich als Institut einordnet. |
+| `Justizvollzugsanstalt` | Fachliche Stellenart | Amtlich als Justizvollzugsanstalt geführte Einrichtung. |
+| `Landesarchiv` | Fachliche Stellenart | Archiv eines Landes. |
+| `Landeskriminalamt` | Fachliche Stellenart | Amtlich als Landeskriminalamt geführte Polizeibehörde. |
+| `Landespolizeiamt` | Fachliche Stellenart | Amtlich als Landespolizeiamt geführte Polizeibehörde. |
+| `Polizeidirektion` | Fachliche Stellenart | Amtlich als Polizeidirektion geführte Stelle. |
+| `Schulamt` | Fachliche Stellenart | Amtlich als Schulamt geführte Stelle. |
+
+Pro belegter Einordnung ein Eintrag mit öffentlicher Fundstelle, Abrufdatum und Bemerkung. Eine Polizeidirektion kann zugleich „Untere Landesbehörde“ sein, wenn beides belegt ist: Das eine ist ihre fachliche Art, das andere ihre Verwaltungsebene. „Landesbehörde“ nicht zusätzlich für dieselbe, bereits genauer belegte Verwaltungsebene eintragen. Eine Stellenart allein belegt nicht, dass eine konkrete Regel für die Stelle gilt.
+
+Der GitHub-Check verwendet die Liste `stellentypen` in [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json) vom Basisbranch. Diese Tabelle und die technische Liste bei Erweiterungen im selben PR anpassen. Bis der Schema-PR gemergt ist, steht der neue Typ nicht zur Verfügung. Schon vorhandene, unveränderte Altbezeichnungen dürfen bestehen bleiben; neue oder umbenannte Werte müssen in der Liste stehen.
