@@ -470,6 +470,113 @@
         "inkrafttreten.abrufdatum": "2026-12-11",
         "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 20.01.2018. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
       }
+    },
+    {
+      "id": "r1679-daten-original",
+      "art": "regel",
+      "dokument_id": "r1679",
+      "titel": "Vereinbarung nach § 93 des Hamburgischen Personalvertretungsgesetzes (HmbPersVG) über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens OctoWare®TN",
+      "fundstellen": [
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/79526816-ba84-4f37-a776-f817f0f09364/Akte__102.70-10.0088.pdf#page=6"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Unterzeichnung und Inkrafttreten im Original abgeglichen. Der Wortlaut beschränkt den Geltungsbereich auf Verwaltungseinheiten, für die der Senat oberste Dienstbehörde ist (S. 2). Keine Aussage zur heutigen Geltung.",
+      "aenderungen": {
+        "unterzeichnet_am": "2024-10-15",
+        "unterzeichnet_am.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/79526816-ba84-4f37-a776-f817f0f09364/Akte__102.70-10.0088.pdf#page=6",
+        "unterzeichnet_am.abrufdatum": "2026-12-11",
+        "unterzeichnet_am.bemerkung": "Datumszeile im Unterschriftsabschnitt auf PDF-Seite 6.",
+        "inkrafttreten": "2024-10-15",
+        "inkrafttreten.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/79526816-ba84-4f37-a776-f817f0f09364/Akte__102.70-10.0088.pdf#page=6",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Die Schlussbestimmung auf PDF-Seite 6 ordnet sofortige Wirkung an; das Datum folgt aus der Unterzeichnung auf Seite 6."
+      }
+    },
+    {
+      "id": "r1682-daten-original",
+      "art": "regel",
+      "dokument_id": "r1682",
+      "titel": "Vereinbarung nach § 93 HmbPersVG über die Einführung, den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens FIETE – Wiki der hamburgischen Ausländerverwaltung",
+      "fundstellen": [
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/3ec76778-d8ba-49bb-ba00-7469f97a0c73/Akte__102.70-10.0072.pdf#page=8"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Unterzeichnung und Inkrafttreten im Original abgeglichen. Neben der Zuständigkeit des Senats setzt der Geltungsbereich voraus, dass die Stelle FIETE im Ausländerwesen anwendet oder nutzt (S. 3). Keine Aussage zur heutigen Geltung.",
+      "aenderungen": {
+        "unterzeichnet_am": "2021-09-22",
+        "unterzeichnet_am.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/3ec76778-d8ba-49bb-ba00-7469f97a0c73/Akte__102.70-10.0072.pdf#page=8",
+        "unterzeichnet_am.abrufdatum": "2026-12-11",
+        "unterzeichnet_am.bemerkung": "Datumszeile im Unterschriftsabschnitt auf PDF-Seite 8.",
+        "inkrafttreten": "2021-09-22",
+        "inkrafttreten.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/3ec76778-d8ba-49bb-ba00-7469f97a0c73/Akte__102.70-10.0072.pdf#page=8",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Die Schlussbestimmung auf PDF-Seite 8 ordnet sofortige Wirkung an; das Datum folgt aus der Unterzeichnung auf Seite 8."
+      }
+    },
+    {
+      "id": "r1684-daten-original",
+      "art": "regel",
+      "dokument_id": "r1684",
+      "titel": "Vereinbarung nach § 93 HmbPersVG über die Einführung des IT-Verfahrens \"Digitale Personalakte\" (DigiPA)",
+      "fundstellen": [
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/b085f248-4ff1-48bb-8c20-b3bb28fb6f77/Akte__102.70-10.0068.pdf#page=9",
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/b085f248-4ff1-48bb-8c20-b3bb28fb6f77/Akte__102.70-10.0068.pdf#page=8"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Unterzeichnung und Inkrafttreten im Original abgeglichen. Einführung und späterer Produktivbetrieb sind getrennt. Das Original nennt eine Produktivvereinbarung als möglichen Endpunkt; heutige Geltung ist nicht belegt (S. 8). Keine Aussage zur heutigen Geltung.",
+      "aenderungen": {
+        "unterzeichnet_am": "2022-02-04",
+        "unterzeichnet_am.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/b085f248-4ff1-48bb-8c20-b3bb28fb6f77/Akte__102.70-10.0068.pdf#page=9",
+        "unterzeichnet_am.abrufdatum": "2026-12-11",
+        "unterzeichnet_am.bemerkung": "Datumszeile im Unterschriftsabschnitt auf PDF-Seite 9.",
+        "inkrafttreten": "2022-01-01",
+        "inkrafttreten.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/b085f248-4ff1-48bb-8c20-b3bb28fb6f77/Akte__102.70-10.0068.pdf#page=8",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Der Abschnitt zum Inkrafttreten nennt ausdrücklich den 1. Januar 2022. Das ist nicht das spätere Unterzeichnungsdatum."
+      }
+    },
+    {
+      "id": "r1690-daten-original",
+      "art": "regel",
+      "dokument_id": "r1690",
+      "titel": "Vereinbarung nach § 93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens Cockpit Städtische Infrastrukturen (CoSi)",
+      "fundstellen": [
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=6"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Unterzeichnung und Inkrafttreten im Original abgeglichen. Für Hochschulen, Landesbetriebe und weitere Einrichtungen macht der Text die Geltung von der CoSI-Nutzung abhängig (S. 2). Keine Aussage zur heutigen Geltung.",
+      "aenderungen": {
+        "unterzeichnet_am": "2020-07-17",
+        "unterzeichnet_am.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=6",
+        "unterzeichnet_am.abrufdatum": "2026-12-11",
+        "unterzeichnet_am.bemerkung": "Datumszeile im Unterschriftsabschnitt auf PDF-Seite 6.",
+        "inkrafttreten": "2020-07-17",
+        "inkrafttreten.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/01345f1c-a82b-4c7c-89fc-68124be44be2/Akte_102.70-10.0071.pdf#page=6",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Die Schlussbestimmung auf PDF-Seite 6 ordnet sofortige Wirkung an; das Datum folgt aus der Unterzeichnung auf Seite 6."
+      }
+    },
+    {
+      "id": "r1692-daten-original",
+      "art": "regel",
+      "dokument_id": "r1692",
+      "titel": "Vereinbarung nach § 93 HmbPersVG über den laufenden Betrieb, die Nutzung und die Weiterentwicklung des IT-Verfahrens DAW-IT (Digitale Akte Wohngeld-IT)",
+      "fundstellen": [
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/6c28c504-6e70-4f39-beab-ce34fc77b2bb/Akte__102.70-10.0064.pdf#page=8",
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/6c28c504-6e70-4f39-beab-ce34fc77b2bb/Akte__102.70-10.0064.pdf#page=7"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Unterzeichnung und Inkrafttreten im Original abgeglichen. Die Vereinbarung erfasst laut Geltungsbereich nur Verwaltungseinheiten im Zuständigkeitsbereich des Senats, die mit DAW-IT arbeiten (S. 2). Keine Aussage zur heutigen Geltung.",
+      "aenderungen": {
+        "unterzeichnet_am": "2022-08-23",
+        "unterzeichnet_am.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/6c28c504-6e70-4f39-beab-ce34fc77b2bb/Akte__102.70-10.0064.pdf#page=8",
+        "unterzeichnet_am.abrufdatum": "2026-12-11",
+        "unterzeichnet_am.bemerkung": "Datumszeile im Unterschriftsabschnitt auf PDF-Seite 8.",
+        "inkrafttreten": "2022-08-23",
+        "inkrafttreten.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/6c28c504-6e70-4f39-beab-ce34fc77b2bb/Akte__102.70-10.0064.pdf#page=7",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Die Schlussbestimmung auf PDF-Seite 7 ordnet sofortige Wirkung an; das Datum folgt aus der Unterzeichnung auf Seite 8."
+      }
     }
   ]
 }
