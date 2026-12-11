@@ -218,6 +218,4 @@ Diese Liste gilt für die redaktionell belegte Stellenart (`ist_eine[].bezeichnu
 | `Polizeidirektion` | Fachliche Stellenart | Amtlich als Polizeidirektion geführte Stelle. |
 | `Schulamt` | Fachliche Stellenart | Amtlich als Schulamt geführte Stelle. |
 
-Pro belegter Einordnung ein Eintrag mit öffentlicher Fundstelle, Abrufdatum und Bemerkung. Eine Polizeidirektion kann zugleich „Untere Landesbehörde“ sein, wenn beides belegt ist: Das eine ist ihre fachliche Art, das andere ihre Verwaltungsebene. „Landesbehörde“ nicht zusätzlich für dieselbe, bereits genauer belegte Verwaltungsebene eintragen. Eine Stellenart allein belegt nicht, dass eine konkrete Regel für die Stelle gilt.
-
 Der GitHub-Check verwendet die Liste `stellentypen` in [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json) vom Basisbranch. Diese Tabelle und die technische Liste bei Erweiterungen im selben PR anpassen. Bis der Schema-PR gemergt ist, steht der neue Typ nicht zur Verfügung. Schon vorhandene, unveränderte Altbezeichnungen dürfen bestehen bleiben; neue oder umbenannte Werte müssen in der Liste stehen.
