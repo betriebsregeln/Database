@@ -1,18 +1,14 @@
 ---
-stellen_id: "bs9"
-fragdenstaat_id: 13
-name: "Luftfahrtamt der Bundeswehr"
-zustaendigkeit: "Bund"
-wikidata_id: "Q18628858"
-zuordnung: "zugeordnet"
-zuletzt_abgeglichen: "2026-12-08"
-hat_regeltypen:
-- regeltyp: tarifvertrag
-  regeltyp_sicherheit: unsicher
-  quelle: null
-namenslisten:
-  tarifvertraege:
-    regeltypen:
-    - tarifvertrag
-    nachweise: {}
+stellen_id: bs9
+name: Luftfahrtamt der Bundeswehr
+fragdenstaat:
+  id: 13
+  name: Luftfahrtamt der Bundeswehr
+  jurisdiction: Bund
+  letzter_abgleich: '2026-12-07'
+name.fundstelle: https://fragdenstaat.de/behoerde/13/luftfahrtamt-der-bundeswehr/
+name.abrufdatum: '2026-12-07'
+name.bemerkung: Name laut FragDenStaat-Behördenverzeichnis, Datenstand vom 7. Dezember 2026.
+wikidata:
+  id: Q18628858
 ---
