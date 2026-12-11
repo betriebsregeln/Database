@@ -747,6 +747,19 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das wiedergefundene Original belegt Titel und § 94 HmbPersVG a. F. auf Seite 1 und das Abschlussdatum 06.01.2003 auf Seite 4. § 8 der Nachfolgevereinbarung nennt das Außerkrafttreten zum 01.01.2019 ausdrücklich auch für die zuletzt geänderte Fassung. Vorschlag als historische Regel, nicht als heute geltend."
+    },
+    {
+      "id": "alt-r1711",
+      "art": "regel",
+      "dokument_id": "r1711",
+      "titel": "Rahmenvereinbarung nach § 94 HmbPersVG über Verwaltungsmodernisierung",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://nord.dgb.de/dgb-nord-fileadmin/dateien/Dokumente/Vereinbarungen_nach__93_HmbPerVG/44_Verwaltungsmodernisierung.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1711/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das beim DGB Nord veröffentlichte Original bestätigt auf dem Deckblatt den Titel und § 94 HmbPersVG als historische Rechtsgrundlage. Einordnung als historische Hamburger Rahmenvereinbarung; keine Aussage zur heutigen Geltung."
     }
   ]
 }
