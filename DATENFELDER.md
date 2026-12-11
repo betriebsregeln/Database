@@ -96,9 +96,11 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | Abgeleitete Art | Werte für `regeltyp` |
 | --- | --- |
 | `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93`, `satzung`, `verhaltenskodex`, `leitbild`, `tarifvertrag` |
-| `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `fachliche_weisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift`, `hausordnung`, `schulordnung` |
+| `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `fachliche_weisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift`, `hausanordnung`, `hausordnung`, `schulordnung` |
 
 `fachliche_weisung` steht für Dokumente, die sich ausdrücklich so bezeichnen, etwa in den [Weisungssammlungen der Bundesagentur für Arbeit](https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen). Die Fundstelle muss den Typ der konkreten Fassung belegen. Die Ablage ist `Weisungen/`. Nicht aus dem Herausgeber oder der Überschrift einer Webseite allein ableiten.
+
+`hausanordnung` steht für eine von der herausgebenden Stelle als Hausanordnung bezeichnete interne Weisung. Sie ist keine `hausordnung` und nicht gleichbedeutend mit einer Hausmitteilung. Eine belegte Verwendung der Bezeichnung beim Ministerium gilt nicht automatisch für nachgeordnete Stellen; `fragdenstaat.parent` ist nur eine organisatorische Zuordnung. Einzelne Anordnungen liegen unter `Weisungen/`.
 
 ### Hinweise zur Anwendung
 
