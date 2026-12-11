@@ -78,6 +78,45 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Deckblatt und Unterschriftsseite des geschwärzt veröffentlichten Originals belegen Titel, Regeltyp und Stand: Version 1.3, unterzeichnet am 24.03.2017. Die Fundstelle öffnet die FragDenStaat-Anhangsvorschau. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1723",
+      "art": "regel",
+      "dokument_id": "r1723",
+      "titel": "Vereinbarung nach § 93 des Hamburgischen Personalvertretungsgesetzes (HmbPersVG) zur Änderung der Vereinbarung nach § 94 HmbPersVG (a. F.) über die Einführung, Anpassung und den laufenden Betrieb des IT-Verfahrens Herakles",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1723/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Deckblatt belegt Titel und Regeltyp; die Änderungsvereinbarung ist auf PDF-Seite 6 auf den 15.06.2018 datiert. Sie ermächtigt zur separaten Veröffentlichung einer Neufassung; diese Neufassung ist bereits r1722 und nicht mit der Änderungsvereinbarung gleichzusetzen. Keine heutige Geltung abgeleitet."
+    },
+    {
+      "id": "alt-r1737",
+      "art": "regel",
+      "dokument_id": "r1737",
+      "titel": "Vereinbarung nach § 93 Hamburgisches Personalvertretungsgesetz (HmbPersVG) über die Einführung und Nutzung des integrierten Personalmanagementverfahrens (KoPers)",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://suche.transparenz.hamburg.de/dataset/vereinbarung-ueber-die-einfuehrung-und-nutzung-des-integrierten-neuen-personalmanagemen-04-2018",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1737/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Vorgeschlagen ist ausdrücklich die belegte Fassung vom 09.04.2018 (PDF-Seiten 1 und 7). § 9 nennt den 31.12.2018 als frühesten Kündigungstermin, nicht als Ablaufdatum. Der zweite Quellenkandidat im Archiv ist eine eigenständige Fassung vom 09.03.2020. Der undatierte Listentitel allein unterscheidet beide nicht; bitte die Fassung bei der Übernahme prüfen."
+    },
+    {
+      "id": "alt-r1762",
+      "art": "regel",
+      "dokument_id": "r1762",
+      "titel": "Zweite Ergänzungsvereinbarung über das Auswahlverfahren und die Einführung eines Qualifizierungslehrgangs „Hamburger Bilanzbuchhalterin/Hamburger Bilanzbuchhalter“ und „Hamburger Finanzbuchhalterin/Hamburger Finanzbuchhalter“",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-2-ergaenzung-buchhalterqualifizierung",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1762/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Die amtliche Fassung bezeichnet das Dokument auf Seite 1 als zweite Ergänzung nach § 93 HmbPersVG. Auf Seite 3 endet die Ergänzung mit Abschluss der einschlägigen Lehrgänge aus 2016, nicht an einem kalendarischen Stichtag; die Grundvereinbarung bleibt unberührt. Der amtliche Scan trägt 28.08.2015, der Archiveintrag und der DGB-Dateiname nennen 16.09.2015. Kein einheitliches Unterzeichnungsdatum vorgeschlagen."
     }
   ]
 }
