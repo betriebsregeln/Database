@@ -121,6 +121,43 @@
           }
         ]
       }
+    },
+    {
+      "id": "test-r1411-redaktion",
+      "art": "regel",
+      "dokument_id": "r1411",
+      "titel": "Anwendung der Bagatellgrenze nach § 40 Absatz 1 und § 41a Absatz 6 sowie der Verfahrensvorschriften nach § 40 Absätze 9 (Minderjährigenhaftung) und 10 (Ratenzahlung) – Fachliche Weisungen SGB II",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/anwendung-der-bagatellgrenze-nach-paragraf-40-absatz-1-und-paragraf-41a-absatz-6_ba042634.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1411/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Testkarte 1/3 für den Redaktionsablauf. Das Deckblatt belegt den Typ „Fachliche Weisung“ und den Fassungsstand 28.04.2023. Heutige Geltung und Zuordnung werden nicht behauptet."
+    },
+    {
+      "id": "test-r1663-redaktion",
+      "art": "regel",
+      "dokument_id": "r1663",
+      "titel": "Weisung 202201010 vom 13.01.2022 – Anpassung der Fachlichen Weisungen zu den Maßnahmen zur Aktivierung und beruflichen Eingliederung nach § 16 Abs. 1 SGB II i. V. m. § 45 SGB III",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/w202201010_ba035305.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1663/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Testkarte 2/3 für den Redaktionsablauf. Das PDF belegt den Titel und die Nummer der Änderungsweisung. Es ist nicht selbst die im Titel genannte Sammlung fachlicher Weisungen; deshalb bleibt der Regeltyp offen. Heutige Geltung und Zuordnung werden nicht behauptet."
+    },
+    {
+      "id": "test-r1666-redaktion",
+      "art": "regel",
+      "dokument_id": "r1666",
+      "titel": "Weisung 202405004 vom 01.05.2024 – Aktualisierung der Fachlichen Weisungen zum Werkvertragsverfahren",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/weisung-202405004_ba049109.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1666/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Testkarte 3/3 für den Redaktionsablauf. Das PDF belegt den Titel und die Nummer der Änderungsweisung. Ein Regeltyp wird nicht aus dem Titel der geänderten Regel abgeleitet. Heutige Geltung und Zuordnung werden nicht behauptet."
     }
   ]
 }
