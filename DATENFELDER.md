@@ -144,8 +144,9 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `fundstelle` | Öffentliche Quelle, die die Zuordnung dieser Stelle belegt. |
 | ↳ `abrufdatum` | Abrufdatum des Belegs (`JJJJ-MM-TT`). |
 | ↳ `bemerkung` | Wo und wie die Stellenart belegt ist. |
-| ↳ **`zugeordnet_zu`** | Optionale **Liste:** weitere Stellen, denen diese Stelle in der genannten Funktion organisatorisch zugeordnet ist. Keine Aussage über die Geltung von Regeln. |
-| │ ↳ `stellen_id` | Interne `bs…`-ID der zugeordneten Stelle, nicht die FragDenStaat-ID. |
+| ↳ **`zugeordnet_zu`** | Optionale **Liste:** organisatorische Zuordnungen in dieser Funktion. Pro Eintrag genau ein Ziel: eine konkrete Stelle oder eine FragDenStaat-Zuständigkeit. Keine Aussage über die Geltung von Regeln. |
+| │ ↳ `stellen_id` | Interne `bs…`-ID der zugeordneten Stelle, nicht die FragDenStaat-ID. Alternative zur Zuständigkeit. |
+| │ ↳ `fragdenstaat.jurisdiction` | Name der organisatorisch zugeordneten Zuständigkeit wie bei FragDenStaat, z. B. „Schleswig-Holstein“ für ein Landesministerium. Alternative zur Stellen-ID. Keine automatische Zuordnung zu den einzelnen Stellen im Land. |
 | │ ↳ `fundstelle` | Beleg ausdrücklich für die organisatorische Zuordnung. Kann dieselbe Quelle sein wie für die Stellenart. |
 | │ ↳ `abrufdatum` | Abrufdatum des Zuordnungsbelegs (`JJJJ-MM-TT`). |
 | │ ↳ `bemerkung` | Beschreibt die belegte Beziehung, z. B. „Dem Innenministerium nachgeordnet“. |

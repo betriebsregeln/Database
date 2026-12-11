@@ -286,6 +286,24 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "doppelt"):
             check()
 
+    def test_organisatorische_zuordnung_zu_fragdenstaat_zustaendigkeit(self):
+        def check():
+            pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
+        ref = {"fragdenstaat.jurisdiction": "Schleswig-Holstein", **BELEG}
+        self.typ["zugeordnet_zu"] = [ref, {"stellen_id": "bs1", **BELEG}]
+        check()
+        for bad in ({**ref, "stellen_id":"bs1"}, {**BELEG}, {**ref, "fragdenstaat.jurisdiction":"  "}):
+            self.typ["zugeordnet_zu"] = [bad]
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "zugeordnet_zu"):
+                check()
+        self.typ["zugeordnet_zu"] = [ref, {**ref, "fragdenstaat.jurisdiction":" schleswig-holstein "}]
+        with self.assertRaisesRegex(ValueError, "doppelt"):
+            check()
+        for field in ("fundstelle", "abrufdatum", "bemerkung"):
+            self.typ["zugeordnet_zu"] = [{k:v for k,v in ref.items() if k != field}]
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "zugeordnet_zu"):
+                check()
+
     def test_organisatorische_zuordnung_erzeugt_keine_regelgeltung(self):
         self.holder["ist_eine"] = [{**self.typ, "zugeordnet_zu":[{"stellen_id":"bs2", **BELEG}]}]
         self.holder["regeltypen"] = []
