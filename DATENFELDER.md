@@ -187,24 +187,5 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `fundstelle` | Beleg für die Zuordnung der Stelle zu diesem Tarifbereich |
 | ↳ `abrufdatum` | Datum des Abrufs |
 | ↳ `bemerkung` | Warum die Zuordnung passt, ggf. für welchen Standort |
-
-### Beispiel: Weitergeltung je Regeltyp
-
-`gilt_auch_fuer` steht neben `namensliste` im selben Regeltyp. Die Fundstelle muss die Weitergeltung für genau die ausgewählte Gruppe belegen. Die Ausgangsstelle ist nicht ihr eigenes Auswahlziel. Einzelne Regeln können weiterhin eine Stelle über `gilt_nicht_fuer` ausnehmen.
-
-```yaml
-regeltypen:
-  - regeltyp: rahmendienstvereinbarung
-    fundstelle: https://example.org/regeltypen
-    abrufdatum: '2026-12-11'
-    bemerkung: Beleg für den Regeltyp der Ausgangsstelle.
-    namensliste:
-      status: unbekannt
-    gilt_auch_fuer:
-      - auswahl:
-          ist_eine: Landesbehörde
-          fragdenstaat.jurisdiction: Schleswig-Holstein
-        fundstelle: https://example.org/geltungsbereich
-        abrufdatum: '2026-12-11'
         bemerkung: Beispiel für Weitergeltung bei beiden Kriterien.
 ```
