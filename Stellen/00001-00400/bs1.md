@@ -20,4 +20,7 @@ fragdenstaat:
   - https://fragdenstaat.de/api/v1/law/4/
   - https://fragdenstaat.de/api/v1/law/3/
   - https://fragdenstaat.de/api/v1/law/125/
+regeltypen_unbelegt:
+  - regeltyp: hausanordnung
+    bemerkung: FragDenStaat führt das BMLEH als übergeordnete Stelle. Hausanordnungen dieser Stelle sind damit nicht belegt.
 ---
