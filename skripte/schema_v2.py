@@ -1,6 +1,7 @@
 """Prüfung des neuen Markdown-Formats anhand des Schemas vom Basiscommit."""
 import json
 import re
+from unicodedata import normalize
 from datetime import date
 from urllib.parse import urlparse
 
@@ -22,7 +23,7 @@ def schema_laden(raw):
 def format_v2(meta, art):
     if art == "regel":
         return any(isinstance(k, str) and "." in k for k in meta)
-    return any(k in meta for k in ("name.fundstelle", "fragdenstaat", "wikidata", "regeltypen", "regeltypen_unbelegt", "tarifbereiche"))
+    return any(k in meta for k in ("name.fundstelle", "fragdenstaat", "wikidata", "regeltypen", "regeltypen_unbelegt", "tarifbereiche", "ist_eine"))
 
 
 def form_pruefen(value, spec, path, mapping, url_ok):
@@ -104,6 +105,58 @@ def eintraege(meta, key, unique, path):
         yield row, field
 
 
+def auswahlwert(value):
+    """Vergleich von vollständigen Bezeichnungen, ohne Teiltreffer."""
+    return normalize("NFC", value.strip()).casefold() if isinstance(value, str) else ""
+
+
+def fragdenstaat_zustaendigkeit(stelle):
+    fd = stelle.get("fragdenstaat")
+    value = fd.get("jurisdiction") if isinstance(fd, dict) else None
+    return value.get("name") if isinstance(value, dict) else value
+
+
+def trifft_geltungsauswahl_zu(auswahl, stelle, url_ok):
+    """Alle gesetzten Kriterien müssen exakt passen; Listeneinträge brauchen Belege."""
+    if not auswahl:
+        return False
+
+    def belegt(row, datum_pflicht=False):
+        if not isinstance(row, dict):
+            return False
+        url, tag = row.get("fundstelle"), row.get("abrufdatum")
+        if not (isinstance(url, str) and url_ok(url) and auswahlwert(row.get("bemerkung"))):
+            return False
+        if not tag:
+            return not datum_pflicht
+        try:
+            return isinstance(tag, str) and bool(DATES.fullmatch(tag)) and date.fromisoformat(tag) <= date.today()
+        except ValueError:
+            return False
+
+    listen = {"ist_eine": ("ist_eine", "bezeichnung"),
+              "tarifbereiche.tarifbereich": ("tarifbereiche", "tarifbereich"),
+              "regeltypen.regeltyp": ("regeltypen", "regeltyp")}
+    for feld, wert in auswahl.items():
+        wert = auswahlwert(wert)
+        if not wert:
+            return False
+        if feld == "fragdenstaat.jurisdiction":
+            passt = wert == auswahlwert(fragdenstaat_zustaendigkeit(stelle))
+        elif feld in listen:
+            liste, schluessel = listen[feld]
+            rows = stelle.get(liste)
+            passt = isinstance(rows, list) and any(
+                belegt(row, datum_pflicht=feld == "ist_eine") and
+                wert == auswahlwert(row.get(schluessel)) for row in rows
+            )
+        else:
+            return False
+        if not passt:
+            return False
+    return True
+
+
 def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, read_stelle=None):
     spec = schema[art]
     form_pruefen(meta, {"typ":"objekt", "felder":spec["felder"]}, art, mapping, url_ok)
@@ -146,9 +199,39 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                 raise ValueError(f"{path}: FragDenStaat-Vorschau statt Direktdownload verlinken.")
 
     if art == "stelle":
+        belegte_stellenarten = set()
+        for row, p in eintraege(meta, "ist_eine", "bezeichnung", "ist_eine"):
+            artname = auswahlwert(row["bezeichnung"])
+            if artname in belegte_stellenarten:
+                raise ValueError(f"{p}.bezeichnung: doppelt.")
+            belegte_stellenarten.add(artname)
+            if not row.get("abrufdatum"):
+                raise ValueError(f"{p}: Abrufdatum für Stellenart fehlt.")
+            belegt(row, p)
         for row,p in eintraege(meta,"regeltypen","regeltyp","regeltypen"):
             belegt(row,p)
-            targets = stellenliste(row,"gilt_auch_fuer",p+".gilt_auch_fuer")
+            targets, selections = set(), set()
+            for i, link in enumerate(row.get("gilt_auch_fuer", []), 1):
+                q = f"{p}.gilt_auch_fuer[{i}]"
+                sid, selector = link.get("stellen_id"), link.get("auswahl")
+                if bool(sid) == (selector is not None):
+                    raise ValueError(f"{q}: genau eine Stellen-ID oder Auswahl erwartet.")
+                belegt(link, q)
+                if sid:
+                    if sid in targets:
+                        raise ValueError(f"{q}.stellen_id: doppelt.")
+                    if not stelle_ok(sid):
+                        raise ValueError(f"{q}: Stelle {sid} fehlt oder ist nicht eindeutig.")
+                    targets.add(sid)
+                else:
+                    if not selector:
+                        raise ValueError(f"{q}.auswahl: mindestens ein Kriterium erforderlich.")
+                    if not link.get("abrufdatum"):
+                        raise ValueError(f"{q}: Abrufdatum für Auswahl fehlt.")
+                    key = tuple(sorted((k, auswahlwert(v)) for k, v in selector.items()))
+                    if key in selections:
+                        raise ValueError(f"{q}.auswahl: doppelt.")
+                    selections.add(key)
             if meta["stellen_id"] in targets:
                 raise ValueError(f"{p}: gilt_auch_fuer enthält die Stelle selbst.")
             names=row.get("namensliste")
@@ -173,12 +256,17 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
     direct=stellenliste(meta,"gilt_fuer","gilt_fuer")
     excluded=stellenliste(meta,"gilt_nicht_fuer","gilt_nicht_fuer")
     possible=set()
-    if read_stelle:
+    if read_stelle and excluded:
         for sid in direct:
             place=read_stelle(sid)
             for row in place.get("regeltypen",[]):
                 if row.get("regeltyp")==meta["regeltyp"]:
-                    possible.update(x["stellen_id"] for x in row.get("gilt_auch_fuer",[]))
+                    for link in row.get("gilt_auch_fuer", []):
+                        if link.get("stellen_id"):
+                            possible.add(link["stellen_id"])
+                        elif link.get("auswahl"):
+                            possible.update(target for target in excluded - possible if target != sid
+                                            and trifft_geltungsauswahl_zu(link["auswahl"], read_stelle(target), url_ok))
             possible.update(row["stellen_id"] for row in place.get("geltung_auch_fuer",[])
                             if row.get("regeltyp")==meta["regeltyp"])
     if excluded & direct or excluded - possible:

@@ -36,13 +36,13 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wie die Bereitstellung erkennbar ist |
 | `dokument_id` | Eindeutige interne `r…`-ID, passend zum Ordnernamen. **Kein Beleg nötig.** |
-| **`gilt_fuer`** | **Liste:** Ein Eintrag pro `bs…`-ID, für die die Regel direkt gilt. |
+| **`gilt_fuer`** | **Liste:** Ein Eintrag pro direkt genannter Stelle. |
 | ↳ `stellen_id` | Interne `bs…`-ID der Stelle, nicht ihre FragDenStaat-ID. |
-| ↳ `fundstelle` | Link zum Beleg für die jeweilige Stelle, z. B. zum Geltungsabschnitt |
+| ↳ `fundstelle` | Link zum Beleg, dass die Regel für die direkt genannte Stelle gilt, z. B. zum Geltungsabschnitt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Warum die Stelle erfasst ist |
 | **`gilt_nicht_fuer`** | **Optionale Liste:** Ein Eintrag pro `bs…`-ID, die die Regel ausdrücklich ausnimmt. |
-| ↳ `stellen_id` | Interne `bs…`-ID einer Stelle, die nur über „Gilt auch für“ hinzukäme. Eine direkt unter `gilt_fuer` genannte Stelle kann hier nicht noch einmal stehen. |
+| ↳ `stellen_id` | Interne `bs…`-ID einer Stelle, die über eine Auswahl oder über „Gilt auch für“ hinzukäme. Eine direkt unter `gilt_fuer` genannte Stelle kann hier nicht noch einmal stehen. |
 | ↳ `fundstelle` | Link zum Beleg für die jeweilige Ausnahme |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Warum die Stelle ausgenommen ist |
@@ -109,6 +109,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 ### Hinweise zur Anwendung
 
 - **Geltung:** Die Website soll die belegten weiteren Stellen beim Regeltyp ergänzen und danach die Ausnahmen dieser Regel abziehen. Bloße Unterstellung oder ein passendes Tarifgebiet belegen nicht, dass die Regel für eine Stelle gilt.
+- **Auswahl nach Stellenart und Zuständigkeit:** Innerhalb eines Eintrags müssen beide Bezeichnungen vollständig übereinstimmen, unabhängig von Groß- und Kleinschreibung. Mehrere Einträge werden zusammengeführt. Fehlt bei der Stelle eine der beiden Angaben oder der Beleg für die Stellenart, zählt sie nicht. `gilt_nicht_fuer` zieht belegte Ausnahmen von der Auswahl ab. Eine Zuständigkeit allein oder eine gemeinsame übergeordnete Stelle beweist weder Stellenart noch Geltung. Regeln mit weiteren Voraussetzungen erst dann nach Auswahl zuordnen, wenn die Auswahl und ihre Ausnahmen diese Voraussetzungen abbilden.
 - **Original und Kopie:** FragDenStaat-Links führen zur öffentlichen Dokumentvorschau (`/dokumente/…`) oder zur Anhangsvorschau im Anfrageverlauf (`/anfrage/…/anhang/…`). Direkte URLs der Medien-Domain `media.frag-den-staat.de` und der Pfad `fragdenstaat.de/files/…` sind in den Textdaten verboten, auch bei Titelbelegen, im Regeltext und in `vorschlaege.json`. Zum Prüfen des Originals darf das auf der Vorschauseite eingebettete PDF geöffnet werden; gespeichert wird die Vorschau-Adresse. Für eine vorhandene PDF-Kopie in `dokumente/` reicht im Feld `link_zum_dokument_im_repo` der Dateiname. Bilder liegen in `bilder/` und werden nur im Markdown-Transkript eingebunden.
 - **Fehlende Anlage:** Fundstelle und Abrufdatum der Anlage bleiben leer. In der Bemerkung kann die Stelle im Hauptdokument stehen, an der die Anlage genannt wird. Anfragen gehören nicht in den Regel-Datensatz.
 
@@ -138,6 +139,11 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `parent` | API-Link zur übergeordneten Stelle, falls hinterlegt |
 | ↳ `wikidata_item` | Q-ID des verknüpften Wikidata-Eintrags laut FragDenStaat, falls hinterlegt. |
 | ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
+| **`ist_eine`** | **Optionale Liste:** eine Zeile pro belegter Stellenart, unabhängig von möglicherweise zusätzlichen Wikidata-P31-Angaben. |
+| ↳ `bezeichnung` | Z. B. „Landesbehörde“, „Gericht“ oder „Schule“. |
+| ↳ `fundstelle` | Öffentliche Quelle, die die Zuordnung dieser Stelle belegt. |
+| ↳ `abrufdatum` | Abrufdatum des Belegs (`JJJJ-MM-TT`). |
+| ↳ `bemerkung` | Wo und wie die Stellenart belegt ist. |
 | **`wikidata`** | Angaben aus Wikidata |
 | ↳ `id` | Wikidata-Q-ID |
 | ↳ `P31` | **Liste** von Q-IDs: Stellenarten, z. B. Schule, Unternehmen oder Gewerkschaft. |
@@ -163,11 +169,16 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │  ↳ `url` | Link zur Anfrage |
 | │  ↳ `reaktion` | Z. B. Liste geliefert, Eingrenzung erbeten, Kosten angekündigt, abgelehnt. Sichtbar in Redaktion und GitHub-Markdown, nicht auf der öffentlichen Website. |
 | │  ↳ `antwort` | Link zur konkreten Antwort. Pflicht, wenn eine `reaktion` eingetragen wird. |
-| ↳ **`gilt_auch_fuer`** | Optionale **Liste:** ein Eintrag pro weiterer Stelle |
+| ↳ **`gilt_auch_fuer`** | Optionale **Liste:** je Eintrag eine weitere Stelle oder eine belegte Auswahl. Die Namensliste selbst wird nicht übertragen. |
 | │ ↳ `stellen_id` | Genau eine weitere `bs…`-ID pro Eintrag |
+| │ ↳ **`auswahl`** | Alternativ zur ID: ein oder mehrere Kriterien. Alle Kriterien eines Eintrags müssen erfüllt sein (UND); mehrere Einträge werden zusammengefasst. |
+| │  ↳ `ist_eine` | Exakte, belegte Stellenart aus `ist_eine[].bezeichnung`. |
+| │  ↳ `fragdenstaat.jurisdiction` | Exakte FragDenStaat-Zuständigkeit (Name). Keine anderen FragDenStaat- oder Wikidata-Felder. |
+| │  ↳ `tarifbereiche.tarifbereich` | Exakter belegter Tarifbereich. |
+| │  ↳ `regeltypen.regeltyp` | Einer der direkt belegten Regeltypen. Unbelegte Tags und abgeleitete Geltung zählen nicht. |
 | │ ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
 | │ ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
-| │ ↳ `bemerkung` | Warum diese weitere Stelle erfasst ist |
+| │ ↳ `bemerkung` | Warum dies erfasst ist |
 | **`regeltypen_unbelegt`** | Optionale **Liste:** Regeltyp-Tags ohne Nachweis für die Stelle. Nur Prüfhinweise, keine bestätigte Geltung und keine Grundlage für Weitergeltung. Sobald ein Beleg vorliegt, den Tag in `regeltypen` verschieben. |
 | ↳ `regeltyp` | Zulässiger Regeltyp, der noch nicht unter `regeltypen` für diese Stelle belegt ist. |
 | ↳ `bemerkung` | Optionaler Grund für den Prüfhinweis, etwa eine übergeordnete Stelle laut FragDenStaat. |
@@ -176,3 +187,5 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `fundstelle` | Beleg für die Zuordnung der Stelle zu diesem Tarifbereich |
 | ↳ `abrufdatum` | Datum des Abrufs |
 | ↳ `bemerkung` | Warum die Zuordnung passt, ggf. für welchen Standort |
+        bemerkung: Beispiel für Weitergeltung bei beiden Kriterien.
+```
