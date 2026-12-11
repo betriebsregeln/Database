@@ -7,6 +7,8 @@ Diese Seite beschreibt alle Eingabefelder des **neuen Markdown-Formats**. Der Gi
 
 Optionale, unbekannte Angaben weglassen und nicht mit `null` auffüllen. Ein neuer Beleg besteht aus der öffentlich zugänglichen Fundstelle, dem tatsächlichen Abrufdatum (`JJJJ-MM-TT`) und einer Bemerkung dazu, was die Quelle zeigt. Bei einem bereits im Altdatensatz vorhandenen Beleg darf ein unbekanntes Abrufdatum fehlen. Der Check prüft das Format, nicht die Aussage der Quelle.
 
+Neue oder geänderte Links in Stellen und Regeln ohne Tracking-Parameter eintragen (z. B. `utm_source`, `gclid` oder `fbclid`). Nötige Parameter wie `?page=1` bleiben erhalten. Unveränderte Links im Bestand müssen nicht nachträglich bereinigt werden.
+
 Einzelwerte bleiben einfache YAML-Felder: Der Titel steht unter `titel`, sein Beleg in drei eigenen Schlüsseln daneben: `titel.fundstelle`, `titel.abrufdatum` und `titel.bemerkung`. Bei Listen gehören Wert und Beleg eingerückt in denselben Eintrag.
 
 ## Regeln
