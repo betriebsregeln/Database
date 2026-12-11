@@ -63,5 +63,23 @@ class NeueForm(unittest.TestCase):
             self.pruefe(self.rule,"regel")
 
 
+class Hausanordnung(unittest.TestCase):
+    def test_hausanordnung_als_regel_und_regeltyp_einer_stelle(self):
+        schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
+        mapping = schema["typen_ergaenzung"]
+        self.assertEqual(mapping["hausanordnung"], "weisung")
+        opts = dict(url_ok=lambda u: u.startswith("https://"), stelle_ok=lambda x: True, regel_ok=lambda x:True)
+        rule = {"dokument_id": "r1", "regeltyp": "hausanordnung", "titel": "Hausanordnung"}
+        for k in ("titel", "regeltyp"):
+            rule.update({f"{k}.{part}": val for part, val in BELEG.items()})
+        pruefen_v2(rule, {}, "regel", schema, mapping, **opts)
+        place = {"stellen_id": "bs1", "name": "Stelle", "regeltypen": [{"regeltyp": "hausanordnung", **BELEG}]}
+        place.update({f"name.{part}": val for part, val in BELEG.items()})
+        pruefen_v2(place, {}, "stelle", schema, mapping, **opts)
+        del place["regeltypen"][0]["abrufdatum"]
+        with self.assertRaisesRegex(ValueError, "Abrufdatum"):
+            pruefen_v2(place, {}, "stelle", schema, mapping, **opts)
+
+
 if __name__=="__main__":
     unittest.main()
