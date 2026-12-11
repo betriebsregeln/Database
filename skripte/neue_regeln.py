@@ -949,6 +949,48 @@ def gruppenregel_typen(doc):
     return set(values)
 
 
+def gruppen_alt_entfernen_pruefen(root, base, folders):
+    """Erlaubt ausschließlich das gemeinsame Entfernen beider Gruppen-Altordner."""
+    bereiche = ("Gruppen", "Gruppenregeln")
+    changed = set(git_paths(root, "diff", "--name-only", "--no-renames", "-z", base, "--", *bereiche))
+    if not changed:
+        return []
+    previous = set(git_paths(root, "ls-tree", "-r", "--name-only", "-z", base, "--", *bereiche))
+    now = set(git_paths(root, "ls-files", "-z", "--", *bereiche))
+    if now or changed != previous or {p.parts[0] for p in previous} != set(bereiche):
+        return ["Gruppen-Altdaten dürfen nur vollständig und gemeinsam aus Gruppen/ und Gruppenregeln/ entfernt werden."]
+
+    felder = {"gruppen_id", "gruppen_ids", "gilt_fuer", "gilt_nicht_fuer",
+              "gilt_fuer_gruppen", "gilt_nicht_fuer_gruppen"}
+
+    def gruppen_id(value):
+        if isinstance(value, str):
+            return bool(GRUPPEN_ID.fullmatch(value))
+        if isinstance(value, list):
+            return any(gruppen_id(x) for x in value)
+        if isinstance(value, dict):
+            return gruppen_id(value.get("gruppen_id")) or gruppen_id(value.get("gruppen_ids"))
+        return False
+
+    docs = {folder / "dokument.md" for folder, paths in folders.items() if folder / "dokument.md" in paths}
+    docs.update(path for path in git_paths(root, "ls-files", "-z", "--", "Stellen") if ist_stellendatei(path))
+    errors = []
+    for path in sorted(docs):
+        try:
+            raw = lesen(root, path)
+            mark = FRONTMATTER.fullmatch(raw)
+            if not mark:
+                raise ValueError("kein lesbarer YAML-Kopf")
+            if not any(k in mark[1] for k in felder):
+                continue
+            meta, _ = lesen_md(raw)
+            if any(gruppen_id(meta.get(k)) for k in felder):
+                errors.append(f"{path}: aktiver Gruppenverweis muss vor dem Entfernen der Gruppen aufgelöst werden.")
+        except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
+            errors.append(f"{path}: Gruppenverweise konnten nicht geprüft werden: {ex}")
+    return errors
+
+
 def gruppenregeln_pruefen(root, base, allowed, type_doc, *, gruppenaktiv=False, bemerkungspflicht=False):
     directory = "Gruppenregeln"
     changed = set(git_paths(root, "diff", "--name-only", "--no-renames", "-z", base, "--", directory))
@@ -1439,8 +1481,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                             regelgeltung(meta, mapping, read_stelle, valid_stelle)
                         except ValueError as ex:
                             errors.append(f"{path}: {ex}")
-        if git_paths(root, "diff", "--name-only", "-z", base, "--", "Gruppen", "Gruppenregeln"):
-            errors.append("Gruppen-Altdaten bleiben bis zur gesonderten Migration unverändert.")
+        errors.extend(gruppen_alt_entfernen_pruefen(root, base, folders))
     if not errors:
         updates, place_errors = stellen_aenderungen(root, base, inferred, schema["Stelle"],
             belegpflicht=belegpflicht, vorlage=trusted_generated_head or generated_from,
