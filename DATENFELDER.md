@@ -140,10 +140,15 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `wikidata_item` | Q-ID des verknüpften Wikidata-Eintrags laut FragDenStaat, falls hinterlegt. |
 | ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
 | **`ist_eine`** | **Optionale Liste:** eine Zeile pro belegter Stellenart, unabhängig von möglicherweise zusätzlichen Wikidata-P31-Angaben. |
-| ↳ `bezeichnung` | Z. B. „Landesbehörde“, „Gericht“ oder „Schule“. |
+| ↳ `bezeichnung` | Möglichst die genaue belegte Stellenart, z. B. „Oberste Landesbehörde“, „Landesoberbehörde“, „Untere Landesbehörde“, „Zugeordnetes Amt“ oder „Gemeinsame Behörde“. „Landesbehörde“ genügt, wenn die Ebene nicht belegt ist. Nicht allein für dieselbe Eigenschaft zusätzlich den Oberbegriff eintragen. |
 | ↳ `fundstelle` | Öffentliche Quelle, die die Zuordnung dieser Stelle belegt. |
 | ↳ `abrufdatum` | Abrufdatum des Belegs (`JJJJ-MM-TT`). |
 | ↳ `bemerkung` | Wo und wie die Stellenart belegt ist. |
+| ↳ **`zugeordnet_zu`** | Optionale **Liste:** weitere Stellen, denen diese Stelle in der genannten Funktion organisatorisch zugeordnet ist. Keine Aussage über die Geltung von Regeln. |
+| │ ↳ `stellen_id` | Interne `bs…`-ID der zugeordneten Stelle, nicht die FragDenStaat-ID. |
+| │ ↳ `fundstelle` | Beleg ausdrücklich für die organisatorische Zuordnung. Kann dieselbe Quelle sein wie für die Stellenart. |
+| │ ↳ `abrufdatum` | Abrufdatum des Zuordnungsbelegs (`JJJJ-MM-TT`). |
+| │ ↳ `bemerkung` | Beschreibt die belegte Beziehung, z. B. „Dem Innenministerium nachgeordnet“. |
 | **`wikidata`** | Angaben aus Wikidata |
 | ↳ `id` | Wikidata-Q-ID |
 | ↳ `P31` | **Liste** von Q-IDs: Stellenarten, z. B. Schule, Unternehmen oder Gewerkschaft. |
