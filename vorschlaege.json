@@ -1,4 +1,475 @@
 {
   "schema_version": 1,
-  "vorschlaege": []
+  "vorschlaege": [
+    {
+      "id": "alt-r1538",
+      "art": "regel",
+      "dokument_id": "r1538",
+      "titel": "KV/PV – Meldung/Bescheinigungen – Fachliche Weisungen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/kv-pv-meldung-bescheinigungen_ba056595.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1538/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Originaldeckblatt bezeichnet das Dokument als Fachliche Weisungen und nennt als Geltungsbeginn den 01.04.2026. Die Bezeichnung „Geschäftsanweisung“ im Altbestand passt dazu nicht. Die heutige Geltung und der genaue Adressatenkreis sind nicht Gegenstand dieses Vorschlags."
+    },
+    {
+      "id": "alt-r1539",
+      "art": "regel",
+      "dokument_id": "r1539",
+      "titel": "KV/PV – Beiträge gesetzliche – Fachliche Weisungen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/kv-pv-beitraege-gesetzliche_ba056600.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1539/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Originaldeckblatt bezeichnet das Dokument als Fachliche Weisungen und nennt als Geltungsbeginn den 01.04.2024. Die Bezeichnung „Geschäftsanweisung“ im Altbestand passt dazu nicht. Die heutige Geltung und der genaue Adressatenkreis sind nicht Gegenstand dieses Vorschlags."
+    },
+    {
+      "id": "alt-r1540",
+      "art": "regel",
+      "dokument_id": "r1540",
+      "titel": "KV/PV - Beiträge private Versicherungen – Fachliche Weisungen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-kv-pv-private_ba035225.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1540/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Originaldeckblatt bezeichnet das Dokument als Fachliche Weisungen und nennt als Geltungsbeginn den 01.04.2026. Die Bezeichnung „Geschäftsanweisung“ im Altbestand passt dazu nicht. Die heutige Geltung und der genaue Adressatenkreis sind nicht Gegenstand dieses Vorschlags."
+    },
+    {
+      "id": "alt-r1541",
+      "art": "regel",
+      "dokument_id": "r1541",
+      "titel": "KV/PV - Beitragsersatz – Fachliche Weisungen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-kv-pv-ersatz_ba035240.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1541/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Originaldeckblatt bezeichnet das Dokument als Fachliche Weisungen und nennt als Geltungsbeginn den 01.07.2026. Die Bezeichnung „Geschäftsanweisung“ im Altbestand passt dazu nicht. Die heutige Geltung und der genaue Adressatenkreis sind nicht Gegenstand dieses Vorschlags."
+    },
+    {
+      "id": "alt-r1542",
+      "art": "regel",
+      "dokument_id": "r1542",
+      "titel": "KV/PV - Prüfungen – Fachliche Weisungen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/kv-pv-pruefungen_ba056605.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1542/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Originaldeckblatt bezeichnet das Dokument als Fachliche Weisungen und nennt als Geltungsbeginn den 01.04.2026. Die Bezeichnung „Geschäftsanweisung“ im Altbestand passt dazu nicht. Die heutige Geltung und der genaue Adressatenkreis sind nicht Gegenstand dieses Vorschlags."
+    },
+    {
+      "id": "alt-r1543",
+      "art": "regel",
+      "dokument_id": "r1543",
+      "titel": "RV - Versicherungspflicht – Fachliche Weisungen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-rv-versicherungspflicht_ba042519.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1543/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Originaldeckblatt bezeichnet das Dokument als Fachliche Weisungen und nennt als Geltungsbeginn den 01.07.2026. Die Bezeichnung „Geschäftsanweisung“ im Altbestand passt dazu nicht. Die heutige Geltung und der genaue Adressatenkreis sind nicht Gegenstand dieses Vorschlags."
+    },
+    {
+      "id": "alt-r1544",
+      "art": "regel",
+      "dokument_id": "r1544",
+      "titel": "RV - Zuständiger RV-Zweig – Fachliche Weisungen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/rv-zustaendiger-rv-zweig_ba056610.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1544/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Originaldeckblatt bezeichnet das Dokument als Fachliche Weisungen und nennt als Geltungsbeginn den 01.04.2024. Die Bezeichnung „Geschäftsanweisung“ im Altbestand passt dazu nicht. Die heutige Geltung und der genaue Adressatenkreis sind nicht Gegenstand dieses Vorschlags."
+    },
+    {
+      "id": "alt-r1545",
+      "art": "regel",
+      "dokument_id": "r1545",
+      "titel": "RV – Meldungen – Fachliche Weisungen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/rv-meldungen_ba056615.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1545/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Originaldeckblatt bezeichnet das Dokument als Fachliche Weisungen und nennt als Geltungsbeginn den 01.04.2026. Die Bezeichnung „Geschäftsanweisung“ im Altbestand passt dazu nicht. Die heutige Geltung und der genaue Adressatenkreis sind nicht Gegenstand dieses Vorschlags."
+    },
+    {
+      "id": "alt-r1546",
+      "art": "regel",
+      "dokument_id": "r1546",
+      "titel": "RV – Beiträge gesetzliche – Fachliche Weisungen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/rv-beitraege-gesetzliche_ba056620.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1546/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Originaldeckblatt bezeichnet das Dokument als Fachliche Weisungen und nennt als Geltungsbeginn den 01.04.2026. Die Bezeichnung „Geschäftsanweisung“ im Altbestand passt dazu nicht. Die heutige Geltung und der genaue Adressatenkreis sind nicht Gegenstand dieses Vorschlags."
+    },
+    {
+      "id": "alt-r1549",
+      "art": "regel",
+      "dokument_id": "r1549",
+      "titel": "RV - Prüfungen – Fachliche Weisungen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/rv-pruefungen_ba056630.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1549/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Originaldeckblatt bezeichnet das Dokument als Fachliche Weisungen und nennt als Geltungsbeginn den 01.04.2026. Die Bezeichnung „Geschäftsanweisung“ im Altbestand passt dazu nicht. Die heutige Geltung und der genaue Adressatenkreis sind nicht Gegenstand dieses Vorschlags."
+    },
+    {
+      "id": "r1351-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1351",
+      "titel": "Beratung – Fachliche Weisung § 14 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-14_ba023945.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2019-12-09",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-14_ba023945.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1352-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1352",
+      "titel": "Antragstellung – Fachliche Weisung § 16 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-16_ba023635.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2019-12-09",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-16_ba023635.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1353-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1353",
+      "titel": "Handlungsfähigkeit – Fachliche Weisung § 36 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-36_ba023330.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2019-12-09",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-36_ba023330.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1354-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1354",
+      "titel": "Vorschüsse – Fachliche Weisung § 42 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-42_ba023435.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2019-12-09",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-42_ba023435.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1355-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1355",
+      "titel": "Verzicht – Fachliche Weisung § 46 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-46_ba023370.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2019-12-09",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-46_ba023370.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1357-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1357",
+      "titel": "Auszahlung bei Unterbringung – Fachliche Weisung § 49 SGBI",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-49_ba023485.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2019-12-09",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-49_ba023485.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1359-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1359",
+      "titel": "Verrechnung – Fachliche Weisung § 52 SGBI",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-52_ba023375.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2019-12-09",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-52_ba023375.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1360-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1360",
+      "titel": "Übertragung und Verpfändung – Fachliche Weisung § 53 SGBI",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-53_ba023360.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2019-12-09",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-53_ba023360.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 09.12.2019. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1375-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1375",
+      "titel": "Fachliche Weisungen zum Vermittlungsbudget nach § 16 Absatz 1 SGB II i. V. m. § 44 SGB III – Vermittlungsbudget (VB)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/vermittlungsbudget_ba056012.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 23.01.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2026-01-23",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/vermittlungsbudget_ba056012.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 23.01.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1380-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1380",
+      "titel": "Maßnahmen bei einem Träger (MAT) – Fachliche Weisungen Maßnahmen zur Aktivierung und beruflichen Eingliederung bei einem Träger (MAT) nach § 16 Absatz 1 SGB II in Verbindung mit § 45 Absatz 1",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16-mat_ba035035.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 02.06.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2026-06-02",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16-mat_ba035035.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 02.06.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1381-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1381",
+      "titel": "Fachliche Weisungen zu § 16b SGB II – Einstiegsgeld",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16b_ba034550.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 03.09.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2026-09-03",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16b_ba034550.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 03.09.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1384-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1384",
+      "titel": "Fachliche Weisungen § 16e SGB II – Eingliederung von Langzeitleistungsbeziehenden (EVL)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16e-sgb-ii_ba056978.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.07.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2026-07-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16e-sgb-ii_ba056978.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.07.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1385-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1385",
+      "titel": "Fachliche Weisungen zu § 16f SGB II – Freie Förderung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/verfahrensregelungen-p16f-sgb_ba034540.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.07.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2026-07-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/verfahrensregelungen-p16f-sgb_ba034540.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.07.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1387-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1387",
+      "titel": "Fachliche Weisungen § 16i SGB II – Teilhabe am Arbeitsmarkt (TaAM)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16i-sgb-ii_ba056973.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.07.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2026-07-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16i-sgb-ii_ba056973.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.07.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1389-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1389",
+      "titel": "Fachliche Weisungen zu § 16k SGB II – Ganzheitliche Betreuung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-zu-p-16k-sgb-ii_ba044156.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 12.10.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2026-10-12",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-zu-p-16k-sgb-ii_ba044156.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 12.10.2026. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1439-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1439",
+      "titel": "Menschen mit Behinderung – Fachliche Weisungen Reha/ SB § 19 SGB III",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba034175.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.01.2022. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2022-01-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba034175.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.01.2022. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1440-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1440",
+      "titel": "Verhältnis zu anderen Leistungen – Fachliche Weisungen Reha/ SB § 22 SGB III",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-iii-22_ba034085.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 23.08.2022. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2022-08-23",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-iii-22_ba034085.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 23.08.2022. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1441-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1441",
+      "titel": "Verhältnis zu anderen Leistungen (gültig ab 01.01.2025) – Fachliche Weisungen Reha/SB § 22 SGB III",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-iii-22_ba050532.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.01.2025. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2025-01-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-iii-22_ba050532.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.01.2025. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1442-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1442",
+      "titel": "Versicherungspflichtverhältnis – Fachliche Weisungen § 24 SGB III",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-iii-24_ba037190.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.05.2024. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2024-05-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-iii-24_ba037190.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 01.05.2024. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    },
+    {
+      "id": "r1446-inkrafttreten-original",
+      "art": "regel",
+      "dokument_id": "r1446",
+      "titel": "Sonstige versicherungsfreie Personen – Fachliche Weisungen § 28 SGB III",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-iii-28_ba030290.pdf#page=1"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 20.01.2018. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung.",
+      "aenderungen": {
+        "inkrafttreten": "2018-01-20",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-iii-28_ba030290.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "Deckblatt, Seite 1: Geltungsbeginn laut Original 20.01.2018. Das Datum bezieht sich auf diese Fassung, nicht auf ihre heutige Geltung."
+      }
+    }
+  ]
 }
