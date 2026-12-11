@@ -131,5 +131,28 @@ class Belehrungsinhalte(unittest.TestCase):
             pruefen_v2(rule, {}, "regel", schema, mapping, **opts)
 
 
+
+class SchleswigHolsteinParagraf59(unittest.TestCase):
+    def test_eigener_vereinbarungstyp_mit_beleg(self):
+        schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
+        mapping = schema["typen_ergaenzung"]
+        typ = "schleswig_holstein_regelung_paragraf_59"
+        self.assertEqual(mapping[typ], "vereinbarung")
+        self.assertNotEqual(typ, "rahmendienstvereinbarung")
+        self.assertNotEqual(typ, "hamburger_regelung_paragraf_93")
+        rule = {"dokument_id": "r1", "regeltyp": typ, "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein"}
+        for k in ("titel", "regeltyp"):
+            rule.update({f"{k}.{part}": val for part, val in BELEG.items()})
+        rule["regeltyp.fundstelle"] = (
+            "https://verkuendungsportal.schleswig-holstein.de/home/amtsblatt/"
+            "ab_veroeffentlichungen/2025/09_September/2025-335"
+        )
+        opts = dict(url_ok=lambda u: u.startswith("https://"), stelle_ok=lambda x: True, regel_ok=lambda x: True)
+        pruefen_v2(rule, {}, "regel", schema, mapping, **opts)
+        del rule["regeltyp.fundstelle"]
+        with self.assertRaisesRegex(ValueError, "regeltyp: Fundstelle"):
+            pruefen_v2(rule, {}, "regel", schema, mapping, **opts)
+
+
 if __name__=="__main__":
     unittest.main()
