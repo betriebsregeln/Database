@@ -1,139 +1,116 @@
 ---
 dokument_id: r2
-website_dokument_id: fds-public-namelist-uhh-bem
-art: vereinbarung
 titel: Dienstvereinbarung über das Betriebliche Eingliederungsmanagement (BEM) an der Universität Hamburg
-sprache: de
-haupttext_status: transkribiert
-bereitgestellt_von: 4020
-gilt_fuer:
-  - fragdenstaat_id: 4020
-    fundstelle: § 1 Nr. 2
-    begruendung: Die Vereinbarung erfasst ausdrücklich die Angehörigen der Universität Hamburg im Sinne des § 4 HmbPersVG.
-inkrafttreten: '2025-04-01'
-fundstelle_inkrafttreten: § 16 Nr. 1
-heutige_geltung: ungeprüft
-evaluationen:
-  - gegenstand: BEM-Verfahren
-    rhythmus: regelmäßig
-    fundstelle: § 13
-    durchführung: ungeprüft
-original: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
-transkription:
-  hinweis: Transkription von ChatGPT. Bei Zweifeln mit dem Original vergleichen.
-  redaktionelle_hinweise:
-    - Das Inhaltsverzeichnis, das Logo und der Unterschriftsblock sind ausgelassen.
-    - Anlage 8 ist als Lesetext übernommen. Vordrucke sind direkt an ihren amtlichen PDF-Seiten verlinkt.
-    - Die in Musterschreiben zusätzlich erwähnte Liste der BEM-Beratenden ist im veröffentlichten PDF nicht enthalten.
-original_status: nur_verlinkt
-original_abrufdatum: '2026-12-08'
-anlagen:
-  - nummer: '1'
-    name: Einladung zum BEM-Gespräch
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=27
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: 2a
-    name: BEM-Rückmeldebogen
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=29
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: 2b
-    name: 'Erweiterter Rückmeldebogen: BEM-Annahme'
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=31
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: 2c
-    name: 'Erweiterter Rückmeldebogen: BEM-Ablehnung'
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=33
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: '3'
-    name: Kontaktbogen
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=34
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: '4'
-    name: Erinnerungsschreiben
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=35
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: '5'
-    name: Protokoll über das BEM-Erstgespräch
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=38
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: 6a
-    name: Maßnahmenplan A
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=39
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: 6b
-    name: Maßnahmenplan B
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=41
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: 6c
-    name: Maßnahmenplan C
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=44
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: 7a
-    name: Verlaufsdokumentation fürs Erstgespräch
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=48
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: 7b
-    name: Verlaufsdokumentation für Folgegespräche
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=49
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: '8'
-    name: Datenschutzerklärung zum BEM
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=50
-    abrufdatum: '2026-12-08'
-    art: lesetext
-    status: transkribiert
-  - nummer: '9'
-    name: Verschwiegenheitserklärung
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=56
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: '10'
-    name: Einwilligung zur Weitergabe von Daten an Dritte
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=58
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: '11'
-    name: BEM-Abschlussprotokoll
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=59
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
-  - nummer: '12'
-    name: Feedbackbogen
-    quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=60
-    abrufdatum: '2026-12-08'
-    art: vordruck
-    status: nur_verlinkt
+titel.fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
+titel.abrufdatum: '2026-12-11'
+titel.bemerkung: Titel im Dokumentkopf.
 regeltyp: dienstvereinbarung
-regeltyp_sicherheit: unsicher
-regeltyp_beleg:
-  quelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
+regeltyp.fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
+regeltyp.abrufdatum: '2026-12-11'
+regeltyp.bemerkung: Der Titel nennt den Regeltyp.
+sprache: de
+sprache.fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
+sprache.abrufdatum: '2026-12-11'
+sprache.bemerkung: Der Haupttext ist auf Deutsch.
+gilt_fuer:
+- stellen_id: bs2167
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
+  abrufdatum: '2026-12-11'
+  bemerkung: '§ 1 Nr. 2: Die Vereinbarung erfasst ausdrücklich die Angehörigen der Universität Hamburg im Sinne des § 4 HmbPersVG.'
+inkrafttreten: '2025-04-01'
+inkrafttreten.fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
+inkrafttreten.abrufdatum: '2026-12-11'
+inkrafttreten.bemerkung: Inkrafttreten laut § 16 Nr. 1.
+volltext.fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf
+volltext.abrufdatum: '2026-12-11'
+volltext.bemerkung: Haupttext und Anlage 8 liegen als Transkription vor. Die Vordrucke sind verlinkt.
+volltext.transkriptionsstatus: vollstaendig
+anlagen:
+- bezeichnung: 'Anlage 1: Einladung zum BEM-Gespräch'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=27
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 2a: BEM-Rückmeldebogen'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=29
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 2b: Erweiterter Rückmeldebogen: BEM-Annahme'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=31
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 2c: Erweiterter Rückmeldebogen: BEM-Ablehnung'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=33
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 3: Kontaktbogen'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=34
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 4: Erinnerungsschreiben'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=35
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 5: Protokoll über das BEM-Erstgespräch'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=38
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 6a: Maßnahmenplan A'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=39
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 6b: Maßnahmenplan B'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=41
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 6c: Maßnahmenplan C'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=44
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 7a: Verlaufsdokumentation fürs Erstgespräch'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=48
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 7b: Verlaufsdokumentation für Folgegespräche'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=49
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 8: Datenschutzerklärung zum BEM'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=50
+  abrufdatum: '2026-12-08'
+  bemerkung: Lesetext, im Markdown transkribiert.
+  transkriptionsstatus: vollstaendig
+- bezeichnung: 'Anlage 9: Verschwiegenheitserklärung'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=56
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 10: Einwilligung zur Weitergabe von Daten an Dritte'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=58
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 11: BEM-Abschlussprotokoll'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=59
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
+- bezeichnung: 'Anlage 12: Feedbackbogen'
+  fundstelle: https://www.tvpr.uni-hamburg.de/dokumente/dv-bem.pdf#page=60
+  abrufdatum: '2026-12-08'
+  bemerkung: Vordruck, nur verlinkt.
+  transkriptionsstatus: nicht_transkribiert
 ---
 
 <!-- Original: Seite 1 von 61 -->

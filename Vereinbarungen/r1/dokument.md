@@ -1,45 +1,41 @@
 ---
 dokument_id: r1
-website_dokument_id: "fds-public-bmj-ortsflexibles-arbeiten"
-art: vereinbarung
 titel: Dienstvereinbarung über „ortsflexibles Arbeiten“ im Bundesministerium der Justiz und für Verbraucherschutz
-sprache: de
-haupttext_status: transkribiert
-bereitgestellt_von: 85
-gilt_fuer:
-  - fragdenstaat_id: 85
-    fundstelle: § 1 Abs. 1
-    begruendung: § 1 Abs. 1 erfasst ausdrücklich die Beschäftigten des BMJV.
-    hinweis: Alle Beschäftigten des BMJ; für Auszubildende gelten die in § 1 Abs. 1 genannten Voraussetzungen.
-unterzeichnet_am: '2021-11-01'
-inkrafttreten: '2021-11-15'
-fundstelle_inkrafttreten: § 19 Abs. 1
-heutige_geltung: ungeprüft
-evaluationen:
-  - gegenstand: Umfang des ortsflexiblen Arbeitens
-    nach_monaten: 18
-    fundstelle: § 18 Abs. 1 Satz 1
-    durchführung: unbekannt
-  - gegenstand: Übrige Regelungen
-    nach_monaten: 36
-    fristbeginn: Inkrafttreten
-    fundstelle: § 18 Abs. 1 Satz 2
-    durchführung: unbekannt
-original: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
-original_status: "nur_verlinkt"
-original_abrufdatum: '2026-12-08'
-freigabequelle: "https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/#nachricht-1095476"
-transkription:
-  hinweis: Transkription von ChatGPT. Immer mit dem Original vergleichen.
-  redaktionelle_hinweise:
-    - null
-    - Das in § 16 genannte Belehrungs- und Hinweisblatt ist im veröffentlichten PDF nicht enthalten.
-anlagen: null
+titel.fundstelle: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
+titel.abrufdatum: '2026-12-08'
+titel.bemerkung: Titel im Dokumentkopf.
 regeltyp: dienstvereinbarung
-regeltyp_sicherheit: sicher
-themen:
-  - arbeitsweg
-  - mobiles-arbeiten
+regeltyp.fundstelle: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
+regeltyp.abrufdatum: '2026-12-08'
+regeltyp.bemerkung: Der Titel nennt den Regeltyp.
+sprache: de
+sprache.fundstelle: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
+sprache.abrufdatum: '2026-12-08'
+sprache.bemerkung: Der Haupttext ist auf Deutsch.
+gilt_fuer:
+- stellen_id: bs62
+  fundstelle: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
+  abrufdatum: '2026-12-08'
+  bemerkung: '§ 1 Abs. 1: § 1 Abs. 1 erfasst ausdrücklich die Beschäftigten des BMJV.'
+bereitgestellt_von: bs62
+bereitgestellt_von.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/#nachricht-1095476
+bereitgestellt_von.abrufdatum: '2026-12-08'
+bereitgestellt_von.bemerkung: Bereitstellung in der FragDenStaat-Antwort laut Bestandsnachweis.
+unterzeichnet_am: '2021-11-01'
+unterzeichnet_am.fundstelle: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
+unterzeichnet_am.abrufdatum: '2026-12-08'
+unterzeichnet_am.bemerkung: Unterzeichnungsdatum laut Bestandsabgleich mit dem Original.
+inkrafttreten: '2021-11-15'
+inkrafttreten.fundstelle: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
+inkrafttreten.abrufdatum: '2026-12-08'
+inkrafttreten.bemerkung: Inkrafttreten laut § 19 Abs. 1.
+volltext.fundstelle: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
+volltext.abrufdatum: '2026-12-08'
+volltext.bemerkung: Haupttext liegt als Transkription im Markdown vor.
+volltext.transkriptionsstatus: vollstaendig
+verwandte_themen:
+- arbeitsweg
+- mobiles-arbeiten
 ---
 
 <!-- Original: Seite 1 von 13 -->
