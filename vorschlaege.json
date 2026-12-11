@@ -158,6 +158,25 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Testkarte 3/3 für den Redaktionsablauf. Das PDF belegt den Titel und die Nummer der Änderungsweisung. Ein Regeltyp wird nicht aus dem Titel der geänderten Regel abgeleitet. Heutige Geltung und Zuordnung werden nicht behauptet."
+    },
+    {
+      "id": "r1675-personalamt-quelle",
+      "art": "regel",
+      "dokument_id": "r1675",
+      "titel": "IT - Rahmenvereinbarung",
+      "fundstellen": [
+        "https://suche.transparenz.hamburg.de/dataset/it-rahmenvereinbarung",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2161.md",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1675/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Bei der Wiederaufnahme der Altregel r1675 die bereitstellende Stelle des verlinkten Originals korrigieren. Istwert im Altbestand: 3989 (Quelle der Namensliste). Vorgeschlagen: bs2161 (Personalamt Hamburg).",
+      "aenderungen": {
+        "bereitgestellt_von": "bs2161",
+        "bereitgestellt_von.fundstelle": "https://suche.transparenz.hamburg.de/dataset/it-rahmenvereinbarung",
+        "bereitgestellt_von.abrufdatum": "2026-12-11",
+        "bereitgestellt_von.bemerkung": "Der amtliche Datensatz zur Akte 102.70-10.0006 nennt unter „Veröffentlichende Stelle“ das Personalamt Hamburg."
+      }
     }
   ]
 }
