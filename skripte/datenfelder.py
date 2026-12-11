@@ -1,6 +1,16 @@
-"""Liest die erlaubten Feldpfade aus DATENFELDER.md und prüft Metadatenschlüssel."""
+"""Liest die erlaubten Feldpfade und prüft Metadatenschlüssel."""
 import re
 from collections import defaultdict
+
+LESEFASSUNG = "DATENFELDER.md"
+PRUEFSCHEMA = "PRUEFSCHEMA.md"
+
+
+def pruefschema_datei(root):
+    """Datei im vertrauenswürdigen Checkout auswählen."""
+    schema = root / PRUEFSCHEMA
+    return schema if schema.is_file() else root / LESEFASSUNG
+
 
 ABSCHNITTE = ("Betriebsregel", "Stelle", "JSON-Hülle")
 PFAD = re.compile(r"(?:[\w]+|\*)(?:\.(?:[\w]+|\*))*")
