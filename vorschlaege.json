@@ -2908,6 +2908,20 @@
           }
         ]
       }
+    },
+    {
+      "id": "alt-r157",
+      "art": "regel",
+      "dokument_id": "r157",
+      "titel": "Dienstvereinbarung zur Einrichtung eines Hinweisgeberschutzsystems im BIBB (DV Whistleblowing)",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-einrichtung-eines-hinweisgeberschutzsystems-im-bibb-dv-whistleblowing/1175115/anhang/ia10-12dvwhistleblowing_geschwaerzt.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r157/dokument.md",
+        "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-einrichtung-eines-hinweisgeberschutzsystems-im-bibb-dv-whistleblowing/#nachricht-1175115"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das geschwärzte Original (IA 10.12, Stand 04.04.2024) belegt Titel und Regeltyp. Das BIBB hat diese Fassung als aktuell geltende Fassung übersandt. Nr. 6 regelt unbefristete Geltung, Kündigung und Nachwirkung. Keine Geltung außerhalb des BIBB abgeleitet."
     }
   ]
 }
