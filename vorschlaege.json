@@ -1,4 +1,44 @@
 {
   "schema_version": 1,
-  "vorschlaege": []
+  "vorschlaege": [
+    {
+      "id": "alt-r1416",
+      "art": "regel",
+      "dokument_id": "r1416",
+      "titel": "Fachliche Weisungen zu § 42a SGB II – Darlehen",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-p-42a-ab-01-07-2023_ba043546.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1416/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Altregel r1416: Wiederaufnahme im neuen Schema prüfen. Das Deckblatt belegt Titel und Regeltyp; Fassungsstand 01.07.2023. Heutige Geltung und Zuordnung zu Stellen sind nicht geprüft."
+    },
+    {
+      "id": "alt-r1438",
+      "art": "regel",
+      "dokument_id": "r1438",
+      "titel": "Fachliche Weisungen zu §§ 60–67 SGB I – Mitwirkungspflichten im Rahmen der Grundsicherung für Arbeitsuchende",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii_ba038200.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1438/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Altregel r1438: Wiederaufnahme im neuen Schema prüfen. Das Deckblatt belegt Titel und Regeltyp; Fassungsstand 01.01.2023. Heutige Geltung und Zuordnung zu Stellen sind nicht geprüft."
+    },
+    {
+      "id": "alt-r1537",
+      "art": "regel",
+      "dokument_id": "r1537",
+      "titel": "Fachliche Weisungen – Kranken- und Pflegeversicherung: Zuständige Krankenkasse",
+      "regeltyp": "fachliche_weisung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/kv-pv-zustaendige-krankenkasse_ba056590.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Weisungen/r1537/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Altregel r1537: Wiederaufnahme im neuen Schema prüfen. Das PDF bezeichnet sich als Fachliche Weisungen und nennt den 01.04.2026 als Gültigkeitsbeginn. Heutige Geltung und Zuordnung zu Stellen sind nicht geprüft."
+    }
+  ]
 }
