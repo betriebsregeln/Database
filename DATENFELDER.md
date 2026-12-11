@@ -36,7 +36,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wie die Bereitstellung erkennbar ist |
 | `dokument_id` | Eindeutige interne `r…`-ID, passend zum Ordnernamen. **Kein Beleg nötig.** |
-| **`gilt_fuer`** | **Liste:** Ein Eintrag pro direkt genannter Stelle oder belegter Auswahl nach Stellenart und Zuständigkeit. |
+| **`gilt_fuer`** | **Liste:** Ein Eintrag pro direkt genannter Stelle. |
 | ↳ `stellen_id` | Interne `bs…`-ID der Stelle, nicht ihre FragDenStaat-ID. |
 | ↳ `fundstelle` | Link zum Beleg für die Stelle oder für den ausdrücklich genannten Typ und die Zuständigkeit, z. B. zum Geltungsabschnitt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
@@ -174,12 +174,11 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │ ↳ **`auswahl`** | Alternativ zur ID: ein oder mehrere Kriterien. Alle Kriterien eines Eintrags müssen erfüllt sein (UND); mehrere Einträge werden zusammengefasst. |
 | │  ↳ `ist_eine` | Exakte, belegte Stellenart aus `ist_eine[].bezeichnung`. |
 | │  ↳ `fragdenstaat.jurisdiction` | Exakte FragDenStaat-Zuständigkeit (Name). Keine anderen FragDenStaat- oder Wikidata-Felder. |
-| │  ↳ `name` | Exakter belegter Name der Stelle. |
 | │  ↳ `tarifbereiche.tarifbereich` | Exakter belegter Tarifbereich. |
 | │  ↳ `regeltypen.regeltyp` | Einer der direkt belegten Regeltypen. Unbelegte Tags und abgeleitete Geltung zählen nicht. |
 | │ ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
 | │ ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
-| │ ↳ `bemerkung` | Warum diese weitere Stelle oder Gruppe erfasst ist |
+| │ ↳ `bemerkung` | Warum dies erfasst ist |
 | **`regeltypen_unbelegt`** | Optionale **Liste:** Regeltyp-Tags ohne Nachweis für die Stelle. Nur Prüfhinweise, keine bestätigte Geltung und keine Grundlage für Weitergeltung. Sobald ein Beleg vorliegt, den Tag in `regeltypen` verschieben. |
 | ↳ `regeltyp` | Zulässiger Regeltyp, der noch nicht unter `regeltypen` für diese Stelle belegt ist. |
 | ↳ `bemerkung` | Optionaler Grund für den Prüfhinweis, etwa eine übergeordnete Stelle laut FragDenStaat. |
