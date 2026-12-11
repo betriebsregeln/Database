@@ -2,27 +2,21 @@
   "schema_version": 1,
   "metadaten": {
     "dokument_id": "r602",
-    "website_dokument_id": "betriebsvereinbarungen-8-9-v",
-    "art": "vereinbarung",
     "titel": "Dienstvereinbarung über den Einsatz und die Weiterentwicklung eines SAP-HCM-Systems bei der Deutschen Bundesbank",
-    "sprache": "de",
-    "haupttext_status": "nur_titel",
-    "titelquelle": {
-      "url": "https://fragdenstaat.de/anfrage/betriebsvereinbarungen-8/",
-      "art": "namensliste",
-      "stelle": "Deutsche Bundesbank - Hauptverwaltung Berlin",
-      "fragdenstaat_id": 318
-    },
+    "titel.fundstelle": "https://fragdenstaat.de/anfrage/betriebsvereinbarungen-8/",
+    "titel.bemerkung": "Titelnachweis aus der vorhandenen Quelle.",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp.fundstelle": "https://fragdenstaat.de/anfrage/betriebsvereinbarungen-8/",
+    "regeltyp.bemerkung": "Der belegte Titel nennt den Regeltyp.",
     "gilt_fuer": [
       {
-        "fragdenstaat_id": 318,
-        "begruendung": "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt.",
+        "stellen_id": "bs221",
         "fundstelle": "https://fragdenstaat.de/anfrage/betriebsvereinbarungen-8/",
-        "hinweis": "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
+        "bemerkung": "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
       }
     ],
-    "heutige_geltung": "ungeprüft",
-    "online_recherche_am": "2026-12-08"
+    "volltext.transkriptionsstatus": "nicht_transkribiert",
+    "art": "vereinbarung"
   },
   "text_markdown": "",
   "bilder": []

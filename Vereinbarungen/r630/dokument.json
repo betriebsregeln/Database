@@ -2,27 +2,21 @@
   "schema_version": 1,
   "metadaten": {
     "dokument_id": "r630",
-    "website_dokument_id": "namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen-4-v",
-    "art": "vereinbarung",
     "titel": "Dienstvereinbarung über die flexible Arbeitszeit (FLAZ)",
-    "sprache": "de",
-    "haupttext_status": "nur_titel",
-    "titelquelle": {
-      "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen/",
-      "art": "namensliste",
-      "stelle": "Ministerium für Arbeit, Gesundheit und Soziales des Landes Nordrhein-Westfalen",
-      "fragdenstaat_id": 3003
-    },
+    "titel.fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen/",
+    "titel.bemerkung": "Titelnachweis aus der vorhandenen Quelle.",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp.fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen/",
+    "regeltyp.bemerkung": "Der belegte Titel nennt den Regeltyp.",
     "gilt_fuer": [
       {
-        "fragdenstaat_id": 3003,
-        "begruendung": "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt.",
+        "stellen_id": "bs1214",
         "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-arbeit-gesundheit-und-soziales-des-landes-nordrhein-westfalen/",
-        "hinweis": "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
+        "bemerkung": "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
       }
     ],
-    "heutige_geltung": "ungeprüft",
-    "online_recherche_am": "2026-12-08"
+    "volltext.transkriptionsstatus": "nicht_transkribiert",
+    "art": "vereinbarung"
   },
   "text_markdown": "",
   "bilder": []

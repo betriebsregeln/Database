@@ -2,27 +2,21 @@
   "schema_version": 1,
   "metadaten": {
     "dokument_id": "r940",
-    "website_dokument_id": "dienstvereinbarungen-108-2-v",
-    "art": "vereinbarung",
     "titel": "Dienstvereinbarung zum flexiblen Arbeiten",
-    "sprache": "de",
-    "haupttext_status": "nur_titel",
-    "titelquelle": {
-      "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/",
-      "art": "namensliste",
-      "stelle": "Ministerium für Wirtschaft, Tourismus, Landwirtschaft und Forsten Sachsen-Anhalt",
-      "fragdenstaat_id": 7498
-    },
+    "titel.fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/",
+    "titel.bemerkung": "Titelnachweis aus der vorhandenen Quelle.",
+    "regeltyp": "dienstvereinbarung",
+    "regeltyp.fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/",
+    "regeltyp.bemerkung": "Der belegte Titel nennt den Regeltyp.",
     "gilt_fuer": [
       {
-        "fragdenstaat_id": 7498,
-        "begruendung": "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt.",
+        "stellen_id": "bs4717",
         "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/",
-        "hinweis": "Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
+        "bemerkung": "Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige Geltung sind nicht geprüft."
       }
     ],
-    "heutige_geltung": "ungeprüft",
-    "online_recherche_am": "2026-12-08"
+    "volltext.transkriptionsstatus": "nicht_transkribiert",
+    "art": "vereinbarung"
   },
   "text_markdown": "",
   "bilder": []
