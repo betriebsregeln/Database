@@ -58,6 +58,36 @@ class TrackingLinks(unittest.TestCase):
         self.git("add", ".")
         self.assertEqual(pruefen(self.root, "HEAD"), {})
 
+    def test_fds_media_in_vorschlagsliste_wird_abgewiesen(self):
+        queue = self.root / "vorschlaege.json"
+        queue.write_text(r'{"fundstellen":["https:\/\/\u006dedia.frag-den-staat.de/files/test.pdf"]}')
+        self.git("add", "vorschlaege.json")
+        with self.assertRaisesRegex(Formatfehler, r"vorschlaege.json:1:.*Direktlink"):
+            pruefen(self.root, "HEAD")
+
+    def test_fds_media_in_titelbeleg_wird_abgewiesen(self):
+        rule = self.root / "Vereinbarungen/r1/dokument.md"
+        rule.parent.mkdir(parents=True)
+        rule.write_text("---\ntitel.fundstelle: https://MEDIA.frag-den-staat.de/files/test.pdf\n---\n", encoding="utf-8")
+        self.git("add", "Vereinbarungen")
+        with self.assertRaisesRegex(Formatfehler, r"dokument.md:2:.*Direktlink"):
+            pruefen(self.root, "HEAD")
+
+    def test_fds_files_im_archiv_wird_abgewiesen(self):
+        archived = self.root / "regeln.alt/Weisungen/r5/dokument.md"
+        archived.parent.mkdir(parents=True)
+        archived.write_text("[Quelle](https://fragdenstaat.de/files/foi/1/test.pdf)", encoding="utf-8")
+        self.git("add", "regeln.alt")
+        with self.assertRaisesRegex(Formatfehler, r"regeln.alt/Weisungen/r5/dokument.md:1:.*Direktlink"):
+            pruefen(self.root, "HEAD")
+
+    def test_fds_dokument_und_anhangsvorschau_erlaubt(self):
+        queue = self.root / "vorschlaege.json"
+        queue.write_text('{"fundstellen":["https://fragdenstaat.de/dokumente/123-test/?page=1",'
+                         '"https://fragdenstaat.de/anfrage/test/123/anhang/test.pdf"]}')
+        self.git("add", "vorschlaege.json")
+        self.assertEqual(pruefen(self.root, "HEAD"), {})
+
     def test_html_escape_und_prozentkodierter_key(self):
         text = "[Link](https://example.org/?page=1&amp;%55Tm_Campaign=test&FbClId=x)"
         self.assertEqual(list(tracking_links(text))[0][2], ["fbclid", "utm_campaign"])
