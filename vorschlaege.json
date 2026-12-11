@@ -117,6 +117,19 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Die amtliche Fassung bezeichnet das Dokument auf Seite 1 als zweite Ergänzung nach § 93 HmbPersVG. Auf Seite 3 endet die Ergänzung mit Abschluss der einschlägigen Lehrgänge aus 2016, nicht an einem kalendarischen Stichtag; die Grundvereinbarung bleibt unberührt. Der amtliche Scan trägt 28.08.2015, der Archiveintrag und der DGB-Dateiname nennen 16.09.2015. Kein einheitliches Unterzeichnungsdatum vorgeschlagen."
+    },
+    {
+      "id": "alt-r1752",
+      "art": "regel",
+      "dokument_id": "r1752",
+      "titel": "Vereinbarung nach § 93 des Hamburgischen Personalvertretungsgesetzes (HmbPersVG) zur Regelung des betrieblichen Eingliederungsmanagements (BEM)",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/service-leistungen/93/94-dienstvereinbarungen",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1752/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Die Vertragspartei dbb hamburg stellt das Original unter „BEM Gesamt“ bereit. Auf PDF-Seite 2 steht der vollständige Titel. PDF-Seite 12 belegt die Unterzeichnung am 30.06.2025 und das Inkrafttreten am 01.08.2025. § 6 behält eine gesonderte Vereinbarung über BEM-Software vor. Nicht mit der älteren BEM-Fassung verwechseln; keine Aussage zur heutigen Geltung."
     }
   ]
 }
