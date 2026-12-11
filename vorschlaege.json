@@ -26,6 +26,45 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das öffentlich freigegebene, geschwärzte Original belegt auf dem Deckblatt den Titel, den Regeltyp und die erste geänderte Fassung vom 12.09.2024. Das Datum der ersten Vereinbarung ist der 23.11.2023. Kein Schluss auf heutige Geltung oder spätere Ressortzuschnitte."
+    },
+    {
+      "id": "alt-r11",
+      "art": "regel",
+      "dokument_id": "r11",
+      "titel": "Dienstvereinbarung über den Einsatz und die Nutzung von Informations- und Kommunikationstechnik im BMBF (DV-IKT)",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://media.frag-den-staat.de/files/foi/856003/dv-ikt_geschwaerzt.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r11/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "PDF-Seite 1 des geschwärzt veröffentlichten Originals nennt den vollständigen Titel und den Regeltyp. § 1 nennt die Beschäftigten des damaligen BMBF; keine Weitergeltung nach einer Ressortänderung oder heutige Geltung abgeleitet."
+    },
+    {
+      "id": "alt-r12",
+      "art": "regel",
+      "dokument_id": "r12",
+      "titel": "Dienstvereinbarung über die Beurteilung der Mitarbeiterinnen und Mitarbeiter des Bundesministeriums für Forschung, Technologie und Raumfahrt (DV Beurteilung)",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://media.frag-den-staat.de/files/foi/1148930/dvbeurteilungmitanlagen_geschwaerzt.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r12/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das Deckblatt des geschwärzt veröffentlichten Originals nennt den vollständigen Titel, den Regeltyp und die beiden Vertragsseiten. Keine heutige Geltung abgeleitet."
+    },
+    {
+      "id": "alt-r76",
+      "art": "regel",
+      "dokument_id": "r76",
+      "titel": "Dienstvereinbarung zum Umgang mit Hitze am Arbeitsplatz an der Hochschule für Angewandte Wissenschaften Hamburg – HAW Hamburg",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://media.frag-den-staat.de/files/foi/1133613/dv-hitze-ps-geschwrzt.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r76/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "PDF-Seite 1 des geschwärzt veröffentlichten Originals nennt Titel, Regeltyp und HAW Hamburg als Dienststelle. Der Bezug auf ältere Vorschriften belegt keine heutige Geltung."
     }
   ]
 }
