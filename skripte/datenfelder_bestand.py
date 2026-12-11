@@ -7,13 +7,13 @@ from pathlib import Path
 
 import yaml
 
-from datenfelder import feldschema, unbekannte_felder
+from datenfelder import feldschema, pruefschema_datei, unbekannte_felder
 from neue_regeln import (KATEGORIEN, Formatfehler, git_paths, ist_stellendatei,
                          json_lesen, lesen, lesen_md, regel_ordner)
 
 
 def pruefe_bestand(root):
-    schema = feldschema((root / "DATENFELDER.md").read_text(encoding="utf-8"))
+    schema = feldschema(pruefschema_datei(root).read_text(encoding="utf-8"))
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
     counts, results = Counter(), []
     for path in git_paths(root, "ls-files", "-z", "--", "Stellen"):
