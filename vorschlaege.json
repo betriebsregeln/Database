@@ -760,6 +760,19 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das beim DGB Nord veröffentlichte Original bestätigt auf dem Deckblatt den Titel und § 94 HmbPersVG als historische Rechtsgrundlage. Einordnung als historische Hamburger Rahmenvereinbarung; keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r4",
+      "art": "regel",
+      "dokument_id": "r4",
+      "titel": "Dienstvereinbarung Flexible Arbeit im BMBF",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://media.frag-den-staat.de/files/foi/1131044/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r4/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Das öffentlich freigegebene, geschwärzte Original belegt auf dem Deckblatt den Titel, den Regeltyp und die erste geänderte Fassung vom 12.09.2024. Das Datum der ersten Vereinbarung ist der 23.11.2023. Kein Schluss auf heutige Geltung oder spätere Ressortzuschnitte."
     }
   ]
 }
