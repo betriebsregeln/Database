@@ -208,14 +208,24 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
             if not row.get("abrufdatum"):
                 raise ValueError(f"{p}: Abrufdatum für Stellenart fehlt.")
             belegt(row, p)
-            for ref, q in eintraege(row, "zugeordnet_zu", "stellen_id", p + ".zugeordnet_zu"):
+            zuordnungen = set()
+            for i, ref in enumerate(row.get("zugeordnet_zu", []), 1):
+                q = f"{p}.zugeordnet_zu[{i}]"
+                sid = ref.get("stellen_id")
+                jurisdiction = ref.get("fragdenstaat.jurisdiction")
+                if bool(sid) == bool(jurisdiction):
+                    raise ValueError(f"{q}: genau eine Stellen-ID oder FragDenStaat-Zuständigkeit erwartet.")
+                ziel = ("stelle", sid) if sid else ("zustaendigkeit", auswahlwert(jurisdiction))
+                if ziel in zuordnungen:
+                    raise ValueError(f"{q}: Zuordnung doppelt.")
+                zuordnungen.add(ziel)
                 if not ref.get("abrufdatum"):
                     raise ValueError(f"{q}: Abrufdatum für Zuordnung fehlt.")
                 belegt(ref, q)
-                if ref["stellen_id"] == meta["stellen_id"]:
+                if sid == meta["stellen_id"]:
                     raise ValueError(f"{q}: Eine Stelle kann sich nicht selbst zugeordnet sein.")
-                if not stelle_ok(ref["stellen_id"]):
-                    raise ValueError(f"{q}: Stelle {ref['stellen_id']} fehlt oder ist nicht eindeutig.")
+                if sid and not stelle_ok(sid):
+                    raise ValueError(f"{q}: Stelle {sid} fehlt oder ist nicht eindeutig.")
         for row,p in eintraege(meta,"regeltypen","regeltyp","regeltypen"):
             belegt(row,p)
             targets, selections = set(), set()

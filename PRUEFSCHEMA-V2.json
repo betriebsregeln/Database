@@ -305,6 +305,7 @@
                 "typ": "objekt",
                 "felder": {
                   "stellen_id": "stellenid",
+                  "fragdenstaat.jurisdiction": "text",
                   "fundstelle": "url",
                   "abrufdatum": "datum",
                   "bemerkung": "text"
