@@ -125,18 +125,6 @@
       "abrufdatum": "2026-12-11"
     },
     {
-      "id": "landesbehoerde-sh-bs4975",
-      "art": "stelle",
-      "stellen_id": "bs4975",
-      "titel": "Landesamt für Umwelt Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4975: In „ist_eine“ einen Eintrag mit der Bezeichnung „Landesbehörde“ ergänzen. Der amtliche Organisationsplan führt die Stelle als Landesoberbehörde im Geschäftsbereich des Umweltministeriums. Die bestehende FragDenStaat-Zuständigkeit „Schleswig-Holstein“ bleibt erhalten. Abruf der Fundstelle: 11.12.2026. Nur Einstufung der Stelle, keine Geltung einer einzelnen Regel und kein Namenslistenstatus abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4975.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
       "id": "landesbehoerde-sh-bs40616",
       "art": "stelle",
       "stellen_id": "bs40616",
@@ -169,30 +157,6 @@
       "fundstellen": [
         "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
         "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13251.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4332",
-      "art": "stelle",
-      "stellen_id": "bs4332",
-      "titel": "Amt für Bundesbau: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4332: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt das Amt ausdrücklich als zugeordnetes Amt des Landes. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4332.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4333",
-      "art": "stelle",
-      "stellen_id": "bs4333",
-      "titel": "Amt für Informationstechnik: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4333: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt das Amt ausdrücklich als zugeordnetes Amt des Landes. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4333.md"
       ],
       "abrufdatum": "2026-12-11"
     },
@@ -507,18 +471,6 @@
       "abrufdatum": "2026-12-11"
     },
     {
-      "id": "landesbehoerde-sh-bs4454",
-      "art": "stelle",
-      "stellen_id": "bs4454",
-      "titel": "Landesbetrieb für Küstenschutz, Nationalpark und Meeresschutz des Landes Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4454: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4454.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
       "id": "landesbehoerde-sh-bs4456",
       "art": "stelle",
       "stellen_id": "bs4456",
@@ -617,18 +569,6 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
         "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
         "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4463.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4465",
-      "art": "stelle",
-      "stellen_id": "bs4465",
-      "titel": "Ministerium für Energiewende, Klimaschutz, Umwelt und Natur: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4465: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4465.md"
       ],
       "abrufdatum": "2026-12-11"
     },
@@ -867,19 +807,6 @@
       "abrufdatum": "2026-12-11"
     },
     {
-      "id": "landesbehoerde-sh-bs40291",
-      "art": "stelle",
-      "stellen_id": "bs40291",
-      "titel": "Schulamt Neumünster: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40291: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Schulämter unter den unteren Landesbehörden. Die Schulaufsicht des Landes nennt die zuständige Stelle einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulverwaltung/schulaufsicht",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40291.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
       "id": "landesbehoerde-sh-bs40325",
       "art": "stelle",
       "stellen_id": "bs40325",
@@ -888,18 +815,6 @@
       "fundstellen": [
         "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
         "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40325.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40433",
-      "art": "stelle",
-      "stellen_id": "bs40433",
-      "titel": "Landesamt für Denkmalpflege: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40433: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40433.md"
       ],
       "abrufdatum": "2026-12-11"
     },
@@ -924,30 +839,6 @@
       "fundstellen": [
         "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
         "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40435.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40436",
-      "art": "stelle",
-      "stellen_id": "bs40436",
-      "titel": "Archäologisches Landesamt Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40436: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40436.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40437",
-      "art": "stelle",
-      "stellen_id": "bs40437",
-      "titel": "Schleswig-Holsteinische Landesbibliothek: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40437: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40437.md"
       ],
       "abrufdatum": "2026-12-11"
     },
@@ -991,188 +882,6 @@
       "abrufdatum": "2026-12-11"
     },
     {
-      "id": "landesbehoerde-sh-bs41076",
-      "art": "stelle",
-      "stellen_id": "bs41076",
-      "titel": "Finanzamt Bad Segeberg: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41076: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41076.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41091",
-      "art": "stelle",
-      "stellen_id": "bs41091",
-      "titel": "Finanzamt Dithmarschen: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41091: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41091.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41095",
-      "art": "stelle",
-      "stellen_id": "bs41095",
-      "titel": "Finanzamt Elmshorn: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41095: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41095.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41100",
-      "art": "stelle",
-      "stellen_id": "bs41100",
-      "titel": "Finanzamt Flensburg: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41100: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41100.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41143",
-      "art": "stelle",
-      "stellen_id": "bs41143",
-      "titel": "Finanzamt Itzehoe: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41143: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41143.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41148",
-      "art": "stelle",
-      "stellen_id": "bs41148",
-      "titel": "Finanzamt Kiel: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41148: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41148.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41166",
-      "art": "stelle",
-      "stellen_id": "bs41166",
-      "titel": "Finanzamt Neumünster: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41166: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41166.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41171",
-      "art": "stelle",
-      "stellen_id": "bs41171",
-      "titel": "Finanzamt Nordfriesland: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41171: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41171.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41187",
-      "art": "stelle",
-      "stellen_id": "bs41187",
-      "titel": "Finanzamt Ostholstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41187: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41187.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41190",
-      "art": "stelle",
-      "stellen_id": "bs41190",
-      "titel": "Finanzamt Pinneberg: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41190: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41190.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41192",
-      "art": "stelle",
-      "stellen_id": "bs41192",
-      "titel": "Finanzamt Plön: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41192: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41192.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41195",
-      "art": "stelle",
-      "stellen_id": "bs41195",
-      "titel": "Finanzamt Rendsburg: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41195: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41195.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41209",
-      "art": "stelle",
-      "stellen_id": "bs41209",
-      "titel": "Finanzamt Stormarn: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41209: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41209.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41224",
-      "art": "stelle",
-      "stellen_id": "bs41224",
-      "titel": "Finanzamt Zentrale Prüfungsdienste: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41224: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Finanzämter als untere Landesbehörden. Die Steuerverwaltung nennt dieses Finanzamt einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41224.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
       "id": "landesbehoerde-sh-bs41288",
       "art": "stelle",
       "stellen_id": "bs41288",
@@ -1182,18 +891,6 @@
         "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
         "https://www.schleswig-holstein.de/DE/landesregierung/themen/inneres-sicherheit-verwaltung/polizei",
         "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41288.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41483",
-      "art": "stelle",
-      "stellen_id": "bs41483",
-      "titel": "Dienstleistungszentrum Personal Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41483: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41483.md"
       ],
       "abrufdatum": "2026-12-11"
     },
@@ -1224,18 +921,6 @@
       "abrufdatum": "2026-12-11"
     },
     {
-      "id": "landesbehoerde-sh-bs41919",
-      "art": "stelle",
-      "stellen_id": "bs41919",
-      "titel": "Schleswig-Holsteinisches Institut für Berufliche Bildung: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41919: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41601-42000/bs41919.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
       "id": "landesbehoerde-sh-bs42033",
       "art": "stelle",
       "stellen_id": "bs42033",
@@ -1262,582 +947,15 @@
       "bemerkung": "Das geschwärzte Original bezeichnet IA 7.1.2 auf Seite 1 ausdrücklich als Dienstvereinbarung zwischen Präsidium und Personalrat des BIBB, Stand 31.01.2020. Nr. 5.1 auf Seite 5 nennt das Inkrafttreten mit Unterzeichnung und den Ersatz der Fassung vom 01.07.2015. Das BIBB hat diese Fassung in seiner Antwort als aktuell geltend übersandt. Keine Geltung außerhalb des BIBB abgeleitet."
     },
     {
-      "id": "landesbehoerde-sh-orgplan-bs4332",
-      "art": "stelle",
-      "stellen_id": "bs4332",
-      "titel": "Amt für Bundesbau · Zugeordnetes Amt",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4332.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Zugeordnetes Amt",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Zugeordnetes Amt geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4333",
-      "art": "stelle",
-      "stellen_id": "bs4333",
-      "titel": "Amt für Informationstechnik · Zugeordnetes Amt",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4333.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Zugeordnetes Amt",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Zugeordnetes Amt geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4877",
-      "art": "stelle",
-      "stellen_id": "bs4877",
-      "titel": "Finanzministerium Schleswig-Holstein · Oberste Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4877.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41076",
-      "art": "stelle",
-      "stellen_id": "bs41076",
-      "titel": "Finanzamt Bad Segeberg · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41076.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41091",
-      "art": "stelle",
-      "stellen_id": "bs41091",
-      "titel": "Finanzamt Dithmarschen · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41091.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41095",
-      "art": "stelle",
-      "stellen_id": "bs41095",
-      "titel": "Finanzamt Elmshorn · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41095.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41100",
-      "art": "stelle",
-      "stellen_id": "bs41100",
-      "titel": "Finanzamt Flensburg · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41100.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41143",
-      "art": "stelle",
-      "stellen_id": "bs41143",
-      "titel": "Finanzamt Itzehoe · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41143.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41148",
-      "art": "stelle",
-      "stellen_id": "bs41148",
-      "titel": "Finanzamt Kiel · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41148.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41166",
-      "art": "stelle",
-      "stellen_id": "bs41166",
-      "titel": "Finanzamt Neumünster · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41166.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41171",
-      "art": "stelle",
-      "stellen_id": "bs41171",
-      "titel": "Finanzamt Nordfriesland · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41171.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41187",
-      "art": "stelle",
-      "stellen_id": "bs41187",
-      "titel": "Finanzamt Ostholstein · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41187.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41190",
-      "art": "stelle",
-      "stellen_id": "bs41190",
-      "titel": "Finanzamt Pinneberg · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41190.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41192",
-      "art": "stelle",
-      "stellen_id": "bs41192",
-      "titel": "Finanzamt Plön · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41192.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41195",
-      "art": "stelle",
-      "stellen_id": "bs41195",
-      "titel": "Finanzamt Rendsburg · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40801-41200/bs41195.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41209",
-      "art": "stelle",
-      "stellen_id": "bs41209",
-      "titel": "Finanzamt Stormarn · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41209.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41224",
-      "art": "stelle",
-      "stellen_id": "bs41224",
-      "titel": "Finanzamt Zentrale Prüfungsdienste · Untere Landesbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/steuerverwaltung/finanzaemter/ausbildungsfinanzaemter_node",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41224.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41483",
-      "art": "stelle",
-      "stellen_id": "bs41483",
-      "titel": "Dienstleistungszentrum Personal Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "FM: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41483.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4877",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort FM geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4876",
-      "art": "stelle",
-      "stellen_id": "bs4876",
-      "titel": "Ministerium für Allgemeine und Berufliche Bildung, Wissenschaft, Forschung und Kultur · Oberste Landesbehörde",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4876.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
-          }
-        ]
-      }
-    },
-    {
       "id": "landesbehoerde-sh-orgplan-bs38180",
       "art": "stelle",
       "stellen_id": "bs38180",
       "titel": "Institut für Qualitätsentwicklung an Schulen Schleswig-Holstein · Zugeordnetes Amt",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
+      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet. Zusätzlich ist die konkrete Stellenart „Institut“ belegt.",
       "fundstellen": [
         "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/38001-38400/bs38180.md"
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/38001-38400/bs38180.md",
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/IQSH/Organisation/iqsh"
       ],
       "abrufdatum": "2026-12-11",
       "aenderungen": {
@@ -1855,6 +973,12 @@
                 "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt."
               }
             ]
+          },
+          {
+            "bezeichnung": "Institut",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/IQSH/Organisation/iqsh",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Das IQSH bezeichnet sich als Institut."
           }
         ]
       }
@@ -1864,11 +988,12 @@
       "art": "stelle",
       "stellen_id": "bs39564",
       "titel": "Schulamt in der Hansestadt Lübeck · Untere Landesbehörde",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
+      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet. Zusätzlich ist die konkrete Stellenart „Schulamt“ belegt.",
       "fundstellen": [
         "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
         "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulverwaltung/schulaufsicht.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39564.md"
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39564.md",
+        "https://www.luebeck.de/de/stadtleben/familie-und-bildung/schule/schule"
       ],
       "abrufdatum": "2026-12-11",
       "aenderungen": {
@@ -1886,67 +1011,12 @@
                 "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
               }
             ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40291",
-      "art": "stelle",
-      "stellen_id": "bs40291",
-      "titel": "Schulamt Neumünster · Untere Landesbehörde",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulverwaltung/schulaufsicht.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40291.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
+          },
           {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+            "bezeichnung": "Schulamt",
+            "fundstelle": "https://www.luebeck.de/de/stadtleben/familie-und-bildung/schule/schule",
             "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4876",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40433",
-      "art": "stelle",
-      "stellen_id": "bs40433",
-      "titel": "Landesamt für Denkmalpflege · Landesoberbehörde",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40433.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4876",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt."
-              }
-            ]
+            "bemerkung": "Die Hansestadt nennt es Schulamt und untere Schulaufsicht."
           }
         ]
       }
@@ -1956,10 +1026,11 @@
       "art": "stelle",
       "stellen_id": "bs40434",
       "titel": "Landesarchiv Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
+      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet. Zusätzlich ist die konkrete Stellenart „Landesarchiv“ belegt.",
       "fundstellen": [
         "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40434.md"
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40434.md",
+        "https://www.schleswig-holstein.de/DE/fachinhalte/K/kulturpolitik/kulturbehoerden"
       ],
       "abrufdatum": "2026-12-11",
       "aenderungen": {
@@ -1977,96 +1048,12 @@
                 "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt."
               }
             ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40436",
-      "art": "stelle",
-      "stellen_id": "bs40436",
-      "titel": "Archäologisches Landesamt Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40436.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
+          },
           {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+            "bezeichnung": "Landesarchiv",
+            "fundstelle": "https://www.schleswig-holstein.de/DE/fachinhalte/K/kulturpolitik/kulturbehoerden",
             "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4876",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40437",
-      "art": "stelle",
-      "stellen_id": "bs40437",
-      "titel": "Schleswig-Holsteinische Landesbibliothek · Landesoberbehörde",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40437.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4876",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41919",
-      "art": "stelle",
-      "stellen_id": "bs41919",
-      "titel": "Schleswig-Holsteinisches Institut für Berufliche Bildung · Landesoberbehörde",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41601-42000/bs41919.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4876",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt."
-              }
-            ]
+            "bemerkung": "Das Land führt das Landesarchiv als eine seiner Kulturbehörden."
           }
         ]
       }
@@ -2078,6 +1065,7 @@
       "titel": "Landesamt für Bergbau, Energie und Geologie (LBEG) · Gemeinsame Behörde",
       "bemerkung": "MEKUN: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
       "fundstellen": [
+        "https://www.lbeg.niedersachsen.de/bergbau/taetigkeiten_zustaendigkeiten/taetigkeiten-und-zustaendigkeiten-108174.html",
         "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
         "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4450.md"
       ],
@@ -2091,92 +1079,10 @@
             "bemerkung": "Im Plan als gemeinsame Behörde geführt; keine Unterordnung unter das schleswig-holsteinische Ministerium behauptet.",
             "zugeordnet_zu": [
               {
-                "stellen_id": "bs4465",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
+                "fundstelle": "https://www.lbeg.niedersachsen.de/bergbau/taetigkeiten_zustaendigkeiten/taetigkeiten-und-zustaendigkeiten-108174.html",
                 "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan als gemeinsame Behörde beim Ressort MEKUN geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4454",
-      "art": "stelle",
-      "stellen_id": "bs4454",
-      "titel": "Landesbetrieb für Küstenschutz, Nationalpark und Meeresschutz des Landes Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MEKUN: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4454.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4465",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MEKUN geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4465",
-      "art": "stelle",
-      "stellen_id": "bs4465",
-      "titel": "Ministerium für Energiewende, Klimaschutz, Umwelt und Natur · Oberste Landesbehörde",
-      "bemerkung": "MEKUN: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4465.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4975",
-      "art": "stelle",
-      "stellen_id": "bs4975",
-      "titel": "Landesamt für Umwelt Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MEKUN: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4975.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4465",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MEKUN geführt."
+                "bemerkung": "Für Schleswig-Holstein als gemeinsame Bergbehörde zuständig. Keine Unterstellung unter ein schleswig-holsteinisches Ministerium."
               }
             ]
           }
@@ -2190,6 +1096,7 @@
       "titel": "Statistikamt Nord · Gemeinsame Behörde",
       "bemerkung": "MIKWS: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
       "fundstellen": [
+        "https://www.statistik-nord.de/fileadmin/user_upload/Staatsvertrag_Statistikamt_Nord_-_konsolidierte_Fassung_08.05.2025.pdf#page=3",
         "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
         "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2165.md"
       ],
@@ -2203,10 +1110,16 @@
             "bemerkung": "Im Plan als gemeinsame Behörde Hamburgs und Schleswig-Holsteins geführt.",
             "zugeordnet_zu": [
               {
-                "stellen_id": "bs4446",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.statistik-nord.de/fileadmin/user_upload/Staatsvertrag_Statistikamt_Nord_-_konsolidierte_Fassung_08.05.2025.pdf#page=3",
                 "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan als gemeinsame Behörde beim Ressort MIKWS geführt."
+                "bemerkung": "Nach § 1 und § 2 des Staatsvertrags wird das Statistikamt von beiden Ländern getragen."
+              },
+              {
+                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
+                "fundstelle": "https://www.statistik-nord.de/fileadmin/user_upload/Staatsvertrag_Statistikamt_Nord_-_konsolidierte_Fassung_08.05.2025.pdf#page=3",
+                "abrufdatum": "2026-12-11",
+                "bemerkung": "Nach § 1 und § 2 des Staatsvertrags wird das Statistikamt von beiden Ländern getragen."
               }
             ]
           }
@@ -2230,7 +1143,15 @@
             "bezeichnung": "Oberste Landesbehörde",
             "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
             "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
+            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
+                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+                "abrufdatum": "2026-12-11",
+                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
+              }
+            ]
           }
         ]
       }
@@ -3395,7 +2316,15 @@
             "bezeichnung": "Oberste Landesbehörde",
             "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
             "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
+            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
+                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+                "abrufdatum": "2026-12-11",
+                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
+              }
+            ]
           }
         ]
       }
@@ -4248,7 +3177,15 @@
             "bezeichnung": "Oberste Landesbehörde",
             "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
             "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
+            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
+                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+                "abrufdatum": "2026-12-11",
+                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
+              }
+            ]
           }
         ]
       }
@@ -4314,7 +3251,15 @@
             "bezeichnung": "Oberste Landesbehörde",
             "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
             "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
+            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
+                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+                "abrufdatum": "2026-12-11",
+                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
+              }
+            ]
           }
         ]
       }
@@ -4396,7 +3341,15 @@
             "bezeichnung": "Oberste Landesbehörde",
             "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
             "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
+            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
+                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+                "abrufdatum": "2026-12-11",
+                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
+              }
+            ]
           }
         ]
       }
@@ -4478,7 +3431,15 @@
             "bezeichnung": "Oberste Landesbehörde",
             "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
             "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
+            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
+                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+                "abrufdatum": "2026-12-11",
+                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
+              }
+            ]
           }
         ]
       }
@@ -4500,7 +3461,15 @@
             "bezeichnung": "Oberste Landesbehörde",
             "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
             "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
+            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
+                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+                "abrufdatum": "2026-12-11",
+                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
+              }
+            ]
           }
         ]
       }
@@ -4522,7 +3491,15 @@
             "bezeichnung": "Oberste Landesbehörde",
             "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
             "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt."
+            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
+                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+                "abrufdatum": "2026-12-11",
+                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
+              }
+            ]
           }
         ]
       }
