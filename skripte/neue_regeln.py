@@ -13,7 +13,7 @@ import yaml
 
 from datenfelder import (LESEFASSUNG, PRUEFSCHEMA, aussagen, belegpflicht_aktiv,
                          feldbelege_pruefen, feldschema, felder_pruefen, pruefschema_datei)
-from schema_v2 import SCHEMA_V2, format_v2, pruefen_v2, schema_laden
+from schema_v2 import SCHEMA_V2, format_v2, fragdenstaat_zustaendigkeit, pruefen_v2, schema_laden
 from stellengeltung import regelgeltung, stellenmodell, weitergeltung
 from gruppengeltung import Gruppennetz, bemerkung_aktiv, gruppenmodell
 
@@ -1320,7 +1320,9 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                                stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok)
                     places_v2.add(path)
                     if (meta.get("regeltypen") != old.get("regeltypen")
-                            or old.get("geltung_auch_fuer")):
+                            or old.get("geltung_auch_fuer")
+                            or meta.get("ist_eine") != old.get("ist_eine")
+                            or fragdenstaat_zustaendigkeit(meta) != fragdenstaat_zustaendigkeit(old)):
                         v2_defaults_changed.add(path.stem)
                 elif not old or format_v2(old, "stelle"):
                     raise Formatfehler("Neue oder bereits umgestellte Stellen brauchen das neue Datenformat.")

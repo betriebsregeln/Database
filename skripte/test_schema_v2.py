@@ -1,7 +1,7 @@
 import unittest
 from pathlib import Path
 
-from schema_v2 import pruefen_v2, schema_laden
+from schema_v2 import pruefen_v2, schema_laden, trifft_geltungsauswahl_zu
 
 URL="https://example.org/beleg"
 BELEG={"fundstelle":URL,"abrufdatum":"2020-01-01","bemerkung":"Fund in § 1."}
@@ -152,6 +152,76 @@ class SchleswigHolsteinParagraf59(unittest.TestCase):
         del rule["regeltyp.fundstelle"]
         with self.assertRaisesRegex(ValueError, "regeltyp: Fundstelle"):
             pruefen_v2(rule, {}, "regel", schema, mapping, **opts)
+
+
+
+class StellenartUndZustaendigkeit(unittest.TestCase):
+    def setUp(self):
+        self.schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
+        self.mapping = {"dienstvereinbarung": "vereinbarung"}
+        self.typ = {"bezeichnung": "Landesbehörde", **BELEG}
+        self.place = {"stellen_id": "bs2", "name": "Landesamt", "ist_eine": [self.typ],
+                      "fragdenstaat": {"jurisdiction": {"id": 16, "name": "Schleswig-Holstein"}}}
+        self.place.update({"name." + k: v for k, v in BELEG.items()})
+        self.selector = {"ist_eine": "Landesbehörde", "fragdenstaat.jurisdiction": "Schleswig-Holstein"}
+        self.row = {"auswahl": self.selector, **BELEG}
+        self.rule = {"dokument_id": "r1", "titel": "Vereinbarung", "regeltyp": "dienstvereinbarung",
+                     "gilt_fuer": [self.row]}
+        for k in ("titel", "regeltyp"):
+            self.rule.update({f"{k}.{part}": val for part, val in BELEG.items()})
+        self.opts = dict(url_ok=lambda u: u.startswith("https://"),
+                         stelle_ok=lambda x: x in {"bs1", "bs2"}, regel_ok=lambda _: False,
+                         read_stelle=lambda x: self.place if x == "bs2" else {})
+
+    def test_art_liste_verlangt_einzelbelege(self):
+        pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
+        self.place["ist_eine"].append({"bezeichnung": " landesbehörde ", **BELEG})
+        with self.assertRaisesRegex(ValueError, "doppelt"):
+            pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
+        self.place["ist_eine"].pop()
+        del self.typ["abrufdatum"]
+        with self.assertRaisesRegex(ValueError, "Abrufdatum"):
+            pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
+
+    def test_beide_kriterien_und_nur_exakte_werte(self):
+        match = lambda place: trifft_geltungsauswahl_zu(self.selector, place, self.opts["url_ok"])
+        self.assertTrue(match(self.place))
+        self.assertTrue(match({**self.place, "fragdenstaat": {"jurisdiction": "schleswig-holstein"}}))
+        for bad in [{"fragdenstaat": {"jurisdiction": {"name": "Hamburg"}}},
+                    {"fragdenstaat": {}}, {"ist_eine": [{"bezeichnung": "Landesbehörde"}]},
+                    {"ist_eine": [{"bezeichnung": "Gericht", **BELEG}]},
+                    {"ist_eine": [{"bezeichnung": "keine Landesbehörde", **BELEG}]},
+                    {"ist_eine": ["Landesbehörde"]}, {"ist_eine": None}]:
+            self.assertFalse(match({**self.place, **bad}))
+
+    def test_auswahl_kann_keine_stellen_id_ersetzen_oder_halb_sein(self):
+        pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+        self.row["stellen_id"] = "bs1"
+        with self.assertRaisesRegex(ValueError, "genau eine"):
+            pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+        del self.row["stellen_id"]
+        del self.selector["fragdenstaat.jurisdiction"]
+        with self.assertRaisesRegex(ValueError, "beide erforderlich"):
+            pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+
+    def test_referenzen_und_ausnahmen(self):
+        self.rule["gilt_fuer"].append({"stellen_id": "bs1", **BELEG})
+        self.rule["gilt_nicht_fuer"] = [{"stellen_id": "bs2", **BELEG}]
+        pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+        self.rule["gilt_nicht_fuer"][0]["stellen_id"] = "bs1"
+        with self.assertRaisesRegex(ValueError, "nur weitere"):
+            pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+        self.rule["gilt_nicht_fuer"][0]["stellen_id"] = "bs2"
+        self.place["ist_eine"] = []
+        with self.assertRaisesRegex(ValueError, "nur weitere"):
+            pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+
+    def test_regel_auswahl_braucht_eigenen_beleg_und_datum(self):
+        for field in ("fundstelle", "abrufdatum"):
+            value = self.row.pop(field)
+            with self.assertRaisesRegex(ValueError, "Fundstelle|Abrufdatum"):
+                pruefen_v2(self.rule, self.rule, "regel", self.schema, self.mapping, **self.opts)
+            self.row[field] = value
 
 
 if __name__=="__main__":

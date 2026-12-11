@@ -26,7 +26,14 @@
             "stellen_id": "stellenid",
             "fundstelle": "url",
             "abrufdatum": "datum",
-            "bemerkung": "text"
+            "bemerkung": "text",
+            "auswahl": {
+              "typ": "objekt",
+              "felder": {
+                "ist_eine": "text",
+                "fragdenstaat.jurisdiction": "text"
+              }
+            }
           }
         }
       },
@@ -275,6 +282,18 @@
           "typ": "objekt",
           "felder": {
             "tarifbereich": "text",
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text"
+          }
+        }
+      },
+      "ist_eine": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "bezeichnung": "text",
             "fundstelle": "url",
             "abrufdatum": "datum",
             "bemerkung": "text"
