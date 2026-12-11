@@ -694,6 +694,32 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Die Titelseite nennt PaulaGO und § 94 HmbPersVG als historische Rechtsgrundlage. Der Archivname ist nur ein Kurztitel. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r771",
+      "art": "regel",
+      "dokument_id": "r771",
+      "titel": "Vereinbarung zur Weiterentwicklung des Personalwesens durch Reorganisation und Technikunterstützung in der Freien und Hansestadt Hamburg",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Propers.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r771/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Der veröffentlichte ProPers-Scan nennt auf Seite 1 den vollständigen Titel und § 94 HmbPersVG a. F. Die alte Fundstelle führt dagegen zur Rahmendienstvereinbarung Datenschutz bei Personaldaten, die auf die gesuchte Vereinbarung verweist. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1722",
+      "art": "regel",
+      "dokument_id": "r1722",
+      "titel": "Vereinbarung nach § 94 des Hamburgischen Personalvertretungsgesetzes (HmbPersVG) a.F. über die Einführung, Anpassung und den laufenden Betrieb des IT-Verfahrens Herakles in der Fassung der Änderungsvereinbarung vom 15. Juni 2018",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/5466f784-b710-4a6d-b2e2-4955cb38f1d7/Akte_102.70-10.0056.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1722/dokument.md"
+      ],
+      "abrufdatum": "2026-12-11",
+      "bemerkung": "Die Titelseite der Hamburger Veröffentlichung weist § 94 HmbPersVG a. F. und die Fassung der Änderungsvereinbarung vom 15. Juni 2018 aus. Keine Aussage zur heutigen Geltung."
     }
   ]
 }
