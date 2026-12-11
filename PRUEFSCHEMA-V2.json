@@ -1,0 +1,279 @@
+{
+  "version": 2,
+  "typen_ergaenzung": {
+    "tarifvertrag": "vereinbarung"
+  },
+  "regel": {
+    "felder": {
+      "dokument_id": "regelid",
+      "titel": "text",
+      "regeltyp": "regeltyp",
+      "sprache": "text",
+      "bereitgestellt_von": "stellenid",
+      "unterzeichnet_am": "datum",
+      "inkrafttreten": "datum",
+      "gueltig_bis": "datum",
+      "heutige_geltung": "text",
+      "gilt_fuer": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "stellen_id": "stellenid",
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text"
+          }
+        }
+      },
+      "gilt_nicht_fuer": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "stellen_id": "stellenid",
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text"
+          }
+        }
+      },
+      "tarifgebiet": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "gebiet": "text",
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text"
+          }
+        }
+      },
+      "anlagen": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "bezeichnung": "text",
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text",
+            "link_zum_dokument_im_repo": "pdf",
+            "transkriptionsstatus": "transkriptionsstatus"
+          }
+        }
+      },
+      "verwandte_themen": {
+        "typ": "liste",
+        "eintrag": "text"
+      },
+      "ersetzt": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "dokument_id": "regelid",
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text"
+          }
+        }
+      },
+      "ersetzt_durch": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "dokument_id": "regelid",
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text"
+          }
+        }
+      },
+      "titel.fundstelle": "url",
+      "titel.abrufdatum": "datum",
+      "titel.bemerkung": "text",
+      "regeltyp.fundstelle": "url",
+      "regeltyp.abrufdatum": "datum",
+      "regeltyp.bemerkung": "text",
+      "sprache.fundstelle": "url",
+      "sprache.abrufdatum": "datum",
+      "sprache.bemerkung": "text",
+      "bereitgestellt_von.fundstelle": "url",
+      "bereitgestellt_von.abrufdatum": "datum",
+      "bereitgestellt_von.bemerkung": "text",
+      "unterzeichnet_am.fundstelle": "url",
+      "unterzeichnet_am.abrufdatum": "datum",
+      "unterzeichnet_am.bemerkung": "text",
+      "inkrafttreten.fundstelle": "url",
+      "inkrafttreten.abrufdatum": "datum",
+      "inkrafttreten.bemerkung": "text",
+      "gueltig_bis.fundstelle": "url",
+      "gueltig_bis.abrufdatum": "datum",
+      "gueltig_bis.bemerkung": "text",
+      "heutige_geltung.fundstelle": "url",
+      "heutige_geltung.abrufdatum": "datum",
+      "heutige_geltung.bemerkung": "text",
+      "volltext.fundstelle": "url",
+      "volltext.abrufdatum": "datum",
+      "volltext.bemerkung": "text",
+      "volltext.transkriptionsstatus": "transkriptionsstatus",
+      "volltext.link_zum_dokument_im_repo": "pdf"
+    },
+    "pflicht": [
+      "dokument_id",
+      "titel",
+      "regeltyp"
+    ],
+    "skalare_mit_beleg": [
+      "titel",
+      "regeltyp",
+      "sprache",
+      "bereitgestellt_von",
+      "unterzeichnet_am",
+      "inkrafttreten",
+      "gueltig_bis",
+      "heutige_geltung"
+    ]
+  },
+  "stelle": {
+    "felder": {
+      "stellen_id": "stellenid",
+      "name": "text",
+      "name.fundstelle": "url",
+      "name.abrufdatum": "datum",
+      "name.bemerkung": "text",
+      "fragdenstaat": {
+        "typ": "objekt",
+        "felder": {
+          "id": "positive_int",
+          "name": "text",
+          "address": "text",
+          "url": "url",
+          "email": "email",
+          "jurisdiction": {
+            "typ": "beliebig_definiert",
+            "varianten": [
+              "text",
+              {
+                "typ": "objekt",
+                "felder": {
+                  "id": "positive_int",
+                  "name": "text"
+                }
+              }
+            ]
+          },
+          "laws": {
+            "typ": "liste",
+            "eintrag": "url"
+          },
+          "parent": "url",
+          "wikidata_item": "qid",
+          "letzter_abgleich": "datum"
+        }
+      },
+      "wikidata": {
+        "typ": "objekt",
+        "felder": {
+          "id": "qid",
+          "P31": {
+            "typ": "liste",
+            "eintrag": "qid"
+          },
+          "P1454": {
+            "typ": "liste",
+            "eintrag": "qid"
+          },
+          "P749": {
+            "typ": "liste",
+            "eintrag": "qid"
+          },
+          "P127": {
+            "typ": "liste",
+            "eintrag": "qid"
+          },
+          "P797": {
+            "typ": "liste",
+            "eintrag": "qid"
+          },
+          "P159": {
+            "typ": "liste",
+            "eintrag": "qid"
+          },
+          "P6744": {
+            "typ": "liste",
+            "eintrag": "positive_int"
+          },
+          "letzter_abgleich": "datum"
+        }
+      },
+      "regeltypen": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "regeltyp": "regeltyp",
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text",
+            "namensliste": {
+              "typ": "objekt",
+              "felder": {
+                "status": "listenstatus",
+                "fundstelle": "url",
+                "abrufdatum": "datum",
+                "bemerkung": "text",
+                "eingegangen_am": "datum",
+                "anfragen": {
+                  "typ": "liste",
+                  "eintrag": {
+                    "typ": "objekt",
+                    "felder": {
+                      "url": "url",
+                      "reaktion": "text",
+                      "antwort": "url"
+                    }
+                  }
+                }
+              }
+            },
+            "gilt_auch_fuer": {
+              "typ": "liste",
+              "eintrag": {
+                "typ": "objekt",
+                "felder": {
+                  "stellen_id": "stellenid",
+                  "fundstelle": "url",
+                  "abrufdatum": "datum",
+                  "bemerkung": "text"
+                }
+              }
+            }
+          }
+        }
+      },
+      "tarifbereiche": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "tarifbereich": "text",
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text"
+          }
+        }
+      }
+    },
+    "pflicht": [
+      "stellen_id",
+      "name"
+    ],
+    "skalare_mit_beleg": [
+      "name"
+    ]
+  }
+}
