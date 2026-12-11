@@ -39,6 +39,48 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Altregel r1537: Wiederaufnahme im neuen Schema prüfen. Das PDF bezeichnet sich als Fachliche Weisungen und nennt den 01.04.2026 als Gültigkeitsbeginn. Heutige Geltung und Zuordnung zu Stellen sind nicht geprüft."
+    },
+    {
+      "id": "r1741-puma-metadaten",
+      "art": "regel",
+      "dokument_id": "r1741",
+      "titel": "Vereinbarung nach § 93 HmbPersVG über die Zulassung zum Weiterbildungs-Master-Studiengang (PUMA) vom 17.5.2017",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "abrufdatum": "2026-12-11",
+      "fundstellen": [
+        "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/4a1b39f7-ee36-447a-b5c0-6a9cf3fd82f3/Akte_102.70-10.0051.pdf",
+        "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-zulassung-zum-weiterbildungs-master-studiengang-p-2017",
+        "https://suche.transparenz.hamburg.de/dataset/vereinbarung-ueber-das-auswahlverfahren-und-die-einfuehrung-eines-weiterbildungs-master-st-2017"
+      ],
+      "bemerkung": "Belegte Datumsfelder, bereitstellende Stelle und zwei Anlagen. Laut Präambel ergänzt r1741 die Vereinbarung r1743; sie ersetzt sie nicht. Der 31.12.2018 ist die früheste Kündigungsmöglichkeit, kein Enddatum. Heutige Geltung und allgemeiner Geltungsbereich werden nicht abgeleitet. Die private Transkription ist nicht Bestandteil dieses Vorschlags.",
+      "aenderungen": {
+        "unterzeichnet_am": "2017-05-17",
+        "unterzeichnet_am.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/4a1b39f7-ee36-447a-b5c0-6a9cf3fd82f3/Akte_102.70-10.0051.pdf#page=3",
+        "unterzeichnet_am.abrufdatum": "2026-12-11",
+        "unterzeichnet_am.bemerkung": "Ort und Datum auf PDF-Seite 3.",
+        "inkrafttreten": "2017-05-17",
+        "inkrafttreten.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/4a1b39f7-ee36-447a-b5c0-6a9cf3fd82f3/Akte_102.70-10.0051.pdf#page=3",
+        "inkrafttreten.abrufdatum": "2026-12-11",
+        "inkrafttreten.bemerkung": "§ 3 bestimmt die sofortige Wirkung; Datumszeile Hamburg, 17.05.2017.",
+        "bereitgestellt_von": "bs2161",
+        "bereitgestellt_von.fundstelle": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-zulassung-zum-weiterbildungs-master-studiengang-p-2017",
+        "bereitgestellt_von.abrufdatum": "2026-12-11",
+        "bereitgestellt_von.bemerkung": "Das amtliche Transparenzportal nennt das Personalamt als veröffentlichende Dienststelle.",
+        "anlagen": [
+          {
+            "bezeichnung": "Anlage 1 (Vereinbarung Auswahl): Potenzialbeurteilung",
+            "fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/4a1b39f7-ee36-447a-b5c0-6a9cf3fd82f3/Akte_102.70-10.0051.pdf#page=4",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Vorbemerkungen und Auswertung auf den PDF-Seiten 4–5; leerer Bewertungsbogen auf den PDF-Seiten 6–12."
+          },
+          {
+            "bezeichnung": "Anlage 2 (Vereinbarung Auswahl): Muster für ein statistisches Verfahren",
+            "fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/4a1b39f7-ee36-447a-b5c0-6a9cf3fd82f3/Akte_102.70-10.0051.pdf#page=13",
+            "abrufdatum": "2026-12-11",
+            "bemerkung": "Statistisches Muster mit Beispieltabelle auf den PDF-Seiten 13–14."
+          }
+        ]
+      }
     }
   ]
 }
