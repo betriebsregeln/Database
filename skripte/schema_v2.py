@@ -17,7 +17,24 @@ def schema_laden(raw):
     doc = json.loads(raw)
     if doc.get("version") != 2 or not all(doc.get(k, {}).get("felder") for k in ("regel", "stelle")):
         raise ValueError(f"{SCHEMA_V2}: Schema unvollständig.")
+    if "stellentypen" in doc:
+        werte = doc["stellentypen"]
+        if (not isinstance(werte, list) or not werte
+                or any(not isinstance(wert, str) or not wert or wert != wert.strip() for wert in werte)
+                or len({auswahlwert(wert) for wert in werte}) != len(werte)):
+            raise ValueError(f"{SCHEMA_V2}: stellentypen müssen eine eindeutige, nichtleere Liste sein.")
     return doc
+
+
+def stellentypen_doku_pruefen(text, schema):
+    """Prüft die Lesefassung gegen die technische Werteliste, erteilt keine Freigaben."""
+    if "stellentypen" not in schema:
+        return
+    sections = re.findall(r"^### Zulässige Stellentypen[ \t]*\n(.*?)(?=^#{1,3} |\Z)", text, re.M | re.S)
+    values = re.findall(r"^\| `([^`]+)` \|", sections[0], re.M) if len(sections) == 1 else []
+    if values != schema["stellentypen"]:
+        raise ValueError("DATENFELDER.md: Tabelle 'Zulässige Stellentypen' stimmt nicht mit "
+                         f"{SCHEMA_V2} überein.")
 
 
 def format_v2(meta, art):
@@ -199,6 +216,28 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                 raise ValueError(f"{path}: FragDenStaat-Vorschau statt Direktdownload verlinken.")
 
     if art == "stelle":
+        stellentypen = schema.get("stellentypen")
+
+        def typenwert_pruefen(wert, altwerte, pfad):
+            if stellentypen is not None and wert not in stellentypen and wert not in altwerte:
+                raise ValueError(f"{pfad}: Nicht dokumentierter Stellentyp {wert!r}; "
+                                 "siehe DATENFELDER.md#zulässige-stellentypen.")
+
+        def alte_objekte(parent, feld):
+            liste = parent.get(feld)
+            return (row for row in liste if isinstance(row, dict)) if isinstance(liste, list) else ()
+
+        alte_stellentypen = {row["bezeichnung"] for row in alte_objekte(old, "ist_eine")
+                            if isinstance(row.get("bezeichnung"), str)}
+        alte_auswahlen = {}
+        for row in alte_objekte(old, "regeltypen"):
+            if not isinstance(row.get("regeltyp"), str):
+                continue
+            alte_auswahlen[row["regeltyp"]] = {
+                link["auswahl"]["ist_eine"] for link in alte_objekte(row, "gilt_auch_fuer")
+                if isinstance(link.get("auswahl"), dict)
+                and isinstance(link["auswahl"].get("ist_eine"), str)
+            }
         belegte_stellenarten = set()
         for row, p in eintraege(meta, "ist_eine", "bezeichnung", "ist_eine"):
             artname = auswahlwert(row["bezeichnung"])
@@ -226,6 +265,8 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                     raise ValueError(f"{q}: Eine Stelle kann sich nicht selbst zugeordnet sein.")
                 if sid and not stelle_ok(sid):
                     raise ValueError(f"{q}: Stelle {sid} fehlt oder ist nicht eindeutig.")
+        for row, p in eintraege(meta, "ist_eine", "bezeichnung", "ist_eine"):
+            typenwert_pruefen(row["bezeichnung"], alte_stellentypen, f"{p}.bezeichnung")
         for row,p in eintraege(meta,"regeltypen","regeltyp","regeltypen"):
             belegt(row,p)
             targets, selections = set(), set()
@@ -250,6 +291,11 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                     if key in selections:
                         raise ValueError(f"{q}.auswahl: doppelt.")
                     selections.add(key)
+            for i, link in enumerate(row.get("gilt_auch_fuer", []), 1):
+                selector = link.get("auswahl") or {}
+                if "ist_eine" in selector:
+                    typenwert_pruefen(selector["ist_eine"], alte_auswahlen.get(row["regeltyp"], ()),
+                                      f"{p}.gilt_auch_fuer[{i}].auswahl.ist_eine")
             if meta["stellen_id"] in targets:
                 raise ValueError(f"{p}: gilt_auch_fuer enthält die Stelle selbst.")
             names=row.get("namensliste")

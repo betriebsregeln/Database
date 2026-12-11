@@ -1,7 +1,8 @@
 import unittest
+from copy import deepcopy
 from pathlib import Path
 
-from schema_v2 import pruefen_v2, schema_laden, trifft_geltungsauswahl_zu
+from schema_v2 import pruefen_v2, schema_laden, stellentypen_doku_pruefen, trifft_geltungsauswahl_zu
 
 URL="https://example.org/beleg"
 BELEG={"fundstelle":URL,"abrufdatum":"2020-01-01","bemerkung":"Fund in § 1."}
@@ -175,6 +176,43 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
         self.opts = dict(url_ok=lambda u: u.startswith("https://"),
                          stelle_ok=lambda x: x in {"bs1", "bs2"}, regel_ok=lambda _: False,
                          read_stelle=lambda x: self.place if x == "bs2" else self.holder if x == "bs1" else {})
+
+    def test_stellentypen_doku_stimmt_mit_schema_ueberein(self):
+        doc = (Path(__file__).resolve().parents[1] / "DATENFELDER.md").read_text(encoding="utf-8")
+        stellentypen_doku_pruefen(doc, self.schema)
+        with self.assertRaisesRegex(ValueError, "Zulässige Stellentypen"):
+            stellentypen_doku_pruefen(doc.replace("| `Polizeidirektion` |", "| `Sonstiges` |"), self.schema)
+
+    def test_polizeidirektion_und_ebene_brauchen_je_einen_beleg(self):
+        self.place["ist_eine"] = [
+            {"bezeichnung": "Untere Landesbehörde", **BELEG},
+            {"bezeichnung": "Polizeidirektion", **BELEG},
+        ]
+        pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
+        del self.place["ist_eine"][1]["fundstelle"]
+        with self.assertRaisesRegex(ValueError, r"ist_eine\[2\]: Fundstelle"):
+            pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
+
+    def test_unbekannter_stellentyp_nur_als_unveraenderter_altwert(self):
+        alt = deepcopy(self.place)
+        alt["ist_eine"][0]["bezeichnung"] = "Alte Sonderbezeichnung"
+        edited = deepcopy(alt)
+        edited["name"] += " (neuer Name)"
+        pruefen_v2(edited, alt, "stelle", self.schema, self.mapping, **self.opts)
+        with self.assertRaisesRegex(ValueError, "Nicht dokumentierter Stellentyp"):
+            pruefen_v2(edited, {}, "stelle", self.schema, self.mapping, **self.opts)
+        edited["ist_eine"][0]["bezeichnung"] = "polizeidirektion"
+        with self.assertRaisesRegex(ValueError, "Nicht dokumentierter Stellentyp"):
+            pruefen_v2(edited, alt, "stelle", self.schema, self.mapping, **self.opts)
+
+    def test_neues_auswahlkriterium_nutzt_dieselben_stellentypen(self):
+        self.selector["ist_eine"] = "Polizeidirektion"
+        pruefen_v2(self.holder, {}, "stelle", self.schema, self.mapping, **self.opts)
+        self.selector["ist_eine"] = "Alte Auswahlbezeichnung"
+        legacy = deepcopy(self.holder)
+        with self.assertRaisesRegex(ValueError, r"auswahl.ist_eine: Nicht dokumentierter Stellentyp"):
+            pruefen_v2(self.holder, {}, "stelle", self.schema, self.mapping, **self.opts)
+        pruefen_v2(self.holder, legacy, "stelle", self.schema, self.mapping, **self.opts)
 
     def test_art_liste_verlangt_einzelbelege(self):
         pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)

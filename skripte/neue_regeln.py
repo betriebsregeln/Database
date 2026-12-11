@@ -13,7 +13,8 @@ import yaml
 
 from datenfelder import (LESEFASSUNG, PRUEFSCHEMA, aussagen, belegpflicht_aktiv,
                          feldbelege_pruefen, feldschema, felder_pruefen, pruefschema_datei)
-from schema_v2 import SCHEMA_V2, format_v2, fragdenstaat_zustaendigkeit, pruefen_v2, schema_laden
+from schema_v2 import (SCHEMA_V2, format_v2, fragdenstaat_zustaendigkeit, pruefen_v2,
+                       schema_laden, stellentypen_doku_pruefen)
 from stellengeltung import regelgeltung, stellenmodell, weitergeltung
 from gruppengeltung import Gruppennetz, bemerkung_aktiv, gruppenmodell
 
@@ -1241,8 +1242,10 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     if v2:
         if git_paths(root, "diff", "--diff-filter=D", "--name-only", "-z", base, "--", SCHEMA_V2):
             raise Formatfehler(f"{SCHEMA_V2}: aktives Prüfschema darf nicht gelöscht werden.")
-        if git_paths(root, "diff", "--name-only", "-z", base, "--", SCHEMA_V2):
-            schema_laden(lesen(root, v2_path))
+        schema_geaendert = git_paths(root, "diff", "--name-only", "-z", base, "--", SCHEMA_V2)
+        if schema_geaendert or git_paths(root, "diff", "--name-only", "-z", base, "--", LESEFASSUNG):
+            zur_doku = schema_laden(lesen(root, v2_path)) if schema_geaendert else v2
+            stellentypen_doku_pruefen(lesen(root, PurePosixPath(LESEFASSUNG)), zur_doku)
         mapping = {**mapping, **v2.get("typen_ergaenzung", {})}
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
     prior = regel_ordner(git_paths(root, "ls-tree", "-r", "--name-only", "-z", base, "--", *KATEGORIEN))
