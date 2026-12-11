@@ -47,6 +47,41 @@ class NeueForm(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"sonst erfasste"):
             self.pruefe(self.rule,"regel")
 
+    def test_unbelegte_regeltypen_brauchen_keinen_beleg(self):
+        del self.stelle["regeltypen"]
+        self.stelle["regeltypen_unbelegt"] = [{"regeltyp": "dienstvereinbarung"}]
+        self.pruefe(self.stelle, "stelle")
+
+    def test_unbelegte_regeltypen_sind_eindeutig(self):
+        self.stelle["regeltypen_unbelegt"] = [{"regeltyp": "dienstvereinbarung"}]
+        with self.assertRaisesRegex(ValueError, "bereits unter regeltypen belegt"):
+            self.pruefe(self.stelle, "stelle")
+        del self.stelle["regeltypen"]
+        self.stelle["regeltypen_unbelegt"] *= 2
+        with self.assertRaisesRegex(ValueError, "doppelt"):
+            self.pruefe(self.stelle, "stelle")
+
+    def test_unbelegte_regeltypen_nur_aus_dem_schema(self):
+        del self.stelle["regeltypen"]
+        self.stelle["regeltypen_unbelegt"] = [{"regeltyp": "unbekannter_typ"}]
+        with self.assertRaisesRegex(ValueError, "Nicht im Prüfschema"):
+            self.pruefe(self.stelle, "stelle")
+
+    def test_unbelegter_typ_erlaubt_keine_weitergeltung(self):
+        del self.stelle["regeltypen"]
+        hint = {"regeltyp": "dienstvereinbarung"}
+        self.stelle["regeltypen_unbelegt"] = [hint]
+        with self.assertRaisesRegex(ValueError, "sonst erfasste"):
+            self.pruefe(self.rule, "regel")
+        hint["gilt_auch_fuer"] = [{"stellen_id": "bs2", **BELEG}]
+        with self.assertRaisesRegex(ValueError, "nicht im Prüfschema"):
+            self.pruefe(self.stelle, "stelle")
+
+    def test_belegpflicht_an_regeldokument_bleibt_bestehen(self):
+        del self.rule["regeltyp.fundstelle"]
+        with self.assertRaisesRegex(ValueError, "regeltyp: Fundstelle"):
+            self.pruefe(self.rule, "regel")
+
     def test_title_only_not_automatically_valid(self):
         del self.rule["gilt_fuer"]
         del self.rule["gilt_nicht_fuer"]

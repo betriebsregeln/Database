@@ -164,6 +164,9 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │ ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
 | │ ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
 | │ ↳ `bemerkung` | Warum diese weitere Stelle erfasst ist |
+| **`regeltypen_unbelegt`** | Optionale **Liste:** Regeltyp-Tags ohne Nachweis für die Stelle. Nur Prüfhinweise, keine bestätigte Geltung und keine Grundlage für Weitergeltung. Sobald ein Beleg vorliegt, den Tag in `regeltypen` verschieben. |
+| ↳ `regeltyp` | Zulässiger Regeltyp, der noch nicht unter `regeltypen` für diese Stelle belegt ist. |
+| ↳ `bemerkung` | Optionaler Grund für den Prüfhinweis, etwa eine übergeordnete Stelle laut FragDenStaat. |
 | **`tarifbereiche`** | Optionale **Liste:** ein Eintrag pro belegter Zuordnung. Kein zusätzliches Branchen- oder Tarifgebietsfeld bei der Stelle. |
 | ↳ `tarifbereich` | Z. B. „Metall- und Elektroindustrie in Bayern“ |
 | ↳ `fundstelle` | Beleg für die Zuordnung der Stelle zu diesem Tarifbereich |
