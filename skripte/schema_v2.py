@@ -22,7 +22,7 @@ def schema_laden(raw):
 def format_v2(meta, art):
     if art == "regel":
         return any(isinstance(k, str) and "." in k for k in meta)
-    return any(k in meta for k in ("name.fundstelle", "fragdenstaat", "wikidata", "regeltypen", "tarifbereiche"))
+    return any(k in meta for k in ("name.fundstelle", "fragdenstaat", "wikidata", "regeltypen", "regeltypen_unbelegt", "tarifbereiche"))
 
 
 def form_pruefen(value, spec, path, mapping, url_ok):
@@ -160,6 +160,10 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                 for req,q in eintraege(names,"anfragen","url",p+".namensliste.anfragen"):
                     if req.get("reaktion") and not req.get("antwort"):
                         raise ValueError(f"{q}: Reaktion braucht einen Antwortlink.")
+        belegte_typen = {row["regeltyp"] for row in meta.get("regeltypen", [])}
+        for row, p in eintraege(meta, "regeltypen_unbelegt", "regeltyp", "regeltypen_unbelegt"):
+            if row["regeltyp"] in belegte_typen:
+                raise ValueError(f"{p}.regeltyp: bereits unter regeltypen belegt.")
         for row,p in eintraege(meta,"tarifbereiche","tarifbereich","tarifbereiche"):
             belegt(row,p)
         return

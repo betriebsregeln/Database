@@ -257,6 +257,16 @@
           }
         }
       },
+      "regeltypen_unbelegt": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "regeltyp": "regeltyp",
+            "bemerkung": "text"
+          }
+        }
+      },
       "tarifbereiche": {
         "typ": "liste",
         "eintrag": {
