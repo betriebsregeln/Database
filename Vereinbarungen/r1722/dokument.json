@@ -14,6 +14,10 @@
     "volltext.fundstelle": "https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-it-herakles-neufassung-vom-15-6-2018",
     "volltext.abrufdatum": "2026-12-11",
     "volltext.bemerkung": "Im Bestand verlinktes Original der erfassten Fassung.",
+    "heutige_geltung": "gilt",
+    "heutige_geltung.fundstelle": "https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-it-herakles-neufassung-vom-15-6-2018",
+    "heutige_geltung.abrufdatum": "2026-12-11",
+    "heutige_geltung.bemerkung": "Der Zeitbezug des amtlichen Katalogs endet nicht, daher gilt diese Fassung bis heute.",
     "art": "vereinbarung"
   },
   "text_markdown": "",

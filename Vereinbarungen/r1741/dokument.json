@@ -2,9 +2,10 @@
   "schema_version": 1,
   "metadaten": {
     "dokument_id": "r1741",
-    "titel": "Vereinbarung nach § 93 HmbPersVG über die Zulassung zum Weiterbildungs-Master-Studiengang (PUMA) vom 17.5.2017",
-    "titel.fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
-    "titel.bemerkung": "Titelnachweis aus der vorhandenen Quelle.",
+    "titel": "Vereinbarung über das Auswahlverfahren und die Einführung eines Weiterbildungs-Master-Studiengangs (PUMA) vom 17.5.2017",
+    "titel.fundstelle": "https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-zulassung-zum-weiterbildungs-master-studiengang-p-2017",
+    "titel.abrufdatum": "2026-12-11",
+    "titel.bemerkung": "Titel laut Hamburger Transparenzportal.",
     "regeltyp": "hamburger_regelung_paragraf_93",
     "regeltyp.fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
     "regeltyp.bemerkung": "Der belegte Titel nennt den Regeltyp.",

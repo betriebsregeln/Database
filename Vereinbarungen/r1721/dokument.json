@@ -119,6 +119,14 @@
     "volltext.fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/fc08fa6b-0b37-43df-ad1c-1f7dabc3b25f/Akte__102.70-10.0087.pdf",
     "volltext.abrufdatum": "2026-12-08",
     "volltext.bemerkung": "Im Bestand verlinktes Original der erfassten Fassung.",
+    "ersetzt": [
+      {
+        "dokument_id": "r1695",
+        "fundstelle": "https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/fc08fa6b-0b37-43df-ad1c-1f7dabc3b25f/Akte__102.70-10.0087.pdf#page=9",
+        "abrufdatum": "2026-12-11",
+        "bemerkung": "Nach Nr. 11 trat die Vereinbarung über elektronisches Bestellwesen bereits beim Inkrafttreten der SAP-Vereinbarung außer Kraft, ohne weitere Voraussetzung."
+      }
+    ],
     "art": "vereinbarung"
   },
   "text_markdown": "",
