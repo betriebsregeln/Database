@@ -1321,7 +1321,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                     places_v2.add(path)
                     if (meta.get("regeltypen") != old.get("regeltypen")
                             or old.get("geltung_auch_fuer")
-                            or meta.get("ist_eine") != old.get("ist_eine")
+                            or any(meta.get(k) != old.get(k) for k in ("ist_eine", "tarifbereiche", "name",
+                                    "name.fundstelle", "name.abrufdatum", "name.bemerkung"))
                             or fragdenstaat_zustaendigkeit(meta) != fragdenstaat_zustaendigkeit(old)):
                         v2_defaults_changed.add(path.stem)
                 elif not old or format_v2(old, "stelle"):

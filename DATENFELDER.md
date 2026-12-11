@@ -37,10 +37,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `bemerkung` | Wie die Bereitstellung erkennbar ist |
 | `dokument_id` | Eindeutige interne `r…`-ID, passend zum Ordnernamen. **Kein Beleg nötig.** |
 | **`gilt_fuer`** | **Liste:** Ein Eintrag pro direkt genannter Stelle oder belegter Auswahl nach Stellenart und Zuständigkeit. |
-| ↳ `stellen_id` | Interne `bs…`-ID der Stelle, nicht ihre FragDenStaat-ID. Entweder diese ID oder `auswahl`. |
-| ↳ **`auswahl`** | Beide Kriterien müssen bei der Stelle erfüllt sein. |
-| │ ↳ `ist_eine` | Belegte Bezeichnung der Stellenart, z. B. „Landesbehörde“. |
-| │ ↳ `fragdenstaat.jurisdiction` | Name der FragDenStaat-Zuständigkeit, z. B. „Schleswig-Holstein“. Bei der Stelle wird `jurisdiction.name` bzw. der gespeicherte Text verglichen. |
+| ↳ `stellen_id` | Interne `bs…`-ID der Stelle, nicht ihre FragDenStaat-ID. |
 | ↳ `fundstelle` | Link zum Beleg für die Stelle oder für den ausdrücklich genannten Typ und die Zuständigkeit, z. B. zum Geltungsabschnitt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Warum die Stelle erfasst ist |
@@ -93,18 +90,6 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `fundstelle` | Link zur Quelle, die die Nachfolgeregel nennt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wo steht, dass die neuere Regel diese Regel ablöst |
-
-Beispiel für einen Auswahl-Eintrag einer Regel (nur wenn der konkrete Geltungsabschnitt genau diese Gruppe nennt):
-
-```yaml
-gilt_fuer:
-  - auswahl:
-      ist_eine: Landesbehörde
-      fragdenstaat.jurisdiction: Schleswig-Holstein
-    fundstelle: https://example.org/vereinbarung#geltungsbereich
-    abrufdatum: '2026-12-11'
-    bemerkung: Beispiel für einen belegten Geltungsbereich.
-```
 
 ### Zulässige Regeltypen
 
@@ -184,11 +169,17 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │  ↳ `url` | Link zur Anfrage |
 | │  ↳ `reaktion` | Z. B. Liste geliefert, Eingrenzung erbeten, Kosten angekündigt, abgelehnt. Sichtbar in Redaktion und GitHub-Markdown, nicht auf der öffentlichen Website. |
 | │  ↳ `antwort` | Link zur konkreten Antwort. Pflicht, wenn eine `reaktion` eingetragen wird. |
-| ↳ **`gilt_auch_fuer`** | Optionale **Liste:** ein Eintrag pro weiterer Stelle |
+| ↳ **`gilt_auch_fuer`** | Optionale **Liste:** je Eintrag eine weitere Stelle oder eine belegte Auswahl. Die Namensliste selbst wird nicht übertragen. |
 | │ ↳ `stellen_id` | Genau eine weitere `bs…`-ID pro Eintrag |
+| │ ↳ **`auswahl`** | Alternativ zur ID: ein oder mehrere Kriterien. Alle Kriterien eines Eintrags müssen erfüllt sein (UND); mehrere Einträge werden zusammengefasst. |
+| │  ↳ `ist_eine` | Exakte, belegte Stellenart aus `ist_eine[].bezeichnung`. |
+| │  ↳ `fragdenstaat.jurisdiction` | Exakte FragDenStaat-Zuständigkeit (Name). Keine anderen FragDenStaat- oder Wikidata-Felder. |
+| │  ↳ `name` | Exakter belegter Name der Stelle. |
+| │  ↳ `tarifbereiche.tarifbereich` | Exakter belegter Tarifbereich. |
+| │  ↳ `regeltypen.regeltyp` | Einer der direkt belegten Regeltypen. Unbelegte Tags und abgeleitete Geltung zählen nicht. |
 | │ ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
 | │ ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
-| │ ↳ `bemerkung` | Warum diese weitere Stelle erfasst ist |
+| │ ↳ `bemerkung` | Warum diese weitere Stelle oder Gruppe erfasst ist |
 | **`regeltypen_unbelegt`** | Optionale **Liste:** Regeltyp-Tags ohne Nachweis für die Stelle. Nur Prüfhinweise, keine bestätigte Geltung und keine Grundlage für Weitergeltung. Sobald ein Beleg vorliegt, den Tag in `regeltypen` verschieben. |
 | ↳ `regeltyp` | Zulässiger Regeltyp, der noch nicht unter `regeltypen` für diese Stelle belegt ist. |
 | ↳ `bemerkung` | Optionaler Grund für den Prüfhinweis, etwa eine übergeordnete Stelle laut FragDenStaat. |
@@ -197,3 +188,24 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `fundstelle` | Beleg für die Zuordnung der Stelle zu diesem Tarifbereich |
 | ↳ `abrufdatum` | Datum des Abrufs |
 | ↳ `bemerkung` | Warum die Zuordnung passt, ggf. für welchen Standort |
+
+### Beispiel: Weitergeltung je Regeltyp
+
+`gilt_auch_fuer` steht neben `namensliste` im selben Regeltyp. Die Fundstelle muss die Weitergeltung für genau die ausgewählte Gruppe belegen. Die Ausgangsstelle ist nicht ihr eigenes Auswahlziel. Einzelne Regeln können weiterhin eine Stelle über `gilt_nicht_fuer` ausnehmen.
+
+```yaml
+regeltypen:
+  - regeltyp: rahmendienstvereinbarung
+    fundstelle: https://example.org/regeltypen
+    abrufdatum: '2026-12-11'
+    bemerkung: Beleg für den Regeltyp der Ausgangsstelle.
+    namensliste:
+      status: unbekannt
+    gilt_auch_fuer:
+      - auswahl:
+          ist_eine: Landesbehörde
+          fragdenstaat.jurisdiction: Schleswig-Holstein
+        fundstelle: https://example.org/geltungsbereich
+        abrufdatum: '2026-12-11'
+        bemerkung: Beispiel für Weitergeltung bei beiden Kriterien.
+```

@@ -165,13 +165,16 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
         self.place.update({"name." + k: v for k, v in BELEG.items()})
         self.selector = {"ist_eine": "Landesbehörde", "fragdenstaat.jurisdiction": "Schleswig-Holstein"}
         self.row = {"auswahl": self.selector, **BELEG}
+        self.holder = {**self.place, "stellen_id": "bs1",
+                       "regeltypen": [{"regeltyp": "dienstvereinbarung", **BELEG,
+                                       "gilt_auch_fuer": [self.row]}]}
         self.rule = {"dokument_id": "r1", "titel": "Vereinbarung", "regeltyp": "dienstvereinbarung",
-                     "gilt_fuer": [self.row]}
+                     "gilt_fuer": [{"stellen_id":"bs1", **BELEG}]}
         for k in ("titel", "regeltyp"):
             self.rule.update({f"{k}.{part}": val for part, val in BELEG.items()})
         self.opts = dict(url_ok=lambda u: u.startswith("https://"),
                          stelle_ok=lambda x: x in {"bs1", "bs2"}, regel_ok=lambda _: False,
-                         read_stelle=lambda x: self.place if x == "bs2" else {})
+                         read_stelle=lambda x: self.place if x == "bs2" else self.holder if x == "bs1" else {})
 
     def test_art_liste_verlangt_einzelbelege(self):
         pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
@@ -194,18 +197,46 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
                     {"ist_eine": ["Landesbehörde"]}, {"ist_eine": None}]:
             self.assertFalse(match({**self.place, **bad}))
 
-    def test_auswahl_kann_keine_stellen_id_ersetzen_oder_halb_sein(self):
-        pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
-        self.row["stellen_id"] = "bs1"
+    def test_alternative_zur_id_und_mindestens_ein_kriterium(self):
+        check = lambda: pruefen_v2(self.holder, {}, "stelle", self.schema, self.mapping, **self.opts)
+        check()
+        self.row["stellen_id"] = "bs2"
         with self.assertRaisesRegex(ValueError, "genau eine"):
-            pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+            check()
         del self.row["stellen_id"]
         del self.selector["fragdenstaat.jurisdiction"]
-        with self.assertRaisesRegex(ValueError, "beide erforderlich"):
-            pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+        check()
+        self.selector.clear()
+        with self.assertRaisesRegex(ValueError, "mindestens ein"):
+            check()
 
-    def test_referenzen_und_ausnahmen(self):
-        self.rule["gilt_fuer"].append({"stellen_id": "bs1", **BELEG})
+    def test_feldbeschraenkungen_und_eindeutigkeit(self):
+        check = lambda: pruefen_v2(self.holder, {}, "stelle", self.schema, self.mapping, **self.opts)
+        for field in ("wikidata.P31", "fragdenstaat.parent", "namensliste.status", "regeltypen_unbelegt"):
+            with self.subTest(field=field):
+                self.selector[field] = "Beispiel"
+                with self.assertRaisesRegex(ValueError, "nicht im Prüfschema"):
+                    check()
+                del self.selector[field]
+        self.holder["regeltypen"][0]["gilt_auch_fuer"].append(
+            {"auswahl": {"fragdenstaat.jurisdiction":"schleswig-holstein", "ist_eine":" landesbehörde "}, **BELEG})
+        with self.assertRaisesRegex(ValueError, "doppelt"):
+            check()
+
+    def test_fachwerte_und_keine_ableitung_aus_unbelegten_tags(self):
+        selection = {"name": "Landesamt", "tarifbereiche.tarifbereich":"Beispiel",
+                     "regeltypen.regeltyp": "dienstvereinbarung"}
+        candidate = {**self.place,
+                     "tarifbereiche":[{"tarifbereich":"Beispiel", **BELEG}],
+                     "regeltypen_unbelegt":[{"regeltyp":"dienstvereinbarung"}]}
+        match = lambda: trifft_geltungsauswahl_zu(selection, candidate, self.opts["url_ok"])
+        self.assertFalse(match())
+        candidate["regeltypen"]=[{"regeltyp":"dienstvereinbarung", **BELEG}]
+        self.assertTrue(match())
+        candidate["name.fundstelle"] = ""
+        self.assertFalse(match())
+
+    def test_nur_passender_regeltyp_und_ausnahmen(self):
         self.rule["gilt_nicht_fuer"] = [{"stellen_id": "bs2", **BELEG}]
         pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
         self.rule["gilt_nicht_fuer"][0]["stellen_id"] = "bs1"
@@ -215,12 +246,21 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
         self.place["ist_eine"] = []
         with self.assertRaisesRegex(ValueError, "nur weitere"):
             pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+        self.place["ist_eine"] = [self.typ]
+        self.holder["regeltypen"][0]["regeltyp"] = "tarifvertrag"
+        with self.assertRaisesRegex(ValueError, "nur weitere"):
+            pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
 
-    def test_regel_auswahl_braucht_eigenen_beleg_und_datum(self):
+    def test_regel_selbst_nimmt_keine_auswahl(self):
+        self.rule["gilt_fuer"] = [self.row]
+        with self.assertRaisesRegex(ValueError, "nicht im Prüfschema"):
+            pruefen_v2(self.rule, {}, "regel", self.schema, self.mapping, **self.opts)
+
+    def test_auswahl_braucht_eigenen_beleg_und_datum(self):
         for field in ("fundstelle", "abrufdatum"):
             value = self.row.pop(field)
             with self.assertRaisesRegex(ValueError, "Fundstelle|Abrufdatum"):
-                pruefen_v2(self.rule, self.rule, "regel", self.schema, self.mapping, **self.opts)
+                pruefen_v2(self.holder, self.holder, "stelle", self.schema, self.mapping, **self.opts)
             self.row[field] = value
 
 
