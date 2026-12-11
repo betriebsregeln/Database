@@ -17,4 +17,8 @@ volltext.abrufdatum: '2026-12-08'
 volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 verwandte_themen:
 - arbeitsfoerderung
+inkrafttreten: '2023-12-31'
+inkrafttreten.fundstelle: https://www.arbeitsagentur.de/datei/massnahmen-bei-einem-arbeitgeber-45-sgb-iii_ba034665.pdf#page=1
+inkrafttreten.abrufdatum: '2026-12-11'
+inkrafttreten.bemerkung: Das Original nennt den 31.12.2023 als Stichtag für diese Fassung.
 ---

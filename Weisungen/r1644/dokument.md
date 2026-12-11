@@ -13,9 +13,9 @@ bereitgestellt_von: bs158
 bereitgestellt_von.fundstelle: https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf
 bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
 volltext.transkriptionsstatus: nicht_transkribiert
-volltext.fundstelle: https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf
-volltext.abrufdatum: '2026-12-08'
-volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+volltext.fundstelle: https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf
+volltext.abrufdatum: '2026-12-11'
+volltext.bemerkung: Amtlicher PDF-Direktlink zur Fassung mit Verlängerung bis Ende Juni 2022.
 verwandte_themen:
 - sozialversicherung-verwaltung
 ---
