@@ -40,7 +40,25 @@ def stellentypen_doku_pruefen(text, schema):
 def format_v2(meta, art):
     if art == "regel":
         return any(isinstance(k, str) and "." in k for k in meta)
-    return any(k in meta for k in ("name.fundstelle", "fragdenstaat", "wikidata", "regeltypen", "regeltypen_unbelegt", "tarifbereiche", "ist_eine"))
+    return any(k in meta for k in ("name.fundstelle", "fragdenstaat", "wikidata", "regeltypen", "hat_regeltypen_nicht", "regeltypen_unbelegt", "tarifbereiche", "ist_eine"))
+
+
+def positive_regeltypen_feld(stelle):
+    """Die alte V2-Liste bleibt für bestehende Daten und Clients lesbar."""
+    return "hat_regeltypen" if "hat_regeltypen" in stelle else "regeltypen"
+
+
+def belegte_regeltypen(stelle):
+    return stelle.get(positive_regeltypen_feld(stelle), [])
+
+
+def regeltyp_status(stelle, regeltyp):
+    """Direkter Status; Weitergeltung und Namenslistenstand sind getrennt."""
+    if any(row.get("regeltyp") == regeltyp for row in belegte_regeltypen(stelle)):
+        return "gilt"
+    if any(row.get("regeltyp") == regeltyp for row in stelle.get("hat_regeltypen_nicht", [])):
+        return "gilt_nicht"
+    return "unbekannt"
 
 
 def form_pruefen(value, spec, path, mapping, url_ok):
@@ -153,7 +171,8 @@ def trifft_geltungsauswahl_zu(auswahl, stelle, url_ok):
 
     listen = {"ist_eine": ("ist_eine", "bezeichnung"),
               "tarifbereiche.tarifbereich": ("tarifbereiche", "tarifbereich"),
-              "regeltypen.regeltyp": ("regeltypen", "regeltyp")}
+              "regeltypen.regeltyp": (positive_regeltypen_feld(stelle), "regeltyp"),
+              "hat_regeltypen.regeltyp": (positive_regeltypen_feld(stelle), "regeltyp")}
     for feld, wert in auswahl.items():
         wert = auswahlwert(wert)
         if not wert:
@@ -230,7 +249,7 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
         alte_stellentypen = {row["bezeichnung"] for row in alte_objekte(old, "ist_eine")
                             if isinstance(row.get("bezeichnung"), str)}
         alte_auswahlen = {}
-        for row in alte_objekte(old, "regeltypen"):
+        for row in alte_objekte(old, positive_regeltypen_feld(old)):
             if not isinstance(row.get("regeltyp"), str):
                 continue
             alte_auswahlen[row["regeltyp"]] = {
@@ -267,7 +286,10 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                     raise ValueError(f"{q}: Stelle {sid} fehlt oder ist nicht eindeutig.")
         for row, p in eintraege(meta, "ist_eine", "bezeichnung", "ist_eine"):
             typenwert_pruefen(row["bezeichnung"], alte_stellentypen, f"{p}.bezeichnung")
-        for row,p in eintraege(meta,"regeltypen","regeltyp","regeltypen"):
+        if "regeltypen" in meta and "hat_regeltypen" in meta:
+            raise ValueError("hat_regeltypen: Nicht gleichzeitig mit dem bisherigen Feld regeltypen verwenden.")
+        positivfeld = positive_regeltypen_feld(meta)
+        for row,p in eintraege(meta,positivfeld,"regeltyp",positivfeld):
             belegt(row,p)
             targets, selections = set(), set()
             for i, link in enumerate(row.get("gilt_auch_fuer", []), 1):
@@ -285,9 +307,13 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                 else:
                     if not selector:
                         raise ValueError(f"{q}.auswahl: mindestens ein Kriterium erforderlich.")
+                    if {"regeltypen.regeltyp", "hat_regeltypen.regeltyp"} <= selector.keys():
+                        raise ValueError(f"{q}.auswahl: dasselbe Regeltyp-Kriterium nicht doppelt verwenden.")
                     if not link.get("abrufdatum"):
                         raise ValueError(f"{q}: Abrufdatum für Auswahl fehlt.")
-                    key = tuple(sorted((k, auswahlwert(v)) for k, v in selector.items()))
+                    key = tuple(sorted(
+                        ("hat_regeltypen.regeltyp" if k == "regeltypen.regeltyp" else k, auswahlwert(v))
+                        for k, v in selector.items()))
                     if key in selections:
                         raise ValueError(f"{q}.auswahl: doppelt.")
                     selections.add(key)
@@ -307,10 +333,22 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                 for req,q in eintraege(names,"anfragen","url",p+".namensliste.anfragen"):
                     if req.get("reaktion") and not req.get("antwort"):
                         raise ValueError(f"{q}: Reaktion braucht einen Antwortlink.")
-        belegte_typen = {row["regeltyp"] for row in meta.get("regeltypen", [])}
+        belegte_typen = {row["regeltyp"] for row in belegte_regeltypen(meta)}
+        ausgeschlossene_typen = set()
+        for row, p in eintraege(meta, "hat_regeltypen_nicht", "regeltyp", "hat_regeltypen_nicht"):
+            typ = row["regeltyp"]
+            if typ in belegte_typen:
+                raise ValueError(f"{p}.regeltyp: derselbe Regeltyp darf nicht zugleich gelten und nicht gelten.")
+            if not row.get("abrufdatum"):
+                raise ValueError(f"{p}: Abrufdatum für den Negativbeleg fehlt.")
+            belegt(row, p)
+            vorschau(row, p)
+            ausgeschlossene_typen.add(typ)
         for row, p in eintraege(meta, "regeltypen_unbelegt", "regeltyp", "regeltypen_unbelegt"):
             if row["regeltyp"] in belegte_typen:
-                raise ValueError(f"{p}.regeltyp: bereits unter regeltypen belegt.")
+                raise ValueError(f"{p}.regeltyp: bereits unter {positivfeld} belegt.")
+            if row["regeltyp"] in ausgeschlossene_typen:
+                raise ValueError(f"{p}.regeltyp: bereits unter hat_regeltypen_nicht belegt.")
         for row,p in eintraege(meta,"tarifbereiche","tarifbereich","tarifbereiche"):
             belegt(row,p)
         return
@@ -323,7 +361,7 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
     if read_stelle and excluded:
         for sid in direct:
             place=read_stelle(sid)
-            for row in place.get("regeltypen",[]):
+            for row in belegte_regeltypen(place):
                 if row.get("regeltyp")==meta["regeltyp"]:
                     for link in row.get("gilt_auch_fuer", []):
                         if link.get("stellen_id"):

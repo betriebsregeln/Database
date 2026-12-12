@@ -13,7 +13,7 @@ import yaml
 
 from datenfelder import (LESEFASSUNG, PRUEFSCHEMA, aussagen, belegpflicht_aktiv,
                          feldbelege_pruefen, feldschema, felder_pruefen, pruefschema_datei)
-from schema_v2 import (SCHEMA_V2, format_v2, fragdenstaat_zustaendigkeit, pruefen_v2,
+from schema_v2 import (SCHEMA_V2, belegte_regeltypen, format_v2, fragdenstaat_zustaendigkeit, pruefen_v2,
                        schema_laden, stellentypen_doku_pruefen)
 from stellengeltung import regelgeltung, stellenmodell, weitergeltung
 from gruppengeltung import Gruppennetz, bemerkung_aktiv, gruppenmodell
@@ -1323,7 +1323,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                     pruefen_v2(meta, old, "stelle", v2, mapping, url_ok=ist_beleg_url,
                                stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok)
                     places_v2.add(path)
-                    if (meta.get("regeltypen") != old.get("regeltypen")
+                    if (belegte_regeltypen(meta) != belegte_regeltypen(old)
                             or old.get("geltung_auch_fuer")
                             or meta.get("ist_eine") != old.get("ist_eine")
                             or meta.get("tarifbereiche") != old.get("tarifbereiche")
