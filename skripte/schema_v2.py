@@ -60,9 +60,6 @@ def form_pruefen(value, spec, path, mapping, url_ok):
                 fail("Liste erwartet")
             for i, child in enumerate(value, 1):
                 form_pruefen(child, spec["eintrag"], f"{path}[{i}]", mapping, url_ok)
-        elif typ == "auswahl":
-            if not isinstance(value, str) or value not in spec["werte"]:
-                fail("Erlaubter Wert erwartet: " + ", ".join(spec["werte"]))
         elif typ == "beliebig_definiert":
             for variant in spec["varianten"]:
                 try:
@@ -343,26 +340,20 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
             belegt(row,p)
             if item_key=="dokument_id" and (row[item_key]==meta["dokument_id"] or not regel_ok(row[item_key])):
                 raise ValueError(f"{p}: Bezug braucht eine andere, vorhandene Regel.")
-    if meta["regeltyp"] == "ergaenzungsvereinbarung" and not meta.get("ergaenzt"):
-        raise ValueError("ergaenzt: Eine Ergänzungsvereinbarung braucht mindestens eine Hauptregel.")
+    if meta["regeltyp"] == "ergaenzung":
+        if not meta.get("ergaenzt"):
+            raise ValueError("ergaenzt: Eine Ergänzung braucht mindestens eine Hauptregel.")
+    elif "ergaenzt" in meta:
+        raise ValueError("ergaenzt: Nur beim Regeltyp ergaenzung erlaubt.")
 
-    for key in ("ergaenzt", "beziehung_zu"):
-        seen = set()
-        for i, row in enumerate(meta.get(key, []), 1):
-            path = f"{key}[{i}]"
-            rid = row.get("dokument_id")
-            typ = row.get("typ")
-            if key == "beziehung_zu" and typ is None:
-                raise ValueError(f"{path}.typ: fehlt.")
-            if not rid or rid == meta["dokument_id"] or not regel_ok(rid):
-                raise ValueError(f"{path}.dokument_id: Bezug braucht eine andere, vorhandene Regel.")
-            if (typ, rid) in seen:
-                raise ValueError(f"{path}: Beziehung zur Regel {rid} ist doppelt.")
-            seen.add((typ, rid))
-            if not row.get("abrufdatum"):
-                raise ValueError(f"{path}: Abrufdatum fehlt.")
-            belegt(row, path)
-            vorschau(row, path)
+    for row, path in eintraege(meta, "ergaenzt", "dokument_id", "ergaenzt"):
+        rid = row["dokument_id"]
+        if rid == meta["dokument_id"] or not regel_ok(rid):
+            raise ValueError(f"{path}.dokument_id: Bezug braucht eine andere, vorhandene Regel.")
+        if not row.get("abrufdatum"):
+            raise ValueError(f"{path}: Abrufdatum fehlt.")
+        belegt(row, path)
+        vorschau(row, path)
     for row,p in eintraege(meta,"anlagen","bezeichnung","anlagen"):
         if row.get("fundstelle") or row.get("link_zum_dokument_im_repo") or row.get("transkriptionsstatus") in {"teilweise","vollstaendig"}:
             belegt(row,p)

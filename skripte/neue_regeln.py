@@ -1492,14 +1492,13 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 try:
                     raw = lesen(root, path)
                     marker = FRONTMATTER.fullmatch(raw)
-                    if not marker or not any(feld in marker[1] for feld in ("ergaenzt", "beziehung_zu")):
+                    if not marker or "ergaenzt" not in marker[1]:
                         continue
                     meta = lesen_md(raw)[0]
-                    for feld in ("ergaenzt", "beziehung_zu"):
-                        for bezug in meta.get(feld, []):
-                            if bezug["dokument_id"] in weggefallene_regeln:
-                                errors.append(f"{path}: {feld} verweist weiterhin auf "
-                                              f"die weggefallene Regel {bezug['dokument_id']}.")
+                    for bezug in meta.get("ergaenzt", []):
+                        if bezug["dokument_id"] in weggefallene_regeln:
+                            errors.append(f"{path}: ergaenzt verweist weiterhin auf "
+                                          f"die weggefallene Regel {bezug['dokument_id']}.")
                 except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
                     errors.append(f"{path}: Regelbeziehungen konnten nicht geprüft werden: {ex}")
         deleted_new = {p.stem for p in stellenpfade if not valid_stelle(p.stem)}

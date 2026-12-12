@@ -23,7 +23,7 @@
     "hausanordnung": "weisung",
     "belehrungsinhalte": "weisung",
     "schleswig_holstein_regelung_paragraf_59": "vereinbarung",
-    "ergaenzungsvereinbarung": "vereinbarung"
+    "ergaenzung": "vereinbarung"
   },
   "regel": {
     "felder": {
@@ -119,29 +119,6 @@
         "eintrag": {
           "typ": "objekt",
           "felder": {
-            "dokument_id": "regelid",
-            "fundstelle": "url",
-            "abrufdatum": "datum",
-            "bemerkung": "text"
-          }
-        }
-      },
-      "beziehung_zu": {
-        "typ": "liste",
-        "eintrag": {
-          "typ": "objekt",
-          "felder": {
-            "typ": {
-              "typ": "auswahl",
-              "werte": [
-                "aendert",
-                "verlaengert",
-                "hebt_auf",
-                "setzt_um",
-                "setzt_aus",
-                "verweist_auf"
-              ]
-            },
             "dokument_id": "regelid",
             "fundstelle": "url",
             "abrufdatum": "datum",

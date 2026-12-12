@@ -103,7 +103,7 @@ class Regelbeziehungen(unittest.TestCase):
     def setUp(self):
         self.schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
         self.mapping = {"dienstvereinbarung": "vereinbarung", **self.schema["typen_ergaenzung"]}
-        self.rule = {"dokument_id": "r1", "regeltyp": "ergaenzungsvereinbarung", "titel": "Ergänzung"}
+        self.rule = {"dokument_id": "r1", "regeltyp": "ergaenzung", "titel": "Ergänzung"}
         for field in ("titel", "regeltyp"):
             self.rule.update({f"{field}.{key}": val for key, val in BELEG.items()})
         self.target = {"dokument_id": "r2", **BELEG}
@@ -114,7 +114,7 @@ class Regelbeziehungen(unittest.TestCase):
                    regel_ok={"r1", "r2", "r3"}.__contains__)
 
     def test_ergaenzung_braucht_mindestens_eine_hauptregel(self):
-        self.assertEqual(self.mapping["ergaenzungsvereinbarung"], "vereinbarung")
+        self.assertEqual(self.mapping["ergaenzung"], "vereinbarung")
         for value in (None, []):
             with self.subTest(value=value), self.assertRaisesRegex(ValueError, "mindestens eine Hauptregel"):
                 if value is not None:
@@ -128,9 +128,16 @@ class Regelbeziehungen(unittest.TestCase):
         self.rule.update({f"inkrafttreten.{key}": val for key, val in BELEG.items()})
         self.validate()
 
-    def test_ergaenzt_auch_bei_anderen_regeltypen(self):
-        self.rule.update(regeltyp="dienstvereinbarung", ergaenzt=[self.target])
-        self.validate()
+    def test_ergaenzt_bei_anderen_regeltypen_verboten(self):
+        for rows in ([], [self.target]):
+            self.rule.update(regeltyp="dienstvereinbarung", ergaenzt=rows)
+            with self.subTest(rows=rows), self.assertRaisesRegex(ValueError, "Nur beim Regeltyp ergaenzung"):
+                self.validate()
+
+    def test_vorlaeufiger_regeltyp_nicht_erlaubt(self):
+        self.rule.update(regeltyp="ergaenzungsvereinbarung", ergaenzt=[self.target])
+        with self.assertRaisesRegex(ValueError, "Nicht im Prüfschema dokumentierter Regeltyp"):
+            self.validate()
 
     def test_beleg_je_hauptregel_auch_bei_bekannter_quelle(self):
         for key in BELEG:
@@ -146,21 +153,10 @@ class Regelbeziehungen(unittest.TestCase):
                 self.rule["ergaenzt"] = targets
                 self.validate()
 
-    def test_beziehung_zu_erlaubt_mehrere_typen_fuer_dasselbe_ziel(self):
-        self.rule.update(regeltyp="dienstvereinbarung",
-                         beziehung_zu=[{"typ": typ, **self.target} for typ in ("aendert", "verlaengert")])
-        self.validate()
-
-    def test_beziehung_zu_verlangt_dokumentierten_typ_und_belegtes_ziel(self):
-        self.rule["regeltyp"] = "dienstvereinbarung"
-        for rows in ([self.target], [{"typ": "ergaenzt", **self.target}],
-                     [{"typ": "ersetzt", **self.target}],
-                     [{"typ": "verweist_auf", "dokument_id": "r9", **BELEG}],
-                     [{"typ": "verweist_auf", "dokument_id": "r2"}],
-                     [{"typ": "aendert", **self.target}] * 2):
-            with self.subTest(rows=rows), self.assertRaisesRegex(ValueError, "beziehung_zu"):
-                self.rule["beziehung_zu"] = rows
-                self.validate()
+    def test_beziehung_zu_ist_nicht_im_schema(self):
+        self.rule.update(ergaenzt=[self.target], beziehung_zu=[{"typ": "aendert", **self.target}])
+        with self.assertRaisesRegex(ValueError, "beziehung_zu"):
+            self.validate()
 
 
 class RegelbeziehungenImPullRequest(unittest.TestCase):
@@ -201,19 +197,17 @@ class RegelbeziehungenImPullRequest(unittest.TestCase):
         import json
         from neue_regeln import pruefen
         rows = [{"dokument_id": target, **BELEG} for target in ("r2", "r3")]
-        relation = {"typ": "verweist_auf", "dokument_id": "r3", **BELEG}
-        self.regel("r1", "ergaenzungsvereinbarung", ergaenzt=rows, beziehung_zu=[relation])
+        self.regel("r1", "ergaenzung", ergaenzt=rows)
         self.git("add", "-A")
         result = pruefen(self.root, "HEAD")
         self.assertEqual(len(result), 1)
         data = json.loads(next(iter(result.values())))["metadaten"]
         self.assertEqual(data["art"], "vereinbarung")
         self.assertEqual(data["ergaenzt"], rows)
-        self.assertEqual(data["beziehung_zu"], [relation])
 
     def test_referenzierte_hauptregel_kann_nicht_verschwinden(self):
         from neue_regeln import Formatfehler, pruefen
-        self.regel("r1", "ergaenzungsvereinbarung", ergaenzt=[{"dokument_id": "r2", **BELEG}])
+        self.regel("r1", "ergaenzung", ergaenzt=[{"dokument_id": "r2", **BELEG}])
         self.commit()
         self.git("rm", "-q", "Vereinbarungen/r2/dokument.md")
         with self.assertRaisesRegex(Formatfehler, "ergaenzt verweist weiterhin.*r2"):
