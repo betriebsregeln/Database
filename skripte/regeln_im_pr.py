@@ -9,8 +9,7 @@ import time
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-from datenfelder import pruefschema_datei
-from neue_regeln import Formatfehler, fds_direktlinks_pruefen, pruefen, typen_aus_tabelle
+from neue_regeln import Formatfehler, fds_direktlinks_pruefen, pruefen
 from regel_ids_migration_pr import namenswechsel_pruefen
 
 REPO = "betriebsregeln/Database"
@@ -117,8 +116,6 @@ def process(event):
         print("Veralteter PR-Lauf; keine Änderungen.")
         return
     head, base = pr["head"]["sha"], main_tip()
-    # Vertrautes Schema verwenden, auch wenn der PR DATENFELDER.md ändert.
-    mapping = typen_aus_tabelle(pruefschema_datei(Path.cwd()).read_text(encoding="utf-8"))
     generated = already_normalized(head)
     if not generated:
         status(head, "pending", "Regeldateien werden geprüft.")
@@ -146,7 +143,7 @@ def process(event):
                     fds_direktlinks_pruefen(checkout, base)
                     changes = {}
                 else:
-                    changes = pruefen(checkout, base, generated_ok=generated, mapping=mapping,
+                    changes = pruefen(checkout, base, generated_ok=generated,
                                        generated_from=anchor, trusted_generated_head=head if generated else None)
             finally:
                 git("worktree", "remove", "--force", str(checkout))

@@ -27,3 +27,21 @@ die Prüfung ändert keine Datensätze.
 - Titel ohne Volltext zählen nicht als öffentlich lesbare Betriebsregeln oder Transkriptionen. Haupttext- und Anlagenstatus getrennt auswerten.
 
 Wenn ein Commit die Geltung ändert, bei eindeutig zuordenbaren Stellen nach Möglichkeit die betroffenen Stellendateien auf GitHub verlinken. Diese Links helfen bei der Prüfung, ersetzen aber keine Quellen im Datensatz.
+
+## Positivliste bei Stellen umbenennen
+
+Sobald Redaktion und Website `hat_regeltypen` lesen können, führe die Umstellung
+auf einem eigenen Branch mit sauberem `Stellen/`-Ordner aus:
+
+```sh
+python3 skripte/stellen_regeltypen_migrieren.py
+python3 skripte/stellen_regeltypen_migrieren.py --schreiben
+git diff -- Stellen
+```
+
+Der erste Aufruf zeigt nur die betroffenen Dateien. Das Skript benennt ausschließlich
+den obersten YAML-Schlüssel `regeltypen` in `hat_regeltypen` um. Belege, Namenslisten,
+Weitergeltung und der Markdown-Text bleiben unverändert. Bestehende
+Auswahlpfade und `hat_regeltypen_nicht` fasst es nicht an. Stehen beide Schlüssel
+oder derselbe Schlüssel mehrfach in einer Datei, bricht die Vorprüfung ab.
+Aus der Migration entsteht ein separater Daten-PR; nicht direkt auf `main` schreiben.

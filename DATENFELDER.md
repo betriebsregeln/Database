@@ -3,7 +3,7 @@
 [Regeln](#regeln) · [Stellen](#stellen)  
 [Importanleitung](IMPORT.md) · [Prüfanleitung](PRUEFEN.md)
 
-Diese Seite beschreibt alle Eingabefelder des **neuen Markdown-Formats**. Der GitHub-Check prüft dieses Format anhand von [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json). Noch nicht umgestellte Datensätze können das [Altformat](PRUEFSCHEMA.md) verwenden. Die dort aufgeführten Altfelder gehören nicht in neue Datensätze.
+Diese Seite beschreibt alle Eingabefelder des **neuen Markdown-Formats**. Der GitHub-Check prüft dieses Format anhand von [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json). Der aktive Bestand verwendet ausschließlich dieses Format. Altregeln liegen im [separaten Archiv](https://github.com/betriebsregeln/Database-Archive/tree/main/regeln.alt); Vorschläge zur Wiederaufnahme werden direkt im aktuellen Format ausgearbeitet.
 
 Optionale, unbekannte Angaben weglassen und nicht mit `null` auffüllen. Ein neuer Beleg besteht aus der öffentlich zugänglichen Fundstelle, dem tatsächlichen Abrufdatum (`JJJJ-MM-TT`) und einer Bemerkung dazu, was die Quelle zeigt. Bei einem bereits im Altdatensatz vorhandenen Beleg darf ein unbekanntes Abrufdatum fehlen. Der Check prüft das Format, nicht die Aussage der Quelle.
 
