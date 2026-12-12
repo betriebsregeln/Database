@@ -2,6 +2,541 @@
   "schema_version": 1,
   "vorschlaege": [
     {
+      "id": "ba-r1642-geltungsbeginn",
+      "art": "regel",
+      "dokument_id": "r1642",
+      "titel": "SodEG: Schlussabrechnung im SGB II: Geltungsbeginn ergänzen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg_ba037230.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg_ba037230.pdf#page=3",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1642/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Für das Verfahren im SGB II nennt die Weisung die gemeinsamen Einrichtungen; eine pauschale Zuordnung zu sämtlichen Jobcentern ist damit nicht belegt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "aenderungen": {
+        "inkrafttreten": "2022-06-03",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg_ba037230.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn."
+      }
+    },
+    {
+      "id": "ba-r1643-geltungsbeginn",
+      "art": "regel",
+      "dokument_id": "r1643",
+      "titel": "SodEG: Schlussabrechnung im SGB III: Geltungsbeginn ergänzen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=5",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1643/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Die Schlussabrechnung bearbeitet das zentrale SodEG-Team im Operativen Service Leipzig für die Agenturen für Arbeit. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "aenderungen": {
+        "inkrafttreten": "2022-06-07",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn."
+      }
+    },
+    {
+      "id": "ba-r1644-geltungsbeginn",
+      "art": "regel",
+      "dokument_id": "r1644",
+      "titel": "SodEG: Verlängerung im SGB II: Geltungsbeginn ergänzen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf#page=14",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1644/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Die gemeinsamen Einrichtungen gewähren danach die Zuschüsse im SGB II. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "aenderungen": {
+        "inkrafttreten": "2022-03-20",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn."
+      }
+    },
+    {
+      "id": "ba-r1645-geltungsbeginn",
+      "art": "regel",
+      "dokument_id": "r1645",
+      "titel": "SodEG: Verlängerung im SGB III: Geltungsbeginn ergänzen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=6",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1645/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt; titel = Fachliche Weisung Verlängerung SodEG bis 30.06.2022 (Rechtskreis SGB III) – Fachliche Weisung zur Umsetzung des Sozialdienstleister-Einsatzgesetzes – SodEG in den gemeinsamen Einrichtungen. Die BA veröffentlicht das PDF. Inhaltlich geht es um die Umsetzung durch die BA im SGB III. Der angehängte Text zu den gemeinsamen Einrichtungen im Bestandstitel widerspricht dem Deckblatt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "aenderungen": {
+        "inkrafttreten": "2022-03-20",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn.",
+        "titel": "Fachliche Weisung – Verlängerung SodEG bis 30.06.2022 (Rechtskreis SGB III)",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Sachbezeichnung und Rechtskreis stehen auf dem Deckblatt des Original-PDFs."
+      }
+    },
+    {
+      "id": "ba-r1647-geltungsbeginn",
+      "art": "regel",
+      "dokument_id": "r1647",
+      "titel": "Arbeitnehmerüberlassung (AÜG): Geltungsbeginn ergänzen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-aueg_ba026870.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-aueg_ba026870.pdf#page=96",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1647/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Im Text werden die für die Arbeitnehmerüberlassung zuständigen Agenturen für Arbeit genannt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "aenderungen": {
+        "inkrafttreten": "2026-07-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-aueg_ba026870.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn."
+      }
+    },
+    {
+      "id": "ba-r1654-geltungsbeginn",
+      "art": "regel",
+      "dokument_id": "r1654",
+      "titel": "Arbeitslosengeld für ehemalige EU-Bedienstete: Regeltyp und Geltungsbeginn berichtigen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=2",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1654/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Das Original-PDF bezeichnet die Fassung als Fachliche Weisungen und nennt den Geltungsbeginn. Der Begleittext der Übersicht nennt abweichend Geschäftsanweisung; das Deckblatt ist für die konkrete Fassung maßgeblich. Ist im aktiven Bestand: inkrafttreten fehlt; regeltyp = geschaeftsanweisung; titel = FW IntRecht Alv: Arbeitslosengeld für ehemalige Bedienstete der Europäischen Union – Geschäftsanweisung zum Internationalen Recht der Arbeitslosenversicherung. Die BA-Zentrale veröffentlicht das PDF. Die Weisung betrifft das Verfahren nach SGB III für Ansprüche ehemaliger EU-Bediensteter. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "aenderungen": {
+        "inkrafttreten": "2026-06-23",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn.",
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt des amtlichen Original-PDF bezeichnet diese Fassung als Fachliche Weisungen. Der Kurztext der Sammlung nennt Geschäftsanweisung.",
+        "titel": "Fachliche Weisungen zum internationalen Recht der Arbeitslosenversicherung (SGB III) – Arbeitslosengeld für ehemalige Bedienstete der Europäischen Union",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Sachbezeichnung und Rechtskreis stehen auf dem Deckblatt des Original-PDFs."
+      }
+    },
+    {
+      "id": "ba-r1646-sodeg-fassung",
+      "art": "regel",
+      "dokument_id": "r1646",
+      "titel": "SodEG: Weisung vom Dezember 2020 dem SGB III zuordnen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-iii_ba031215.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1646/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der aktive Titel übernimmt den Zusatz zu gemeinsamen Einrichtungen aus der Übersichtsseite. Das Deckblatt nennt SGB III. Der dort ebenfalls genannte 01.01.2021 bezieht sich auf den Stand der Gesetzesänderung. Bereitstellung durch bs158 bestätigt.",
+      "aenderungen": {
+        "inkrafttreten": "2020-12-17",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-iii_ba031215.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn der Weisung.",
+        "titel": "Fachliche Weisung zum Sozialdienstleister-Einsatzgesetz (SodEG) – Rechtskreis SGB III",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-iii_ba031215.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt weist die Weisung ausdrücklich dem SGB III zu."
+      }
+    },
+    {
+      "id": "ba-r1536-fachliche-weisung",
+      "art": "regel",
+      "dokument_id": "r1536",
+      "titel": "Kranken- und Pflegeversicherung – Versicherungspflicht: Regeltyp aus dem Original übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-kv-pv-pflicht_ba035205.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1536/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "aenderungen": {
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-pflicht_ba035205.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.",
+        "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Kranken- und Pflegeversicherung – Versicherungspflicht",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-pflicht_ba035205.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld.",
+        "inkrafttreten": "2026-07-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-pflicht_ba035205.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+      }
+    },
+    {
+      "id": "ba-r1560-fachliche-weisung",
+      "art": "regel",
+      "dokument_id": "r1560",
+      "titel": "Kranken- und Pflegeversicherung – Beiträge zur gesetzlichen Versicherung: Regeltyp aus dem Original übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-kv-pv-gesetzliche_ba035220.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1560/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "aenderungen": {
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-gesetzliche_ba035220.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.",
+        "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Kranken- und Pflegeversicherung – Beiträge zur gesetzlichen Versicherung",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-gesetzliche_ba035220.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld.",
+        "inkrafttreten": "2022-01-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-gesetzliche_ba035220.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+      }
+    },
+    {
+      "id": "ba-r1561-fachliche-weisung",
+      "art": "regel",
+      "dokument_id": "r1561",
+      "titel": "Rentenversicherung – Beiträge zur gesetzlichen Versicherung: Regeltyp aus dem Original übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-rv-gesetzliche_ba035255.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-rv-gesetzliche_ba035255.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1561/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Das Deckblatt nennt 01.01.2021, die Änderungshistorie auf Seite 2 nennt eine Aktualisierung im Januar 2022. Für den Beginn des aktualisierten Wortlauts ist eine Klärung erforderlich.",
+      "aenderungen": {
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-gesetzliche_ba035255.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.",
+        "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Rentenversicherung – Beiträge zur gesetzlichen Versicherung",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-gesetzliche_ba035255.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld."
+      }
+    },
+    {
+      "id": "ba-r1562-fachliche-weisung",
+      "art": "regel",
+      "dokument_id": "r1562",
+      "titel": "Kranken- und Pflegeversicherung – Prüfungen: Regeltyp aus dem Original übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-kv-pv-pruefungen_ba035215.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1562/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "aenderungen": {
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-pruefungen_ba035215.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.",
+        "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Kranken- und Pflegeversicherung – Prüfungen",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-pruefungen_ba035215.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld.",
+        "inkrafttreten": "2022-01-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-pruefungen_ba035215.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+      }
+    },
+    {
+      "id": "ba-r1563-fachliche-weisung",
+      "art": "regel",
+      "dokument_id": "r1563",
+      "titel": "Rentenversicherung – Prüfungen: Regeltyp aus dem Original übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-rv-pruefungen_ba035265.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1563/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "aenderungen": {
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-pruefungen_ba035265.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.",
+        "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Rentenversicherung – Prüfungen",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-pruefungen_ba035265.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld.",
+        "inkrafttreten": "2022-01-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-pruefungen_ba035265.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+      }
+    },
+    {
+      "id": "ba-r1565-fachliche-weisung",
+      "art": "regel",
+      "dokument_id": "r1565",
+      "titel": "Kranken- und Pflegeversicherung – Meldungen und Bescheinigungen: Regeltyp aus dem Original übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-kv-pv-meldungen_ba035235.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1565/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "aenderungen": {
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-meldungen_ba035235.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.",
+        "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Kranken- und Pflegeversicherung – Meldungen und Bescheinigungen",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-meldungen_ba035235.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld.",
+        "inkrafttreten": "2022-01-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-meldungen_ba035235.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+      }
+    },
+    {
+      "id": "ba-r1566-fachliche-weisung",
+      "art": "regel",
+      "dokument_id": "r1566",
+      "titel": "Rentenversicherung – Meldungen: Regeltyp aus dem Original übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-rv-meldungen_ba024890.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1566/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "aenderungen": {
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-meldungen_ba024890.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.",
+        "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Rentenversicherung – Meldungen",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-meldungen_ba024890.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld.",
+        "inkrafttreten": "2018-11-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-meldungen_ba024890.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+      }
+    },
+    {
+      "id": "ba-r1547-fachliche-weisung",
+      "art": "regel",
+      "dokument_id": "r1547",
+      "titel": "Rentenversicherung – Beiträge zur privaten oder freiwilligen Versicherung: Regeltyp aus dem Original übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-rv-private_ba035250.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1547/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "aenderungen": {
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-private_ba035250.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.",
+        "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Rentenversicherung – Beiträge zur privaten oder freiwilligen Versicherung",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-private_ba035250.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld.",
+        "inkrafttreten": "2026-04-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-private_ba035250.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+      }
+    },
+    {
+      "id": "ba-r1568-fachliche-weisung",
+      "art": "regel",
+      "dokument_id": "r1568",
+      "titel": "Rentenversicherung – Versicherungspflicht: Regeltyp aus dem Original übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-rv-pflicht_ba035260.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1568/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "aenderungen": {
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-pflicht_ba035260.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.",
+        "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Rentenversicherung – Versicherungspflicht",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-pflicht_ba035260.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld.",
+        "inkrafttreten": "2022-01-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-pflicht_ba035260.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+      }
+    },
+    {
+      "id": "ba-r1548-fachliche-weisung",
+      "art": "regel",
+      "dokument_id": "r1548",
+      "titel": "Rentenversicherung – Beitragsersatz: Regeltyp aus dem Original übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-rv-ersatz_ba035245.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1548/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "aenderungen": {
+        "regeltyp": "fachliche_weisung",
+        "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-ersatz_ba035245.pdf#page=1",
+        "regeltyp.abrufdatum": "2026-12-12",
+        "regeltyp.bemerkung": "Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.",
+        "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Rentenversicherung – Beitragsersatz",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-ersatz_ba035245.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld.",
+        "inkrafttreten": "2026-04-01",
+        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-ersatz_ba035245.pdf#page=1",
+        "inkrafttreten.abrufdatum": "2026-12-12",
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+      }
+    },
+    {
+      "id": "ba-r1658-originaltitel",
+      "art": "regel",
+      "dokument_id": "r1658",
+      "titel": "Aufenthaltsgesetz und Beschäftigungsverordnung: Originaltitel übernehmen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba033210.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/dok_ba033210.pdf#page=3",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1658/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der aktive Titel kombiniert zwei gleichlautende Texte aus dem BA-Verzeichnis. Das Deckblatt belegt den vorgeschlagenen Titel. PDF-Seite 3 nennt Dezember 2024 als Bearbeitungsstand.",
+      "aenderungen": {
+        "titel": "Fachliche Weisungen – Aufenthaltsgesetz und Beschäftigungsverordnung",
+        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba033210.pdf#page=1",
+        "titel.abrufdatum": "2026-12-12",
+        "titel.bemerkung": "Titel auf dem Deckblatt des Original-PDFs."
+      }
+    },
+    {
+      "id": "ba-alt-r1659-familienkasse",
+      "art": "regel",
+      "dokument_id": "r1659",
+      "titel": "Durchführungsanweisung Kinderzuschlag (DA-KiZ)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-bkgg_ba023130.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-bkgg_ba023130.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1659/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Datensatz liegt im Altarchiv. Fassung vom 20.02.2026 laut Deckblatt. Das Datum bezeichnet den Stand. Die Familienkasse Direktion ist auf Seite 2 angegeben. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Zuordnung zur Veröffentlichung: bs158. Die Direktion der Familienkasse ist im PDF genannt. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "ba-alt-r1660-familienkasse",
+      "art": "regel",
+      "dokument_id": "r1660",
+      "titel": "Durchführungsanweisung zum über- und zwischenstaatlichen Recht",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw_ba022845.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw_ba022845.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1660/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Datensatz liegt im Altarchiv. Die BA-Übersicht nennt den 01.01.2023 als Geltungsbeginn. Die Familienkasse Direktion steht auf dem Deckblatt. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Felder: bereitgestellt_von = bs158, inkrafttreten = 2023-01-01. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "ba-alt-r1661-familienkasse",
+      "art": "regel",
+      "dokument_id": "r1661",
+      "titel": "Durchführungsanweisung zum Bundeskindergeldgesetz (DA-BKGG)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-bkgg_ba023095.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-bkgg_ba023095.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1661/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Datensatz liegt im Altarchiv. Stand Dezember 2018 laut BA-Übersicht. Die Familienkasse Direktion steht auf dem Deckblatt. Heutige Geltung der Fassung prüfen. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Zuordnung zur Veröffentlichung: bs158. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "ba-alt-r1350-familienkasse",
+      "art": "regel",
+      "dokument_id": "r1350",
+      "titel": "Durchführungsanweisungen zum Sozialgesetzbuch I. und X. Buch",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-sgb-x_ba022125.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-sgb-x_ba022125.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1350/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Datensatz liegt im Altarchiv. Stand November 2011 und Familienkasse Direktion laut Deckblatt. Heutige Geltung der Fassung prüfen. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Zuordnung zur Veröffentlichung: bs158. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "ba-alt-r1662-regionaldirektionen",
+      "art": "regel",
+      "dokument_id": "r1662",
+      "titel": "Weisung 202402002 vom 13.02.2024 – Übertragung der Aufgabe des Vorstands der BA nach § 112 BetrVG auf die Geschäftsführung der RD",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/weisung-202402002_ba047241.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/weisung-202402002_ba047241.pdf#page=2",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1662/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Datensatz liegt im Altarchiv. Das Deckblatt nennt SGB III und unbefristete Geltung. Die Abschnitte 2 und 3 übertragen die Aufgabe der Vermittlung in Interessenausgleichs- und Sozialplanverfahren an die Geschäftsführungen der Regionaldirektionen. Die BA-Zentrale stellt die Weisung bereit. Die zehn Regionaldirektionen im Bestand entsprechen der angesprochenen Organisationsebene. Vorgeschlagene Felder: bereitgestellt_von = bs158, inkrafttreten = 2024-02-13, gilt_fuer = bs159 bis bs168 (Geschäftsführungen der BA-Regionaldirektionen). Das BA-Original als Volltextquelle verlinken.",
+      "regeltyp": "dienstanweisung"
+    },
+    {
+      "id": "ba-alt-r1666-werkvertragsverfahren",
+      "art": "regel",
+      "dokument_id": "r1666",
+      "titel": "Weisung 202405004 vom 01.05.2024 – Aktualisierung der Fachlichen Weisungen zum Werkvertragsverfahren",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-werkvertragsverfahren_ba029980.pdf",
+        "https://www.arbeitsagentur.de/datei/weisung-202405004_ba049109.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/weisung-202405004_ba049109.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1666/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Die Liste verlinkt die Anlage. Sie liegt bereits im Altarchiv unter r1666 bei der Einzelweisung. Abschnitt 3 nennt die Zentrale Auslands- und Fachvermittlung (ZAV) als Adressatin. Eine passende eigenständige ZAV-Stellen-ID wurde im aktiven Bestand nicht gefunden. Vorgeschlagene Felder: bereitgestellt_von = bs158, inkrafttreten = 2024-05-01. Als Anlage das verlinkte PDF zum Werkvertragsverfahren aufnehmen. Das BA-Original als Volltextquelle verlinken.",
+      "regeltyp": "dienstanweisung"
+    },
+    {
+      "id": "ba-neu-kschg-fachliche-weisungen",
+      "art": "regel",
+      "dokument_id": "r1770",
+      "titel": "Fachliche Weisungen – Dritter und Vierter Abschnitt Kündigungsschutzgesetz (KSchG)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-kschg_ba029295.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/weisung201710011_ba022700.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/weisung201710011_ba022700.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Fachtext wurde weder im aktiven Bestand noch im Altarchiv gefunden. Er ist Anlage zu Weisung 201710011. Deren Befristung bis zum 19.10.2022 gehört zum Einführungsschreiben. Der Fachtext hat eine eigene Angabe zur Geltungsdauer. Die Veröffentlichung dokumentiert die Fassung; die heutige Geltung bleibt offen. r1770 war beim Abgleich frei und ist eine vorläufige ID. Vorgeschlagene Felder: bereitgestellt_von = bs158, inkrafttreten = 2017-10-20. Das BA-Original als Volltextquelle verlinken.",
+      "regeltyp": "fachliche_weisung"
+    },
+    {
       "id": "r1760-zweite-ergaenzung-buchhalterqualifizierung",
       "art": "regel",
       "dokument_id": "r1760",
