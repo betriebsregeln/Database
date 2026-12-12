@@ -1,11 +1,9 @@
 """Liest die erlaubten Feldpfade und prüft Metadatenschlüssel."""
-import json
 import re
 from collections import defaultdict
 
 LESEFASSUNG = "DATENFELDER.md"
 PRUEFSCHEMA = "PRUEFSCHEMA.md"  # Nur für historische Git-Basisstände.
-PRUEFSCHEMA_JSON = "PRUEFSCHEMA-V2.json"
 
 
 def pruefschema_datei(root):
@@ -16,39 +14,6 @@ def pruefschema_datei(root):
 
 ABSCHNITTE = ("Betriebsregel", "Stelle", "JSON-Hülle")
 PFAD = re.compile(r"(?:[\w]+|\*)(?:\.(?:[\w]+|\*))*")
-
-
-def altformat_schema(doc):
-    """Lies die unveränderten Kompatibilitätsregeln aus dem technischen JSON."""
-    if "altformat" not in doc:
-        return None
-    alt = doc["altformat"]
-    if not isinstance(alt, dict) or set(alt) != {"feldpfade", "regeltypen"}:
-        raise ValueError(f"{PRUEFSCHEMA_JSON}: Altformat unvollständig.")
-    paths, types = alt["feldpfade"], alt["regeltypen"]
-    if not isinstance(paths, dict) or set(paths) != set(ABSCHNITTE):
-        raise ValueError(f"{PRUEFSCHEMA_JSON}: Ungültige Datensatzarten im Altformat.")
-    schema = {}
-    for typ, values in paths.items():
-        if (not isinstance(values, list) or not values
-                or any(not isinstance(p, str) or not PFAD.fullmatch(p) for p in values)
-                or len(values) != len(set(values))):
-            raise ValueError(f"{PRUEFSCHEMA_JSON}: Ungültige Altformat-Pfade für {typ}.")
-        declared = {tuple(p.split(".")) for p in values}
-        if any(parts[:i] not in declared for parts in declared for i in range(1, len(parts))):
-            raise ValueError(f"{PRUEFSCHEMA_JSON}: Unvollständige Altformat-Pfade für {typ}.")
-        schema[typ] = declared
-    categories = {"vereinbarung", "weisung"}
-    if (not isinstance(types, dict) or not all(isinstance(v, str) and v in categories for v in types.values())
-            or set(types.values()) != categories
-            or any(not re.fullmatch(r"[a-z][a-z0-9_]*", key) for key in types)):
-        raise ValueError(f"{PRUEFSCHEMA_JSON}: Ungültige Regeltypen im Altformat.")
-    return schema, types
-
-
-def altformat_aus_checkout(root):
-    path = root / PRUEFSCHEMA_JSON
-    return altformat_schema(json.loads(path.read_text(encoding="utf-8"))) if path.is_file() else None
 
 
 def feldschema(text, *, gruppe_erforderlich=False, gruppenregel_erforderlich=False):

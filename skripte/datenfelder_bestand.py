@@ -7,14 +7,43 @@ from pathlib import Path
 
 import yaml
 
-from datenfelder import altformat_aus_checkout, feldschema, pruefschema_datei, unbekannte_felder
+from datenfelder import feldschema, pruefschema_datei, unbekannte_felder
+from schema_v2 import SCHEMA_V2, schema_laden
 from neue_regeln import (KATEGORIEN, Formatfehler, git_paths, ist_stellendatei,
                          json_lesen, lesen, lesen_md, regel_ordner)
 
 
+def feldpfade_v2(fields, prefix=()):
+    def nested(spec, path):
+        if not isinstance(spec, dict):
+            return set()
+        if spec["typ"] == "objekt":
+            return feldpfade_v2(spec["felder"], path)
+        if spec["typ"] == "liste":
+            return nested(spec["eintrag"], path)
+        if spec["typ"] == "beliebig_definiert":
+            return set().union(*(nested(variant, path) for variant in spec["varianten"]))
+        return set()
+
+    result = set()
+    for name, spec in fields.items():
+        path = (*prefix, name)
+        result.add(path)
+        result.update(nested(spec, path))
+    return result
+
+
 def pruefe_bestand(root):
-    alt = altformat_aus_checkout(root)
-    schema = alt[0] if alt else feldschema(pruefschema_datei(root).read_text(encoding="utf-8"))
+    v2_path = root / SCHEMA_V2
+    v2 = schema_laden(v2_path.read_text(encoding="utf-8")) if v2_path.is_file() else {}
+    if "regeltypen" in v2:
+        schema = {
+            "Stelle": feldpfade_v2(v2["stelle"]["felder"]),
+            "Betriebsregel": feldpfade_v2(v2["regel"]["felder"]) | {("art",)},
+            "JSON-Hülle": {("schema_version",), ("metadaten",), ("text_markdown",), ("bilder",)},
+        }
+    else:
+        schema = feldschema(pruefschema_datei(root).read_text(encoding="utf-8"))
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
     counts, results = Counter(), []
     for path in git_paths(root, "ls-files", "-z", "--", "Stellen"):

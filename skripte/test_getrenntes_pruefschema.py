@@ -5,7 +5,6 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from datenfelder import altformat_schema, feldschema
 from neue_regeln import Formatfehler, pruefen, typen_aus_tabelle
 
 REPO = Path(__file__).resolve().parents[1]
@@ -43,26 +42,46 @@ class GetrenntesPruefschema(unittest.TestCase):
         with self.assertRaisesRegex(Formatfehler, "aktives Prüfschema darf nicht gelöscht werden"):
             pruefen(self.root, "HEAD")
 
-    def test_kompatibilitaetsregeln_duerfen_nicht_verschwinden_oder_aufweichen(self):
+    def test_v2_regeltypen_muessen_erhalten_und_dokumentiert_bleiben(self):
         original = self.schema.read_text()
-        for change in (lambda d: d.pop("altformat"),
-                       lambda d: d["altformat"]["regeltypen"].update(unbelegt="weisung")):
+        for change, message in (
+            (lambda d: d.pop("regeltypen"), "darf nicht entfernt werden"),
+            (lambda d: d["regeltypen"].update(unbelegt="weisung"), "stimmen nicht"),
+        ):
             with self.subTest(change=change):
                 doc = json.loads(original)
                 change(doc)
                 self.schema.write_text(json.dumps(doc))
-                with self.assertRaisesRegex(Formatfehler, "Kompatibilitätsregeln"):
+                with self.assertRaisesRegex(Formatfehler, message):
                     pruefen(self.root, "HEAD")
 
-    def test_regeln_sind_identisch_zum_historischen_markdown(self):
-        # Vor dem Entfernen vergleicht der Test die Kompatibilitätsdaten direkt
-        # mit der alten Datei. Danach ist die technische JSON-Fassung maßgeblich.
-        legacy = REPO / "PRUEFSCHEMA.md"
-        if not legacy.exists():
-            self.skipTest("Alte Datei planmäßig nicht mehr im Checkout.")
-        old = legacy.read_text()
-        self.assertEqual(altformat_schema(json.loads(self.schema.read_text())),
-                         (feldschema(old), typen_aus_tabelle(old)))
+    def test_regeltypen_identisch_zur_doku(self):
+        self.assertEqual(json.loads(self.schema.read_text())["regeltypen"],
+                         typen_aus_tabelle(self.doku.read_text()))
+
+    def test_bearbeitung_von_v1_regel_und_stelle_wird_abgelehnt(self):
+        files = {
+            "Stellen/bs1.md": "---\nstellen_id: bs1\nname: Beispiel\n---\n",
+            "Vereinbarungen/r1/dokument.md": "---\ndokument_id: r1\ntitel: Beispiel\nregeltyp: dienstvereinbarung\n---\n",
+        }
+        for path, data in files.items():
+            f = self.root / path
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(data)
+        self.commit()
+        for path in files:
+            with (self.root / path).open("a") as f:
+                f.write("Änderung.\n")
+        with self.assertRaisesRegex(Formatfehler, r"(?s)Stellen/bs1.*neue Datenformat.*Vereinbarungen/r1.*neue Datenformat"):
+            pruefen(self.root, "HEAD")
+
+    def test_neues_altarchiv_wird_abgelehnt(self):
+        archive = self.root / "regeln.alt"
+        archive.mkdir()
+        (archive / "Test.md").write_text("# Test")
+        self.git("add", "regeln.alt")
+        with self.assertRaisesRegex(Formatfehler, "nicht in den aktiven V2-Bestand"):
+            pruefen(self.root, "HEAD")
 
 
 if __name__ == "__main__":

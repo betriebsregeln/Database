@@ -82,7 +82,7 @@ class NeueForm(unittest.TestCase):
 class Regelbeziehungen(unittest.TestCase):
     def setUp(self):
         self.schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
-        self.mapping = {"dienstvereinbarung": "vereinbarung", **self.schema["typen_ergaenzung"]}
+        self.mapping = {"dienstvereinbarung": "vereinbarung", **self.schema["regeltypen"]}
         self.rule = {"dokument_id": "r1", "regeltyp": "ergaenzung", "titel": "Ergänzung"}
         for field in ("titel", "regeltyp"):
             self.rule.update({f"{field}.{key}": val for key, val in BELEG.items()})
@@ -199,7 +199,7 @@ class BelegterRegeltypStatus(unittest.TestCase):
         self.schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
         self.mapping = {"dienstvereinbarung": "vereinbarung", "rahmendienstvereinbarung": "vereinbarung",
                         "dienstanweisung": "weisung",
-                        **self.schema["typen_ergaenzung"]}
+                        **self.schema["regeltypen"]}
         self.stelle = {"stellen_id": "bs1", "name": "Stelle",
                        **{f"name.{k}": value for k, value in BELEG.items()}}
         self.positiv = {"regeltyp": "dienstvereinbarung", **BELEG}
@@ -276,7 +276,7 @@ class BelegterRegeltypStatus(unittest.TestCase):
 class Hausanordnung(unittest.TestCase):
     def test_hausanordnung_als_regel_und_regeltyp_einer_stelle(self):
         schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
-        mapping = schema["typen_ergaenzung"]
+        mapping = schema["regeltypen"]
         self.assertEqual(mapping["hausanordnung"], "weisung")
         opts = dict(url_ok=lambda u: u.startswith("https://"), stelle_ok=lambda x: True, regel_ok=lambda x:True)
         rule = {"dokument_id": "r1", "regeltyp": "hausanordnung", "titel": "Hausanordnung"}
@@ -294,7 +294,7 @@ class Hausanordnung(unittest.TestCase):
 class Belehrungsinhalte(unittest.TestCase):
     def test_eigener_weisungstyp_mit_beleg(self):
         schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
-        mapping = schema["typen_ergaenzung"]
+        mapping = schema["regeltypen"]
         self.assertEqual(mapping["belehrungsinhalte"], "weisung")
         rule = {"dokument_id": "r1", "regeltyp": "belehrungsinhalte", "titel": "Belehrungsinhalte"}
         for k in ("titel", "regeltyp"):
@@ -310,7 +310,7 @@ class Belehrungsinhalte(unittest.TestCase):
 class SchleswigHolsteinParagraf59(unittest.TestCase):
     def test_eigener_vereinbarungstyp_mit_beleg(self):
         schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
-        mapping = schema["typen_ergaenzung"]
+        mapping = schema["regeltypen"]
         typ = "schleswig_holstein_regelung_paragraf_59"
         self.assertEqual(mapping[typ], "vereinbarung")
         self.assertNotEqual(typ, "rahmendienstvereinbarung")

@@ -51,12 +51,13 @@ class TrackingLinks(unittest.TestCase):
         with self.assertRaisesRegex(Formatfehler, r"Vereinbarungen/r1/dokument.md:3:.*utm_source"):
             pruefen(self.root, "HEAD")
 
-    def test_archiv_links_bleiben_ungeprueft(self):
+    def test_archiv_dateien_gehoeren_nicht_mehr_ins_aktive_repo(self):
         archived = self.root / "regeln.alt/Weisungen/r5/dokument.md"
         archived.parent.mkdir(parents=True)
         archived.write_text(TRACKED, encoding="utf-8")
         self.git("add", ".")
-        self.assertEqual(pruefen(self.root, "HEAD"), {})
+        with self.assertRaisesRegex(Formatfehler, "nicht in den aktiven V2-Bestand"):
+            pruefen(self.root, "HEAD")
 
     def test_fds_media_in_vorschlagsliste_wird_abgewiesen(self):
         queue = self.root / "vorschlaege.json"
