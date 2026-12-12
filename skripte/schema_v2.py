@@ -340,6 +340,20 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
             belegt(row,p)
             if item_key=="dokument_id" and (row[item_key]==meta["dokument_id"] or not regel_ok(row[item_key])):
                 raise ValueError(f"{p}: Bezug braucht eine andere, vorhandene Regel.")
+    if meta["regeltyp"] == "ergaenzung":
+        if not meta.get("ergaenzt"):
+            raise ValueError("ergaenzt: Eine Ergänzung braucht mindestens eine Hauptregel.")
+    elif "ergaenzt" in meta:
+        raise ValueError("ergaenzt: Nur beim Regeltyp ergaenzung erlaubt.")
+
+    for row, path in eintraege(meta, "ergaenzt", "dokument_id", "ergaenzt"):
+        rid = row["dokument_id"]
+        if rid == meta["dokument_id"] or not regel_ok(rid):
+            raise ValueError(f"{path}.dokument_id: Bezug braucht eine andere, vorhandene Regel.")
+        if not row.get("abrufdatum"):
+            raise ValueError(f"{path}: Abrufdatum fehlt.")
+        belegt(row, path)
+        vorschau(row, path)
     for row,p in eintraege(meta,"anlagen","bezeichnung","anlagen"):
         if row.get("fundstelle") or row.get("link_zum_dokument_im_repo") or row.get("transkriptionsstatus") in {"teilweise","vollstaendig"}:
             belegt(row,p)

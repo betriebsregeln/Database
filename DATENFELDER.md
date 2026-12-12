@@ -90,12 +90,20 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `fundstelle` | Link zur Quelle, die die Nachfolgeregel nennt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wo steht, dass die neuere Regel diese Regel ablöst |
+| **`ergaenzt`** | **Optinale Liste:** Ein Eintrag pro Hauptregel, die dieses Dokument ergänzt. Wenn Regeltyp `Ergaenzung` ist mindestens ein Eintrag Pflicht; bei anderen Regeltypen ist das Feld nicht möglich |
+| ↳ `dokument_id` | `r…`-ID einer vorhandenen anderen Regel. Jede Zielregel nur einmal angeben. |
+| ↳ `fundstelle` | Link zur Quelle, die die Ergänzung dieser konkreten Hauptregel belegt |
+| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
+| ↳ `bemerkung` | Welche Stelle der Hauptregel ergänzt wird oder wo der Bezug steht |
+
+
+Eine Ergänzungliegt einmal als selbstständige Regel unter `Vereinbarungen/`, auch wenn sie mehrere Hauptregeln ergänzt. Gültigkeit, Volltext und Anlagen gehören zur Ergänzung selbst. Die Ansicht kann bei jeder Hauptregel unter „Ergänzungsvereinbarungen“ auf denselben Datensatz zurückverweisen; der Rückverweis wird nicht im Markdown der Hauptregel gepflegt. Gültigkeit und Geltungsbereich werden zwischen den Regeln nicht automatisch übertragen.
 
 ### Zulässige Regeltypen
 
 | Abgeleitete Art | Werte für `regeltyp` |
 | --- | --- |
-| `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93`, `schleswig_holstein_regelung_paragraf_59`, `satzung`, `verhaltenskodex`, `leitbild`, `tarifvertrag` |
+| `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `ergaenzung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93`, `schleswig_holstein_regelung_paragraf_59`, `satzung`, `verhaltenskodex`, `leitbild`, `tarifvertrag` |
 | `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `fachliche_weisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift`, `hausanordnung`, `hausordnung`, `schulordnung`, `belehrungsinhalte` |
 
 `fachliche_weisung` steht für Dokumente, die sich ausdrücklich so bezeichnen, etwa in den [Weisungssammlungen der Bundesagentur für Arbeit](https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen). Die Fundstelle muss den Typ der konkreten Fassung belegen. Die Ablage ist `Weisungen/`. Nicht aus dem Herausgeber oder der Überschrift einer Webseite allein ableiten.

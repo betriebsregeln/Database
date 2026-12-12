@@ -99,6 +99,121 @@ class NeueForm(unittest.TestCase):
             self.pruefe(self.rule,"regel")
 
 
+class Regelbeziehungen(unittest.TestCase):
+    def setUp(self):
+        self.schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
+        self.mapping = {"dienstvereinbarung": "vereinbarung", **self.schema["typen_ergaenzung"]}
+        self.rule = {"dokument_id": "r1", "regeltyp": "ergaenzung", "titel": "Ergänzung"}
+        for field in ("titel", "regeltyp"):
+            self.rule.update({f"{field}.{key}": val for key, val in BELEG.items()})
+        self.target = {"dokument_id": "r2", **BELEG}
+
+    def validate(self, old=None):
+        pruefen_v2(self.rule, old or {}, "regel", self.schema, self.mapping,
+                   url_ok=lambda u: u.startswith("https://"), stelle_ok=lambda x: False,
+                   regel_ok={"r1", "r2", "r3"}.__contains__)
+
+    def test_ergaenzung_braucht_mindestens_eine_hauptregel(self):
+        self.assertEqual(self.mapping["ergaenzung"], "vereinbarung")
+        for value in (None, []):
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, "mindestens eine Hauptregel"):
+                if value is not None:
+                    self.rule["ergaenzt"] = value
+                self.validate()
+
+    def test_mehrere_hauptregeln_mit_eigenen_anlagen_und_gueltigkeit(self):
+        self.rule["ergaenzt"] = [self.target, {**self.target, "dokument_id": "r3"}]
+        self.rule["anlagen"] = [{"bezeichnung": "Anlage 1", **BELEG}]
+        self.rule["inkrafttreten"] = "2020-02-01"
+        self.rule.update({f"inkrafttreten.{key}": val for key, val in BELEG.items()})
+        self.validate()
+
+    def test_ergaenzt_bei_anderen_regeltypen_verboten(self):
+        for rows in ([], [self.target]):
+            self.rule.update(regeltyp="dienstvereinbarung", ergaenzt=rows)
+            with self.subTest(rows=rows), self.assertRaisesRegex(ValueError, "Nur beim Regeltyp ergaenzung"):
+                self.validate()
+
+    def test_vorlaeufiger_regeltyp_nicht_erlaubt(self):
+        self.rule.update(regeltyp="ergaenzungsvereinbarung", ergaenzt=[self.target])
+        with self.assertRaisesRegex(ValueError, "Nicht im Prüfschema dokumentierter Regeltyp"):
+            self.validate()
+
+    def test_beleg_je_hauptregel_auch_bei_bekannter_quelle(self):
+        for key in BELEG:
+            with self.subTest(key=key):
+                self.rule["ergaenzt"] = [{k: v for k, v in self.target.items() if k != key}]
+                with self.assertRaisesRegex(ValueError, "ergaenzt"):
+                    self.validate(old={"titel.fundstelle": URL})
+
+    def test_doppelte_fehlende_und_eigene_hauptregel(self):
+        for targets in ([self.target, self.target], [{"dokument_id": "r9", **BELEG}],
+                        [{"dokument_id": "r1", **BELEG}], [dict(BELEG)]):
+            with self.subTest(targets=targets), self.assertRaisesRegex(ValueError, "ergaenzt"):
+                self.rule["ergaenzt"] = targets
+                self.validate()
+
+    def test_beziehung_zu_ist_nicht_im_schema(self):
+        self.rule.update(ergaenzt=[self.target], beziehung_zu=[{"typ": "aendert", **self.target}])
+        with self.assertRaisesRegex(ValueError, "beziehung_zu"):
+            self.validate()
+
+
+class RegelbeziehungenImPullRequest(unittest.TestCase):
+    def setUp(self):
+        import shutil
+        import tempfile
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        repo = Path(__file__).resolve().parents[1]
+        for name in ("DATENFELDER.md", "PRUEFSCHEMA.md", "PRUEFSCHEMA-V2.json"):
+            shutil.copyfile(repo / name, self.root / name)
+        self.git("init", "-q")
+        self.regel("r2", "dienstvereinbarung")
+        self.regel("r3", "dienstvereinbarung")
+        self.commit()
+
+    def git(self, *args):
+        import subprocess
+        return subprocess.check_output(["git", "-C", str(self.root), *args], text=True)
+
+    def commit(self):
+        self.git("add", "-A")
+        self.git("-c", "user.name=Test", "-c", "user.email=test@example.org",
+                 "commit", "-qm", "Fixture")
+
+    def regel(self, rid, typ, **extra):
+        import yaml
+        path = self.root / "Vereinbarungen" / rid / "dokument.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        meta = {"dokument_id": rid, "titel": f"Test {rid}", "regeltyp": typ, **extra}
+        for field in ("titel", "regeltyp"):
+            meta.update({f"{field}.{key}": val for key, val in BELEG.items()})
+        path.write_text("---\n" + yaml.safe_dump(meta, allow_unicode=True) + "---\n", encoding="utf-8")
+        return path
+
+    def test_check_erzeugt_einen_json_datensatz_mit_beiden_hauptregeln(self):
+        import json
+        from neue_regeln import pruefen
+        rows = [{"dokument_id": target, **BELEG} for target in ("r2", "r3")]
+        self.regel("r1", "ergaenzung", ergaenzt=rows)
+        self.git("add", "-A")
+        result = pruefen(self.root, "HEAD")
+        self.assertEqual(len(result), 1)
+        data = json.loads(next(iter(result.values())))["metadaten"]
+        self.assertEqual(data["art"], "vereinbarung")
+        self.assertEqual(data["ergaenzt"], rows)
+
+    def test_referenzierte_hauptregel_kann_nicht_verschwinden(self):
+        from neue_regeln import Formatfehler, pruefen
+        self.regel("r1", "ergaenzung", ergaenzt=[{"dokument_id": "r2", **BELEG}])
+        self.commit()
+        self.git("rm", "-q", "Vereinbarungen/r2/dokument.md")
+        with self.assertRaisesRegex(Formatfehler, "ergaenzt verweist weiterhin.*r2"):
+            pruefen(self.root, "HEAD")
+
+
 class Hausanordnung(unittest.TestCase):
     def test_hausanordnung_als_regel_und_regeltyp_einer_stelle(self):
         schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())

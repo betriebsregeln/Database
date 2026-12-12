@@ -1294,8 +1294,9 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     places_v2 = set()
     v2_defaults_changed = set()
     live_ids = defaultdict(int)
-    for folder in folders:
-        live_ids[folder.name] += 1
+    for folder, members in folders.items():
+        if folder / "dokument.md" in members:
+            live_ids[folder.name] += 1
 
     def v2_stelle_ok(sid):
         return valid_stelle(sid)
@@ -1481,6 +1482,25 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     if not errors:
         errors.extend(fehlende_stellen_pruefen(root, base, folders))
     if v2:
+        weggefallene_regeln = {folder.name for folder, members in prior.items()
+                               if folder / "dokument.md" in members and not v2_regel_ok(folder.name)}
+        if weggefallene_regeln:
+            for folder, members in folders.items():
+                path = folder / "dokument.md"
+                if path not in members or path in changed:
+                    continue
+                try:
+                    raw = lesen(root, path)
+                    marker = FRONTMATTER.fullmatch(raw)
+                    if not marker or "ergaenzt" not in marker[1]:
+                        continue
+                    meta = lesen_md(raw)[0]
+                    for bezug in meta.get("ergaenzt", []):
+                        if bezug["dokument_id"] in weggefallene_regeln:
+                            errors.append(f"{path}: ergaenzt verweist weiterhin auf "
+                                          f"die weggefallene Regel {bezug['dokument_id']}.")
+                except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
+                    errors.append(f"{path}: Regelbeziehungen konnten nicht geprüft werden: {ex}")
         deleted_new = {p.stem for p in stellenpfade if not valid_stelle(p.stem)}
         if v2_defaults_changed or deleted_new:
             # Betroffene unveränderte Regeln dürfen durch Änderungen an Stellen
