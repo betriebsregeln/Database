@@ -12,7 +12,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1642/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Für das Verfahren im SGB II nennt die Weisung die gemeinsamen Einrichtungen; eine pauschale Zuordnung zu sämtlichen Jobcentern ist damit nicht belegt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Für das Verfahren im SGB II nennt die Weisung die gemeinsamen Einrichtungen; eine pauschale Zuordnung zu sämtlichen Jobcentern ist damit nicht belegt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt. Die Verfahrensbeschreibung richtet sich im Rechtskreis SGB II an die Leistungsträger bzw. gemeinsamen Einrichtungen. Daraus keine pauschale Zuordnung zu bs158 oder sämtlichen Jobcentern ableiten.",
       "aenderungen": {
         "inkrafttreten": "2022-06-03",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg_ba037230.pdf#page=1",
@@ -28,15 +28,24 @@
       "fundstellen": [
         "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=1",
         "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=5",
-        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1643/dokument.md"
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1643/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Die Schlussabrechnung bearbeitet das zentrale SodEG-Team im Operativen Service Leipzig für die Agenturen für Arbeit. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Die Schlussabrechnung bearbeitet das zentrale SodEG-Team im Operativen Service Leipzig für die Agenturen für Arbeit. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "inkrafttreten": "2022-06-07",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn."
+        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -50,7 +59,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1644/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Die gemeinsamen Einrichtungen gewähren danach die Zuschüsse im SGB II. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Die gemeinsamen Einrichtungen gewähren danach die Zuschüsse im SGB II. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt. Im Original sind die gemeinsamen Einrichtungen ausdrücklich für die Zuschüsse genannt. Keine pauschale Zuordnung zu bs158 oder sämtlichen Jobcentern ableiten.",
       "aenderungen": {
         "inkrafttreten": "2022-03-20",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf#page=1",
@@ -66,10 +75,11 @@
       "fundstellen": [
         "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=1",
         "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=6",
-        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1645/dokument.md"
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1645/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt; titel = Fachliche Weisung Verlängerung SodEG bis 30.06.2022 (Rechtskreis SGB III) – Fachliche Weisung zur Umsetzung des Sozialdienstleister-Einsatzgesetzes – SodEG in den gemeinsamen Einrichtungen. Die BA veröffentlicht das PDF. Inhaltlich geht es um die Umsetzung durch die BA im SGB III. Der angehängte Text zu den gemeinsamen Einrichtungen im Bestandstitel widerspricht dem Deckblatt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt; titel = Fachliche Weisung Verlängerung SodEG bis 30.06.2022 (Rechtskreis SGB III) – Fachliche Weisung zur Umsetzung des Sozialdienstleister-Einsatzgesetzes – SodEG in den gemeinsamen Einrichtungen. Die BA veröffentlicht das PDF. Inhaltlich geht es um die Umsetzung durch die BA im SGB III. Der angehängte Text zu den gemeinsamen Einrichtungen im Bestandstitel widerspricht dem Deckblatt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "inkrafttreten": "2022-03-20",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=1",
@@ -78,7 +88,15 @@
         "titel": "Fachliche Weisung – Verlängerung SodEG bis 30.06.2022 (Rechtskreis SGB III)",
         "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=1",
         "titel.abrufdatum": "2026-12-12",
-        "titel.bemerkung": "Sachbezeichnung und Rechtskreis stehen auf dem Deckblatt des Original-PDFs."
+        "titel.bemerkung": "Sachbezeichnung und Rechtskreis stehen auf dem Deckblatt des Original-PDFs.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -89,15 +107,24 @@
       "fundstellen": [
         "https://www.arbeitsagentur.de/datei/fw-aueg_ba026870.pdf#page=1",
         "https://www.arbeitsagentur.de/datei/fw-aueg_ba026870.pdf#page=96",
-        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1647/dokument.md"
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1647/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Im Text werden die für die Arbeitnehmerüberlassung zuständigen Agenturen für Arbeit genannt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Im Text werden die für die Arbeitnehmerüberlassung zuständigen Agenturen für Arbeit genannt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "inkrafttreten": "2026-07-01",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-aueg_ba026870.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn."
+        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -108,10 +135,11 @@
       "fundstellen": [
         "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=1",
         "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=2",
-        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1654/dokument.md"
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1654/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Das Original-PDF bezeichnet die Fassung als Fachliche Weisungen und nennt den Geltungsbeginn. Der Begleittext der Übersicht nennt abweichend Geschäftsanweisung; das Deckblatt ist für die konkrete Fassung maßgeblich. Ist im aktiven Bestand: inkrafttreten fehlt; regeltyp = geschaeftsanweisung; titel = FW IntRecht Alv: Arbeitslosengeld für ehemalige Bedienstete der Europäischen Union – Geschäftsanweisung zum Internationalen Recht der Arbeitslosenversicherung. Die BA-Zentrale veröffentlicht das PDF. Die Weisung betrifft das Verfahren nach SGB III für Ansprüche ehemaliger EU-Bediensteter. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt.",
+      "bemerkung": "Das Original-PDF bezeichnet die Fassung als Fachliche Weisungen und nennt den Geltungsbeginn. Der Begleittext der Übersicht nennt abweichend Geschäftsanweisung; das Deckblatt ist für die konkrete Fassung maßgeblich. Ist im aktiven Bestand: inkrafttreten fehlt; regeltyp = geschaeftsanweisung; titel = FW IntRecht Alv: Arbeitslosengeld für ehemalige Bedienstete der Europäischen Union – Geschäftsanweisung zum Internationalen Recht der Arbeitslosenversicherung. Die BA-Zentrale veröffentlicht das PDF. Die Weisung betrifft das Verfahren nach SGB III für Ansprüche ehemaliger EU-Bediensteter. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "inkrafttreten": "2026-06-23",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=1",
@@ -124,7 +152,15 @@
         "titel": "Fachliche Weisungen zum internationalen Recht der Arbeitslosenversicherung (SGB III) – Arbeitslosengeld für ehemalige Bedienstete der Europäischen Union",
         "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=1",
         "titel.abrufdatum": "2026-12-12",
-        "titel.bemerkung": "Sachbezeichnung und Rechtskreis stehen auf dem Deckblatt des Original-PDFs."
+        "titel.bemerkung": "Sachbezeichnung und Rechtskreis stehen auf dem Deckblatt des Original-PDFs.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -134,10 +170,11 @@
       "titel": "SodEG: Weisung vom Dezember 2020 dem SGB III zuordnen",
       "fundstellen": [
         "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-iii_ba031215.pdf#page=1",
-        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1646/dokument.md"
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1646/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der aktive Titel übernimmt den Zusatz zu gemeinsamen Einrichtungen aus der Übersichtsseite. Das Deckblatt nennt SGB III. Der dort ebenfalls genannte 01.01.2021 bezieht sich auf den Stand der Gesetzesänderung. Bereitstellung durch bs158 bestätigt.",
+      "bemerkung": "Der aktive Titel übernimmt den Zusatz zu gemeinsamen Einrichtungen aus der Übersichtsseite. Das Deckblatt nennt SGB III. Der dort ebenfalls genannte 01.01.2021 bezieht sich auf den Stand der Gesetzesänderung. Bereitstellung durch bs158 bestätigt. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "inkrafttreten": "2020-12-17",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-iii_ba031215.pdf#page=1",
@@ -146,7 +183,15 @@
         "titel": "Fachliche Weisung zum Sozialdienstleister-Einsatzgesetz (SodEG) – Rechtskreis SGB III",
         "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-iii_ba031215.pdf#page=1",
         "titel.abrufdatum": "2026-12-12",
-        "titel.bemerkung": "Das Deckblatt weist die Weisung ausdrücklich dem SGB III zu."
+        "titel.bemerkung": "Das Deckblatt weist die Weisung ausdrücklich dem SGB III zu.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -160,7 +205,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1536/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "regeltyp": "fachliche_weisung",
         "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-pflicht_ba035205.pdf#page=1",
@@ -173,7 +218,15 @@
         "inkrafttreten": "2026-07-01",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-pflicht_ba035205.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -187,7 +240,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1560/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "regeltyp": "fachliche_weisung",
         "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-gesetzliche_ba035220.pdf#page=1",
@@ -200,7 +253,15 @@
         "inkrafttreten": "2022-01-01",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-gesetzliche_ba035220.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -215,7 +276,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1561/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Das Deckblatt nennt 01.01.2021, die Änderungshistorie auf Seite 2 nennt eine Aktualisierung im Januar 2022. Für den Beginn des aktualisierten Wortlauts ist eine Klärung erforderlich.",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Das Deckblatt nennt 01.01.2021, die Änderungshistorie auf Seite 2 nennt eine Aktualisierung im Januar 2022. Für den Beginn des aktualisierten Wortlauts ist eine Klärung erforderlich. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "regeltyp": "fachliche_weisung",
         "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-gesetzliche_ba035255.pdf#page=1",
@@ -224,7 +285,15 @@
         "titel": "Fachliche Weisungen zur Sozialversicherung bei Arbeitslosengeld – Rentenversicherung – Beiträge zur gesetzlichen Versicherung",
         "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-gesetzliche_ba035255.pdf#page=1",
         "titel.abrufdatum": "2026-12-12",
-        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld."
+        "titel.bemerkung": "Das Deckblatt nennt den Teil der Fachlichen Weisungen zur Sozialversicherung der Leistungsbezieher von Arbeitslosengeld.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -238,7 +307,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1562/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "regeltyp": "fachliche_weisung",
         "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-pruefungen_ba035215.pdf#page=1",
@@ -251,7 +320,15 @@
         "inkrafttreten": "2022-01-01",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-pruefungen_ba035215.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -265,7 +342,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1563/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "regeltyp": "fachliche_weisung",
         "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-pruefungen_ba035265.pdf#page=1",
@@ -278,7 +355,15 @@
         "inkrafttreten": "2022-01-01",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-pruefungen_ba035265.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -292,7 +377,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1565/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "regeltyp": "fachliche_weisung",
         "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-meldungen_ba035235.pdf#page=1",
@@ -305,7 +390,15 @@
         "inkrafttreten": "2022-01-01",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-kv-pv-meldungen_ba035235.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -319,7 +412,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1566/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "regeltyp": "fachliche_weisung",
         "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-meldungen_ba024890.pdf#page=1",
@@ -332,7 +425,15 @@
         "inkrafttreten": "2018-11-01",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-meldungen_ba024890.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -346,7 +447,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1547/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "regeltyp": "fachliche_weisung",
         "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-private_ba035250.pdf#page=1",
@@ -359,7 +460,15 @@
         "inkrafttreten": "2026-04-01",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-private_ba035250.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -373,7 +482,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1568/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "regeltyp": "fachliche_weisung",
         "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-pflicht_ba035260.pdf#page=1",
@@ -386,7 +495,15 @@
         "inkrafttreten": "2022-01-01",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-pflicht_ba035260.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -400,7 +517,7 @@
         "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1548/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn.",
+      "bemerkung": "Der Bestand übernimmt den Linktext der BA-Übersicht als Geschäftsanweisung. Das Deckblatt belegt den Typ und den Titel der konkreten Fassung. Bereitstellung durch bs158 bestätigt. Im aktiven Bestand fehlt der Geltungsbeginn. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "regeltyp": "fachliche_weisung",
         "regeltyp.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-ersatz_ba035245.pdf#page=1",
@@ -413,7 +530,15 @@
         "inkrafttreten": "2026-04-01",
         "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-rv-ersatz_ba035245.pdf#page=1",
         "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt."
+        "inkrafttreten.bemerkung": "Geltungsbeginn laut Deckblatt.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -424,15 +549,24 @@
       "fundstellen": [
         "https://www.arbeitsagentur.de/datei/dok_ba033210.pdf#page=1",
         "https://www.arbeitsagentur.de/datei/dok_ba033210.pdf#page=3",
-        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1658/dokument.md"
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1658/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der aktive Titel kombiniert zwei gleichlautende Texte aus dem BA-Verzeichnis. Das Deckblatt belegt den vorgeschlagenen Titel. PDF-Seite 3 nennt Dezember 2024 als Bearbeitungsstand.",
+      "bemerkung": "Der aktive Titel kombiniert zwei gleichlautende Texte aus dem BA-Verzeichnis. Das Deckblatt belegt den vorgeschlagenen Titel. PDF-Seite 3 nennt Dezember 2024 als Bearbeitungsstand. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
       "aenderungen": {
         "titel": "Fachliche Weisungen – Aufenthaltsgesetz und Beschäftigungsverordnung",
         "titel.fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba033210.pdf#page=1",
         "titel.abrufdatum": "2026-12-12",
-        "titel.bemerkung": "Titel auf dem Deckblatt des Original-PDFs."
+        "titel.bemerkung": "Titel auf dem Deckblatt des Original-PDFs.",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-12",
+            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
+          }
+        ]
       }
     },
     {
@@ -533,7 +667,7 @@
         "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
       ],
       "abrufdatum": "2026-12-12",
-      "bemerkung": "Der Fachtext wurde weder im aktiven Bestand noch im Altarchiv gefunden. Er ist Anlage zu Weisung 201710011. Deren Befristung bis zum 19.10.2022 gehört zum Einführungsschreiben. Der Fachtext hat eine eigene Angabe zur Geltungsdauer. Die Veröffentlichung dokumentiert die Fassung; die heutige Geltung bleibt offen. r1770 war beim Abgleich frei und ist eine vorläufige ID. Vorgeschlagene Felder: bereitgestellt_von = bs158, inkrafttreten = 2017-10-20. Das BA-Original als Volltextquelle verlinken.",
+      "bemerkung": "Der Fachtext wurde weder im aktiven Bestand noch im Altarchiv gefunden. Er ist Anlage zu Weisung 201710011. Deren Befristung bis zum 19.10.2022 gehört zum Einführungsschreiben. Der Fachtext hat eine eigene Angabe zur Geltungsdauer. Die Veröffentlichung dokumentiert die Fassung; die heutige Geltung bleibt offen. r1770 war beim Abgleich frei und ist eine vorläufige ID. Vorgeschlagene Felder: bereitgestellt_von = bs158, inkrafttreten = 2017-10-20. Das BA-Original als Volltextquelle verlinken. Redaktioneller Vorschlag bei Neuanlage: gilt_fuer = bs158; die BA veröffentlicht die fachlichen Weisungen in ihrer eigenen Sammlung. Dies belegt keine heutige Geltung.",
       "regeltyp": "fachliche_weisung"
     },
     {
