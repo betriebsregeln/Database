@@ -2922,6 +2922,25 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das geschwärzte Original (IA 10.12, Stand 04.04.2024) belegt Titel und Regeltyp. Das BIBB hat diese Fassung als aktuell geltende Fassung übersandt. Nr. 6 regelt unbefristete Geltung, Kündigung und Nachwirkung. Keine Geltung außerhalb des BIBB abgeleitet."
+    },
+    {
+      "id": "fds-1175370-r400-volltext",
+      "art": "regel",
+      "dokument_id": "r400",
+      "stellen_id": "bs97",
+      "titel": "Bundessortenamt: Original der Dienstvereinbarung zum Schutz gegen Mobbing am Arbeitsplatz",
+      "regeltyp": "dienstvereinbarung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarung-zum-schutz-gegen-mobbing-am-arbeitsplatz/1175370/anhang/bsa-dv-mobbing_geschwaerzt.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r400/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Die öffentliche Antwort vom 11. Dezember 2026 stellt das geschwärzte Original bereit. Titel und Bundessortenamt stehen im Dokument. § 1 nennt alle Beschäftigten und Auszubildenden des Bundessortenamtes, § 7 nennt den 1. November 2001 als Inkrafttreten. Derzeitige Geltung nicht eingetragen.",
+      "aenderungen": {
+        "volltext.fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarung-zum-schutz-gegen-mobbing-am-arbeitsplatz/1175370/anhang/bsa-dv-mobbing_geschwaerzt.pdf",
+        "volltext.abrufdatum": "2026-12-12",
+        "volltext.bemerkung": "Geschwärztes Original in der öffentlichen FragDenStaat-Dokumentvorschau; nicht transkribiert."
+      }
     }
   ]
 }
