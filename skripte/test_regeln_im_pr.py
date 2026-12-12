@@ -24,8 +24,6 @@ class PrTest(unittest.TestCase):
         self.write = patch.object(app, "commit_rule_files", return_value=self.generated).start()
         self.validate = patch.object(app, "pruefen", return_value={self.md: "art: vereinbarung"}).start()
         self.git = patch.object(app, "git", side_effect=["", "d"*40, f"{self.base} {self.head}", "", ""]).start()
-        patch.object(app.Path, "read_text", return_value="Vertrauenswürdige Tabelle").start()
-        self.mapping = patch.object(app, "typen_aus_tabelle", return_value={"dienstvereinbarung": "vereinbarung"}).start()
         self.anchor = patch.object(app, "letzter_bot_commit", return_value=None).start()
 
     def test_write_only_to_pr_head_and_mark_new_tip(self):
@@ -35,7 +33,8 @@ class PrTest(unittest.TestCase):
             call(self.head, "pending", "Regeldateien werden geprüft."),
             call(self.generated, "success", "Regeldateien automatisch erzeugt und geprüft."),
         ])
-        self.assertEqual(self.validate.call_args.kwargs["mapping"], self.mapping.return_value)
+        self.assertEqual(self.validate.call_args.args[1], self.base)
+        self.assertNotIn("mapping", self.validate.call_args.kwargs)
         self.assertFalse(self.validate.call_args.kwargs["generated_ok"])
 
     def test_waits_until_commit_is_visible_in_pr_api(self):

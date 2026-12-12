@@ -17,6 +17,14 @@ def schema_laden(raw):
     doc = json.loads(raw)
     if doc.get("version") != 2 or not all(doc.get(k, {}).get("felder") for k in ("regel", "stelle")):
         raise ValueError(f"{SCHEMA_V2}: Schema unvollständig.")
+    if "regeltypen" in doc:
+        werte = doc["regeltypen"]
+        arten = {"vereinbarung", "weisung"}
+        if (not isinstance(werte, dict) or not werte
+                or any(not re.fullmatch(r"[a-z][a-z0-9_]*", typ)
+                       or not isinstance(art, str) or art not in arten for typ, art in werte.items())
+                or set(werte.values()) != arten):
+            raise ValueError(f"{SCHEMA_V2}: ungültige Zuordnung der V2-Regeltypen.")
     if "stellentypen" in doc:
         werte = doc["stellentypen"]
         if (not isinstance(werte, list) or not werte

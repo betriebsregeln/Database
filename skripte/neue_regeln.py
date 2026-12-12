@@ -85,7 +85,7 @@ def json_mapping(pairs):
 
 def typen_aus_tabelle(text):
     """Die Tabelle in DATENFELDER.md ist die einzige Liste der erlaubten Typen."""
-    section = re.search(r"^### Werte für den Regeltyp\s*$\n(.*?)(?=^#{1,3} |\Z)", text, re.M | re.S)
+    section = re.search(r"^### (?:Werte für den Regeltyp|Zulässige Regeltypen)\s*$\n(.*?)(?=^#{1,3} |\Z)", text, re.M | re.S)
     if not section:
         raise Formatfehler("Regeltyp-Tabelle in DATENFELDER.md fehlt.")
     mapping, categories = {}, set()
@@ -1225,28 +1225,44 @@ def gruppenbezuege_pruefen(root, base, folders, gruppen, graph, changed, deleted
 
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, trusted_generated_head=None):
     # Auch beim lokalen Lauf gilt die Basis, nie eine im PR geänderte Erlaubnisliste.
-    schema_path = PurePosixPath(LESEFASSUNG)
-    if git_paths(root, "ls-tree", "--name-only", "-z", base, "--", PRUEFSCHEMA):
-        schema_path = PurePosixPath(PRUEFSCHEMA)
-    doc = git_blob(root, base, schema_path)
-    schema = feldschema(doc)
+    v2_path = PurePosixPath(SCHEMA_V2)
+    v2 = (schema_laden(git_blob(root, base, v2_path))
+          if git_paths(root, "ls-tree", "--name-only", "-z", base, "--", SCHEMA_V2) else None)
+    nur_v2 = bool(v2 and "regeltypen" in v2)
+    schema_path, doc = None, ""
+    if nur_v2:
+        schema = {art: set() for art in ("Betriebsregel", "Stelle", "JSON-Hülle")}
+        legacy_mapping = v2["regeltypen"]
+    else:
+        schema_path = PurePosixPath(LESEFASSUNG)
+        if git_paths(root, "ls-tree", "--name-only", "-z", base, "--", PRUEFSCHEMA):
+            schema_path = PurePosixPath(PRUEFSCHEMA)
+        doc = git_blob(root, base, schema_path)
+        schema = feldschema(doc)
+        legacy_mapping = typen_aus_tabelle(doc) if mapping is None else mapping
     belegpflicht = belegpflicht_aktiv(schema)
     stellenaktiv = stellenmodell(schema)
     gruppenaktiv = not stellenaktiv and gruppenmodell(schema)
     bemerkungspflicht = bemerkung_aktiv(schema)
     if mapping is None:
-        mapping = typen_aus_tabelle(doc)
-    v2_path = PurePosixPath(SCHEMA_V2)
-    v2 = (schema_laden(git_blob(root, base, v2_path))
-          if git_paths(root, "ls-tree", "--name-only", "-z", base, "--", SCHEMA_V2) else None)
+        mapping = legacy_mapping
     if v2:
         if git_paths(root, "diff", "--diff-filter=D", "--name-only", "-z", base, "--", SCHEMA_V2):
             raise Formatfehler(f"{SCHEMA_V2}: aktives Prüfschema darf nicht gelöscht werden.")
         schema_geaendert = git_paths(root, "diff", "--name-only", "-z", base, "--", SCHEMA_V2)
         if schema_geaendert or git_paths(root, "diff", "--name-only", "-z", base, "--", LESEFASSUNG):
             zur_doku = schema_laden(lesen(root, v2_path)) if schema_geaendert else v2
-            stellentypen_doku_pruefen(lesen(root, PurePosixPath(LESEFASSUNG)), zur_doku)
-        mapping = {**mapping, **v2.get("typen_ergaenzung", {})}
+            lesefassung = lesen(root, PurePosixPath(LESEFASSUNG))
+            stellentypen_doku_pruefen(lesefassung, zur_doku)
+            if nur_v2 and "regeltypen" not in zur_doku:
+                raise Formatfehler(f"{SCHEMA_V2}: V2-Regeltyp-Zuordnung darf nicht entfernt werden.")
+            if "regeltypen" in zur_doku:
+                if typen_aus_tabelle(lesefassung) != zur_doku["regeltypen"]:
+                    raise Formatfehler(f"{LESEFASSUNG}: Regeltypen stimmen nicht mit {SCHEMA_V2} überein.")
+                if not nur_v2 and zur_doku["regeltypen"] != {**legacy_mapping, **v2.get("typen_ergaenzung", {})}:
+                    raise Formatfehler(f"{SCHEMA_V2}: Bei der Umstellung bleiben die zulässigen Regeltypen gleich.")
+        # Live-V2 verwendet ausschließlich den vollständigen Katalog vom Basiscommit.
+        mapping = v2["regeltypen"] if nur_v2 else {**mapping, **v2.get("typen_ergaenzung", {})}
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
     prior = regel_ordner(git_paths(root, "ls-tree", "-r", "--name-only", "-z", base, "--", *KATEGORIEN))
     changed = set(git_paths(root, "diff", "--name-only", "--no-renames", "-z", base, "--", *KATEGORIEN))
@@ -1263,6 +1279,9 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                    "-z", base, "--", "Stellen") if ist_stellendatei(p)] if stellenaktiv or v2 else []
     regel_markdown = {p for members in regel_ordner(changed).values() for p in members if p.suffix == ".md"}
     fds_direktlinks_pruefen(root, base)
+    if nur_v2 and git_paths(root, "diff", "--diff-filter=AMTUC", "--name-only",
+                             "--no-renames", "-z", base, "--", "Gruppen", "Gruppenregeln", "regeln.alt"):
+        raise Formatfehler("Alte Gruppen- und Archivdaten gehören nicht in den aktiven V2-Bestand.")
     tracking_links_pruefen(root, base, regel_markdown | set(stellenpfade))
     stellen = stellen_index(root) if changed or gruppenpfade or stellenloeschungen or stellenpfade else {}
     gruppe_meta = {}
@@ -1329,7 +1348,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                             or meta.get("tarifbereiche") != old.get("tarifbereiche")
                             or fragdenstaat_zustaendigkeit(meta) != fragdenstaat_zustaendigkeit(old)):
                         v2_defaults_changed.add(path.stem)
-                elif not old or format_v2(old, "stelle"):
+                elif nur_v2 or not old or format_v2(old, "stelle"):
                     raise Formatfehler("Neue oder bereits umgestellte Stellen brauchen das neue Datenformat.")
             except (ValueError, KeyError, TypeError, OSError, yaml.YAMLError) as ex:
                 errors.append(f"{path}: {ex}")
@@ -1369,7 +1388,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                         raise Formatfehler("Nur dokument.md bearbeiten. JSON wird automatisch erzeugt.")
                     json_datei(result, js, existing, expected)
                     continue
-                if is_new or format_v2(old, "regel"):
+                if nur_v2 or is_new or format_v2(old, "regel"):
                     raise Formatfehler("Neue oder bereits umgestellte Regeln brauchen das neue Datenformat.")
             if is_new:
                 result.update(neue_dateien(root, folder, members, mapping, generated_ok, stellen,
@@ -1583,7 +1602,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                         except ValueError as ex:
                             errors.append(f"{path}: {ex}")
         errors.extend(gruppen_alt_entfernen_pruefen(root, base, folders))
-    if not errors:
+    if not errors and not nur_v2:
         updates, place_errors = stellen_aenderungen(root, base, inferred, schema["Stelle"],
             belegpflicht=belegpflicht, vorlage=trusted_generated_head or generated_from,
             bemerkungspflicht=bemerkungspflicht, ausgelassen=places_v2)
@@ -1593,7 +1612,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                                           bemerkungspflicht=bemerkungspflicht, gruppenaktiv=gruppenaktiv))
     gruppen_schema, gruppen_doc = schema.get("Gruppenregel"), doc
     if not errors:
-        if git_paths(root, "diff", "--name-only", "-z", base, "--", str(schema_path)):
+        if schema_path and git_paths(root, "diff", "--name-only", "-z", base, "--", str(schema_path)):
             try:
                 proposed = lesen(root, schema_path)
                 proposed_schema = feldschema(proposed)
