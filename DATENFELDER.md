@@ -168,8 +168,8 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `P159` | **Liste** von Q-IDs: Sitze der Stelle. |
 | ↳ `P6744` | **Liste** numerischer FragDenStaat-IDs laut Wikidata, zum Rückabgleich. |
 | ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
-| **`regeltypen`** | **Liste:** ein Eintrag pro belegtem Regeltyp, der für diese Stelle selbst gilt |
-| ↳ `regeltyp` | Z. B. `dienstvereinbarung` oder `rahmendienstvereinbarung` |
+| **`hat_regeltypen`** | **Optionale Liste:** ein Eintrag pro belegtem Regeltyp. |
+| ↳ `regeltyp` | Einer der [zulässigen Regeltypen](#zulässige-regeltypen). |
 | ↳ `fundstelle` | Beleg dafür, dass dieser Typ für die Stelle gilt |
 | ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
 | ↳ `bemerkung` | Was der Beleg zeigt |
@@ -189,13 +189,15 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │  ↳ `ist_eine` | Belegte Stellenart aus `ist_eine[].bezeichnung`, für neue Auswahlen in der Schreibweise aus [Zulässige Stellentypen](#zulässige-stellentypen). |
 | │  ↳ `fragdenstaat.jurisdiction` | Exakte FragDenStaat-Zuständigkeit (Name). Keine anderen FragDenStaat- oder Wikidata-Felder. |
 | │  ↳ `tarifbereiche.tarifbereich` | Exakter belegter Tarifbereich. |
-| │  ↳ `regeltypen.regeltyp` | Einer der direkt belegten Regeltypen. Unbelegte Tags und abgeleitete Geltung zählen nicht. |
+| │  ↳ `hat_regeltypen.regeltyp` | Einer der direkt belegten Regeltypen. [Zulässige Regeltypen](#zulässige-regeltypen). |
 | │ ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
 | │ ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
 | │ ↳ `bemerkung` | Warum dies erfasst ist |
-| **`regeltypen_unbelegt`** | Optionale **Liste:** Regeltyp-Tags ohne Nachweis für die Stelle. Nur Prüfhinweise, keine bestätigte Geltung und keine Grundlage für Weitergeltung. Sobald ein Beleg vorliegt, den Tag in `regeltypen` verschieben. |
-| ↳ `regeltyp` | Zulässiger Regeltyp, der noch nicht unter `regeltypen` für diese Stelle belegt ist. |
-| ↳ `bemerkung` | Optionaler Grund für den Prüfhinweis, etwa eine übergeordnete Stelle laut FragDenStaat. |
+| **`hat_regeltypen_nicht`** | **Optionale Liste:** ein Eintrag pro nachweislich nicht geltendem Regeltyp. Derselbe Typ darf nicht zugleich in der Positivliste stehen. |
+| ↳ `regeltyp` | Einer der [zulässigen Regeltypen](#zulässige-regeltypen), der für diese Stelle nachweislich nicht gilt. |
+| ↳ `fundstelle` | Link zur konkreten Antwort oder Regelung, die die Nichtgeltung belegt. |
+| ↳ `abrufdatum` | Abrufdatum des Belegs (`JJJJ-MM-TT`). |
+| ↳ `bemerkung` | Was der Beleg genau ausschließt. „Keine eigenen Vereinbarungen“ bedeutet nicht, dass auch keine übergeordneten Vereinbarungen gelten. |
 | **`tarifbereiche`** | Optionale **Liste:** ein Eintrag pro belegter Zuordnung. Kein zusätzliches Branchen- oder Tarifgebietsfeld bei der Stelle. |
 | ↳ `tarifbereich` | Z. B. „Metall- und Elektroindustrie in Bayern“ |
 | ↳ `fundstelle` | Beleg für die Zuordnung der Stelle zu diesem Tarifbereich |
@@ -204,9 +206,13 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
         bemerkung: Beispiel für Weitergeltung bei beiden Kriterien.
 ```
 
+**Status je Stelle und Regeltyp:** In `hat_regeltypen` bedeutet **gilt**, in `hat_regeltypen_nicht` bedeutet **gilt nicht**. Steht ein Typ in keiner Liste, ist er **unbekannt** (noch zu prüfen). Dieser Status wird berechnet, nicht gespeichert. „Unbekannt“ ist kein Beleg für Geltung. Der Stand der Namensliste und die Weitergeltung einzelner Regeln werden getrennt erfasst.
+
+Das bisherige Feld `regeltypen` (auch als Auswahlpfad `regeltypen.regeltyp`) bleibt übergangsweise lesbar. In einem Stellendatensatz darf nur eine der beiden Positivlisten stehen. Bei der Auswahl zählen nur direkt belegte positive Regeltypen.
+
 ### Zulässige Stellentypen
 
-Diese Liste gilt für die redaktionell belegte Stellenart (`ist_eine[].bezeichnung`) und für neue gleichnamige Filterkriterien unter `regeltypen[].gilt_auch_fuer[].auswahl`. Sie ist kein vollständiger Katalog aller deutschen Einrichtungen und beschränkt weder Wikidata-Klassen (`wikidata.P31`) noch Rechtsformen (`wikidata.P1454`).
+Diese Liste gilt für die redaktionell belegte Stellenart (`ist_eine[].bezeichnung`) und für neue gleichnamige Filterkriterien unter `hat_regeltypen[].gilt_auch_fuer[].auswahl`. Sie ist kein vollständiger Katalog aller deutschen Einrichtungen und beschränkt weder Wikidata-Klassen (`wikidata.P31`) noch Rechtsformen (`wikidata.P1454`).
 
 | Stellentyp (exakte Schreibweise) | Gruppe | Wann verwenden? |
 | --- | --- | --- |

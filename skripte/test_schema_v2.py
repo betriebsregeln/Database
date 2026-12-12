@@ -48,35 +48,15 @@ class NeueForm(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"sonst erfasste"):
             self.pruefe(self.rule,"regel")
 
-    def test_unbelegte_regeltypen_brauchen_keinen_beleg(self):
-        del self.stelle["regeltypen"]
+    def test_unbelegte_regeltypen_sind_kein_datenfeld_mehr(self):
         self.stelle["regeltypen_unbelegt"] = [{"regeltyp": "dienstvereinbarung"}]
-        self.pruefe(self.stelle, "stelle")
-
-    def test_unbelegte_regeltypen_sind_eindeutig(self):
-        self.stelle["regeltypen_unbelegt"] = [{"regeltyp": "dienstvereinbarung"}]
-        with self.assertRaisesRegex(ValueError, "bereits unter regeltypen belegt"):
-            self.pruefe(self.stelle, "stelle")
-        del self.stelle["regeltypen"]
-        self.stelle["regeltypen_unbelegt"] *= 2
-        with self.assertRaisesRegex(ValueError, "doppelt"):
+        with self.assertRaisesRegex(ValueError, "regeltypen_unbelegt.*nicht im Prüfschema"):
             self.pruefe(self.stelle, "stelle")
 
-    def test_unbelegte_regeltypen_nur_aus_dem_schema(self):
+    def test_fehlender_typ_erlaubt_keine_weitergeltung(self):
         del self.stelle["regeltypen"]
-        self.stelle["regeltypen_unbelegt"] = [{"regeltyp": "unbekannter_typ"}]
-        with self.assertRaisesRegex(ValueError, "Nicht im Prüfschema"):
-            self.pruefe(self.stelle, "stelle")
-
-    def test_unbelegter_typ_erlaubt_keine_weitergeltung(self):
-        del self.stelle["regeltypen"]
-        hint = {"regeltyp": "dienstvereinbarung"}
-        self.stelle["regeltypen_unbelegt"] = [hint]
         with self.assertRaisesRegex(ValueError, "sonst erfasste"):
             self.pruefe(self.rule, "regel")
-        hint["gilt_auch_fuer"] = [{"stellen_id": "bs2", **BELEG}]
-        with self.assertRaisesRegex(ValueError, "nicht im Prüfschema"):
-            self.pruefe(self.stelle, "stelle")
 
     def test_belegpflicht_an_regeldokument_bleibt_bestehen(self):
         del self.rule["regeltyp.fundstelle"]
@@ -212,6 +192,85 @@ class RegelbeziehungenImPullRequest(unittest.TestCase):
         self.git("rm", "-q", "Vereinbarungen/r2/dokument.md")
         with self.assertRaisesRegex(Formatfehler, "ergaenzt verweist weiterhin.*r2"):
             pruefen(self.root, "HEAD")
+
+
+class BelegterRegeltypStatus(unittest.TestCase):
+    def setUp(self):
+        self.schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
+        self.mapping = {"dienstvereinbarung": "vereinbarung", "rahmendienstvereinbarung": "vereinbarung",
+                        "dienstanweisung": "weisung",
+                        **self.schema["typen_ergaenzung"]}
+        self.stelle = {"stellen_id": "bs1", "name": "Stelle",
+                       **{f"name.{k}": value for k, value in BELEG.items()}}
+        self.positiv = {"regeltyp": "dienstvereinbarung", **BELEG}
+        self.negativ = {"regeltyp": "rahmendienstvereinbarung", **BELEG}
+
+    def pruefe(self, old=None):
+        pruefen_v2(self.stelle, old or {}, "stelle", self.schema, self.mapping,
+                   url_ok=lambda u: u.startswith("https://"), stelle_ok={"bs2"}.__contains__,
+                   regel_ok=lambda _: False)
+
+    def test_drei_statuswerte_ohne_gespeichertes_unbekannt(self):
+        from schema_v2 import regeltyp_status
+        self.stelle.update(hat_regeltypen=[self.positiv], hat_regeltypen_nicht=[self.negativ])
+        self.pruefe()
+        self.assertEqual(regeltyp_status(self.stelle, "dienstvereinbarung"), "gilt")
+        self.assertEqual(regeltyp_status(self.stelle, "rahmendienstvereinbarung"), "gilt_nicht")
+        self.assertEqual(regeltyp_status(self.stelle, "dienstanweisung"), "unbekannt")
+        self.assertEqual(regeltyp_status(self.stelle, "hausordnung"), "unbekannt")
+
+    def test_bisherige_positivliste_bleibt_kompatibel(self):
+        from schema_v2 import regeltyp_status
+        fields = self.schema["stelle"]["felder"]
+        self.assertEqual(fields["hat_regeltypen"], fields["regeltypen"])
+        self.stelle.update(regeltypen=[self.positiv], hat_regeltypen_nicht=[self.negativ])
+        self.pruefe()
+        self.assertEqual(regeltyp_status(self.stelle, "dienstvereinbarung"), "gilt")
+        self.stelle["hat_regeltypen"] = []
+        with self.assertRaisesRegex(ValueError, "Nicht gleichzeitig"):
+            self.pruefe()
+
+    def test_gleicher_typ_nicht_in_beiden_listen_auch_mit_altem_feld(self):
+        for key in ("hat_regeltypen", "regeltypen"):
+            with self.subTest(key=key):
+                self.stelle[key] = [self.positiv]
+                self.stelle["hat_regeltypen_nicht"] = [self.positiv]
+                with self.assertRaisesRegex(ValueError, "zugleich gelten und nicht gelten"):
+                    self.pruefe()
+                del self.stelle[key]
+
+    def test_negativbeleg_braucht_fundstelle_datum_und_bemerkung(self):
+        for key in BELEG:
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, "hat_regeltypen_nicht"):
+                self.stelle["hat_regeltypen_nicht"] = [
+                    {k: v for k, v in self.negativ.items() if k != key}]
+                self.pruefe(old=self.stelle)
+
+    def test_keine_namensliste_oder_weitergeltung_am_negativen_eintrag(self):
+        for key in ("namensliste", "gilt_auch_fuer"):
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, key):
+                self.stelle["hat_regeltypen_nicht"] = [{**self.negativ, key: []}]
+                self.pruefe()
+
+    def test_doppelte_negativbelege(self):
+        self.stelle["hat_regeltypen_nicht"] = [self.negativ] * 2
+        with self.assertRaisesRegex(ValueError, "doppelt"):
+            self.pruefe()
+
+    def test_bestehende_und_neue_auswahl_zaehlen_nur_positivbelege(self):
+        self.stelle.update(hat_regeltypen=[self.positiv], hat_regeltypen_nicht=[self.negativ])
+        for key in ("regeltypen.regeltyp", "hat_regeltypen.regeltyp"):
+            self.assertTrue(trifft_geltungsauswahl_zu({key: self.positiv["regeltyp"]}, self.stelle, bool))
+            self.assertFalse(trifft_geltungsauswahl_zu({key: self.negativ["regeltyp"]}, self.stelle, bool))
+
+    def test_weitergeltung_mit_neuer_positivliste_bleibt_lesbar(self):
+        stelle = {"hat_regeltypen": [{**self.positiv, "gilt_auch_fuer": [{"stellen_id": "bs2", **BELEG}]}]}
+        regel = {"dokument_id": "r1", "titel": "Regel", "regeltyp": "dienstvereinbarung",
+                 "gilt_fuer": [{"stellen_id": "bs1", **BELEG}],
+                 "gilt_nicht_fuer": [{"stellen_id": "bs2", **BELEG}],
+                 **{f"{f}.{k}": v for f in ("titel", "regeltyp") for k, v in BELEG.items()}}
+        pruefen_v2(regel, {}, "regel", self.schema, self.mapping, url_ok=bool,
+                   stelle_ok=lambda _: True, regel_ok=lambda _: False, read_stelle=lambda _: stelle)
 
 
 class Hausanordnung(unittest.TestCase):
@@ -376,12 +435,12 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "doppelt"):
             check()
 
-    def test_fachwerte_und_keine_ableitung_aus_unbelegten_tags(self):
+    def test_fachwerte_und_keine_ableitung_bei_unbekanntem_regeltyp(self):
         selection = {"ist_eine": "Landesbehörde", "tarifbereiche.tarifbereich":"Beispiel",
                      "regeltypen.regeltyp": "dienstvereinbarung"}
         candidate = {**self.place,
                      "tarifbereiche":[{"tarifbereich":"Beispiel", **BELEG}],
-                     "regeltypen_unbelegt":[{"regeltyp":"dienstvereinbarung"}]}
+                     "hat_regeltypen_nicht":[{"regeltyp":"dienstanweisung", **BELEG}]}
         match = lambda: trifft_geltungsauswahl_zu(selection, candidate, self.opts["url_ok"])
         self.assertFalse(match())
         candidate["regeltypen"]=[{"regeltyp":"dienstvereinbarung", **BELEG}]

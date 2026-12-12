@@ -14,6 +14,8 @@ Fällt dir ein Fehler oder eine Lücke auf? Melde sie als [GitHub-Issue](https:/
 
 ## Offene Vorhaben
 
+- [ ] **Hausanordnungen bei fünf nachgeordneten Stellen prüfen.** [`bs1`](Stellen/00001-00400/bs1.md), [`bs2`](Stellen/00001-00400/bs2.md), [`bs97`](Stellen/00001-00400/bs97.md), [`bs183`](Stellen/00001-00400/bs183.md), [`bs195`](Stellen/00001-00400/bs195.md). Der alte Prüfhinweis war bei allen gleich: „Hausanordnungen gelten im Ministerium, dem die Stelle untersteht, deshalb ist die Wahrscheinlichkeit hoch, dass sie hier auch gelten.“ Das ist kein Beleg für die Geltung bei einer dieser Stellen. Bis zu einem konkreten Beleg bleibt der Regeltyp dort unbekannt.
+
 - [ ] **Änderungsvorschläge über Betriebsregeln.org noch einmal prüfen.** Sobald die Website öffentlich erreichbar ist, den Weg von einer Stelle oder Regel über den Editor bis zum GitHub-Issue unter dem eigenen Konto durchspielen. Prüfen, wie die Redaktion diese Issues als bearbeitbare Vorschläge anzeigen kann, statt sie nur separat aufzulisten. Vorschläge sollen mit Datensatz-ID, betroffenem Feld, Begründung und öffentlicher Fundstelle zur Prüfung vorliegen. Die Datenbank erst nach redaktioneller Freigabe ändern (Vier-Augen-Prinzip).
 
 - [ ] **Münchner Stadtgesellschaften bei FragDenStaat ergänzen.** Für alle 19 [direkt vollständig städtischen GmbHs und gGmbHs](https://stadt.muenchen.de/infos/unternehmensbeteiligungen.html) soll es ein eigenes Profil geben. [Stadtwerke München](https://fragdenstaat.de/behoerde/17414/stadtwerke-munchen-swm/) und [Münchner Wohnen](https://fragdenstaat.de/behoerde/52062/muenchener-wohnen/) haben eins; für die München Klinik sind bisher nur Standortprofile bestätigt. MGH und die Betriebsgesellschaft des Deutschen Theaters sind schon vorgeschlagen.
