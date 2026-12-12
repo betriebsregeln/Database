@@ -59,7 +59,7 @@ class GetrenntesPruefschema(unittest.TestCase):
         self.assertEqual(json.loads(self.schema.read_text())["regeltypen"],
                          typen_aus_tabelle(self.doku.read_text()))
 
-    def test_bearbeitung_von_v1_regel_und_stelle_wird_abgelehnt(self):
+    def test_geaenderte_altformat_datensaetze_werden_direkt_gegen_v2_geprueft(self):
         files = {
             "Stellen/bs1.md": "---\nstellen_id: bs1\nname: Beispiel\n---\n",
             "Vereinbarungen/r1/dokument.md": "---\ndokument_id: r1\ntitel: Beispiel\nregeltyp: dienstvereinbarung\n---\n",
@@ -72,7 +72,7 @@ class GetrenntesPruefschema(unittest.TestCase):
         for path in files:
             with (self.root / path).open("a") as f:
                 f.write("Änderung.\n")
-        with self.assertRaisesRegex(Formatfehler, r"(?s)Stellen/bs1.*neue Datenformat.*Vereinbarungen/r1.*neue Datenformat"):
+        with self.assertRaisesRegex(Formatfehler, r"(?s)Stellen/bs1.*name: Fundstelle und Bemerkung fehlen.*Vereinbarungen/r1.*titel: Fundstelle und Bemerkung fehlen"):
             pruefen(self.root, "HEAD")
 
     def test_neues_altarchiv_wird_abgelehnt(self):

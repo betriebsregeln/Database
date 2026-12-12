@@ -34,6 +34,14 @@ class NeueForm(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"nicht im Prüfschema"):
             self.pruefe(self.stelle,"stelle")
 
+    def test_erlaubte_felder_werden_dynamisch_aus_dem_schema_gelesen(self):
+        self.schema["stelle"]["felder"]["neues_feld"] = "text"
+        self.schema["regel"]["felder"]["neues_feld"] = "text"
+        self.stelle["neues_feld"] = "Wert"
+        self.rule["neues_feld"] = "Wert"
+        self.pruefe(self.stelle, "stelle")
+        self.pruefe(self.rule, "regel")
+
     def test_neuer_beleg_ohne_datum(self):
         del self.stelle["hat_regeltypen"][0]["gilt_auch_fuer"][0]["abrufdatum"]
         with self.assertRaisesRegex(ValueError,"Abrufdatum"):
