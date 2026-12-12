@@ -2922,6 +2922,19 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das geschwärzte Original (IA 10.12, Stand 04.04.2024) belegt Titel und Regeltyp. Das BIBB hat diese Fassung als aktuell geltende Fassung übersandt. Nr. 6 regelt unbefristete Geltung, Kündigung und Nachwirkung. Keine Geltung außerhalb des BIBB abgeleitet."
+    },
+    {
+      "id": "alt-r959",
+      "art": "regel",
+      "dokument_id": "r959",
+      "titel": "Vereinbarung nach § 59 des Mitbestimmungsgesetzes Schleswig-Holstein (MBG Schl.-H.) zum Einsatz von Coaching als ressortübergreifendes Personalentwicklungsinstrument",
+      "regeltyp": "schleswig_holstein_regelung_paragraf_59",
+      "fundstellen": [
+        "https://verkuendungsportal.schleswig-holstein.de/mm/ab_jahrgang_2019/II_Amtsblatt_2019.pdf#page=146",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r959/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Amtsblatt Schleswig-Holstein 2019 Nr. 4, S. 140 ff.: Die Vereinbarung nach § 59 wurde am 18. Dezember 2018 unterzeichnet und mit Bekanntmachung vom 8. Januar 2019 veröffentlicht. Der Coaching-Leitfaden ist als Anlage 10 des ressortübergreifenden Personalentwicklungskonzepts beigefügt. Keine Aussage zur heutigen Geltung."
     }
   ]
 }
