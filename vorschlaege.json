@@ -2922,6 +2922,19 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das geschwärzte Original (IA 10.12, Stand 04.04.2024) belegt Titel und Regeltyp. Das BIBB hat diese Fassung als aktuell geltende Fassung übersandt. Nr. 6 regelt unbefristete Geltung, Kündigung und Nachwirkung. Keine Geltung außerhalb des BIBB abgeleitet."
+    },
+    {
+      "id": "alt-r440",
+      "art": "regel",
+      "dokument_id": "r440",
+      "titel": "Rahmenvereinbarung zur Inklusion der Menschen mit Behinderungen im Bundesministerium der Justiz und in den Behörden seines Geschäftsbereichs (Rahmeninklusionsvereinbarung – RIV)",
+      "regeltyp": "inklusionsvereinbarung",
+      "fundstellen": [
+        "https://www.bmjv.de/SharedDocs/Downloads/DE/Themen/Nav_Themen/RahmenvereinbarungIntegrationSchwerbehinderterMenschen.pdf?__blob=publicationFile&v=3#page=6",
+        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r440/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Das amtliche PDF enthält ab Seite 6 die Rahmeninklusionsvereinbarung nach § 166 SGB IX in der Fassung vom 23. Mai 2022 für das Bundesministerium der Justiz und die Behörden seines Geschäftsbereichs. Nr. 13.4 nennt eine unbestimmte Laufzeit; Nr. 13.5 knüpft das Inkrafttreten an den Tag nach der Veröffentlichung. Kein konkretes Inkrafttretensdatum und keine heutige Geltung abgeleitet."
     }
   ]
 }
