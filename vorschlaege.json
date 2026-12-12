@@ -2935,6 +2935,26 @@
       ],
       "abrufdatum": "2026-12-12",
       "bemerkung": "Amtsblatt Schleswig-Holstein 2019 Nr. 4, S. 140 ff.: Die Vereinbarung nach § 59 wurde am 18. Dezember 2018 unterzeichnet und mit Bekanntmachung vom 8. Januar 2019 veröffentlicht. Der Coaching-Leitfaden ist als Anlage 10 des ressortübergreifenden Personalentwicklungskonzepts beigefügt. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "projekt-r7898-quellen-checkliste",
+      "art": "regel",
+      "dokument_id": "r7898",
+      "titel": "Da müssen wir regelmäßig nachschauen",
+      "regeltyp": "leitlinie",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfragen/erfolgreich/",
+        "https://fragdenstaat.de/anfragen/teilweise-erfolgreich/",
+        "https://fragdenstaat.de/anfragen/tag/namenslistendienstvereinbarungenbetriebsvereinbarungen/",
+        "https://fragdenstaat.de/anfragen/tag/namenslisten_dienstanweisungen_organisationsverfugungen/",
+        "https://fragdenstaat.de/behoerden/",
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://verkuendungsportal.schleswig-holstein.de/home",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/personalamt/themen-und-veroeffentlichungen/dienst-und-tarifrecht",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Interne Leitlinie zur laufenden Datenpflege. Der vollständige Vorschlag mit Prüfintervallen, Auslösern, Links und Prüfschritten steht in der Beschreibung des Vorschlags-PRs. Keine neue Automation und keine Geltung für externe Stellen."
     }
   ]
 }
