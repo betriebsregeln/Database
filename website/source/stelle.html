@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Stelle · Betriebsregeln</title><link rel="stylesheet" href="./stil.css"><script type="module" src="./stelle.mjs"></script></head>
+<body>
+<header class="site-header"><div class="top wrap"><a class="brand" href="./"><span class="mark" aria-hidden="true">B</span> Betriebsregeln</a>
+  <form role="search" id="searchform" class="site-search" aria-label="Gesamtsuche" action="./" method="get">
+   <label class="sr" for="suche">Stellen und Regeln suchen</label>
+   <div class="search"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="suche" name="q" type="search" placeholder="Stellen und Regeln suchen" autocomplete="off" maxlength="160"><button type="submit">Suchen</button></div>
+  </form>
+  <span class="private">Suchvorschau</span></div></header>
+<main class="wrap place-main"><nav aria-label="Brotkrumen"><a href="./" id="back">Zur Stellensuche</a></nav>
+<section aria-labelledby="stelle-name"><p class="kicker" id="stelle-meta">STELLE</p><h1 id="stelle-name">Stelle</h1><p id="place-status" role="status">Stelle wird geladen …</p></section>
+<div id="place-sections" hidden>
+<div id="datensatz-historie"></div>
+<section class="place-block" aria-labelledby="stelle-regeln"><h2 id="stelle-regeln">Betriebsregeln</h2>
+<form id="detail-filter" hidden>
+ <div class="detail-controls">
+  <label for="detail-typ">Regeltyp<select name="typ" id="detail-typ"><option value="">Alle Regeltypen</option></select></label>
+  <label for="detail-thema">Thema<select name="thema" id="detail-thema"><option value="">Alle Themen</option></select></label>
+  <label for="detail-volltext">Text verfügbar<select name="volltext" id="detail-volltext"><option value="">Alle</option></select></label>
+ </div>
+ <div class="detail-controls">
+  <label for="detail-sort">Sortieren nach<select name="sort" id="detail-sort"><option value="">Standard</option></select></label>
+  <label for="detail-dir">Reihenfolge<select name="richtung" id="detail-dir"><option value="asc">Aufsteigend</option><option value="desc">Absteigend</option></select></label>
+  <button type="button" class="outline" id="detail-reset">Zurücksetzen</button>
+ </div>
+ <details id="detail-advanced" class="detail-advanced"><summary>Nach einem weiteren Datenfeld filtern</summary>
+  <div class="detail-controls">
+   <label for="detail-field">Datenfeld<select id="detail-field"><option value="">Auswählen</option></select></label>
+   <label for="detail-op">Bedingung<select id="detail-op"></select></label>
+   <label id="detail-value-label" for="detail-value" hidden>Wert<input id="detail-value"></label>
+  </div>
+  <button class="outline" type="submit">Filter anwenden</button>
+ </details>
+</form>
+<p id="place-rules-status" role="status" tabindex="-1"></p>
+<div id="place-namelists" class="namelist-block">
+ <h3>Stand der Namenslisten</h3>
+ <p id="place-namelist-hint"></p>
+ <div class="namelist-scroll" id="place-namelist-table" hidden>
+  <table class="namelist-table"><thead><tr><th scope="col">Regeltyp</th><th scope="col">Stand der Titelliste</th><th scope="col">Anfrage</th></tr></thead><tbody id="place-namelist-items"></tbody></table>
+ </div>
+</div>
+<ul id="place-rules"></ul>
+<nav id="detail-pager" aria-label="Regelseiten" hidden></nav>
+</section>
+<section class="place-block"><h2>Tarifverträge</h2><p id="place-union-note"></p><div id="place-unions"></div></section>
+<section class="place-block"><h2>Mehr zur Stelle</h2><div id="place-links" class="place-links"></div></section>
+</div></main>
+<footer class="wrap"><span id="place-source"></span><a href="./datenfelder.html">Datenfelder</a><a href="./vorschlagen.html">Beitrag einreichen</a></footer>
+</body></html>

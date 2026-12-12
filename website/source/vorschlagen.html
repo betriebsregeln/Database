@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Beitrag einreichen · Betriebsregeln</title><link rel="stylesheet" href="./stil.css"><link rel="stylesheet" href="./vorschlagen.css"><script type="module" src="./vorschlag-editor.mjs"></script></head>
+<body>
+<header class="site-header"><div class="top wrap"><a class="brand" href="./"><span class="mark" aria-hidden="true">B</span> Betriebsregeln</a>
+<form role="search" class="site-search" aria-label="Gesamtsuche" action="./" method="get"><label class="sr" for="suche">Stellen und Regeln suchen</label><div class="search"><input id="suche" name="q" type="search" placeholder="Stellen und Regeln suchen" maxlength="160"><button type="submit">Suchen</button></div></form><span class="private">Suchvorschau</span></div></header>
+<main class="wrap place-main proposal-page">
+ <nav aria-label="Brotkrumen"><a href="./">Zur Suche</a> <a id="proposal-return" href="./" hidden>Zur Stelle</a></nav>
+ <p class="kicker">MITMACHEN</p>
+ <h1>Beitrag einreichen</h1>
+ <p class="proposal-lead">Schlage eine Korrektur oder einen neuen Eintrag vor, oder melde einen Fehler. Die Vorschau bereitet ein öffentliches GitHub-Issue vor. Absenden kannst du es selbst auf GitHub.</p>
+ <div class="proposal-workbench">
+  <div>
+   <form id="proposal-form" class="place-block proposal-form">
+    <h2>Dein Beitrag</h2>
+    <label>Was möchtest du melden?<select name="type"><option value="korrektur">Korrektur zu einem Eintrag</option><option value="neu">Neuer Eintrag</option><option value="fehler">Fehlermeldung</option></select></label>
+    <div class="proposal-pair">
+     <label>Eintrag <span>(optional)</span><input name="id" maxlength="14" placeholder="z. B. bs158 oder r4"></label>
+     <label>Datenfeld <span>(optional)</span><input name="field" maxlength="100" placeholder="z. B. Name oder Geltungsbereich"></label>
+    </div>
+    <label>Kurze Überschrift<input name="title" maxlength="100" placeholder="z. B. Offiziellen Namen korrigieren" required></label>
+    <label>Bisher <span>(optional)</span><textarea name="old" maxlength="450" rows="2"></textarea></label>
+    <label><strong id="description-label">Was soll ergänzt oder geändert werden?</strong><textarea name="proposal" maxlength="750" rows="3" required></textarea></label>
+    <label>Warum? <span>(optional)</span><textarea name="reason" maxlength="500" rows="2"></textarea></label>
+    <label><strong id="source-label">Öffentlicher Quellenlink</strong><input type="url" name="source" placeholder="https://…" maxlength="500" required></label>
+    <p class="proposal-hint">GitHub-Issues sind öffentlich. Bitte keine personenbezogenen Daten, privaten Dokumente oder Zugangslinks eintragen.</p>
+    <button id="proposal-submit" class="proposal-primary" type="submit" disabled>Vorschau zeigen</button>
+    <noscript><p>Die Vorschau braucht JavaScript. Du kannst einen <a href="https://github.com/betriebsregeln/Database/issues/new?title=%5BDatenvorschlag%5D%20">Vorschlag direkt auf GitHub</a> schreiben.</p></noscript>
+    <p id="proposal-error" role="alert"></p>
+   </form>
+   <section id="proposal-preview" class="place-block proposal-form" hidden>
+    <h2 tabindex="-1">Vorschau für GitHub</h2>
+    <p id="proposal-notice"></p>
+    <p id="proposal-subject" class="proposal-subject"></p>
+    <label>Vorschlagstext<textarea id="proposal-copytext" readonly rows="9"></textarea></label>
+    <div class="proposal-actions"><a class="proposal-primary" id="proposal-github" href="https://github.com/betriebsregeln/Database/issues/new">In GitHub öffnen</a><button type="button" class="outline" id="proposal-copy">Text kopieren</button></div>
+    <span id="proposal-copy-status" role="status"></span>
+   </section>
+  </div>
+  <aside class="place-block proposal-queue" id="github-proposals" aria-labelledby="proposal-queue-title">
+   <h2 id="proposal-queue-title">Offene Community-Beiträge</h2>
+   <p>Sobald du den Entwurf auf GitHub einreichst, erscheint er hier als Vorschlag. Die Datenbank ändert sich erst nach Prüfung.</p>
+   <p><a href="https://github.com/betriebsregeln/Database/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+Datenvorschlag">Vorschlagsliste auf GitHub</a></p>
+   <p data-proposal-status role="status"></p><ul data-proposal-list></ul>
+   <button class="outline" data-proposal-load type="button">Vorschläge laden</button>
+  </aside>
+ </div>
+</main>
+<footer class="wrap"><span>Betriebsregeln · Suchvorschau</span><a href="./datenfelder.html">Datenfelder</a></footer>
+</body></html>

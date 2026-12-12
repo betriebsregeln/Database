@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Datenfelder · Betriebsregeln</title>
+  <link rel="stylesheet" href="./stil.css">
+  <link rel="stylesheet" href="./datenfelder.css">
+  <script type="module" src="./datenfelder.mjs"></script>
+</head>
+<body>
+  <header class="site-header"><div class="top wrap"><a class="brand" href="./"><span class="mark" aria-hidden="true">B</span> Betriebsregeln</a>
+  <form role="search" id="searchform" class="site-search" aria-label="Gesamtsuche" action="./" method="get">
+   <label class="sr" for="suche">Stellen und Regeln suchen</label>
+   <div class="search"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="suche" name="q" type="search" placeholder="Stellen und Regeln suchen" autocomplete="off" maxlength="160"><button type="submit">Suchen</button></div>
+  </form>
+  <span class="private">Suchvorschau</span></div></header>
+  <main class="wrap fields-page">
+    <nav class="fields-back" aria-label="Brotkrumen"><a href="./">Zur Suche</a></nav>
+    <div class="fields-hero">
+      <div>
+        <p class="fields-kicker">Datenbank · Nachschlagewerk</p>
+        <h1>Datenfelder</h1>
+        <p class="fields-deck">Was bedeutet ein Feld, was gehört hinein und wo steht das in der Datenbank?</p>
+      </div>
+      <a class="fields-origin" href="https://github.com/betriebsregeln/Database/blob/main/DATENFELDER.md">Original auf GitHub</a>
+    </div>
+    <p id="fields-status" class="fields-note" role="status">Die aktuelle Fassung wird von GitHub geladen …</p>
+    <noscript><p>Diese Ansicht braucht JavaScript. Das Original auf GitHub lässt sich direkt öffnen.</p></noscript>
+    <div id="fields-tools" class="fields-tools" hidden>
+      <label for="fields-search">Feld oder Thema suchen</label>
+      <div class="fields-searchbar">
+        <input id="fields-search" type="search" placeholder="z. B. Gilt für, Abrufdatum oder Namenslisten" aria-controls="fields-body">
+        <button id="fields-reset" type="button" hidden>Leeren</button>
+      </div>
+      <p id="fields-results" class="fields-note" role="status" hidden></p>
+    </div>
+    <div id="fields-layout" class="fields-layout" hidden>
+      <nav class="fields-toc" aria-labelledby="fields-toc-label">
+        <h2 id="fields-toc-label">Auf dieser Seite</h2>
+        <ul id="fields-nav"></ul>
+      </nav>
+      <article id="fields-body" class="fields-body" aria-label="Datenfelder-Referenz aus GitHub"></article>
+    </div>
+  </main>
+  <footer class="wrap"><span>Betriebsregeln · Suchvorschau</span><a href="./datenfelder.html" aria-current="page">Datenfelder</a><a href="./vorschlagen.html">Beitrag einreichen</a></footer>
+</body>
+</html>

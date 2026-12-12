@@ -1,0 +1,18 @@
+.proposal-page{width:min(1060px,calc(100% - 32px))}
+.proposal-page nav{display:flex;gap:1rem}
+.proposal-lead{max-width:65ch;color:var(--muted)}
+.proposal-workbench{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);align-items:start;gap:1rem}
+.proposal-form label{display:grid;gap:.22rem;font-weight:690;margin-top:.7rem;min-width:0}
+.proposal-form label span,.proposal-hint{font-weight:400;color:var(--muted);font-size:.875rem}
+.proposal-form input,.proposal-form textarea,.proposal-form select{width:100%;min-width:0;padding:.58rem .65rem;font:inherit;font-weight:400;color:var(--ink);border:1px solid #879e90;border-radius:.45rem;background:white}
+.proposal-form textarea{resize:vertical}
+.proposal-form textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.proposal-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+.proposal-primary{display:inline-flex;align-items:center;min-height:44px;background:var(--green);color:white;padding:.47rem .85rem;font:inherit;font-weight:700;border-radius:.5rem;text-decoration:none}
+.proposal-primary:hover{background:#29664e}.proposal-form .proposal-hint{margin:.75rem 0}
+.proposal-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0 .35rem}
+.proposal-queue ul{overflow-wrap:anywhere}.proposal-queue li{margin:.6rem 0}
+.proposal-subject{font-weight:700}
+#proposal-error:not(:empty){color:#922c22;margin-top:.65rem}
+@media(max-width:720px){.proposal-workbench{grid-template-columns:1fr}}
+@media(max-width:430px){.proposal-pair{grid-template-columns:1fr;gap:0}}
