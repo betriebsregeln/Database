@@ -208,7 +208,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 
 **Status je Stelle und Regeltyp:** In `hat_regeltypen` bedeutet **gilt**, in `hat_regeltypen_nicht` bedeutet **gilt nicht**. Steht ein Typ in keiner Liste, ist er **unbekannt** (noch zu prüfen). Dieser Status wird berechnet, nicht gespeichert. „Unbekannt“ ist kein Beleg für Geltung. Der Stand der Namensliste und die Weitergeltung einzelner Regeln werden getrennt erfasst.
 
-Das bisherige Feld `regeltypen` (auch als Auswahlpfad `regeltypen.regeltyp`) bleibt übergangsweise lesbar. In einem Stellendatensatz darf nur eine der beiden Positivlisten stehen. Bei der Auswahl zählen nur direkt belegte positive Regeltypen.
+Bei Stellen ist nur `hat_regeltypen` die Positivliste. Für die Auswahl nach einem direkt belegten positiven Regeltyp gilt der Pfad `hat_regeltypen.regeltyp`. Der Schlüssel `regeltyp` benennt den konkreten Typ innerhalb eines Listeneintrags.
 
 ### Zulässige Stellentypen
 
