@@ -2935,6 +2935,19 @@
       ],
       "abrufdatum": "2026-12-12",
       "bemerkung": "Amtsblatt Schleswig-Holstein 2019 Nr. 4, S. 140 ff.: Die Vereinbarung nach § 59 wurde am 18. Dezember 2018 unterzeichnet und mit Bekanntmachung vom 8. Januar 2019 veröffentlicht. Der Coaching-Leitfaden ist als Anlage 10 des ressortübergreifenden Personalentwicklungskonzepts beigefügt. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "projekt-r2343-datenfelder",
+      "art": "regel",
+      "dokument_id": "r2343",
+      "titel": "Datenfelder",
+      "regeltyp": "richtlinie",
+      "fundstellen": [
+        "https://github.com/betriebsregeln/Database/blob/c8f99ef3cf2d435249b39a71fab048b9139fed95/DATENFELDER.md",
+        "https://github.com/betriebsregeln/Database/blob/c8f99ef3cf2d435249b39a71fab048b9139fed95/PRUEFEN.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Vorschlag für eine Projektrichtlinie der Betriebsregeln-Datenbank. Die Prüfanleitung bezeichnet DATENFELDER.md als verbindliche Beschreibung. Vorgeschlagen wird eine Lesefassung mit Git-Stand der Originaldatei unter Weisungen/r2343/dokument.md; DATENFELDER.md bleibt die maßgebliche, laufend gepflegte Quelle. Keine Geltungszuordnung zu einer externen Stelle."
     }
   ]
 }
