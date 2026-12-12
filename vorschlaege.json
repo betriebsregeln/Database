@@ -9,7 +9,7 @@
       "fundstellen": [
         "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-2-ergaenzung-buchhalterqualifizierung",
         "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1760/dokument.md",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1762/dokument.md"
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1762/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Die amtliche zweite Ergänzung r1762 nennt auf PDF-Seite 3 die Grundvereinbarung r1760 vom 25. Juli 2011 ausdrücklich und lässt sie im Übrigen unberührt. Die Titelfundstelle von r1760 verweist bereits indirekt auf diese Ergänzung: Die Änderung macht den Querverweis in der Bemerkung ausdrücklich und klickbar. Die Ergänzung ist kein Volltext der Grundvereinbarung. Das Datum der Ergänzung bleibt wegen widersprüchlicher Datumsangaben offen.",
@@ -25,7 +25,7 @@
       "regeltyp": "hamburger_regelung_paragraf_93",
       "fundstellen": [
         "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_Einfuehrung_1991.pdf#page=2",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1731/dokument.md"
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1731/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Die Bekanntmachung auf PDF-Seite 1 nennt PROKURA ausdrücklich, der Vereinbarungstext beginnt auf Seite 2 und trägt auf Seite 12 das Datum 01.08.1991. Das ist die Grundvereinbarung nach § 94 HmbPersVG a. F., keine der späteren Ergänzungen. Keine Aussage zur heutigen Geltung."
@@ -39,7 +39,7 @@
         "https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles",
         "https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-it-herakles-neufassung-vom-15-6-2018",
         "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1722/dokument.md",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1723/dokument.md"
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1723/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Die Hamburger Veröffentlichungen unterscheiden zwei Dokumente vom 15. Juni 2018: die Neufassung (r1722) und den sie vorbereitenden Änderungsvertrag (Archiv r1723). Nur die Bemerkung zur Titelfundstelle der Neufassung erhält einen klickbaren Querverweis auf den Änderungsvertrag; der Haupttextlink und die Geltung bleiben unverändert.",
@@ -57,9 +57,9 @@
         "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_Einfuehrung_1991.pdf",
         "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_2._Ergaenzung.pdf#page=1",
         "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_3._Ergaenzung.pdf#page=1",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1731/dokument.md",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1729/dokument.md",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1728/dokument.md"
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1731/dokument.md",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1729/dokument.md",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1728/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "PROKURA als ein Redaktionsvorgang: Der erste Link führt zum vollständigen PDF der Grundvereinbarung r1731 vom 1. August 1991 (Vereinbarung ab PDF-Seite 2). Die zweite Ergänzung r1729 vom 12. Dezember 1994 nennt die Grundvereinbarung ausdrücklich; die dritte Ergänzung r1728 vom 14. März 1995 nennt auch die zweite. Beide Ergänzungen bleiben als gesonderte amtliche Fassungen zum Vergleich verlinkt; sie ersetzen den Grundtext nicht. Die erste Ergänzung vom 22. Juni 1992 wird in der zweiten erwähnt, liegt hier aber nicht als eigenständig geprüftes Original vor. Keine Aussage zur heutigen Geltung."
@@ -621,7 +621,7 @@
       "fundstellen": [
         "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-regelung-des-stellenbesetzungsverfahrens/1175118/anhang/07-1-2_geschwaerzt.pdf",
         "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-regelung-des-stellenbesetzungsverfahrens/#nachricht-1175118",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r148/dokument.md"
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r148/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das geschwärzte Original bezeichnet IA 7.1.2 auf Seite 1 ausdrücklich als Dienstvereinbarung zwischen Präsidium und Personalrat des BIBB, Stand 31.01.2020. Nr. 5.1 auf Seite 5 nennt das Inkrafttreten mit Unterzeichnung und den Ersatz der Fassung vom 01.07.2015. Das BIBB hat diese Fassung in seiner Antwort als aktuell geltend übersandt. Keine Geltung außerhalb des BIBB abgeleitet."
@@ -2917,7 +2917,7 @@
       "regeltyp": "dienstvereinbarung",
       "fundstellen": [
         "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-einrichtung-eines-hinweisgeberschutzsystems-im-bibb-dv-whistleblowing/1175115/anhang/ia10-12dvwhistleblowing_geschwaerzt.pdf",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r157/dokument.md",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r157/dokument.md",
         "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-einrichtung-eines-hinweisgeberschutzsystems-im-bibb-dv-whistleblowing/#nachricht-1175115"
       ],
       "abrufdatum": "2026-12-11",
@@ -2931,7 +2931,7 @@
       "regeltyp": "schleswig_holstein_regelung_paragraf_59",
       "fundstellen": [
         "https://verkuendungsportal.schleswig-holstein.de/mm/ab_jahrgang_2019/II_Amtsblatt_2019.pdf#page=146",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r959/dokument.md"
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r959/dokument.md"
       ],
       "abrufdatum": "2026-12-12",
       "bemerkung": "Amtsblatt Schleswig-Holstein 2019 Nr. 4, S. 140 ff.: Die Vereinbarung nach § 59 wurde am 18. Dezember 2018 unterzeichnet und mit Bekanntmachung vom 8. Januar 2019 veröffentlicht. Der Coaching-Leitfaden ist als Anlage 10 des ressortübergreifenden Personalentwicklungskonzepts beigefügt. Keine Aussage zur heutigen Geltung."
