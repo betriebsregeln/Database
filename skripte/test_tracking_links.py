@@ -16,7 +16,7 @@ class TrackingLinks(unittest.TestCase):
         self.addCleanup(directory.cleanup)
         self.root = Path(directory.name)
         source = Path(__file__).resolve().parents[1]
-        for name in ("PRUEFSCHEMA.md", "PRUEFSCHEMA-V2.json"):
+        for name in ("DATENFELDER.md", "PRUEFSCHEMA-V2.json"):
             (self.root / name).write_bytes((source / name).read_bytes())
         self.stelle = self.root / "Stellen/bs1.md"
         self.stelle.parent.mkdir()

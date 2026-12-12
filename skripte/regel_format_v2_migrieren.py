@@ -10,6 +10,7 @@ from urllib.parse import parse_qsl, urlsplit
 
 import yaml
 
+from datenfelder import altformat_schema, pruefschema_datei
 from neue_regeln import KATEGORIEN, Formatfehler, ist_beleg_url, lesen_md, typen_aus_tabelle
 from schema_v2 import SCHEMA_V2, format_v2, pruefen_v2, schema_laden
 
@@ -287,8 +288,9 @@ def umstellen(meta, body, folder, stellen, aliases, mapping):
 
 
 def durchlauf(root, output=None, ids=()):
-    legacy_schema=typen_aus_tabelle((root/"PRUEFSCHEMA.md").read_text(encoding="utf-8"))
     schema=schema_laden((root/SCHEMA_V2).read_text(encoding="utf-8"))
+    alt=altformat_schema(schema)
+    legacy_schema=alt[1] if alt else typen_aus_tabelle(pruefschema_datei(root).read_text(encoding="utf-8"))
     mapping={**legacy_schema,**schema.get("typen_ergaenzung",{})}
     selected=set(ids)
     paths=sorted(p for k in KATEGORIEN for p in (root/k).glob("*/dokument.md"))

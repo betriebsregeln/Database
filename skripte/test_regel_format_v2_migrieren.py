@@ -14,7 +14,7 @@ class Migration(unittest.TestCase):
         self.temp=tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root=Path(self.temp.name)
-        for fname in ("PRUEFSCHEMA.md","PRUEFSCHEMA-V2.json"):
+        for fname in ("PRUEFSCHEMA-V2.json",):
             (self.root/fname).write_bytes((ROOT/fname).read_bytes())
         self.rule=self.root/"Vereinbarungen/r1/dokument.md"
         self.rule.parent.mkdir(parents=True)

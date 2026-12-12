@@ -11,7 +11,8 @@ from urllib.parse import parse_qsl, urlsplit
 
 import yaml
 
-from datenfelder import (LESEFASSUNG, PRUEFSCHEMA, aussagen, belegpflicht_aktiv,
+from datenfelder import (LESEFASSUNG, PRUEFSCHEMA, altformat_aus_checkout, altformat_schema,
+                         aussagen, belegpflicht_aktiv,
                          feldbelege_pruefen, feldschema, felder_pruefen, pruefschema_datei)
 from schema_v2 import (SCHEMA_V2, belegte_regeltypen, format_v2, fragdenstaat_zustaendigkeit, pruefen_v2,
                        schema_laden, stellentypen_doku_pruefen)
@@ -836,7 +837,8 @@ def scope_migrieren(rows, aliases):
 def stellen_aenderungen(root, base, zu_ergaenzen=None, felder=None, *, belegpflicht=False, vorlage=None, bemerkungspflicht=False, ausgelassen=()):
     zu_ergaenzen = zu_ergaenzen or {}
     if felder is None:
-        felder = feldschema(pruefschema_datei(root).read_text(encoding="utf-8"))["Stelle"]
+        alt = altformat_aus_checkout(root)
+        felder = (alt[0] if alt else feldschema(pruefschema_datei(root).read_text(encoding="utf-8")))["Stelle"]
     changed = {p for p in git_paths(root, "diff", "--diff-filter=AM", "--name-only",
                                    "--no-renames", "-z", base, "--", "Stellen")
                if ist_stellendatei(p)} | zu_ergaenzen.keys()
@@ -1225,20 +1227,26 @@ def gruppenbezuege_pruefen(root, base, folders, gruppen, graph, changed, deleted
 
 def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, trusted_generated_head=None):
     # Auch beim lokalen Lauf gilt die Basis, nie eine im PR geänderte Erlaubnisliste.
-    schema_path = PurePosixPath(LESEFASSUNG)
-    if git_paths(root, "ls-tree", "--name-only", "-z", base, "--", PRUEFSCHEMA):
-        schema_path = PurePosixPath(PRUEFSCHEMA)
-    doc = git_blob(root, base, schema_path)
-    schema = feldschema(doc)
+    v2_path = PurePosixPath(SCHEMA_V2)
+    v2 = (schema_laden(git_blob(root, base, v2_path))
+          if git_paths(root, "ls-tree", "--name-only", "-z", base, "--", SCHEMA_V2) else None)
+    alt = altformat_schema(v2) if v2 else None
+    schema_path, doc = None, ""
+    if alt is not None:
+        schema, legacy_mapping = alt
+    else:
+        schema_path = PurePosixPath(LESEFASSUNG)
+        if git_paths(root, "ls-tree", "--name-only", "-z", base, "--", PRUEFSCHEMA):
+            schema_path = PurePosixPath(PRUEFSCHEMA)
+        doc = git_blob(root, base, schema_path)
+        schema = feldschema(doc)
+        legacy_mapping = typen_aus_tabelle(doc) if mapping is None else mapping
     belegpflicht = belegpflicht_aktiv(schema)
     stellenaktiv = stellenmodell(schema)
     gruppenaktiv = not stellenaktiv and gruppenmodell(schema)
     bemerkungspflicht = bemerkung_aktiv(schema)
     if mapping is None:
-        mapping = typen_aus_tabelle(doc)
-    v2_path = PurePosixPath(SCHEMA_V2)
-    v2 = (schema_laden(git_blob(root, base, v2_path))
-          if git_paths(root, "ls-tree", "--name-only", "-z", base, "--", SCHEMA_V2) else None)
+        mapping = legacy_mapping
     if v2:
         if git_paths(root, "diff", "--diff-filter=D", "--name-only", "-z", base, "--", SCHEMA_V2):
             raise Formatfehler(f"{SCHEMA_V2}: aktives Prüfschema darf nicht gelöscht werden.")
@@ -1246,6 +1254,9 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
         if schema_geaendert or git_paths(root, "diff", "--name-only", "-z", base, "--", LESEFASSUNG):
             zur_doku = schema_laden(lesen(root, v2_path)) if schema_geaendert else v2
             stellentypen_doku_pruefen(lesen(root, PurePosixPath(LESEFASSUNG)), zur_doku)
+            if (alt is not None or "altformat" in zur_doku) and (
+                    altformat_schema(zur_doku) != (schema, legacy_mapping if alt else typen_aus_tabelle(doc))):
+                raise Formatfehler(f"{SCHEMA_V2}: Kompatibilitätsregeln für das Altformat bleiben unverändert.")
         mapping = {**mapping, **v2.get("typen_ergaenzung", {})}
     folders = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
     prior = regel_ordner(git_paths(root, "ls-tree", "-r", "--name-only", "-z", base, "--", *KATEGORIEN))
@@ -1593,7 +1604,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                                           bemerkungspflicht=bemerkungspflicht, gruppenaktiv=gruppenaktiv))
     gruppen_schema, gruppen_doc = schema.get("Gruppenregel"), doc
     if not errors:
-        if git_paths(root, "diff", "--name-only", "-z", base, "--", str(schema_path)):
+        if schema_path and git_paths(root, "diff", "--name-only", "-z", base, "--", str(schema_path)):
             try:
                 proposed = lesen(root, schema_path)
                 proposed_schema = feldschema(proposed)

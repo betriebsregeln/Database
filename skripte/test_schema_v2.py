@@ -147,7 +147,7 @@ class RegelbeziehungenImPullRequest(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
         repo = Path(__file__).resolve().parents[1]
-        for name in ("DATENFELDER.md", "PRUEFSCHEMA.md", "PRUEFSCHEMA-V2.json"):
+        for name in ("DATENFELDER.md", "PRUEFSCHEMA-V2.json"):
             shutil.copyfile(repo / name, self.root / name)
         self.git("init", "-q")
         self.regel("r2", "dienstvereinbarung")

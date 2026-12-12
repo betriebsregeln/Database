@@ -1,6 +1,6 @@
 # Bestehende Regeln auf das neue Markdown-Format vorbereiten
 
-Voraussetzung: Python 3 mit PyYAML und ein vollständiger Repository-Checkout, einschließlich `Stellen/`, `PRUEFSCHEMA.md` und `PRUEFSCHEMA-V2.json`.
+Voraussetzung: Python 3 mit PyYAML und ein vollständiger Repository-Checkout, einschließlich `Stellen/` und `PRUEFSCHEMA-V2.json`.
 
 ```sh
 # Nur auswerten: kein Schreiben in den Checkout
