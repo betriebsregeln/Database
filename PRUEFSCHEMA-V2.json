@@ -266,61 +266,6 @@
           "letzter_abgleich": "datum"
         }
       },
-      "regeltypen": {
-        "typ": "liste",
-        "eintrag": {
-          "typ": "objekt",
-          "felder": {
-            "regeltyp": "regeltyp",
-            "fundstelle": "url",
-            "abrufdatum": "datum",
-            "bemerkung": "text",
-            "namensliste": {
-              "typ": "objekt",
-              "felder": {
-                "status": "listenstatus",
-                "fundstelle": "url",
-                "abrufdatum": "datum",
-                "bemerkung": "text",
-                "eingegangen_am": "datum",
-                "anfragen": {
-                  "typ": "liste",
-                  "eintrag": {
-                    "typ": "objekt",
-                    "felder": {
-                      "url": "url",
-                      "reaktion": "text",
-                      "antwort": "url"
-                    }
-                  }
-                }
-              }
-            },
-            "gilt_auch_fuer": {
-              "typ": "liste",
-              "eintrag": {
-                "typ": "objekt",
-                "felder": {
-                  "stellen_id": "stellenid",
-                  "fundstelle": "url",
-                  "abrufdatum": "datum",
-                  "bemerkung": "text",
-                  "auswahl": {
-                    "typ": "objekt",
-                    "felder": {
-                      "ist_eine": "text",
-                      "fragdenstaat.jurisdiction": "text",
-                      "tarifbereiche.tarifbereich": "text",
-                      "regeltypen.regeltyp": "regeltyp",
-                      "hat_regeltypen.regeltyp": "regeltyp"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      },
       "hat_regeltypen": {
         "typ": "liste",
         "eintrag": {
@@ -366,7 +311,6 @@
                       "ist_eine": "text",
                       "fragdenstaat.jurisdiction": "text",
                       "tarifbereiche.tarifbereich": "text",
-                      "regeltypen.regeltyp": "regeltyp",
                       "hat_regeltypen.regeltyp": "regeltyp"
                     }
                   }
