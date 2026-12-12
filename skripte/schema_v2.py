@@ -40,7 +40,7 @@ def stellentypen_doku_pruefen(text, schema):
 def format_v2(meta, art):
     if art == "regel":
         return any(isinstance(k, str) and "." in k for k in meta)
-    return any(k in meta for k in ("name.fundstelle", "fragdenstaat", "wikidata", "regeltypen", "hat_regeltypen_nicht", "regeltypen_unbelegt", "tarifbereiche", "ist_eine"))
+    return any(k in meta for k in ("name.fundstelle", "fragdenstaat", "wikidata", "regeltypen", "hat_regeltypen", "hat_regeltypen_nicht", "tarifbereiche", "ist_eine"))
 
 
 def positive_regeltypen_feld(stelle):
@@ -334,7 +334,6 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                     if req.get("reaktion") and not req.get("antwort"):
                         raise ValueError(f"{q}: Reaktion braucht einen Antwortlink.")
         belegte_typen = {row["regeltyp"] for row in belegte_regeltypen(meta)}
-        ausgeschlossene_typen = set()
         for row, p in eintraege(meta, "hat_regeltypen_nicht", "regeltyp", "hat_regeltypen_nicht"):
             typ = row["regeltyp"]
             if typ in belegte_typen:
@@ -343,12 +342,6 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                 raise ValueError(f"{p}: Abrufdatum für den Negativbeleg fehlt.")
             belegt(row, p)
             vorschau(row, p)
-            ausgeschlossene_typen.add(typ)
-        for row, p in eintraege(meta, "regeltypen_unbelegt", "regeltyp", "regeltypen_unbelegt"):
-            if row["regeltyp"] in belegte_typen:
-                raise ValueError(f"{p}.regeltyp: bereits unter {positivfeld} belegt.")
-            if row["regeltyp"] in ausgeschlossene_typen:
-                raise ValueError(f"{p}.regeltyp: bereits unter hat_regeltypen_nicht belegt.")
         for row,p in eintraege(meta,"tarifbereiche","tarifbereich","tarifbereiche"):
             belegt(row,p)
         return

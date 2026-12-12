@@ -169,7 +169,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `P6744` | **Liste** numerischer FragDenStaat-IDs laut Wikidata, zum Rückabgleich. |
 | ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
 | **`hat_regeltypen`** | **Optionale Liste:** ein Eintrag pro belegtem Regeltyp. |
-| ↳ `regeltyp` | Erlaubte Regeltypen stehen [hier](#zulässige-regeltypen) |
+| ↳ `regeltyp` | Einer der [zulässigen Regeltypen](#zulässige-regeltypen). |
 | ↳ `fundstelle` | Beleg dafür, dass dieser Typ für die Stelle gilt |
 | ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
 | ↳ `bemerkung` | Was der Beleg zeigt |
@@ -193,8 +193,8 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │ ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
 | │ ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
 | │ ↳ `bemerkung` | Warum dies erfasst ist |
-| **`hat_regeltypen_nicht`** | **Optionale Liste:** ein Eintrag pro Regeltyp. Derselbe Typ darf nicht zugleich in der Positivliste stehen. |
-| ↳ `regeltyp` | [Zulässige Regeltypen](#zulässige-regeltypen). der für diese Stelle nachweislich nicht gilt. |
+| **`hat_regeltypen_nicht`** | **Optionale Liste:** ein Eintrag pro nachweislich nicht geltendem Regeltyp. Derselbe Typ darf nicht zugleich in der Positivliste stehen. |
+| ↳ `regeltyp` | Einer der [zulässigen Regeltypen](#zulässige-regeltypen), der für diese Stelle nachweislich nicht gilt. |
 | ↳ `fundstelle` | Link zur konkreten Antwort oder Regelung, die die Nichtgeltung belegt. |
 | ↳ `abrufdatum` | Abrufdatum des Belegs (`JJJJ-MM-TT`). |
 | ↳ `bemerkung` | Was der Beleg genau ausschließt. „Keine eigenen Vereinbarungen“ bedeutet nicht, dass auch keine übergeordneten Vereinbarungen gelten. |
@@ -205,6 +205,10 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `bemerkung` | Warum die Zuordnung passt, ggf. für welchen Standort |
         bemerkung: Beispiel für Weitergeltung bei beiden Kriterien.
 ```
+
+**Status je Stelle und Regeltyp:** In `hat_regeltypen` bedeutet **gilt**, in `hat_regeltypen_nicht` bedeutet **gilt nicht**. Steht ein Typ in keiner Liste, ist er **unbekannt** (noch zu prüfen). Dieser Status wird berechnet, nicht gespeichert. „Unbekannt“ ist kein Beleg für Geltung. Der Stand der Namensliste und die Weitergeltung einzelner Regeln werden getrennt erfasst.
+
+Das bisherige Feld `regeltypen` (auch als Auswahlpfad `regeltypen.regeltyp`) bleibt übergangsweise lesbar. In einem Stellendatensatz darf nur eine der beiden Positivlisten stehen. Bei der Auswahl zählen nur direkt belegte positive Regeltypen.
 
 ### Zulässige Stellentypen
 
