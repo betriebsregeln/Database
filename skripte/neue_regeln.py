@@ -1336,7 +1336,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
             try:
                 meta = lesen_md(lesen(root, path))[0]
                 old = altmeta(path)
-                if format_v2(meta, "stelle"):
+                if nur_v2 or format_v2(meta, "stelle"):
                     if meta.get("stellen_id") != path.stem:
                         raise Formatfehler("stellen_id muss zum Dateinamen passen.")
                     pruefen_v2(meta, old, "stelle", v2, mapping, url_ok=ist_beleg_url,
@@ -1367,7 +1367,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                     raise Formatfehler("dokument.md fehlt.")
                 meta, marker = lesen_md(lesen(root, md))
                 old = altmeta(md)
-                if format_v2(meta, "regel"):
+                if nur_v2 or format_v2(meta, "regel"):
                     if meta.get("dokument_id") != folder.name:
                         raise Formatfehler("dokument_id muss zum Ordnernamen passen.")
                     pruefen_v2(meta, old, "regel", v2, mapping, url_ok=ist_beleg_url,
