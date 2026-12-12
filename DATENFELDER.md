@@ -168,8 +168,8 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `P159` | **Liste** von Q-IDs: Sitze der Stelle. |
 | ↳ `P6744` | **Liste** numerischer FragDenStaat-IDs laut Wikidata, zum Rückabgleich. |
 | ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
-| **`hat_regeltypen`** | **Optionale Liste:** ein Eintrag pro belegtem Regeltyp, der für diese Stelle selbst gilt. Das bisherige Feld `regeltypen` bleibt lesbar; nicht beide Positivlisten in derselben Datei verwenden. |
-| ↳ `regeltyp` | Z. B. `dienstvereinbarung` oder `rahmendienstvereinbarung` |
+| **`hat_regeltypen`** | **Optionale Liste:** ein Eintrag pro belegtem Regeltyp. |
+| ↳ `regeltyp` | Erlaubte Regeltypen stehen [hier](#zulässige-regeltypen) |
 | ↳ `fundstelle` | Beleg dafür, dass dieser Typ für die Stelle gilt |
 | ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
 | ↳ `bemerkung` | Was der Beleg zeigt |
@@ -189,18 +189,15 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │  ↳ `ist_eine` | Belegte Stellenart aus `ist_eine[].bezeichnung`, für neue Auswahlen in der Schreibweise aus [Zulässige Stellentypen](#zulässige-stellentypen). |
 | │  ↳ `fragdenstaat.jurisdiction` | Exakte FragDenStaat-Zuständigkeit (Name). Keine anderen FragDenStaat- oder Wikidata-Felder. |
 | │  ↳ `tarifbereiche.tarifbereich` | Exakter belegter Tarifbereich. |
-| │  ↳ `hat_regeltypen.regeltyp` | Einer der direkt belegten Regeltypen. Der bisherige Schlüssel `regeltypen.regeltyp` bleibt als Alternative lesbar. Unbelegte Tags, Negativbelege und abgeleitete Geltung zählen nicht. |
+| │  ↳ `hat_regeltypen.regeltyp` | Einer der direkt belegten Regeltypen. [Zulässige Regeltypen](#zulässige-regeltypen). |
 | │ ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
 | │ ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
 | │ ↳ `bemerkung` | Warum dies erfasst ist |
-| **`hat_regeltypen_nicht`** | **Optionale Liste:** ein Eintrag pro Regeltyp, für den eine Quelle belegt, dass er bei dieser Stelle nicht gilt. Derselbe Typ darf nicht zugleich in der Positivliste stehen. |
-| ↳ `regeltyp` | Zulässiger Regeltyp, der für diese Stelle nachweislich nicht gilt. |
+| **`hat_regeltypen_nicht`** | **Optionale Liste:** ein Eintrag pro Regeltyp. Derselbe Typ darf nicht zugleich in der Positivliste stehen. |
+| ↳ `regeltyp` | [Zulässige Regeltypen](#zulässige-regeltypen). der für diese Stelle nachweislich nicht gilt. |
 | ↳ `fundstelle` | Link zur konkreten Antwort oder Regelung, die die Nichtgeltung belegt. |
 | ↳ `abrufdatum` | Abrufdatum des Belegs (`JJJJ-MM-TT`). |
 | ↳ `bemerkung` | Was der Beleg genau ausschließt. „Keine eigenen Vereinbarungen“ bedeutet nicht, dass auch keine übergeordneten Vereinbarungen gelten. |
-| **`regeltypen_unbelegt`** | Optionale **Liste:** Regeltyp-Tags ohne Nachweis für die Stelle. Nur Prüfhinweise, keine bestätigte Geltung und keine Grundlage für Weitergeltung. Sobald die Geltung oder Nichtgeltung belegt ist, den Prüfhinweis in die passende Liste verschieben. |
-| ↳ `regeltyp` | Zulässiger Regeltyp, der noch in keiner der beiden belegten Listen steht. |
-| ↳ `bemerkung` | Optionaler Grund für den Prüfhinweis, etwa eine übergeordnete Stelle laut FragDenStaat. |
 | **`tarifbereiche`** | Optionale **Liste:** ein Eintrag pro belegter Zuordnung. Kein zusätzliches Branchen- oder Tarifgebietsfeld bei der Stelle. |
 | ↳ `tarifbereich` | Z. B. „Metall- und Elektroindustrie in Bayern“ |
 | ↳ `fundstelle` | Beleg für die Zuordnung der Stelle zu diesem Tarifbereich |
@@ -208,8 +205,6 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `bemerkung` | Warum die Zuordnung passt, ggf. für welchen Standort |
         bemerkung: Beispiel für Weitergeltung bei beiden Kriterien.
 ```
-
-**Direkter Status je Regeltyp:** In `hat_regeltypen` (oder bisher `regeltypen`) bedeutet **gilt**, in `hat_regeltypen_nicht` bedeutet **gilt nicht**. Steht der Typ in keiner der beiden Listen, ist der Status **unbekannt**; dieser Status wird nicht gespeichert. Namenslistenstand und Weitergeltung aus anderen Stellen sind getrennt. Widerspricht ein Negativbeleg einer konkreten weitergeltenden Regel, muss dieser Konflikt geprüft werden; der Negativbeleg ändert nicht automatisch diese Regel.
 
 ### Zulässige Stellentypen
 
