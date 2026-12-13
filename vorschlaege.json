@@ -2,6 +2,226 @@
   "schema_version": 1,
   "vorschlaege": [
     {
+      "id": "geltungsbereich-r881-20261213",
+      "art": "regel",
+      "dokument_id": "r881",
+      "titel": "Organisationsverfügung Verfahren bei der Übertragung von Aufgaben auf Landesbehörden und Einrichtungen des nachgeordneten Bereichs",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r881/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt nachgeordnete Behörden und Einrichtungen als Gegenstand der Aufgabenübertragung. Eine einzelne nachgeordnete Stelle wird in der Namensliste nicht identifiziert."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt nachgeordnete Behörden und Einrichtungen als Gegenstand der Aufgabenübertragung. Eine einzelne nachgeordnete Stelle wird in der Namensliste nicht identifiziert."
+    },
+    {
+      "id": "geltungsbereich-r882-20261213",
+      "art": "regel",
+      "dokument_id": "r882",
+      "titel": "Organisationsverfügung Sicherstellung der Arbeitsfähigkeit der Organisationseinheiten während der Funktionszeit",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r882/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Die einzelnen Organisationseinheiten sind in der Namensliste nicht aufgeführt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Die einzelnen Organisationseinheiten sind in der Namensliste nicht aufgeführt."
+    },
+    {
+      "id": "geltungsbereich-r883-20261213",
+      "art": "regel",
+      "dokument_id": "r883",
+      "titel": "Organisationsverfügung Einführung der elektronischen Verwaltungsarbeit im MS (EVA-MS)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r883/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt die Einführung der elektronischen Verwaltungsarbeit im MS ausdrücklich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt die Einführung der elektronischen Verwaltungsarbeit im MS ausdrücklich."
+    },
+    {
+      "id": "geltungsbereich-r884-20261213",
+      "art": "regel",
+      "dokument_id": "r884",
+      "titel": "Organisationsverfügung Verfahren bei der Erarbeitung von Gesetzen, Staatsverträgen, Rechtsverordnungen und Richtlinien",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r884/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Eine Geltung des Verfahrens für andere Ressorts ist aus der Namensliste nicht belegt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Eine Geltung des Verfahrens für andere Ressorts ist aus der Namensliste nicht belegt."
+    },
+    {
+      "id": "geltungsbereich-r885-20261213",
+      "art": "regel",
+      "dokument_id": "r885",
+      "titel": "Organisationsverfügung zur Bereitstellung von Verwaltungsleistungen im Rahmen des Onlinezugangsgesetzes (OZG) nach dem EfA-Prinzip",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r885/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Das EfA-Prinzip ist Teil der Bezeichnung. Beteiligte Behörden außerhalb des Ministeriums werden nicht genannt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Das EfA-Prinzip ist Teil der Bezeichnung. Beteiligte Behörden außerhalb des Ministeriums werden nicht genannt."
+    },
+    {
+      "id": "geltungsbereich-r886-20261213",
+      "art": "regel",
+      "dokument_id": "r886",
+      "titel": "Organisationsverfügung Identitäts- und Berechtigungsmanagement",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r886/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der genaue Geltungsbereich innerhalb des Ministeriums geht aus der Namensliste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der genaue Geltungsbereich innerhalb des Ministeriums geht aus der Namensliste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r887-20261213",
+      "art": "regel",
+      "dokument_id": "r887",
+      "titel": "Organisationsverfügung Redaktion des Internet / Extranet / Intranet des MS",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r887/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt die Internet-, Extranet- und Intranetredaktion des MS ausdrücklich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt die Internet-, Extranet- und Intranetredaktion des MS ausdrücklich."
+    },
+    {
+      "id": "geltungsbereich-r888-20261213",
+      "art": "regel",
+      "dokument_id": "r888",
+      "titel": "Organisationsverfügung Allgemeine Hinweise zur Erstellung des Geschäftsverteilungsplans",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r888/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der genaue Geltungsbereich innerhalb des Ministeriums geht aus der Namensliste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der genaue Geltungsbereich innerhalb des Ministeriums geht aus der Namensliste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r889-20261213",
+      "art": "regel",
+      "dokument_id": "r889",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Leitlinie zur Informationssicherheit im Geschäftsbereich des Ministeriums für Arbeit, Soziales, Gesundheit und Gleichstellung (ISL MS)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r889/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt den Geschäftsbereich des MS. Nachgeordnete Stellen und ein Datum des Inkrafttretens sind in der Namensliste nicht angegeben."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt den Geschäftsbereich des MS. Nachgeordnete Stellen und ein Datum des Inkrafttretens sind in der Namensliste nicht angegeben."
+    },
+    {
+      "id": "geltungsbereich-r890-20261213",
+      "art": "regel",
+      "dokument_id": "r890",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Richtlinie zur Organisation des Informationssicherheitsmanagements im Geschäftsbereich des Ministeriums für Arbeit, Soziales, Gesundheit und Gleichstellung (Rili ISMS-Organisation MS)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r890/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt den Geschäftsbereich des MS. Nachgeordnete Stellen und ein Datum des Inkrafttretens sind in der Namensliste nicht angegeben."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt den Geschäftsbereich des MS. Nachgeordnete Stellen und ein Datum des Inkrafttretens sind in der Namensliste nicht angegeben."
+    },
+    {
       "id": "geltungsbereich-r101-20261213",
       "art": "regel",
       "dokument_id": "r101",
