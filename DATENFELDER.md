@@ -231,5 +231,31 @@ Diese Liste gilt für die redaktionell belegte Stellenart (`ist_eine[].bezeichnu
 | `Landespolizeiamt` | Fachliche Stellenart | Amtlich als Landespolizeiamt geführte Polizeibehörde. |
 | `Polizeidirektion` | Fachliche Stellenart | Amtlich als Polizeidirektion geführte Stelle. |
 | `Schulamt` | Fachliche Stellenart | Amtlich als Schulamt geführte Stelle. |
+| `AöR` | Öffentlich-rechtliche Rechtsform | Anstalt des öffentlichen Rechts; z. B. durch Errichtungsgesetz, Satzung oder amtliche Selbstauskunft belegt. |
+| `Landesbetrieb` | Öffentliche Organisationsform | Vom Land ausdrücklich als Landesbetrieb geführt; der Typ sagt für sich genommen nichts über eigene Rechtspersönlichkeit aus. |
+| `Einzelunternehmen` | Unternehmensform | Unternehmen einer natürlichen Person, wenn die Unternehmensform ausdrücklich belegt ist. |
+| `e.K.` | Registerzusatz | Eingetragener Kaufmann oder eingetragene Kauffrau; auch belegte Zusätze e.Kfm. und e.Kfr. hierunter erfassen. |
+| `GbR` | Personengesellschaft | Gesellschaft bürgerlichen Rechts; nicht ohne Nachweis als eingetragen erfassen. |
+| `eGbR` | Personengesellschaft | Im Gesellschaftsregister eingetragene Gesellschaft bürgerlichen Rechts. |
+| `OHG` | Personengesellschaft | Offene Handelsgesellschaft; einen belegten Namenszusatz oHG einheitlich als OHG erfassen. |
+| `KG` | Personengesellschaft | Kommanditgesellschaft, wenn keine genauere zugelassene Variante belegt ist. |
+| `GmbH & Co. KG` | Personengesellschaft | KG mit einer GmbH als persönlich haftender Gesellschafterin; nicht als GmbH der Stelle erfassen. |
+| `UG (haftungsbeschränkt) & Co. KG` | Personengesellschaft | KG mit einer UG (haftungsbeschränkt) als persönlich haftender Gesellschafterin. |
+| `AG & Co. KG` | Personengesellschaft | KG mit einer AG als persönlich haftender Gesellschafterin. |
+| `Stiftung & Co. KG` | Personengesellschaft | KG mit einer Stiftung als persönlich haftender Gesellschafterin. |
+| `PartG` | Personengesellschaft | Partnerschaftsgesellschaft für Angehörige freier Berufe. |
+| `PartG mbB` | Personengesellschaft | Partnerschaftsgesellschaft mit beschränkter Berufshaftung. |
+| `GmbH` | Kapitalgesellschaft | Gesellschaft mit beschränkter Haftung; genauer belegte, zugelassene Varianten gesondert erfassen. |
+| `gGmbH` | Kapitalgesellschaft | GmbH mit belegter gemeinnütziger Bezeichnung; die Angabe ersetzt keinen Nachweis des aktuellen Steuerstatus. |
+| `UG (haftungsbeschränkt)` | Kapitalgesellschaft | Unternehmergesellschaft (haftungsbeschränkt) nach § 5a GmbHG. |
+| `gUG (haftungsbeschränkt)` | Kapitalgesellschaft | UG (haftungsbeschränkt) mit belegter gemeinnütziger Bezeichnung; die Angabe ersetzt keinen Nachweis des aktuellen Steuerstatus. |
+| `AG` | Kapitalgesellschaft | Aktiengesellschaft nach deutschem Aktienrecht. |
+| `gAG` | Kapitalgesellschaft | AG mit belegter gemeinnütziger Bezeichnung; die Angabe ersetzt keinen Nachweis des aktuellen Steuerstatus. |
+| `KGaA` | Kapitalgesellschaft | Kommanditgesellschaft auf Aktien. |
+| `GmbH & Co. KGaA` | Kapitalgesellschaft | KGaA mit einer GmbH als persönlich haftender Gesellschafterin. |
+| `eG` | Genossenschaft | Im Genossenschaftsregister eingetragene Genossenschaft. |
+| `VVaG` | Versicherungsverein | Versicherungsverein auf Gegenseitigkeit, wenn diese Rechtsform belegt ist. |
+
+Die Liste unterscheidet fachliche Stellenarten, öffentliche Organisationsformen sowie Rechtsformen und gebräuchliche Varianten. Für Rechtsformen eignen sich insbesondere ein öffentlich zugänglicher Registereintrag oder ein offizielles Impressum, das die Form ausdrücklich nennt. Öffentliche Trägerschaft allein macht eine GmbH nicht zum Amt oder zur AöR. Die Zuordnung zu einem Oberbegriff oder zu einer Regel wird aus der Rechtsform nicht automatisch abgeleitet. Die Liste ist bewusst offen für weitere belegbare Sonder- und Mischformen.
 
 Der GitHub-Check verwendet die Liste `stellentypen` in [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json) vom Basisbranch. Diese Tabelle und die technische Liste bei Erweiterungen im selben PR anpassen. Bis der Schema-PR gemergt ist, steht der neue Typ nicht zur Verfügung. Schon vorhandene, unveränderte Altbezeichnungen dürfen bestehen bleiben; neue oder umbenannte Werte müssen in der Liste stehen.

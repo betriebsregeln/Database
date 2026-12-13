@@ -372,6 +372,26 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, r"ist_eine\[2\]: Fundstelle"):
             pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
 
+    def test_neue_stellentypen_sind_belegt_und_als_auswahl_zulaessig(self):
+        for typ in (
+            "AöR", "Landesbetrieb", "Einzelunternehmen", "e.K.", "GbR", "eGbR",
+            "OHG", "KG", "GmbH & Co. KG", "UG (haftungsbeschränkt) & Co. KG",
+            "AG & Co. KG", "Stiftung & Co. KG", "PartG", "PartG mbB", "GmbH",
+            "gGmbH", "UG (haftungsbeschränkt)", "gUG (haftungsbeschränkt)",
+            "AG", "gAG", "KGaA", "GmbH & Co. KGaA", "eG", "VVaG",
+        ):
+            with self.subTest(typ=typ):
+                self.typ["bezeichnung"] = typ
+                self.selector["ist_eine"] = typ
+                pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
+                pruefen_v2(self.holder, {}, "stelle", self.schema, self.mapping, **self.opts)
+                del self.typ["fundstelle"]
+                try:
+                    with self.assertRaisesRegex(ValueError, r"ist_eine\[1\]: Fundstelle"):
+                        pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
+                finally:
+                    self.typ["fundstelle"] = BELEG["fundstelle"]
+
     def test_unbekannter_stellentyp_nur_als_unveraenderter_altwert(self):
         alt = deepcopy(self.place)
         alt["ist_eine"][0]["bezeichnung"] = "Alte Sonderbezeichnung"
