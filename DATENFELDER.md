@@ -3,14 +3,28 @@
 [Regeln](#regeln) · [Stellen](#stellen)
 [Importanleitung](IMPORT.md) · [Prüfanleitung](PRUEFEN.md)
 
-Diese Seite beschreibt das Markdown-Format für Betriebsregeln.
+Für Änderungen am Bestand gilt das [aktive V2-Format](#felder-im-detail-wert-und-format). Die Tabellen ab [Zulässige Quellen](#zulässige-quellen) beschreiben den Entwurf für die Weiterentwicklung.
 
 Widersprüchliche Belege müssen redaktionell geprüft werden.
 Die Anzahl der Belege entscheidet nicht über die Richtigkeit einer Aussage.
 
-Der aktuelle Datenbestand bildet den zuletzt redaktionell bestätigten Sachstand ab. Historische Änderungen sind über die Versionsgeschichte des Git-Repositories nachvollziehbar. Das Commit-Datum dokumentiert die Änderung am Datensatz. Wann die Änderung in der Realität wirksam wurde, ergibt sich nur aus den Quellen.
+Nicht jede Angabe im Bestand ist redaktionell geprüft. Ein erfolgreicher Formatcheck bestätigt keine inhaltliche Aussage. Historische Änderungen sind über die Versionsgeschichte des Git-Repositories nachvollziehbar. Das Commit-Datum dokumentiert die Änderung am Datensatz. Wann die Änderung in der Realität wirksam wurde, ergibt sich nur aus den Quellen.
 
-Der GitHub-Check prüft das Format anhand von [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json). Die hier beschriebenen Beleglisten und Belegarten sind ein Entwurf.
+## Felder im Detail (Wert und Format)
+
+Maßgeblich für die Feldpfade und erlaubten Werte ist [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json). Die [ausführliche V2-Feldübersicht vor diesem Entwurf](https://github.com/betriebsregeln/Database/blob/e0321373b7cc6450146498819292a6898e1af457/DATENFELDER.md) erklärt die einzelnen Felder.
+
+- Regeln benötigen `dokument_id`, `titel` und `regeltyp`. Für `bereitgestellt_von` ist eine einzelne `bs…`-ID vorgesehen.
+- Stellen benötigen `stellen_id` und `name`. Ein Eintrag unter `ist_eine[].zugeordnet_zu[]` nennt entweder `stellen_id` oder `fragdenstaat.jurisdiction`. Die Felder `beziehungsart`, `kapitalanteil` und `stimmrechtsanteil` gehören nur zum Entwurf.
+
+### Belegpflicht je Datenfeld
+
+Neue inhaltliche Angaben mit öffentlicher Fundstelle, tatsächlichem Abrufdatum (`JJJJ-MM-TT`) und einer Bemerkung zur belegten Aussage dokumentieren. Interne IDs wie `dokument_id` und die eigene `stellen_id` anhand des Datensatzes prüfen. Fehlende Abrufdaten alter Belege nicht rückdatieren.
+
+- **Einzelwerte** haben eigene YAML-Schlüssel auf derselben Ebene, etwa `titel.fundstelle`, `titel.abrufdatum` und `titel.bemerkung`. Dasselbe Muster gilt für `regeltyp`, `sprache`, `bereitgestellt_von`, `unterzeichnet_am`, `inkrafttreten`, `gueltig_bis`, `heutige_geltung` und den Stellennamen `name`.
+- **Listeneinträge mit Beleg** enthalten `fundstelle`, `abrufdatum` und `bemerkung` direkt im jeweiligen Eintrag. Bei `gilt_fuer` stehen sie neben `stellen_id`. Eine organisatorische Zuordnung erhält ihren eigenen Beleg unter `zugeordnet_zu`.
+
+V2 kennt keinen Sammelschlüssel `feldbelege`. Beleglisten wie `titel.belege` oder `bereitgestellt_von.belege` und das Feld `Belegart` sind erst im Entwurf vorgesehen.
 
 ## Zulässige Quellen
 
@@ -35,6 +49,8 @@ Bei Dokumenten auf FragDenStaat führt der Link zur öffentlichen Dokumentvorsch
 | `Korrektur`   | Die Quelle belegt, dass eine bisherige Angabe berichtigt werden muss.     | Die Stelle korrigiert ein zuvor falsch angegebenes Datum. |
 
 ## Regeln
+
+> **Entwurf.** Für Eingaben im Bestand gilt das [aktive V2-Format](#felder-im-detail-wert-und-format).
 
 Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML.
 
@@ -167,6 +183,8 @@ Eine Ergänzung liegt einmal als selbstständige Regel unter `Vereinbarungen/`, 
 
 
 ## Stellen
+
+> **Entwurf.** Für Eingaben im Bestand gilt das [aktive V2-Format](#felder-im-detail-wert-und-format).
 
 `stellen_id` und der belegte Anzeigename `name` sind Pflicht. Die Nachweise für den Anzeigenamen stehen in `name.belege`. Als Namensbeleg reicht die Quelle, aus der der Anzeigename tatsächlich stammt, etwa das FragDenStaat-Profil oder der Wikidata-Eintrag. Der FragDenStaat-Name steht zusätzlich unter `fragdenstaat.name`. Ein separates Feld `wikidata.name` ist im aktuellen Format noch nicht vorgesehen.
 
