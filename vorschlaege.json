@@ -3761,6 +3761,156 @@
           }
         ]
       }
+    },
+    {
+      "id": "hamburg-organisation-bs2145",
+      "art": "stelle",
+      "stellen_id": "bs2145",
+      "titel": "Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit · Oberste Landesbehörde",
+      "bemerkung": "Amtliche Organisationsquellen geprüft. Das Verwaltungsgericht Hamburg bezeichnet den HmbBfDI als unabhängiges Verfassungsorgan und oberste Landesbehörde; die Dienststelle beschreibt ihre Unabhängigkeit. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/1162354/18dd4c52f0357c683e38dd801c577047/5-k-263-22-b-v-12-3-26-data.pdf#page=7",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2145.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Oberste Landesbehörde",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/1162354/18dd4c52f0357c683e38dd801c577047/5-k-263-22-b-v-12-3-26-data.pdf#page=7",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Verwaltungsgericht Hamburg bezeichnet den HmbBfDI als unabhängiges Verfassungsorgan und oberste Landesbehörde; die Dienststelle beschreibt ihre Unabhängigkeit.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://datenschutz-hamburg.de/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Unabhängige oberste Landesbehörde außerhalb der senatsunmittelbaren Verwaltung; keine organisatorische Unterstellung unter eine Senatsbehörde."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs4896",
+      "art": "stelle",
+      "stellen_id": "bs4896",
+      "titel": "Landesprüfungsamt für Gesundheitsberufe Hamburg · Amt",
+      "bemerkung": "Amtliche Organisationsquellen geprüft. Amtlicher Titel und Einrichtungsübersicht der Sozialbehörde belegen das Landesprüfungsamt; das Amt für Gesundheit nennt das LPA in seinem Zuständigkeitsbereich. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/einrichtungen/lpa",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4896.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/einrichtungen/lpa",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlicher Titel und Einrichtungsübersicht der Sozialbehörde belegen das Landesprüfungsamt; das Amt für Gesundheit nennt das LPA in seinem Zuständigkeitsbereich.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2131",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/einrichtungen",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Einrichtung der Sozialbehörde geführt; fachlich im Amt für Gesundheit verortet. Ein nicht im Bestand vorhandenes Zwischenamt wird nicht als direkte Unterstellung behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12848",
+      "art": "stelle",
+      "stellen_id": "bs12848",
+      "titel": "Hanse Office · Gemeinsame Behörde",
+      "bemerkung": "Amtliche Organisationsquellen geprüft. Die Senatskanzlei führt das Hanse-Office als gemeinsame Einrichtung der Länder Hamburg und Schleswig-Holstein. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/einrichtungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs12848.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Gemeinsame Behörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/einrichtungen",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Senatskanzlei führt das Hanse-Office als gemeinsame Einrichtung der Länder Hamburg und Schleswig-Holstein.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2163",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/einrichtungen",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als gemeinsame Einrichtung Hamburgs und Schleswig-Holsteins auf der Seite der Einrichtungen der Senatskanzlei geführt; keine Aussage über unmittelbare Berichtslinie."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12855",
+      "art": "stelle",
+      "stellen_id": "bs12855",
+      "titel": "Prüfungsamt beim Hanseatischen Oberlandesgericht (Gemeinsames Prüfungsamt für das zweite Examen) · Gemeinsame Behörde",
+      "bemerkung": "Amtliche Organisationsquellen geprüft. Das Justizportal benennt das länderübergreifende Gemeinsame Prüfungsamt für das zweite Examen und seine Errichtung beim Hanseatischen Oberlandesgericht. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/gerichte/oberlandesgericht/gpa",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs12855.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Gemeinsame Behörde",
+            "fundstelle": "https://justiz.hamburg.de/gerichte/oberlandesgericht/gpa",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Justizportal benennt das länderübergreifende Gemeinsame Prüfungsamt für das zweite Examen und seine Errichtung beim Hanseatischen Oberlandesgericht.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs13051",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/oberlandesgericht/gpa",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Gemeinsame Prüfungsamt der Länder Bremen, Hamburg und Schleswig-Holstein ist beim Hanseatischen Oberlandesgericht errichtet; keine weitergehende Aussage über Aufsicht."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39565",
+      "art": "stelle",
+      "stellen_id": "bs39565",
+      "titel": "Bezirksamt Hamburg-Mitte – Fachamt Management des öffentlichen Raumes, Sondernutzungen · Amt",
+      "bemerkung": "Amtliche Organisationsquellen geprüft. Die offizielle Bezirksamtsstruktur und Datenschutzseite bezeichnen das Management des öffentlichen Raumes als Fachamt des Bezirksamts Hamburg-Mitte. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/datenschutzerklaerung-fachamt-management-des-oeffentlichen-raumes-66810",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39565.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/datenschutzerklaerung-fachamt-management-des-oeffentlichen-raumes-66810",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die offizielle Bezirksamtsstruktur und Datenschutzseite bezeichnen das Management des öffentlichen Raumes als Fachamt des Bezirksamts Hamburg-Mitte.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2169",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/bezirksamtsstruktur/aufgaben-struktur-66736",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachamt des Bezirksamts Hamburg-Mitte belegt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
