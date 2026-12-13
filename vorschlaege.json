@@ -1686,7 +1686,7 @@
       "art": "stelle",
       "stellen_id": "bs42243",
       "titel": "Behörde für Finanzen und Bezirke · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -1699,7 +1699,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -1709,7 +1717,7 @@
       "art": "stelle",
       "stellen_id": "bs2132",
       "titel": "Behörde für Inneres und Sport · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -1722,7 +1730,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -1822,7 +1838,7 @@
       "art": "stelle",
       "stellen_id": "bs2133",
       "titel": "Behörde für Justiz und Verbraucherschutz · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -1835,7 +1851,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -1875,7 +1899,7 @@
       "art": "stelle",
       "stellen_id": "bs11719",
       "titel": "Behörde für Kultur und Medien · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -1888,7 +1912,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -1958,7 +1990,7 @@
       "art": "stelle",
       "stellen_id": "bs2134",
       "titel": "Behörde für Schule, Familie und Berufsbildung · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -1971,7 +2003,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -1981,7 +2021,7 @@
       "art": "stelle",
       "stellen_id": "bs2163",
       "titel": "Senatskanzlei · Amt",
-      "bemerkung": "Als eines der zwei Senatsämter geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "Als eines der zwei Senatsämter geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -1994,7 +2034,15 @@
             "bezeichnung": "Amt",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "Als eines der zwei Senatsämter geführt."
+            "bemerkung": "Als eines der zwei Senatsämter geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Senatsamt der Freien und Hansestadt Hamburg geführt."
+              }
+            ]
           }
         ]
       }
@@ -2034,7 +2082,7 @@
       "art": "stelle",
       "stellen_id": "bs2131",
       "titel": "Behörde für Gesundheit, Soziales und Integration · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Seit der Neustrukturierung: Behörde für Gesundheit, Soziales und Integration. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Seit der Neustrukturierung: Behörde für Gesundheit, Soziales und Integration. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -2048,7 +2096,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Seit der Neustrukturierung: Behörde für Gesundheit, Soziales und Integration."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Seit der Neustrukturierung: Behörde für Gesundheit, Soziales und Integration.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -2058,7 +2114,7 @@
       "art": "stelle",
       "stellen_id": "bs2135",
       "titel": "Behörde für Stadtentwicklung und Wohnen · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -2071,7 +2127,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -2081,7 +2145,7 @@
       "art": "stelle",
       "stellen_id": "bs4998",
       "titel": "Behörde für Umwelt, Klima, Energie und Agrarwirtschaft · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -2094,7 +2158,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -2104,7 +2176,7 @@
       "art": "stelle",
       "stellen_id": "bs15026",
       "titel": "Behörde für Verkehr und Mobilitätswende · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -2117,7 +2189,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -2127,7 +2207,7 @@
       "art": "stelle",
       "stellen_id": "bs2136",
       "titel": "Behörde für Wirtschaft, Arbeit und Innovation · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -2140,7 +2220,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -2150,7 +2238,7 @@
       "art": "stelle",
       "stellen_id": "bs2137",
       "titel": "Behörde für Wissenschaft, Forschung und Gleichstellung · Landesbehörde",
-      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -2163,7 +2251,15 @@
             "bezeichnung": "Landesbehörde",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
           }
         ]
       }
@@ -2173,7 +2269,7 @@
       "art": "stelle",
       "stellen_id": "bs2161",
       "titel": "Personalamt · Amt",
-      "bemerkung": "Als eines der zwei Senatsämter geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "bemerkung": "Als eines der zwei Senatsämter geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
       "fundstellen": [
         "https://www.hamburg.de/politik-und-verwaltung/behoerden/personalamt",
         "https://www.hamburg.de/politik-und-verwaltung/senat",
@@ -2186,7 +2282,15 @@
             "bezeichnung": "Amt",
             "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/personalamt",
             "abrufdatum": "2026-12-13",
-            "bemerkung": "Als eines der zwei Senatsämter geführt."
+            "bemerkung": "Als eines der zwei Senatsämter geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/personalamt",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Senatsamt der Freien und Hansestadt Hamburg geführt."
+              }
+            ]
           }
         ]
       }
