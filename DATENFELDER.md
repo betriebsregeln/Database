@@ -19,6 +19,9 @@ Für jede `fundstelle` ist eine öffentlich zugängliche URL erforderlich. Verli
 | Quelle                                    | Wofür eignet sie sich? |
 | ----------------------------------------- | --- |
 | fragdenstaat.de   | für alles |
+| dgb.de | - |
+| igmetall.de | - |
+| dbb-hamburg.de | - |
 
 Neue oder geänderte Links in Stellen und Regeln ohne Tracking-Parameter eintragen (z. B. `utm_source`, `gclid` oder `fbclid`). Nötige Parameter wie `?page=1` bleiben erhalten. 
 
