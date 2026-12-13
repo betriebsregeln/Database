@@ -167,6 +167,31 @@
       }
     },
     {
+      "id": "fds195-block1-einzelrahmen-nicht-bs188",
+      "art": "stelle",
+      "stellen_id": "bs188",
+      "titel": "Block 1: Keine Einzelrahmendienstvereinbarungen · BAuA",
+      "bemerkung": "Die BAuA übersendet auf die ausdrücklich alle drei Typen umfassende Anfrage eine Übersicht über die bei ihr geltenden Vereinbarungen. In der gelieferten Liste stehen örtliche Dienstvereinbarungen und drei überörtliche Vereinbarungen, aber keine Einzelrahmendienstvereinbarung. Der Vorgang steht auf erfolgreich. Nichtgeltung nach der Redaktionsregel aus dieser Antwort abgeleitet; kein ausdrücklicher Negativsatz der Behörde.",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "hat_regeltypen_nicht": [
+          {
+            "regeltyp": "einzelrahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die BAuA übersendet auf die ausdrücklich alle drei Typen umfassende Anfrage eine Übersicht über die bei ihr geltenden Vereinbarungen. In der gelieferten Liste stehen örtliche Dienstvereinbarungen und drei überörtliche Vereinbarungen, aber keine Einzelrahmendienstvereinbarung. Der Vorgang steht auf erfolgreich. Nichtgeltung nach der Redaktionsregel aus dieser Antwort abgeleitet; kein ausdrücklicher Negativsatz der Behörde."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "fds195-block1-2-bs4674",
       "art": "namensliste",
       "stellen_id": "bs4674",
@@ -266,6 +291,31 @@
       }
     },
     {
+      "id": "fds195-block1-einzelrahmen-nicht-bs4674",
+      "art": "stelle",
+      "stellen_id": "bs4674",
+      "titel": "Block 1: Keine Einzelrahmendienstvereinbarungen · Landesamt für Geologie und Bergwesen Sachsen-Anhalt",
+      "bemerkung": "Die ausdrücklich erfragten Einzelrahmendienstvereinbarungen fehlen in der Textantwort. Sie nennt vier Dienstvereinbarungen, zwei Rahmendienstvereinbarungen und eine Inklusionsvereinbarung. Der Vorgang steht auf erfolgreich. Nichtgeltung nach der Redaktionsregel aus dieser Antwort abgeleitet; kein ausdrücklicher Negativsatz der Behörde.",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "hat_regeltypen_nicht": [
+          {
+            "regeltyp": "einzelrahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die ausdrücklich erfragten Einzelrahmendienstvereinbarungen fehlen in der Textantwort. Sie nennt vier Dienstvereinbarungen, zwei Rahmendienstvereinbarungen und eine Inklusionsvereinbarung. Der Vorgang steht auf erfolgreich. Nichtgeltung nach der Redaktionsregel aus dieser Antwort abgeleitet; kein ausdrücklicher Negativsatz der Behörde."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "fds195-block1-3-bs49",
       "art": "namensliste",
       "stellen_id": "bs49",
@@ -304,6 +354,31 @@
                 }
               ]
             }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-block1-einzelrahmen-nicht-bs49",
+      "art": "stelle",
+      "stellen_id": "bs49",
+      "titel": "Block 1: Keine Einzelrahmendienstvereinbarungen · Bundesinstitut für Sportwissenschaft",
+      "bemerkung": "Die ausdrücklich erfragten Einzelrahmendienstvereinbarungen fehlen in der Antwort. Das Institut nennt nach derzeitigem Kenntnisstand fünf Dienstvereinbarungen. Der Vorgang steht auf erfolgreich. Nichtgeltung nach der Redaktionsregel aus dieser Antwort abgeleitet; kein ausdrücklicher Negativsatz der Behörde.",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-70/#nachricht-1174402"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "hat_regeltypen_nicht": [
+          {
+            "regeltyp": "einzelrahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-70/#nachricht-1174402",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die ausdrücklich erfragten Einzelrahmendienstvereinbarungen fehlen in der Antwort. Das Institut nennt nach derzeitigem Kenntnisstand fünf Dienstvereinbarungen. Der Vorgang steht auf erfolgreich. Nichtgeltung nach der Redaktionsregel aus dieser Antwort abgeleitet; kein ausdrücklicher Negativsatz der Behörde."
+              }
+            ]
           }
         ]
       }
