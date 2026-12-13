@@ -1680,6 +1680,516 @@
       ],
       "abrufdatum": "2026-12-12",
       "bemerkung": "Interne Leitlinie zur laufenden Datenpflege. Der vollständige Vorschlag mit Prüfintervallen, Auslösern, Links und Prüfschritten steht in der Beschreibung des Vorschlags-PRs. Keine neue Automation und keine Geltung für externe Stellen."
+    },
+    {
+      "id": "hamburg-organisation-bs42243",
+      "art": "stelle",
+      "stellen_id": "bs42243",
+      "titel": "Behörde für Finanzen und Bezirke · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/42001-42400/bs42243.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2132",
+      "art": "stelle",
+      "stellen_id": "bs2132",
+      "titel": "Behörde für Inneres und Sport · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2132.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs40151",
+      "art": "stelle",
+      "stellen_id": "bs40151",
+      "titel": "Amt für Migration · Amt",
+      "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40151.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2132",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12100",
+      "art": "stelle",
+      "stellen_id": "bs12100",
+      "titel": "Landesamt für Verfassungsschutz · Amt",
+      "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12100.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2132",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2402",
+      "art": "stelle",
+      "stellen_id": "bs2402",
+      "titel": "Landeswahlamt Hamburg · Amt",
+      "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/themen/wahlen/adressen-bezirkswahlleitungen-884888",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02401-02800/bs2402.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/themen/wahlen/adressen-bezirkswahlleitungen-884888",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2132",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/themen/wahlen/adressen-bezirkswahlleitungen-884888",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2133",
+      "art": "stelle",
+      "stellen_id": "bs2133",
+      "titel": "Behörde für Justiz und Verbraucherschutz · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2133.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13965",
+      "art": "stelle",
+      "stellen_id": "bs13965",
+      "titel": "Justizvollzugsanstalt Billwerder · Justizvollzugsanstalt",
+      "bemerkung": "Als Justizvollzugsanstalt im Geschäftsbereich von Behörde für Justiz und Verbraucherschutz belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/jva-billwerder/informationen-und-kontakt-214876",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13601-14000/bs13965.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/jva-billwerder/informationen-und-kontakt-214876",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Justizvollzugsanstalt im Geschäftsbereich von Behörde für Justiz und Verbraucherschutz belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/jva-billwerder/informationen-und-kontakt-214876",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11719",
+      "art": "stelle",
+      "stellen_id": "bs11719",
+      "titel": "Behörde für Kultur und Medien · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11719.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs40543",
+      "art": "stelle",
+      "stellen_id": "bs40543",
+      "titel": "Denkmalschutzamt · Amt",
+      "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Kultur und Medien belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40543.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Kultur und Medien belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs11719",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs41650",
+      "art": "stelle",
+      "stellen_id": "bs41650",
+      "titel": "Staatsarchiv · Landesarchiv",
+      "bemerkung": "Als Landesarchiv im Geschäftsbereich von Behörde für Kultur und Medien belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41601-42000/bs41650.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesarchiv",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Landesarchiv im Geschäftsbereich von Behörde für Kultur und Medien belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs11719",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2134",
+      "art": "stelle",
+      "stellen_id": "bs2134",
+      "titel": "Behörde für Schule, Familie und Berufsbildung · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2134.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2163",
+      "art": "stelle",
+      "stellen_id": "bs2163",
+      "titel": "Senatskanzlei · Amt",
+      "bemerkung": "Als eines der zwei Senatsämter geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2163.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als eines der zwei Senatsämter geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39493",
+      "art": "stelle",
+      "stellen_id": "bs39493",
+      "titel": "Amt für IT und Digitalisierung · Amt",
+      "bemerkung": "Als Amt im Geschäftsbereich von Senatskanzlei belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/wir-ueber-uns",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39493.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/wir-ueber-uns",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Amt im Geschäftsbereich von Senatskanzlei belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2163",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/wir-ueber-uns",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2131",
+      "art": "stelle",
+      "stellen_id": "bs2131",
+      "titel": "Behörde für Gesundheit, Soziales und Integration · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Seit der Neustrukturierung: Behörde für Gesundheit, Soziales und Integration. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/aktuelles/pressemeldungen/neustrukturierung-der-behoerden-tritt-in-kraft-1075614",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2131.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Seit der Neustrukturierung: Behörde für Gesundheit, Soziales und Integration."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2135",
+      "art": "stelle",
+      "stellen_id": "bs2135",
+      "titel": "Behörde für Stadtentwicklung und Wohnen · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2135.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs4998",
+      "art": "stelle",
+      "stellen_id": "bs4998",
+      "titel": "Behörde für Umwelt, Klima, Energie und Agrarwirtschaft · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4998.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs15026",
+      "art": "stelle",
+      "stellen_id": "bs15026",
+      "titel": "Behörde für Verkehr und Mobilitätswende · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14801-15200/bs15026.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2136",
+      "art": "stelle",
+      "stellen_id": "bs2136",
+      "titel": "Behörde für Wirtschaft, Arbeit und Innovation · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2136.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2137",
+      "art": "stelle",
+      "stellen_id": "bs2137",
+      "titel": "Behörde für Wissenschaft, Forschung und Gleichstellung · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2137.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2161",
+      "art": "stelle",
+      "stellen_id": "bs2161",
+      "titel": "Personalamt · Amt",
+      "bemerkung": "Als eines der zwei Senatsämter geführt. Senat noch nicht verknüpft: eigener Stelleintrag fehlt.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/personalamt",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2161.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/personalamt",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als eines der zwei Senatsämter geführt."
+          }
+        ]
+      }
     }
   ]
 }
