@@ -158,22 +158,19 @@ Eine Ergänzung liegt einmal als selbstständige Regel unter `Vereinbarungen/`, 
 | `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `ergaenzung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93`, `schleswig_holstein_regelung_paragraf_59`, `satzung`, `verhaltenskodex`, `leitbild`, `tarifvertrag` |
 | `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `fachliche_weisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift`, `hausanordnung`, `hausordnung`, `schulordnung`, `belehrungsinhalte` |
 
-### Zuordnung Regeltypen
 
-### Zuordnung Tarifgebiete und Stellen
-
-| Name Tarifgebiet | zugeordnete Stellen |
-| --- | --- |
-
-
-### Zuordnung Gesetze 
+## Zuordnung Gesetze 
 > Nur § 93 HmbPersVG & § 59 MBG
 
-| Name | zugeordnete Stellen |
-| --- | --- |
+| Name | zugeordnete Stellen | Belege »
+| --- | --- | --- |
 | § 93 HmbPersVG |
 | § 59 MBG | 
 
+## Tarifbereiche
+
+| Name Tarifbereich | zuständige Gewerkschaft | zuständiger Arbeitgeber(verband) | Belege |
+| --- | --- | --- | --- |
 
 
 
@@ -206,7 +203,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `parent`                        | API-Link zur übergeordneten Stelle, falls hinterlegt                                        |  |
 | ↳ `wikidata_item`                 | Q-ID des verknüpften Wikidata-Eintrags laut FragDenStaat, falls hinterlegt.                 |  |
 | ↳ `letzter_abgleich`              | Datum unseres letzten erfolgreichen Abgleichs                                               |  |
-| **`ist_eine`**                    | **Optionale Liste:** eine Zeile pro belegter Stellenart.                                    |  |
+| **`ist_eine`**                    | **Optionale Liste:** eine Zeile pro belegter Stellenart.                                    | Pflicht für alle neuen Stellen, oder für Stellen, die aktuallisiert werden |
 | ↳ `bezeichnung`                   | Bezeichnung der Stellenart                                                                  | Exakte Schreibweise aus [Zulässige Stellentypen](#zulässige-stellentypen). |
 | ↳ `belege`                        | **Liste** · Stellenart oder Rechtsform                                                      | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                  | Link etwa zum Organisationsplan, zur Satzung oder zum Register                              | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
@@ -271,7 +268,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │ ↳ `abrufdatum`                  | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                   | Was ausgeschlossen ist. Fehlende eigene Regeln allein reichen nicht aus.                    |  |
 | │ ↳ `Belegart`                    | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`tarifbereiche`**               | Liste der belegten Zuordnungen zu Tarifbereichen                                            | Optional. Kein zusätzliches Branchen- oder Tarifgebietsfeld bei der Stelle. |
+| **`tarifbereiche`**               | **Liste** der belegten Zuordnungen zu Tarifbereichen                                            | Optional. Nur [zugeordnete Tarifgebeite](#Zuordnung Tarifgebiete mit Stellen.  |
 | ↳ `tarifbereich`                  | Z. B. „Metall- und Elektroindustrie in Bayern“                                              |  |
 | ↳ `belege`                        | **Liste** · Zuordnung zum Tarifbereich                                                      | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                  | Link zur Tarifauskunft oder zum Dokument mit der Zuordnung                                  | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
