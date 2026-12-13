@@ -45,3 +45,13 @@ Weitergeltung und der Markdown-Text bleiben unverändert. Bestehende
 Auswahlpfade und `hat_regeltypen_nicht` fasst es nicht an. Stehen beide Schlüssel
 oder derselbe Schlüssel mehrfach in einer Datei, bricht die Vorprüfung ab.
 Aus der Migration entsteht ein separater Daten-PR; nicht direkt auf `main` schreiben.
+
+## Bestehende Regeln auf Beleglisten umstellen
+
+`python3 skripte/regeln_migrieren.py` prüft alle versionierten Regeln ohne Schreibzugriff auf die Daten. Einzelne Regeln lassen sich mit `python3 skripte/regeln_migrieren.py r1 r2` auswählen. Mit `--schreiben` werden nur die geprüften YAML-Köpfe in `dokument.md` ersetzt. Der Markdown-Text bleibt erhalten. Das Skript benötigt Python und PyYAML.
+
+Der Lauf nennt offene Fälle mit Pfad und Grund. Exitcode 1 bedeutet, dass mindestens eine Regel offen bleibt. Andere Regeln können dann schon geschrieben sein. Exitcode 2 meldet einen Aufruffehler. Lokale Änderungen an einer zu migrierenden Regel, nicht zugelassene Quelldomains, gemischte Belegformen oder unklare Geltungsangaben verhindern die Umstellung dieser Datei.
+
+Einzelbelege werden zu Listen. Fehlende Abrufdaten, Belegarten und Bestätigungsdaten werden nicht ergänzt. Belegte Volltexte und Anlagen erhalten fortlaufende Dokument-IDs innerhalb der Regel. Der transkribierte Text bleibt im Markdown. Statusangaben ohne Quelle und lokale PDF-Verweise bleiben in den bisherigen Feldern erhalten. Bei einer unvollständig belegten Anlagenliste bleibt die ganze Liste in ihrer ursprünglichen Reihenfolge unter `anlagen`.
+
+Vor dem Commit mit `git diff` und `python3 skripte/neue_regeln.py --basis HEAD` prüfen. Die zugehörigen JSON-Dateien erzeugt die bestehende PR-Prüfung. Das Migrationsskript erstellt keinen Commit.
