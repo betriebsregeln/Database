@@ -1680,6 +1680,2237 @@
       ],
       "abrufdatum": "2026-12-12",
       "bemerkung": "Interne Leitlinie zur laufenden Datenpflege. Der vollständige Vorschlag mit Prüfintervallen, Auslösern, Links und Prüfschritten steht in der Beschreibung des Vorschlags-PRs. Keine neue Automation und keine Geltung für externe Stellen."
+    },
+    {
+      "id": "hamburg-organisation-bs42243",
+      "art": "stelle",
+      "stellen_id": "bs42243",
+      "titel": "Behörde für Finanzen und Bezirke · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/42001-42400/bs42243.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2132",
+      "art": "stelle",
+      "stellen_id": "bs2132",
+      "titel": "Behörde für Inneres und Sport · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2132.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs40151",
+      "art": "stelle",
+      "stellen_id": "bs40151",
+      "titel": "Amt für Migration · Amt",
+      "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40151.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2132",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12100",
+      "art": "stelle",
+      "stellen_id": "bs12100",
+      "titel": "Landesamt für Verfassungsschutz · Amt",
+      "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12100.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2132",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2402",
+      "art": "stelle",
+      "stellen_id": "bs2402",
+      "titel": "Landeswahlamt Hamburg · Amt",
+      "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/themen/wahlen/adressen-bezirkswahlleitungen-884888",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02401-02800/bs2402.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/themen/wahlen/adressen-bezirkswahlleitungen-884888",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Inneres und Sport belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2132",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/themen/wahlen/adressen-bezirkswahlleitungen-884888",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2133",
+      "art": "stelle",
+      "stellen_id": "bs2133",
+      "titel": "Behörde für Justiz und Verbraucherschutz · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2133.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13965",
+      "art": "stelle",
+      "stellen_id": "bs13965",
+      "titel": "Justizvollzugsanstalt Billwerder · Justizvollzugsanstalt",
+      "bemerkung": "Als Justizvollzugsanstalt im Geschäftsbereich von Behörde für Justiz und Verbraucherschutz belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/jva-billwerder/informationen-und-kontakt-214876",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13601-14000/bs13965.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/jva-billwerder/informationen-und-kontakt-214876",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Justizvollzugsanstalt im Geschäftsbereich von Behörde für Justiz und Verbraucherschutz belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/jva-billwerder/informationen-und-kontakt-214876",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11719",
+      "art": "stelle",
+      "stellen_id": "bs11719",
+      "titel": "Behörde für Kultur und Medien · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11719.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs40543",
+      "art": "stelle",
+      "stellen_id": "bs40543",
+      "titel": "Denkmalschutzamt · Amt",
+      "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Kultur und Medien belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40543.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Amt im Geschäftsbereich von Behörde für Kultur und Medien belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs11719",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs41650",
+      "art": "stelle",
+      "stellen_id": "bs41650",
+      "titel": "Staatsarchiv · Landesarchiv",
+      "bemerkung": "Als Landesarchiv im Geschäftsbereich von Behörde für Kultur und Medien belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41601-42000/bs41650.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesarchiv",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Landesarchiv im Geschäftsbereich von Behörde für Kultur und Medien belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs11719",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2134",
+      "art": "stelle",
+      "stellen_id": "bs2134",
+      "titel": "Behörde für Schule, Familie und Berufsbildung · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2134.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2163",
+      "art": "stelle",
+      "stellen_id": "bs2163",
+      "titel": "Senatskanzlei · Amt",
+      "bemerkung": "Als eines der zwei Senatsämter geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2163.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als eines der zwei Senatsämter geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Senatsamt der Freien und Hansestadt Hamburg geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39493",
+      "art": "stelle",
+      "stellen_id": "bs39493",
+      "titel": "Amt für IT und Digitalisierung · Amt",
+      "bemerkung": "Als Amt im Geschäftsbereich von Senatskanzlei belegt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/wir-ueber-uns",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39493.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/wir-ueber-uns",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als Amt im Geschäftsbereich von Senatskanzlei belegt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2163",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/wir-ueber-uns",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "In der amtlichen Übersicht im Geschäftsbereich der angegebenen Behörde geführt; keine Aussage zur Geltung einzelner Regeln."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2131",
+      "art": "stelle",
+      "stellen_id": "bs2131",
+      "titel": "Behörde für Gesundheit, Soziales und Integration · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Seit der Neustrukturierung: Behörde für Gesundheit, Soziales und Integration. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/aktuelles/pressemeldungen/neustrukturierung-der-behoerden-tritt-in-kraft-1075614",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2131.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Seit der Neustrukturierung: Behörde für Gesundheit, Soziales und Integration.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2135",
+      "art": "stelle",
+      "stellen_id": "bs2135",
+      "titel": "Behörde für Stadtentwicklung und Wohnen · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2135.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs4998",
+      "art": "stelle",
+      "stellen_id": "bs4998",
+      "titel": "Behörde für Umwelt, Klima, Energie und Agrarwirtschaft · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4998.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs15026",
+      "art": "stelle",
+      "stellen_id": "bs15026",
+      "titel": "Behörde für Verkehr und Mobilitätswende · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14801-15200/bs15026.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2136",
+      "art": "stelle",
+      "stellen_id": "bs2136",
+      "titel": "Behörde für Wirtschaft, Arbeit und Innovation · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2136.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2137",
+      "art": "stelle",
+      "stellen_id": "bs2137",
+      "titel": "Behörde für Wissenschaft, Forschung und Gleichstellung · Landesbehörde",
+      "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2137.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht als Fachbehörde des Hamburger Senats geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerden-28310",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachbehörde des Hamburger Senats geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2161",
+      "art": "stelle",
+      "stellen_id": "bs2161",
+      "titel": "Personalamt · Amt",
+      "bemerkung": "Als eines der zwei Senatsämter geführt. Organisatorisch Hamburg zugeordnet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/personalamt",
+        "https://www.hamburg.de/politik-und-verwaltung/senat",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2161.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/personalamt",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Als eines der zwei Senatsämter geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/personalamt",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Senatsamt der Freien und Hansestadt Hamburg geführt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2138",
+      "art": "stelle",
+      "stellen_id": "bs2138",
+      "titel": "Bezirksamt Altona · Amt",
+      "bemerkung": "Von Hamburg als Bezirksamt für Altona geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2138.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Von Hamburg als Bezirksamt für Altona geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Teil der Hamburger Bezirksverwaltung. Keine unmittelbare Unterstellung unter die Finanzbehörde behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11761",
+      "art": "stelle",
+      "stellen_id": "bs11761",
+      "titel": "Fachamt Gesundheit · Altona · Amt",
+      "bemerkung": "Amtlich als Fachamt des Bezirksamts Altona geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/resource/blob/1014408/ac23e471615f70fc6c0f8f43e9bbd77e/organigramm-ba-altona-juli-2025-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11761.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/resource/blob/1014408/ac23e471615f70fc6c0f8f43e9bbd77e/organigramm-ba-altona-juli-2025-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlich als Fachamt des Bezirksamts Altona geführt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2138",
+                "fundstelle": "https://www.hamburg.de/resource/blob/1014408/ac23e471615f70fc6c0f8f43e9bbd77e/organigramm-ba-altona-juli-2025-data.pdf#page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Organisatorisch im Bezirksamt Altona angesiedelt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12333",
+      "art": "stelle",
+      "stellen_id": "bs12333",
+      "titel": "Fachamt Verbraucherschutz, Gewerbe und Umwelt · Altona · Amt",
+      "bemerkung": "Amtlich als Fachamt des Bezirksamts Altona geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/resource/blob/1014408/ac23e471615f70fc6c0f8f43e9bbd77e/organigramm-ba-altona-juli-2025-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12333.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/resource/blob/1014408/ac23e471615f70fc6c0f8f43e9bbd77e/organigramm-ba-altona-juli-2025-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlich als Fachamt des Bezirksamts Altona geführt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2138",
+                "fundstelle": "https://www.hamburg.de/resource/blob/1014408/ac23e471615f70fc6c0f8f43e9bbd77e/organigramm-ba-altona-juli-2025-data.pdf#page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Organisatorisch im Bezirksamt Altona angesiedelt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13359",
+      "art": "stelle",
+      "stellen_id": "bs13359",
+      "titel": "Fachamt Management des öffentlichen Raumes · Altona · Amt",
+      "bemerkung": "Amtlich als Fachamt des Bezirksamts Altona geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/resource/blob/1014408/ac23e471615f70fc6c0f8f43e9bbd77e/organigramm-ba-altona-juli-2025-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13359.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/resource/blob/1014408/ac23e471615f70fc6c0f8f43e9bbd77e/organigramm-ba-altona-juli-2025-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlich als Fachamt des Bezirksamts Altona geführt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2138",
+                "fundstelle": "https://www.hamburg.de/resource/blob/1014408/ac23e471615f70fc6c0f8f43e9bbd77e/organigramm-ba-altona-juli-2025-data.pdf#page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Organisatorisch im Bezirksamt Altona angesiedelt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2139",
+      "art": "stelle",
+      "stellen_id": "bs2139",
+      "titel": "Bezirksamt Bergedorf · Amt",
+      "bemerkung": "Von Hamburg als Bezirksamt für Bergedorf geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2139.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Von Hamburg als Bezirksamt für Bergedorf geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Teil der Hamburger Bezirksverwaltung. Keine unmittelbare Unterstellung unter die Finanzbehörde behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2140",
+      "art": "stelle",
+      "stellen_id": "bs2140",
+      "titel": "Bezirksamt Eimsbüttel · Amt",
+      "bemerkung": "Von Hamburg als Bezirksamt für Eimsbüttel geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2140.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Von Hamburg als Bezirksamt für Eimsbüttel geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Teil der Hamburger Bezirksverwaltung. Keine unmittelbare Unterstellung unter die Finanzbehörde behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12335",
+      "art": "stelle",
+      "stellen_id": "bs12335",
+      "titel": "Fachamt Verbraucherschutz, Gewerbe und Umwelt · Eimsbüttel · Amt",
+      "bemerkung": "Amtlich als Fachamt des Bezirksamts Eimsbüttel geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/dezernat-wirtschaft-bauen-und-umwelt-58476",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12335.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/dezernat-wirtschaft-bauen-und-umwelt-58476",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlich als Fachamt des Bezirksamts Eimsbüttel geführt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2140",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/dezernat-wirtschaft-bauen-und-umwelt-58476",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Organisatorisch im Bezirksamt Eimsbüttel angesiedelt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13247",
+      "art": "stelle",
+      "stellen_id": "bs13247",
+      "titel": "Fachamt Management des öffentlichen Raumes · Eimsbüttel · Amt",
+      "bemerkung": "Amtlich als Fachamt des Bezirksamts Eimsbüttel geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/dezernat-wirtschaft-bauen-und-umwelt-58476",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13247.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/dezernat-wirtschaft-bauen-und-umwelt-58476",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlich als Fachamt des Bezirksamts Eimsbüttel geführt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2140",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/dezernat-wirtschaft-bauen-und-umwelt-58476",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Organisatorisch im Bezirksamt Eimsbüttel angesiedelt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2141",
+      "art": "stelle",
+      "stellen_id": "bs2141",
+      "titel": "Bezirksamt Harburg · Amt",
+      "bemerkung": "Von Hamburg als Bezirksamt für Harburg geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2141.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Von Hamburg als Bezirksamt für Harburg geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Teil der Hamburger Bezirksverwaltung. Keine unmittelbare Unterstellung unter die Finanzbehörde behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11765",
+      "art": "stelle",
+      "stellen_id": "bs11765",
+      "titel": "Gesundheitsamt · Harburg · Amt",
+      "bemerkung": "Amtlich als Fachamt des Bezirksamts Harburg geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/harburg/bezirksamt-harburg/bezirksamtsstruktur-harburg-62388",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11765.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/harburg/bezirksamt-harburg/bezirksamtsstruktur-harburg-62388",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlich als Fachamt des Bezirksamts Harburg geführt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2141",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/harburg/bezirksamt-harburg/bezirksamtsstruktur-harburg-62388",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Organisatorisch im Bezirksamt Harburg angesiedelt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12339",
+      "art": "stelle",
+      "stellen_id": "bs12339",
+      "titel": "Fachamt Verbraucherschutz, Gewerbe und Umwelt · Harburg · Amt",
+      "bemerkung": "Amtlich als Fachamt des Bezirksamts Harburg geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/harburg/bezirksamt-harburg/bezirksamtsstruktur-harburg-62388",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12339.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/harburg/bezirksamt-harburg/bezirksamtsstruktur-harburg-62388",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlich als Fachamt des Bezirksamts Harburg geführt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2141",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/harburg/bezirksamt-harburg/bezirksamtsstruktur-harburg-62388",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Organisatorisch im Bezirksamt Harburg angesiedelt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2142",
+      "art": "stelle",
+      "stellen_id": "bs2142",
+      "titel": "Bezirksamt Hamburg-Nord · Amt",
+      "bemerkung": "Von Hamburg als Bezirksamt für Hamburg-Nord geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2142.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Von Hamburg als Bezirksamt für Hamburg-Nord geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Teil der Hamburger Bezirksverwaltung. Keine unmittelbare Unterstellung unter die Finanzbehörde behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11764",
+      "art": "stelle",
+      "stellen_id": "bs11764",
+      "titel": "Fachamt Gesundheit · Hamburg-Nord · Amt",
+      "bemerkung": "Amtlich als Fachamt des Bezirksamts Hamburg-Nord geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/hamburg-nord/soziales-jugend-gesundheit-70302",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11764.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/hamburg-nord/soziales-jugend-gesundheit-70302",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlich als Fachamt des Bezirksamts Hamburg-Nord geführt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2142",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/hamburg-nord/soziales-jugend-gesundheit-70302",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Organisatorisch im Bezirksamt Hamburg-Nord angesiedelt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2143",
+      "art": "stelle",
+      "stellen_id": "bs2143",
+      "titel": "Bezirksamt Wandsbek · Amt",
+      "bemerkung": "Von Hamburg als Bezirksamt für Wandsbek geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2143.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Von Hamburg als Bezirksamt für Wandsbek geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Teil der Hamburger Bezirksverwaltung. Keine unmittelbare Unterstellung unter die Finanzbehörde behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2169",
+      "art": "stelle",
+      "stellen_id": "bs2169",
+      "titel": "Bezirksamt Hamburg-Mitte · Amt",
+      "bemerkung": "Von Hamburg als Bezirksamt für Hamburg-Mitte geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2169.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Von Hamburg als Bezirksamt für Hamburg-Mitte geführt.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Teil der Hamburger Bezirksverwaltung. Keine unmittelbare Unterstellung unter die Finanzbehörde behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12334",
+      "art": "stelle",
+      "stellen_id": "bs12334",
+      "titel": "Fachamt Gesundheit · Hamburg-Mitte · Amt",
+      "bemerkung": "Amtlich als Fachamt des Bezirksamts Hamburg-Mitte geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/datenschutzerklaerungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12334.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/datenschutzerklaerungen",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlich als Fachamt des Bezirksamts Hamburg-Mitte geführt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2169",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/datenschutzerklaerungen",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Organisatorisch im Bezirksamt Hamburg-Mitte angesiedelt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs40571",
+      "art": "stelle",
+      "stellen_id": "bs40571",
+      "titel": "Fachamt Bauprüfung · Hamburg-Mitte · Amt",
+      "bemerkung": "Amtlich als Fachamt des Bezirksamts Hamburg-Mitte geführt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/datenschutzerklaerungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40571.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/datenschutzerklaerungen",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlich als Fachamt des Bezirksamts Hamburg-Mitte geführt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2169",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/datenschutzerklaerungen",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Organisatorisch im Bezirksamt Hamburg-Mitte angesiedelt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13961",
+      "art": "stelle",
+      "stellen_id": "bs13961",
+      "titel": "Justizvollzugsanstalt Fuhlsbüttel · Justizvollzugsanstalt",
+      "bemerkung": "In der amtlichen Übersicht der Behörde für Justiz und Verbraucherschutz als Justizvollzugsanstalt genannt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13601-14000/bs13961.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht der Behörde für Justiz und Verbraucherschutz als Justizvollzugsanstalt genannt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Hamburger Justizvollzug der Behörde für Justiz und Verbraucherschutz geführt; keine Aussage über unmittelbare Berichtslinien."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13962",
+      "art": "stelle",
+      "stellen_id": "bs13962",
+      "titel": "Justizvollzugsanstalt Glasmoor · Justizvollzugsanstalt",
+      "bemerkung": "In der amtlichen Übersicht der Behörde für Justiz und Verbraucherschutz als Justizvollzugsanstalt genannt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13601-14000/bs13962.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht der Behörde für Justiz und Verbraucherschutz als Justizvollzugsanstalt genannt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Hamburger Justizvollzug der Behörde für Justiz und Verbraucherschutz geführt; keine Aussage über unmittelbare Berichtslinien."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13963",
+      "art": "stelle",
+      "stellen_id": "bs13963",
+      "titel": "Justizvollzugsanstalt Hahnöfersand · Justizvollzugsanstalt",
+      "bemerkung": "In der amtlichen Übersicht der Behörde für Justiz und Verbraucherschutz als Justizvollzugsanstalt genannt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13601-14000/bs13963.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "In der amtlichen Übersicht der Behörde für Justiz und Verbraucherschutz als Justizvollzugsanstalt genannt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Hamburger Justizvollzug der Behörde für Justiz und Verbraucherschutz geführt; keine Aussage über unmittelbare Berichtslinien."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs11726",
+      "art": "stelle",
+      "stellen_id": "bs11726",
+      "titel": "Finanzamt Hamburg-Altona · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/finanzamt-hamburg-altona-807700",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/finanzamt-hamburg-altona-807700",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41120",
+      "art": "stelle",
+      "stellen_id": "bs41120",
+      "titel": "Finanzamt Hamburg-Am Tierpark · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/amtierpark-207104",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/amtierpark-207104",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41121",
+      "art": "stelle",
+      "stellen_id": "bs41121",
+      "titel": "Finanzamt Hamburg-Barmbek-Uhlenhorst · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/barmbekuhlenhorst-207108",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/barmbekuhlenhorst-207108",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41122",
+      "art": "stelle",
+      "stellen_id": "bs41122",
+      "titel": "Finanzamt Hamburg-Eimsbüttel · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/eimsbuettel-207220",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/eimsbuettel-207220",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41123",
+      "art": "stelle",
+      "stellen_id": "bs41123",
+      "titel": "Finanzamt Hamburg-Hansa · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/hansa-207118",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/hansa-207118",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41124",
+      "art": "stelle",
+      "stellen_id": "bs41124",
+      "titel": "Finanzamt Hamburg-Harburg · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/harburg-207122",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/harburg-207122",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41125",
+      "art": "stelle",
+      "stellen_id": "bs41125",
+      "titel": "Finanzamt Hamburg-Mitte · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/mitte-207126",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/mitte-207126",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41126",
+      "art": "stelle",
+      "stellen_id": "bs41126",
+      "titel": "Finanzamt Hamburg-Nord · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/nord-207130",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/nord-207130",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41127",
+      "art": "stelle",
+      "stellen_id": "bs41127",
+      "titel": "Finanzamt Hamburg-Oberalster · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/oberalster-207134",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/oberalster-207134",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41128",
+      "art": "stelle",
+      "stellen_id": "bs41128",
+      "titel": "Finanzamt Hamburg-Ost · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/kurzinfo-ost-207034",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/kurzinfo-ost-207034",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs40448",
+      "art": "stelle",
+      "stellen_id": "bs40448",
+      "titel": "Finanzamt Hamburg für Großunternehmen in Hamburg · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/gu-207114",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/gu-207114",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41117",
+      "art": "stelle",
+      "stellen_id": "bs41117",
+      "titel": "Finanzamt Hamburg für Prüfungsd. und Strafsachen · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/pruestra-207138",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/pruestra-207138",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41118",
+      "art": "stelle",
+      "stellen_id": "bs41118",
+      "titel": "Finanzamt Hamburg für Steuererhebung in Hamburg · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/steuka-207142",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/steuka-207142",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41119",
+      "art": "stelle",
+      "stellen_id": "bs41119",
+      "titel": "Finanzamt Hamburg für Verkehrst. und Grundbesitz · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/vug-207146",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/vug-207146",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11698",
+      "art": "stelle",
+      "stellen_id": "bs11698",
+      "titel": "Amtsgericht Hamburg (Mitte) · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11698.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39240",
+      "art": "stelle",
+      "stellen_id": "bs39240",
+      "titel": "Amtsgericht Hamburg-Altona · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39240.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39241",
+      "art": "stelle",
+      "stellen_id": "bs39241",
+      "titel": "Amtsgericht Hamburg-Barmbek · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39241.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39242",
+      "art": "stelle",
+      "stellen_id": "bs39242",
+      "titel": "Amtsgericht Hamburg-Bergedorf · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39242.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39243",
+      "art": "stelle",
+      "stellen_id": "bs39243",
+      "titel": "Amtsgericht Hamburg-Blankenese · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39243.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39244",
+      "art": "stelle",
+      "stellen_id": "bs39244",
+      "titel": "Amtsgericht Hamburg-Harburg · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39244.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39245",
+      "art": "stelle",
+      "stellen_id": "bs39245",
+      "titel": "Amtsgericht Hamburg-St. Georg · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39245.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39246",
+      "art": "stelle",
+      "stellen_id": "bs39246",
+      "titel": "Amtsgericht Hamburg-Wandsbek · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39246.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12143",
+      "art": "stelle",
+      "stellen_id": "bs12143",
+      "titel": "Landeskriminalamt Hamburg · Landeskriminalamt",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm der Polizei Hamburg führt das LKA als eigene Organisationseinheit. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.polizei.hamburg/resource/blob/1053738/68a61405d77d7b72ea288ba7772c2f58/organigramm-stand2025-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12143.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landeskriminalamt",
+            "fundstelle": "https://www.polizei.hamburg/resource/blob/1053738/68a61405d77d7b72ea288ba7772c2f58/organigramm-stand2025-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Landeskriminalamt. Das Organigramm der Polizei Hamburg führt das LKA als eigene Organisationseinheit.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2170",
+                "fundstelle": "https://www.polizei.hamburg/resource/blob/1053738/68a61405d77d7b72ea288ba7772c2f58/organigramm-stand2025-data.pdf#page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Organigramm der Polizei Hamburg führt das Landeskriminalamt als einen der nachgeordneten Bereiche der Polizei Hamburg auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11762",
+      "art": "stelle",
+      "stellen_id": "bs11762",
+      "titel": "Bezirksamt Hamburg-Bergedorf – Fachamt Gesundheit · Amt",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Die offizielle Bezirksamtsstruktur benennt das Fachamt Gesundheit im Dezernat Soziales, Jugend und Gesundheit. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/dezernat-soziales-56022",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11762.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/dezernat-soziales-56022",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amt. Die offizielle Bezirksamtsstruktur benennt das Fachamt Gesundheit im Dezernat Soziales, Jugend und Gesundheit.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2139",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/bezirksamtsstruktur-55818",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Bezirksamt Bergedorf verortet; die Quelle beschreibt die Fachämter innerhalb der Dezernate. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11763",
+      "art": "stelle",
+      "stellen_id": "bs11763",
+      "titel": "Bezirksamt Hamburg-Eimsbüttel – Gesundheits- und Umweltamt · Amt",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Die offizielle Seite bezeichnet die Einheit als Fachamt Gesundheit des Bezirksamts Eimsbüttel. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/fachamt-gesundheit-58410",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11763.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/fachamt-gesundheit-58410",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amt. Die offizielle Seite bezeichnet die Einheit als Fachamt Gesundheit des Bezirksamts Eimsbüttel.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2140",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/dezernat-soziales-jugend-und-gesundheit-58406",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Bezirksamt Eimsbüttel verortet; ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11766",
+      "art": "stelle",
+      "stellen_id": "bs11766",
+      "titel": "Bezirksamt Hamburg-Wandsbek – Gesundheits- und Umweltamt · Amt",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Die offizielle Bezirksstruktur benennt Gesundheit als Fachamt des Dezernats Soziales, Jugend und Gesundheit. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/wandsbek/ihr-bezirksamt/fachamt-gesundheit-75180",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11766.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/wandsbek/ihr-bezirksamt/fachamt-gesundheit-75180",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amt. Die offizielle Bezirksstruktur benennt Gesundheit als Fachamt des Dezernats Soziales, Jugend und Gesundheit.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2143",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/wandsbek/ihr-bezirksamt/aufgaben-und-struktur/bezirksamtsstruktur-wandsbek-75144",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Bezirksamt Wandsbek verortet; die Quelle nennt das Fachamt innerhalb des Dezernats Soziales, Jugend und Gesundheit. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12338",
+      "art": "stelle",
+      "stellen_id": "bs12338",
+      "titel": "Bezirksamt Bergedorf – Fachamt Verbraucherschutz, Gewerbe und Umwelt · Amt",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Die offizielle Seite führt das Fachamt Verbraucherschutz, Gewerbe und Umwelt im Dezernat Wirtschaft, Bauen und Umwelt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/dezernat-wirtschaft-bauen-umwelt-56028",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12338.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/dezernat-wirtschaft-bauen-umwelt-56028",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amt. Die offizielle Seite führt das Fachamt Verbraucherschutz, Gewerbe und Umwelt im Dezernat Wirtschaft, Bauen und Umwelt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2139",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/bezirksamtsstruktur-55818",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Bezirksamt Bergedorf verortet; ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13960",
+      "art": "stelle",
+      "stellen_id": "bs13960",
+      "titel": "Sozialtherapeutische Anstalt Hamburg · Justizvollzugsanstalt",
+      "bemerkung": "Die BJV führt die Sozialtherapeutische Anstalt Hamburg separat in ihrer Übersicht der Vollzugsanstalten. Im Geschäftsbereich der BJV geführt; keine Aussage zur unmittelbaren Berichtslinie. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/sozialtherapeutische-anstalt",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13601-14000/bs13960.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/sozialtherapeutische-anstalt",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BJV führt die Sozialtherapeutische Anstalt Hamburg separat in ihrer Übersicht der Vollzugsanstalten.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Geschäftsbereich der BJV geführt; keine Aussage zur unmittelbaren Berichtslinie."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13964",
+      "art": "stelle",
+      "stellen_id": "bs13964",
+      "titel": "Untersuchungshaftanstalt Hamburg · Justizvollzugsanstalt",
+      "bemerkung": "Die BJV führt die Untersuchungshaftanstalt als eigene Hamburger Vollzugsanstalt. Im Geschäftsbereich der BJV geführt; keine Aussage zur unmittelbaren Berichtslinie. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/untersuchungshaftanstalt",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13601-14000/bs13964.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/untersuchungshaftanstalt",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BJV führt die Untersuchungshaftanstalt als eigene Hamburger Vollzugsanstalt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Geschäftsbereich der BJV geführt; keine Aussage zur unmittelbaren Berichtslinie."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs42119",
+      "art": "stelle",
+      "stellen_id": "bs42119",
+      "titel": "Generalstaatsanwaltschaft Hamburg · Landesbehörde",
+      "bemerkung": "Das Justizportal dokumentiert die Generalstaatsanwaltschaft Hamburg als eigene Stelle der Landesjustiz. Im Einzelplan der BJV im Aufgabenbereich Staatsanwaltschaften erfasst; Geschäftsbereich, keine organisatorische Direktlinie behauptet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/staatsanwaltschaften/generalstaatsanwaltschaft-hamburg",
+        "https://www.hamburg.de/resource/blob/1024354/0d0676529a7e13087277513804f1a778/25-26-ep-2-data.pdf#page=10",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/42001-42400/bs42119.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://justiz.hamburg.de/staatsanwaltschaften/generalstaatsanwaltschaft-hamburg",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Justizportal dokumentiert die Generalstaatsanwaltschaft Hamburg als eigene Stelle der Landesjustiz.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/resource/blob/1024354/0d0676529a7e13087277513804f1a778/25-26-ep-2-data.pdf#page=10",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Einzelplan der BJV im Aufgabenbereich Staatsanwaltschaften erfasst; Geschäftsbereich, keine organisatorische Direktlinie behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12873",
+      "art": "stelle",
+      "stellen_id": "bs12873",
+      "titel": "Staatsanwaltschaft Hamburg · Landesbehörde",
+      "bemerkung": "Die Staatsanwaltschaft Hamburg wird im amtlichen Justizportal als eigenständige Hamburger Justizbehörde beschrieben. Das Justizportal nennt die Staatsanwaltschaft nachgeordnet und benennt die Dienst- und Fachaufsicht der Generalstaatsanwaltschaft ausdrücklich. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/staatsanwaltschaften/staatsanwaltschaft-hamburg/staatsanwaltschaft-hamburg-642142",
+        "https://justiz.hamburg.de/staatsanwaltschaften/generalstaatsanwaltschaft-hamburg",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs12873.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://justiz.hamburg.de/staatsanwaltschaften/staatsanwaltschaft-hamburg/staatsanwaltschaft-hamburg-642142",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Staatsanwaltschaft Hamburg wird im amtlichen Justizportal als eigenständige Hamburger Justizbehörde beschrieben.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs42119",
+                "fundstelle": "https://justiz.hamburg.de/staatsanwaltschaften/generalstaatsanwaltschaft-hamburg",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal nennt die Staatsanwaltschaft nachgeordnet und benennt die Dienst- und Fachaufsicht der Generalstaatsanwaltschaft ausdrücklich."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13049",
+      "art": "stelle",
+      "stellen_id": "bs13049",
+      "titel": "Justizprüfungsamt bei dem Hanseatischen Oberlandesgericht · Amt",
+      "bemerkung": "Amt für die staatliche Pflichtfachprüfung; nicht das Gemeinsame Prüfungsamt für das zweite Examen. Das Oberlandesgericht führt das Justizprüfungsamt ausdrücklich bei sich; keine direkte Zuordnung zur BJV. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/gerichte/oberlandesgericht/jpa/start-635176",
+        "https://justiz.hamburg.de/gerichte/oberlandesgericht/justizverwaltung",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs13049.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://justiz.hamburg.de/gerichte/oberlandesgericht/jpa/start-635176",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amt für die staatliche Pflichtfachprüfung; nicht das Gemeinsame Prüfungsamt für das zweite Examen.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs13051",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/oberlandesgericht/justizverwaltung",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Oberlandesgericht führt das Justizprüfungsamt ausdrücklich bei sich; keine direkte Zuordnung zur BJV."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs2145",
+      "art": "stelle",
+      "stellen_id": "bs2145",
+      "titel": "Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit · Oberste Landesbehörde",
+      "bemerkung": "Amtliche Organisationsquellen geprüft. Das Verwaltungsgericht Hamburg bezeichnet den HmbBfDI als unabhängiges Verfassungsorgan und oberste Landesbehörde; die Dienststelle beschreibt ihre Unabhängigkeit. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/1162354/18dd4c52f0357c683e38dd801c577047/5-k-263-22-b-v-12-3-26-data.pdf#page=7",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2145.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Oberste Landesbehörde",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/1162354/18dd4c52f0357c683e38dd801c577047/5-k-263-22-b-v-12-3-26-data.pdf#page=7",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Verwaltungsgericht Hamburg bezeichnet den HmbBfDI als unabhängiges Verfassungsorgan und oberste Landesbehörde; die Dienststelle beschreibt ihre Unabhängigkeit.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://datenschutz-hamburg.de/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Unabhängige oberste Landesbehörde außerhalb der senatsunmittelbaren Verwaltung; keine organisatorische Unterstellung unter eine Senatsbehörde."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs4896",
+      "art": "stelle",
+      "stellen_id": "bs4896",
+      "titel": "Landesprüfungsamt für Gesundheitsberufe Hamburg · Amt",
+      "bemerkung": "Amtliche Organisationsquellen geprüft. Amtlicher Titel und Einrichtungsübersicht der Sozialbehörde belegen das Landesprüfungsamt; das Amt für Gesundheit nennt das LPA in seinem Zuständigkeitsbereich. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/einrichtungen/lpa",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4896.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/einrichtungen/lpa",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amtlicher Titel und Einrichtungsübersicht der Sozialbehörde belegen das Landesprüfungsamt; das Amt für Gesundheit nennt das LPA in seinem Zuständigkeitsbereich.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2131",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/einrichtungen",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Einrichtung der Sozialbehörde geführt; fachlich im Amt für Gesundheit verortet. Ein nicht im Bestand vorhandenes Zwischenamt wird nicht als direkte Unterstellung behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12848",
+      "art": "stelle",
+      "stellen_id": "bs12848",
+      "titel": "Hanse Office · Gemeinsame Behörde",
+      "bemerkung": "Amtliche Organisationsquellen geprüft. Die Senatskanzlei führt das Hanse-Office als gemeinsame Einrichtung der Länder Hamburg und Schleswig-Holstein. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/einrichtungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs12848.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Gemeinsame Behörde",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/einrichtungen",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Senatskanzlei führt das Hanse-Office als gemeinsame Einrichtung der Länder Hamburg und Schleswig-Holstein.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2163",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/einrichtungen",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als gemeinsame Einrichtung Hamburgs und Schleswig-Holsteins auf der Seite der Einrichtungen der Senatskanzlei geführt; keine Aussage über unmittelbare Berichtslinie."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12855",
+      "art": "stelle",
+      "stellen_id": "bs12855",
+      "titel": "Prüfungsamt beim Hanseatischen Oberlandesgericht (Gemeinsames Prüfungsamt für das zweite Examen) · Gemeinsame Behörde",
+      "bemerkung": "Amtliche Organisationsquellen geprüft. Das Justizportal benennt das länderübergreifende Gemeinsame Prüfungsamt für das zweite Examen und seine Errichtung beim Hanseatischen Oberlandesgericht. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/gerichte/oberlandesgericht/gpa",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs12855.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Gemeinsame Behörde",
+            "fundstelle": "https://justiz.hamburg.de/gerichte/oberlandesgericht/gpa",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Justizportal benennt das länderübergreifende Gemeinsame Prüfungsamt für das zweite Examen und seine Errichtung beim Hanseatischen Oberlandesgericht.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs13051",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/oberlandesgericht/gpa",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Gemeinsame Prüfungsamt der Länder Bremen, Hamburg und Schleswig-Holstein ist beim Hanseatischen Oberlandesgericht errichtet; keine weitergehende Aussage über Aufsicht."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39565",
+      "art": "stelle",
+      "stellen_id": "bs39565",
+      "titel": "Bezirksamt Hamburg-Mitte – Fachamt Management des öffentlichen Raumes, Sondernutzungen · Amt",
+      "bemerkung": "Amtliche Organisationsquellen geprüft. Die offizielle Bezirksamtsstruktur und Datenschutzseite bezeichnen das Management des öffentlichen Raumes als Fachamt des Bezirksamts Hamburg-Mitte. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/datenschutzerklaerung-fachamt-management-des-oeffentlichen-raumes-66810",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39565.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/datenschutzerklaerung-fachamt-management-des-oeffentlichen-raumes-66810",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die offizielle Bezirksamtsstruktur und Datenschutzseite bezeichnen das Management des öffentlichen Raumes als Fachamt des Bezirksamts Hamburg-Mitte.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2169",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/bezirksamtsstruktur/aufgaben-struktur-66736",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Als Fachamt des Bezirksamts Hamburg-Mitte belegt. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
