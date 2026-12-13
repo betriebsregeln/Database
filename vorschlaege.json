@@ -2,6 +2,238 @@
   "schema_version": 1,
   "vorschlaege": [
     {
+      "id": "geltungsbereich-r101-20261213",
+      "art": "regel",
+      "dokument_id": "r101",
+      "titel": "Geschäftsanweisung 4/2018 zum Umgang mit Anträgen auf Zugang zu amtlichen Informationen nach dem HDSIG",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstanweisungen-handlungsempfehlungen-zur-bearbeitung-von-ifg-anfragen-nach-dem-hdsig/606578/anhang/AnlageGeschftsanweisung.pdf",
+        "https://fragdenstaat.de/anfrage/dienstanweisungen-handlungsempfehlungen-zur-bearbeitung-von-ifg-anfragen-nach-dem-hdsig/#nachricht-606578",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r101/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs7112",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-handlungsempfehlungen-zur-bearbeitung-von-ifg-anfragen-nach-dem-hdsig/606578/anhang/AnlageGeschftsanweisung.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 1 richtet die Anweisung an die Mitarbeitenden im Haus und legt die Antragsbearbeitung im damaligen Hessischen Ministerium des Innern und für Sport fest. Das Ministerium bestätigt in seiner Antwort die Zuordnung zur Geschäftsanweisung 4/2018 vom 06.07.2018."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs7112 (Hessisches Innenministerium). PDF-S. 1 und amtliche Antwort."
+    },
+    {
+      "id": "geltungsbereich-r192-20261213",
+      "art": "regel",
+      "dokument_id": "r192",
+      "titel": "Vereinbarung zur Integration schwerbehinderter Menschen (Integrationsvereinbarung)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r192/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs51",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste führt unter Nr. 6 die Integrationsvereinbarung vom 18.03.2013 als im Bundeskanzleramt zum Zeitpunkt der Antwort geltende Vereinbarung auf. Die Liste nennt keinen detaillierten persönlichen Geltungsbereich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs51 (Bundeskanzleramt). Namensliste, S. 2, Nr. 6."
+    },
+    {
+      "id": "geltungsbereich-r771-20261213",
+      "art": "regel",
+      "dokument_id": "r771",
+      "titel": "Vereinbarung zur Weiterentwicklung des Personalwesens durch Reorganisation und Technikunterstützung in der Freien und Hansestadt Hamburg",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Propers.pdf#page=7",
+        "https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf#page=3",
+        "https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r771/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs2161",
+            "fundstelle": "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Propers.pdf#page=7",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "§ 7 Abs. 1 erfasst das Personalwesen der Hamburger Dienststellen. § 8 Abs. 2 weist dem Personalamt ausdrücklich zentrale Personaldienste zu."
+          },
+          {
+            "stellen_id": "bs2167",
+            "fundstelle": "https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf#page=3",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Rahmendienstvereinbarung der Universität Hamburg nennt in § 5 Abs. 1 ProPers ausdrücklich als Grundlage ihrer Personaldatenverarbeitung. Auf PDF-S. 1 bezeichnet sie die Universität als Dienststelle und grenzt die Personalratsseite ohne UKE ab."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs2161, bs2167 (Hamburger Personalamt und Universität Hamburg). Original, § 7 und § 8 Abs. 2. Belegte Einzelstellen innerhalb eines breiteren Geltungsbereichs. § 7 erfasst auch Personalräte mit Datenzugriff und unter bestimmten Voraussetzungen selbständige öffentliche Einrichtungen. Weitere Stellen und heutige Weitergeltung offen."
+    },
+    {
+      "id": "geltungsbereich-r858-20261213",
+      "art": "regel",
+      "dokument_id": "r858",
+      "titel": "Organisationsverfügung zur elektronischen Aktenführung und Vorgangsbearbeitung in der Staatskanzlei und Ministerium für Kultur des Landes Sachsen-Anhalt",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstanweisungen-422/#nachricht-1171886",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r858/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4672",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-422/#nachricht-1171886",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Nr. 12 der amtlichen Antwort auf die Frage nach den in der Staatskanzlei geltenden Weisungen nennt die Organisationsverfügung mit genauer Bezeichnung der betroffenen Stelle. Der Wortlaut wurde mit dieser Antwort nicht veröffentlicht."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4672 (Staatskanzlei und Ministerium für Kultur Sachsen-Anhalt). Amtliche Namensliste, Nr. 12."
+    },
+    {
+      "id": "geltungsbereich-r865-20261213",
+      "art": "regel",
+      "dokument_id": "r865",
+      "titel": "Vereinbarung zur Inklusion schwerbehinderter Menschen für den Geschäftsbereich der Staatskanzlei und Ministerium für Kultur des Landes Sachsen-Anhalt (Inklusionsvereinbarung) vom 2. Juli 2026",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-102/#nachricht-1171887",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r865/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4672",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-102/#nachricht-1171887",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Nr. 7 der amtlichen Antwort nennt die Vereinbarung vom 02.07.2026 für den Geschäftsbereich der Staatskanzlei und des Ministeriums für Kultur. Einzelne weitere Stellen im Geschäftsbereich sind in dieser Antwort nicht bezeichnet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4672 (Staatskanzlei und Ministerium für Kultur Sachsen-Anhalt). Amtliche Namensliste, Nr. 7."
+    },
+    {
+      "id": "geltungsbereich-r876-20261213",
+      "art": "regel",
+      "dokument_id": "r876",
+      "titel": "Organisationsverfügung zur Berufung in Funktionen und Besetzung von Gremien",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r876/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Sozialministerium Sachsen-Anhalt führt die Organisationsverfügung zur Berufung in Funktionen und Besetzung von Gremien ausdrücklich in seiner amtlichen Namensliste der aktuell geltenden Organisationsverfügungen zu Geschäftsabläufen im Ministerium auf. Detailgeltung und konkrete weitere Stellen gehen aus dieser Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Amtliche Namensliste des Ministeriums."
+    },
+    {
+      "id": "geltungsbereich-r877-20261213",
+      "art": "regel",
+      "dokument_id": "r877",
+      "titel": "Organisationsverfügung zur Vermeidung von Interessenkollisionen im Geschäftsbereich des MS",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r877/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Sozialministerium Sachsen-Anhalt führt die Organisationsverfügung zur Vermeidung von Interessenkollisionen im Geschäftsbereich des MS ausdrücklich in seiner amtlichen Namensliste der aktuell geltenden Organisationsverfügungen zu Geschäftsabläufen im Ministerium auf. Detailgeltung und konkrete weitere Stellen gehen aus dieser Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Amtliche Namensliste des Ministeriums."
+    },
+    {
+      "id": "geltungsbereich-r878-20261213",
+      "art": "regel",
+      "dokument_id": "r878",
+      "titel": "Organisationsverfügung zum Umgang mit Anträgen nach dem Informationszugangsgesetz Sachsen-Anhalt, dem Umweltinformationsgesetz und dem Verbraucherinformationsgesetz",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://fragdenstaat.de/dokumente/278037-ov-02-2020-koordinierung-ifg_geschwaerzt/?page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r87/dokument.md",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r878/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Sozialministerium Sachsen-Anhalt führt die Organisationsverfügung zum Umgang mit IZG-, UIG- und VIG-Anträgen ausdrücklich in seiner amtlichen Namensliste der aktuell geltenden Organisationsverfügungen zu Geschäftsabläufen im Ministerium auf. Detailgeltung und konkrete weitere Stellen gehen aus dieser Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Amtliche Namensliste des Ministeriums. Vor der Übernahme die mögliche Dublette r87 (OV 02/2020) abgleichen. Der identische Langtitel verbindet beide Fundstellen, die Namensliste nennt jedoch keine Nummer und kein Datum."
+    },
+    {
+      "id": "geltungsbereich-r879-20261213",
+      "art": "regel",
+      "dokument_id": "r879",
+      "titel": "Organisationsverfügung zur Stabsdienstordnung des Einsatzstabs Pandemie",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r879/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Sozialministerium Sachsen-Anhalt führt die Organisationsverfügung zur Stabsdienstordnung des Einsatzstabs Pandemie ausdrücklich in seiner amtlichen Namensliste der aktuell geltenden Organisationsverfügungen zu Geschäftsabläufen im Ministerium auf. Detailgeltung und konkrete weitere Stellen gehen aus dieser Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Amtliche Namensliste des Ministeriums."
+    },
+    {
+      "id": "geltungsbereich-r880-20261213",
+      "art": "regel",
+      "dokument_id": "r880",
+      "titel": "Organisationsverfügung zum Innerbehördlichen Pandemieplan",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r880/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Sozialministerium Sachsen-Anhalt führt die Organisationsverfügung zum Innerbehördlichen Pandemieplan ausdrücklich in seiner amtlichen Namensliste der aktuell geltenden Organisationsverfügungen zu Geschäftsabläufen im Ministerium auf. Detailgeltung und konkrete weitere Stellen gehen aus dieser Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Amtliche Namensliste des Ministeriums."
+    },
+    {
       "id": "geltungsbereich-r3-20261213",
       "art": "regel",
       "dokument_id": "r3",
