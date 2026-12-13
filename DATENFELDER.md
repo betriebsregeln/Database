@@ -208,7 +208,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ **`zugeordnet_zu`** | Optionale **Liste:** belegte Beziehungen der Stelle in dieser Funktion. Pro Eintrag genau ein Ziel: `stellen_id` oder `fragdenstaat.jurisdiction`. |
 | │ ↳ `stellen_id` | Interne `bs…`-ID der Zielstelle, nicht die FragDenStaat-ID. Alternative zur Zuständigkeit. |
 | │ ↳ `fragdenstaat.jurisdiction` | Name der Ziel-Zuständigkeit wie bei FragDenStaat, z. B. „Schleswig-Holstein“ für ein Landesministerium. Alternative zur Stellen-ID. Keine automatische Zuordnung zu den einzelnen Stellen im Land. |
-| │ ↳ `beziehungsart` | Pro Zuordnung ist genau eine [Beziehungsart](#beziehungsarten) Pflicht. |
+| │ ↳ `beziehungsart` | Bei neuen oder geänderten Zuordnungen ist genau eine [Beziehungsart](#beziehungsarten) Pflicht. |
 | │ ↳ `kapitalanteil` | Optionaler Kapitalanteil der Stelle am Ziel in Prozent. Nur bei `beziehungsart: beteiligung`. |
 | │ ↳ `stimmrechtsanteil` | Optionaler Stimmrechtsanteil der Stelle am Ziel in Prozent. Nur bei `beziehungsart: beteiligung`. |
 | │ ↳ `belege` | [Belegliste](#belege) · Art und Richtung dieser Beziehung. Jede angegebene Quote muss durch mindestens eine Quelle der Liste belegt sein. |
@@ -268,11 +268,11 @@ Die **Stelle** ist der Datensatz, in dem die Beziehung steht. Das **Ziel** ist d
 | `weisungsbefugnis` | Die Stelle darf dem Ziel im belegten Umfang Weisungen erteilen. |
 | `beteiligung` | Die Stelle ist unmittelbar am Ziel beteiligt. |
 
-Jede neue oder geänderte Zuordnung enthält genau eine `beziehungsart`. Für `zugehoerigkeit` ist das Ziel `fragdenstaat.jurisdiction`, für die anderen Beziehungen `stellen_id`. Weitere Quellen für dieselbe Beziehung kommen in deren `belege`.
+Jede neue oder geänderte Zuordnung enthält genau eine `beziehungsart`. Für `zugehoerigkeit` ist das Ziel `fragdenstaat.jurisdiction`, für die anderen Beziehungen `stellen_id`. Weitere Quellen für dieselbe Beziehung kommen in deren `belege`. Unveränderte Altzuordnungen ohne Typ werden bei der Umstellung nicht automatisch typisiert. Die Beziehungsart wird erst nachgetragen, wenn sie belegt ist.
 
-`kapitalanteil` und `stimmrechtsanteil` sind unabhängig voneinander belegbare Zahlen von 0 bis 100 ohne Prozentzeichen. Unbekannte Werte entfallen. In der Bemerkung jedes Belegs angeben, welche Quote er zu welchem Stichtag bestätigt.
+`kapitalanteil` und `stimmrechtsanteil` sind nur bei `beziehungsart: beteiligung` zulässig und unabhängig voneinander optional. Die Werte sind Prozentzahlen von 0 bis 100 einschließlich, ohne Prozentzeichen; Dezimalwerte wie `12.5` sind zulässig. `0` bedeutet nachweislich kein entsprechender Anteil. Fehlt der Wert, ist er nicht belegt. Aus einem Anteil wird der andere nicht abgeleitet. In `bemerkung` des jeweiligen Belegs angeben, welche Quote er bestätigt und für welchen Stichtag, sofern bekannt.
 
-**Ableitung:** Eine Rückansicht wie „Rechtsaufsicht durch …“ oder „Beteiligt an dieser Stelle: …“ darf aus dem gespeicherten Eintrag erzeugt werden.
+**Ableitung:** Eine Rückansicht wie „Rechtsaufsicht durch …“ oder „Beteiligt an dieser Stelle: …“ darf aus dem gespeicherten Eintrag erzeugt werden. Daraus folgen keine weiteren organisatorischen Zuordnungen und kein Geltungsbereich von Regeln.
 
 ### Zulässige Stellentypen
 
