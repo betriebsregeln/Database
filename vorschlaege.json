@@ -2,6 +2,234 @@
   "schema_version": 1,
   "vorschlaege": [
     {
+      "id": "geltungsbereich-r3-20261213",
+      "art": "regel",
+      "dokument_id": "r3",
+      "titel": "Dienstvereinbarung zum Tragen von Protokollkleidung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r3/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs51",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Namensliste, S. 2–3, Nr. 11. Die amtliche Antwort nennt die Vereinbarung vom 27.03.2026 unter den im Bundeskanzleramt zum Zeitpunkt der Antwort geltenden Vereinbarungen. Der genaue Personenkreis ist aus der Liste nicht ersichtlich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs51 (Bundeskanzleramt). Namensliste, S. 2–3, Nr. 11. Die amtliche Antwort nennt die Vereinbarung vom 27.03.2026 unter den im Bundeskanzleramt zum Zeitpunkt der Antwort geltenden Vereinbarungen. Der genaue Personenkreis ist aus der Liste nicht ersichtlich."
+    },
+    {
+      "id": "geltungsbereich-r4-20261213",
+      "art": "regel",
+      "dokument_id": "r4",
+      "titel": "Dienstvereinbarung Flexible Arbeit im BMBF",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/1131044/anhang/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf",
+        "https://www.gesetze-im-internet.de/bkorgerl_2025/ii_.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r4/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs66",
+            "fundstelle": "https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/1131044/anhang/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 3, Abschnitt I Nr. 1. Die Fassung gilt grundsätzlich für Beschäftigte des damaligen BMBF. Anlage 1 regelt Ausnahmen für Beschäftigtengruppen. Der Organisationserlass belegt die Umbenennung in BMFTR. Eine Weitergeltung nach der Ressortneuordnung ist gesondert zu prüfen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs66 (damaliges BMBF). PDF-S. 3, Abschnitt I Nr. 1. Die Fassung gilt grundsätzlich für Beschäftigte des damaligen BMBF. Anlage 1 regelt Ausnahmen für Beschäftigtengruppen. Der Organisationserlass belegt die Umbenennung in BMFTR. Eine Weitergeltung nach der Ressortneuordnung ist gesondert zu prüfen."
+    },
+    {
+      "id": "geltungsbereich-r11-20261213",
+      "art": "regel",
+      "dokument_id": "r11",
+      "titel": "Dienstvereinbarung über den Einsatz und die Nutzung von Informations- und Kommunikationstechnik im BMBF (DV-IKT)",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/243561-dv-ikt_geschwaerzt/?page=1",
+        "https://www.gesetze-im-internet.de/bkorgerl_2025/ii_.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r11/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs66",
+            "fundstelle": "https://fragdenstaat.de/dokumente/243561-dv-ikt_geschwaerzt/?page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 1, § 1 Abs. 1. Die DV-IKT nennt ausdrücklich alle Beschäftigten des damaligen BMBF. Für externe Beschäftigte sind entsprechende Vereinbarungen vorgesehen. Der Organisationserlass belegt die Umbenennung in BMFTR. Die Weitergeltung dieser Fassung nach der Ressortneuordnung ist gesondert zu prüfen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs66 (damaliges BMBF). PDF-S. 1, § 1 Abs. 1. Die DV-IKT nennt ausdrücklich alle Beschäftigten des damaligen BMBF. Für externe Beschäftigte sind entsprechende Vereinbarungen vorgesehen. Der Organisationserlass belegt die Umbenennung in BMFTR. Die Weitergeltung dieser Fassung nach der Ressortneuordnung ist gesondert zu prüfen."
+    },
+    {
+      "id": "geltungsbereich-r12-20261213",
+      "art": "regel",
+      "dokument_id": "r12",
+      "titel": "Dienstvereinbarung über die Beurteilung der Mitarbeiterinnen und Mitarbeiter des Bundesministeriums für Forschung, Technologie und Raumfahrt (DV Beurteilung)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbeurteilungmitanlagen_geschwaerzt.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r12/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs66",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbeurteilungmitanlagen_geschwaerzt.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 1–2, Deckblatt und Präambel. Die Vereinbarung regelt das Beurteilungswesen und nennt die Beschäftigten des BMFTR. Die vereinbarten Ausnahmen stehen in der Beurteilungsregelung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs66 (BMFTR). PDF-S. 1–2, Deckblatt und Präambel. Die Vereinbarung regelt das Beurteilungswesen und nennt die Beschäftigten des BMFTR. Die vereinbarten Ausnahmen stehen in der Beurteilungsregelung."
+    },
+    {
+      "id": "geltungsbereich-r44-20261213",
+      "art": "regel",
+      "dokument_id": "r44",
+      "titel": "Organisationsverfügung 04-2009 des Luftfahrt-Bundesamtes",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/702530/anhang/organisationsverfgungifg.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r44/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs541",
+            "fundstelle": "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/702530/anhang/organisationsverfgungifg.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 1, Nr. 1. Die Organisationsverfügung regelt die IFG-Zuständigkeiten innerhalb des Luftfahrt-Bundesamts und weist Aufgaben unter anderem dem Datenschutzbeauftragten und Fachreferaten zu."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs541 (Luftfahrt-Bundesamt). PDF-S. 1, Nr. 1. Die Organisationsverfügung regelt die IFG-Zuständigkeiten innerhalb des Luftfahrt-Bundesamts und weist Aufgaben unter anderem dem Datenschutzbeauftragten und Fachreferaten zu."
+    },
+    {
+      "id": "geltungsbereich-r45-20261213",
+      "art": "regel",
+      "dokument_id": "r45",
+      "titel": "Verfahren bei Anfragen durch Dritte zur Erlangung von Umweltinformationen",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=3",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r45/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs636",
+            "fundstelle": "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=3",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 3, Nr. 2.2.1–2.2.3. Die Hausanordnung beschreibt die Bearbeitung von UIG-Anfragen im Umweltbundesamt und weist die Koordination dem Bürgerservice zu."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs636 (Umweltbundesamt). PDF-S. 3, Nr. 2.2.1–2.2.3. Die Hausanordnung beschreibt die Bearbeitung von UIG-Anfragen im Umweltbundesamt und weist die Koordination dem Bürgerservice zu."
+    },
+    {
+      "id": "geltungsbereich-r48-20261213",
+      "art": "regel",
+      "dokument_id": "r48",
+      "titel": "Dienstvereinbarung Mobbing am Arbeitsplatz",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-mobbing.pdf",
+        "https://recht.nrw.de/gvnrw/2022-s778c/",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r48/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs1218",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-mobbing.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 1, § 1. Der Geltungsbereich umfasst das damalige NRW-Umweltministerium und die seinerzeit nachgeordneten Dienststellen. Als direkte Stelle ist das Ministerium belegbar. Einzelne nachgeordnete Stellen benennt § 1 nicht. Die Ressortneuordnung von 2022 belegt die spätere Bezeichnung, keine Weitergeltung für heutige Ressortbereiche."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs1218 (damaliges NRW-Umweltministerium und dessen nachgeordnete Dienststellen). PDF-S. 1, § 1. Der Geltungsbereich umfasst das damalige NRW-Umweltministerium und die seinerzeit nachgeordneten Dienststellen. Als direkte Stelle ist das Ministerium belegbar. Einzelne nachgeordnete Stellen benennt § 1 nicht. Die Ressortneuordnung von 2022 belegt die spätere Bezeichnung, keine Weitergeltung für heutige Ressortbereiche."
+    },
+    {
+      "id": "geltungsbereich-r49-20261213",
+      "art": "regel",
+      "dokument_id": "r49",
+      "titel": "Vereinbarung über ein behördliches Eingliederungsmanagement im Ministerium für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz des Landes Nordrhein-Westfalen",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf",
+        "https://recht.nrw.de/gvnrw/2022-s778c/",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r49/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs1218",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 1, Nr. 1. Nr. 1 nennt die Beschäftigten des damaligen Ministeriums für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz. Das heutige NRW-Umweltministerium hat die Fassung übermittelt. Die Zuordnung zur historischen Ministeriumsfassung belegt keine heutige Weitergeltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs1218 (damaliges NRW-Umweltministerium). PDF-S. 1, Nr. 1. Nr. 1 nennt die Beschäftigten des damaligen Ministeriums für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz. Das heutige NRW-Umweltministerium hat die Fassung übermittelt. Die Zuordnung zur historischen Ministeriumsfassung belegt keine heutige Weitergeltung."
+    },
+    {
+      "id": "geltungsbereich-r76-20261213",
+      "art": "regel",
+      "dokument_id": "r76",
+      "titel": "Umgang mit Hitze am Arbeitsplatz an der Hochschule für Angewandte Wissenschaften Hamburg – HAW Hamburg",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r76/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs2149",
+            "fundstelle": "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 1, Vertragsparteien und §§ 1–2. Die HAW Hamburg und ihr Personalrat schließen die Vereinbarung. Sie konkretisiert unter anderem die Gleitzeit für Beschäftigte mit gleitender Arbeitszeit an der Hochschule."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs2149 (HAW Hamburg). PDF-S. 1, Vertragsparteien und §§ 1–2. Die HAW Hamburg und ihr Personalrat schließen die Vereinbarung. Sie konkretisiert unter anderem die Gleitzeit für Beschäftigte mit gleitender Arbeitszeit an der Hochschule."
+    },
+    {
+      "id": "geltungsbereich-r87-20261213",
+      "art": "regel",
+      "dokument_id": "r87",
+      "titel": "Organisationsverfügung 02/2020 zur Koordinierung von IZG-Anfragen",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/278037-ov-02-2020-koordinierung-ifg_geschwaerzt/?page=1",
+        "https://recherche.landesarchiv.sachsen-anhalt.de/query/detail.aspx?ID=178492",
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r878/dokument.md",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r87/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/dokumente/278037-ov-02-2020-koordinierung-ifg_geschwaerzt/?page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 1, Briefkopf und Adressatenzeile. Die OV 02/2020 vom 20.07.2020 richtet sich an die Mitarbeitenden des damaligen Ministeriums für Arbeit, Soziales und Integration. Die spätere amtliche Namensliste nennt eine Verfügung mit demselben Langtitel ohne Nummer oder Datum. Vor der Übernahme die mögliche Dublette r878 und die Fassungsidentität prüfen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs4711 (damaliges Sozialministerium Sachsen-Anhalt). PDF-S. 1, Briefkopf und Adressatenzeile. Die OV 02/2020 vom 20.07.2020 richtet sich an die Mitarbeitenden des damaligen Ministeriums für Arbeit, Soziales und Integration. Die spätere amtliche Namensliste nennt eine Verfügung mit demselben Langtitel ohne Nummer oder Datum. Vor der Übernahme die mögliche Dublette r878 und die Fassungsidentität prüfen."
+    },
+    {
       "id": "ba-r1642-geltungsbeginn",
       "art": "regel",
       "dokument_id": "r1642",
