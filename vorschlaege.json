@@ -2894,6 +2894,328 @@
           }
         ]
       }
+    },
+    {
+      "id": "hamburg-finanzamt-bs11726",
+      "art": "stelle",
+      "stellen_id": "bs11726",
+      "titel": "Finanzamt Hamburg-Altona · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/finanzamt-hamburg-altona-807700",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/finanzamt-hamburg-altona-807700",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41120",
+      "art": "stelle",
+      "stellen_id": "bs41120",
+      "titel": "Finanzamt Hamburg-Am Tierpark · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/amtierpark-207104",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/amtierpark-207104",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41121",
+      "art": "stelle",
+      "stellen_id": "bs41121",
+      "titel": "Finanzamt Hamburg-Barmbek-Uhlenhorst · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/barmbekuhlenhorst-207108",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/barmbekuhlenhorst-207108",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41122",
+      "art": "stelle",
+      "stellen_id": "bs41122",
+      "titel": "Finanzamt Hamburg-Eimsbüttel · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/eimsbuettel-207220",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/eimsbuettel-207220",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41123",
+      "art": "stelle",
+      "stellen_id": "bs41123",
+      "titel": "Finanzamt Hamburg-Hansa · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/hansa-207118",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/hansa-207118",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41124",
+      "art": "stelle",
+      "stellen_id": "bs41124",
+      "titel": "Finanzamt Hamburg-Harburg · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/harburg-207122",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/harburg-207122",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41125",
+      "art": "stelle",
+      "stellen_id": "bs41125",
+      "titel": "Finanzamt Hamburg-Mitte · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/mitte-207126",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/mitte-207126",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41126",
+      "art": "stelle",
+      "stellen_id": "bs41126",
+      "titel": "Finanzamt Hamburg-Nord · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/nord-207130",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/nord-207130",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41127",
+      "art": "stelle",
+      "stellen_id": "bs41127",
+      "titel": "Finanzamt Hamburg-Oberalster · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/oberalster-207134",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/oberalster-207134",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41128",
+      "art": "stelle",
+      "stellen_id": "bs41128",
+      "titel": "Finanzamt Hamburg-Ost · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/kurzinfo-ost-207034",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/kurzinfo-ost-207034",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs40448",
+      "art": "stelle",
+      "stellen_id": "bs40448",
+      "titel": "Finanzamt Hamburg für Großunternehmen in Hamburg · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/gu-207114",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/gu-207114",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41117",
+      "art": "stelle",
+      "stellen_id": "bs41117",
+      "titel": "Finanzamt Hamburg für Prüfungsd. und Strafsachen · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/pruestra-207138",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/pruestra-207138",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41118",
+      "art": "stelle",
+      "stellen_id": "bs41118",
+      "titel": "Finanzamt Hamburg für Steuererhebung in Hamburg · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/steuka-207142",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/steuka-207142",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-finanzamt-bs41119",
+      "art": "stelle",
+      "stellen_id": "bs41119",
+      "titel": "Finanzamt Hamburg für Verkehrst. und Grundbesitz · Amt",
+      "bemerkung": "Amtliche Detailseite und Organisationsseite der Steuerverwaltung geprüft. Amt 5 nennt 14 nachgeordnete Hamburger Finanzämter. Im aktuellen Bestand hat Amt 5 keine eigene bs-ID; deshalb wird hier keine Zuordnung zu einer anderen bs-Stelle als direkte Unterstellung behauptet. Unterebenen des Finanzamts nicht geprüft.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/vug-207146",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/start-amt5-203338",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/finanzaemter/vug-207146",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Detailseite bezeichnet die Stelle als Finanzamt; im aktuellen PRUEFSCHEMA-V2.json ist „Amt“ ein erlaubter Stellentyp. Die Steuerverwaltung (Amt 5) führt die 14 Hamburger Finanzämter als nachgeordnet. Amt 5 hat derzeit keine eigene bs-ID im Bestand, daher wird keine Stellen-ID als direkte Zuordnung eingetragen."
+          }
+        ]
+      }
     }
   ]
 }
