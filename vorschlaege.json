@@ -16,9 +16,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs51",
-            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "Namensliste, S. 2–3, Nr. 11. Die amtliche Antwort nennt die Vereinbarung vom 27.03.2026 unter den im Bundeskanzleramt zum Zeitpunkt der Antwort geltenden Vereinbarungen. Der genaue Personenkreis ist aus der Liste nicht ersichtlich."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Namensliste, S. 2–3, Nr. 11. Die amtliche Antwort nennt die Vereinbarung vom 27.03.2026 unter den im Bundeskanzleramt zum Zeitpunkt der Antwort geltenden Vereinbarungen. Der genaue Personenkreis ist aus der Liste nicht ersichtlich."
+              }
+            ]
           }
         ]
       },
@@ -39,9 +43,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs66",
-            "fundstelle": "https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/1131044/anhang/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 3, Abschnitt I Nr. 1. Die Fassung gilt grundsätzlich für Beschäftigte des damaligen BMBF. Anlage 1 regelt Ausnahmen für Beschäftigtengruppen. Der Organisationserlass belegt die Umbenennung in BMFTR. Eine Weitergeltung nach der Ressortneuordnung ist gesondert zu prüfen."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/1131044/anhang/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 3, Abschnitt I Nr. 1. Die Fassung gilt grundsätzlich für Beschäftigte des damaligen BMBF. Anlage 1 regelt Ausnahmen für Beschäftigtengruppen. Der Organisationserlass belegt die Umbenennung in BMFTR. Eine Weitergeltung nach der Ressortneuordnung ist gesondert zu prüfen."
+              }
+            ]
           }
         ]
       },
@@ -62,9 +70,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs66",
-            "fundstelle": "https://fragdenstaat.de/dokumente/243561-dv-ikt_geschwaerzt/?page=1",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, § 1 Abs. 1. Die DV-IKT nennt ausdrücklich alle Beschäftigten des damaligen BMBF. Für externe Beschäftigte sind entsprechende Vereinbarungen vorgesehen. Der Organisationserlass belegt die Umbenennung in BMFTR. Die Weitergeltung dieser Fassung nach der Ressortneuordnung ist gesondert zu prüfen."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/243561-dv-ikt_geschwaerzt/?page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, § 1 Abs. 1. Die DV-IKT nennt ausdrücklich alle Beschäftigten des damaligen BMBF. Für externe Beschäftigte sind entsprechende Vereinbarungen vorgesehen. Der Organisationserlass belegt die Umbenennung in BMFTR. Die Weitergeltung dieser Fassung nach der Ressortneuordnung ist gesondert zu prüfen."
+              }
+            ]
           }
         ]
       },
@@ -84,9 +96,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs66",
-            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbeurteilungmitanlagen_geschwaerzt.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1–2, Deckblatt und Präambel. Die Vereinbarung regelt das Beurteilungswesen und nennt die Beschäftigten des BMFTR. Die vereinbarten Ausnahmen stehen in der Beurteilungsregelung."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbeurteilungmitanlagen_geschwaerzt.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1–2, Deckblatt und Präambel. Die Vereinbarung regelt das Beurteilungswesen und nennt die Beschäftigten des BMFTR. Die vereinbarten Ausnahmen stehen in der Beurteilungsregelung."
+              }
+            ]
           }
         ]
       },
@@ -106,9 +122,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs541",
-            "fundstelle": "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/702530/anhang/organisationsverfgungifg.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, Nr. 1. Die Organisationsverfügung regelt die IFG-Zuständigkeiten innerhalb des Luftfahrt-Bundesamts und weist Aufgaben unter anderem dem Datenschutzbeauftragten und Fachreferaten zu."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/702530/anhang/organisationsverfgungifg.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Nr. 1. Die Organisationsverfügung regelt die IFG-Zuständigkeiten innerhalb des Luftfahrt-Bundesamts und weist Aufgaben unter anderem dem Datenschutzbeauftragten und Fachreferaten zu."
+              }
+            ]
           }
         ]
       },
@@ -128,9 +148,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs636",
-            "fundstelle": "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=3",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 3, Nr. 2.2.1–2.2.3. Die Hausanordnung beschreibt die Bearbeitung von UIG-Anfragen im Umweltbundesamt und weist die Koordination dem Bürgerservice zu."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=3",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 3, Nr. 2.2.1–2.2.3. Die Hausanordnung beschreibt die Bearbeitung von UIG-Anfragen im Umweltbundesamt und weist die Koordination dem Bürgerservice zu."
+              }
+            ]
           }
         ]
       },
@@ -151,9 +175,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs1218",
-            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-mobbing.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, § 1. Der Geltungsbereich umfasst das damalige NRW-Umweltministerium und die seinerzeit nachgeordneten Dienststellen. Als direkte Stelle ist das Ministerium belegbar. Einzelne nachgeordnete Stellen benennt § 1 nicht. Die Ressortneuordnung von 2022 belegt die spätere Bezeichnung, keine Weitergeltung für heutige Ressortbereiche."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-mobbing.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, § 1. Der Geltungsbereich umfasst das damalige NRW-Umweltministerium und die seinerzeit nachgeordneten Dienststellen. Als direkte Stelle ist das Ministerium belegbar. Einzelne nachgeordnete Stellen benennt § 1 nicht. Die Ressortneuordnung von 2022 belegt die spätere Bezeichnung, keine Weitergeltung für heutige Ressortbereiche."
+              }
+            ]
           }
         ]
       },
@@ -174,9 +202,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs1218",
-            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, Nr. 1. Nr. 1 nennt die Beschäftigten des damaligen Ministeriums für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz. Das heutige NRW-Umweltministerium hat die Fassung übermittelt. Die Zuordnung zur historischen Ministeriumsfassung belegt keine heutige Weitergeltung."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Nr. 1. Nr. 1 nennt die Beschäftigten des damaligen Ministeriums für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz. Das heutige NRW-Umweltministerium hat die Fassung übermittelt. Die Zuordnung zur historischen Ministeriumsfassung belegt keine heutige Weitergeltung."
+              }
+            ]
           }
         ]
       },
@@ -196,9 +228,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs2149",
-            "fundstelle": "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, Vertragsparteien und §§ 1–2. Die HAW Hamburg und ihr Personalrat schließen die Vereinbarung. Sie konkretisiert unter anderem die Gleitzeit für Beschäftigte mit gleitender Arbeitszeit an der Hochschule."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Vertragsparteien und §§ 1–2. Die HAW Hamburg und ihr Personalrat schließen die Vereinbarung. Sie konkretisiert unter anderem die Gleitzeit für Beschäftigte mit gleitender Arbeitszeit an der Hochschule."
+              }
+            ]
           }
         ]
       },
@@ -221,9 +257,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs4711",
-            "fundstelle": "https://fragdenstaat.de/dokumente/278037-ov-02-2020-koordinierung-ifg_geschwaerzt/?page=1",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, Briefkopf und Adressatenzeile. Die OV 02/2020 vom 20.07.2020 richtet sich an die Mitarbeitenden des damaligen Ministeriums für Arbeit, Soziales und Integration. Die spätere amtliche Namensliste nennt eine Verfügung mit demselben Langtitel ohne Nummer oder Datum. Vor der Übernahme die mögliche Dublette r878 und die Fassungsidentität prüfen."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/278037-ov-02-2020-koordinierung-ifg_geschwaerzt/?page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Briefkopf und Adressatenzeile. Die OV 02/2020 vom 20.07.2020 richtet sich an die Mitarbeitenden des damaligen Ministeriums für Arbeit, Soziales und Integration. Die spätere amtliche Namensliste nennt eine Verfügung mit demselben Langtitel ohne Nummer oder Datum. Vor der Übernahme die mögliche Dublette r878 und die Fassungsidentität prüfen."
+              }
+            ]
           }
         ]
       },
@@ -731,9 +771,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs65",
-            "fundstelle": "https://fragdenstaat.de/dokumente/142668-dv-fortbildung/",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "§ 1 und Fußnote 1: Beschäftigte des BMAS bis einschließlich Abteilungsleitung, auch aus anderen Behörden ins Haus abgeordnete Beschäftigte. Ausgenommen sind Praktikantinnen und Praktikanten sowie Rechtsreferendarinnen und Rechtsreferendare. Für die Fortbildung der Auszubildenden verweist § 1 auf die Dienstvereinbarung zur Fortentwicklung der Berufsausbildung."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/142668-dv-fortbildung/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "§ 1 und Fußnote 1: Beschäftigte des BMAS bis einschließlich Abteilungsleitung, auch aus anderen Behörden ins Haus abgeordnete Beschäftigte. Ausgenommen sind Praktikantinnen und Praktikanten sowie Rechtsreferendarinnen und Rechtsreferendare. Für die Fortbildung der Auszubildenden verweist § 1 auf die Dienstvereinbarung zur Fortentwicklung der Berufsausbildung."
+              }
+            ]
           }
         ]
       },
