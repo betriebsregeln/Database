@@ -2,6 +2,2867 @@
   "schema_version": 1,
   "vorschlaege": [
     {
+      "id": "geltungsbereich-r1394-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1394",
+      "titel": "Fachliche Weisungen zu § 23 SGB II – Besonderheiten beim Bürgergeld für nicht erwerbsfähige Leistungsberechtigte",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba034220.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1394/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba034220.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1395-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1395",
+      "titel": "Fachliche Weisungen zu § 24 SGB II – Abweichende Erbringung von Leistungen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba035755.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1395/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba035755.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1396-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1396",
+      "titel": "Fachliche Weisungen zu § 26 SGB II – Zuschüsse zu Beiträgen zur Krankenversicherung und Pflegeversicherung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-26_ba030170.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1396/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-26_ba030170.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1397-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1397",
+      "titel": "Fachliche Weisungen zu § 27 SGB II – Leistungen für Auszubildende",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba023665.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1397/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba023665.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel zu § 27 SGB II. Die BA veröffentlichte am 07.08.2026 zusätzlich Weisung 202608003 zur Änderung der Fachlichen Weisungen zu § 27; ob die hier gespeicherte PDF diese Änderung enthält, wurde nicht geprüft. Vorschlag nur bs158."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel zu § 27 SGB II. Die BA veröffentlichte am 07.08.2026 zusätzlich Weisung 202608003 zur Änderung der Fachlichen Weisungen zu § 27; ob die hier gespeicherte PDF diese Änderung enthält, wurde nicht geprüft. Vorschlag nur bs158."
+    },
+    {
+      "id": "geltungsbereich-r1398-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1398",
+      "titel": "Fachliche Weisungen zu §§ 31, 31a, 31b SGB II ab 01.07.2026 – Leistungsminderung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-31-31a-31b_ba057702.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1398/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-31-31a-31b_ba057702.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1399-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1399",
+      "titel": "Fachliche Weisungen zu §§ 31, 31a,31b SGB II bis 30.06.2026 – Leistungsminderungen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-31-31b_ba034000.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1399/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-31-31b_ba034000.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Historische Fassung bis 30.06.2026; die BA listet r1398 als Folgefassung ab 01.07.2026. Vorschlag bs158 bezieht sich auf den Datensatz zur früheren BA-Weisung und behauptet keine heutige Geltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Historische Fassung bis 30.06.2026; die BA listet r1398 als Folgefassung ab 01.07.2026. Vorschlag bs158 bezieht sich auf den Datensatz zur früheren BA-Weisung und behauptet keine heutige Geltung."
+    },
+    {
+      "id": "geltungsbereich-r1401-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1401",
+      "titel": "Fachliche Weisungen zu § 32 SGB II ab 01.07.2026 – Meldeversäumnisse",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-32-sgb-ii-ab-juli-2026_ba057692.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1401/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-32-sgb-ii-ab-juli-2026_ba057692.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1402-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1402",
+      "titel": "Fachliche Weisungen zu § 32 SGB II bis 30.06.2026 – Meldeversäumnisse",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-32_ba023755.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1402/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-32_ba023755.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Historische Fassung bis 30.06.2026; die BA listet r1401 als Folgefassung ab 01.07.2026. Vorschlag bs158 bezieht sich auf den Datensatz zur früheren BA-Weisung und behauptet keine heutige Geltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Historische Fassung bis 30.06.2026; die BA listet r1401 als Folgefassung ab 01.07.2026. Vorschlag bs158 bezieht sich auf den Datensatz zur früheren BA-Weisung und behauptet keine heutige Geltung."
+    },
+    {
+      "id": "geltungsbereich-r1403-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1403",
+      "titel": "Fachliche Weisungen zu § 33 SGB II – Übergang von Unterhaltsansprüchen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-33_ba032845.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1403/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-33_ba032845.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1404-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1404",
+      "titel": "Fachliche Weisungen zu § 33 Abs. 1 und 5 in Verbindung mit §§ 115, 116 SGB X – Übergang von sonstigen Ansprüchen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba034895.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1404/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba034895.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1405-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1405",
+      "titel": "Fachliche Weisungen zu § 34 SGB II – Ersatzansprüche bei sozialwidrigem Verhalten",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-34_ba035620.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1405/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-34_ba035620.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1406-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1406",
+      "titel": "Fachliche Weisungen zu § 34a SGB II – Ersatzansprüche für rechtswidrig erhaltene Leistungen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-34a_ba023685.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1406/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-34a_ba023685.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1407-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1407",
+      "titel": "Fachliche Weisungen zu § 34b SGB II – Erstattungsanspruch bei Doppelleistungen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba023220.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1407/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba023220.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1408-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1408",
+      "titel": "Fachliche Weisungen zu § 36 SGB II – Örtliche Zuständigkeit",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba026685.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1408/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba026685.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1409-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1409",
+      "titel": "Fachliche Weisungen zu § 37 SGB II – Antragserfordernis",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-37_ba031405.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1409/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-37_ba031405.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1410-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1410",
+      "titel": "Fachliche Weisungen zu § 38 SGB II – Vertretung der Bedarfsgemeinschaft",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-38_ba023390.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1410/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-38_ba023390.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1411-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1411",
+      "titel": "Anwendung der Bagatellgrenze nach § 40 Absatz 1 und § 41a Absatz 6 sowie der Verfahrensvorschriften nach § 40 Absätze 9 (Minderjährigenhaftung) und 10 (Ratenzahlung)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/anwendung-der-bagatellgrenze-nach-paragraf-40-absatz-1-und-paragraf-41a-absatz-6_ba042634.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1411/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/anwendung-der-bagatellgrenze-nach-paragraf-40-absatz-1-und-paragraf-41a-absatz-6_ba042634.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1412-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1412",
+      "titel": "Fachliche Weisungen zu § 41 SGB II – Berechnung der Leistungen und Bewilligungszeitraum",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-41_ba023465.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1412/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-41_ba023465.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1413-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1413",
+      "titel": "Fachliche Weisungen zu § 41a SGB II – Vorläufige Entscheidung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-41a_ba021970.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1413/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-41a_ba021970.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1414-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1414",
+      "titel": "Fachliche Weisungen zu § 42 SGB II – Fälligkeit, Auszahlung und Unpfändbarkeit der Leistungen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba036800.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1414/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba036800.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel zu § 42 SGB II. Die BA veröffentlichte am 23.11.2026 zusätzlich Weisung 202611011 zur Änderung der Fachlichen Weisungen zu § 42; ob die hier gespeicherte PDF diese Änderung enthält, wurde nicht geprüft. Vorschlag nur bs158."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:35 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel zu § 42 SGB II. Die BA veröffentlichte am 23.11.2026 zusätzlich Weisung 202611011 zur Änderung der Fachlichen Weisungen zu § 42; ob die hier gespeicherte PDF diese Änderung enthält, wurde nicht geprüft. Vorschlag nur bs158."
+    },
+    {
+      "id": "geltungsbereich-r1371-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1371",
+      "titel": "Fachliche Weisungen zu § 12 SGB II – Zu berücksichtigendes Vermögen (ab 01.07.2026)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-zu-par-12-sgb2-beruecksichtigung-von-vermoegen_ba058027.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1371/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-zu-par-12-sgb2-beruecksichtigung-von-vermoegen_ba058027.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1372-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1372",
+      "titel": "Fachliche Weisungen zu § 12a SGB II – Vorrangige Leistungen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba029240.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1372/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029240.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1373-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1373",
+      "titel": "Fachliche Weisungen zu §§ 15, 15a SGB II – Potenzialanalyse, Kooperationsplan und Verpflichtung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisungen-zu-pp-15-15a-sgb2_ba057749.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1373/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisungen-zu-pp-15-15a-sgb2_ba057749.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1375-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1375",
+      "titel": "Fachliche Weisungen zum Vermittlungsbudget nach § 16 Absatz 1 SGB II i. V. m. § 44 SGB III – Vermittlungsbudget (VB)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/vermittlungsbudget_ba056012.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1375/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/vermittlungsbudget_ba056012.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1376-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1376",
+      "titel": "Fachliche Weisungen nach § 16 Abs. 1 SGB II in Verbindung mit §§ 81 ff. SGB III – Förderung der beruflichen Weiterbildung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba031610.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1376/dokument.md",
+        "https://www.arbeitsagentur.de/datei/weisung-202512002_ba055346.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen-2025"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba031610.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Historische Zuordnung zur BA als erlassender Stelle. Die BA hob die Fachlichen Weisungen zur FbW im SGB II mit Weisung 202512002 zum 01.12.2025 auf; laut Aufhebungshinweis sind sie nicht mehr anzuwenden. Der Vorschlag behauptet keine heutige Geltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Historische Zuordnung zur BA als erlassender Stelle. Die BA hob die Fachlichen Weisungen zur FbW im SGB II mit Weisung 202512002 zum 01.12.2025 auf; laut Aufhebungshinweis sind sie nicht mehr anzuwenden. Der Vorschlag behauptet keine heutige Geltung."
+    },
+    {
+      "id": "geltungsbereich-r1379-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1379",
+      "titel": "Fachliche Weisungen zu § 16 SGB II – Leistungen zur Eingliederung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgbii-16-ivm-81ff-sgbiii_ba033990.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1379/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgbii-16-ivm-81ff-sgbiii_ba033990.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1380-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1380",
+      "titel": "Maßnahmen bei einem Träger (MAT) – Fachliche Weisungen Maßnahmen zur Aktivierung und beruflichen Eingliederung bei einem Träger (MAT) nach § 16 Absatz 1 SGB II in Verbindung mit § 45 Absatz 1",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16-mat_ba035035.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1380/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16-mat_ba035035.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1381-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1381",
+      "titel": "Fachliche Weisungen zu § 16b SGB II – Einstiegsgeld",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16b_ba034550.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1381/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16b_ba034550.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1382-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1382",
+      "titel": "Fachliche Weisungen zu § 16c SGB II – Leistungen zur Eingliederung von Selbstständigen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-16c-sgb-2_ba057902.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1382/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-16c-sgb-2_ba057902.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt die Fachliche Weisung zu § 16c SGB II; bs158 ist als BA-Trägerin der begrenzte Vorschlag. Am 11.12.2026 veröffentlichte die BA zusätzlich Weisung 202612006 zu De-minimis-Beihilfen bei § 16c; ob die gespeicherte Fassung dadurch weiter geändert wurde, ist nicht geprüft."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt die Fachliche Weisung zu § 16c SGB II; bs158 ist als BA-Trägerin der begrenzte Vorschlag. Am 11.12.2026 veröffentlichte die BA zusätzlich Weisung 202612006 zu De-minimis-Beihilfen bei § 16c; ob die gespeicherte Fassung dadurch weiter geändert wurde, ist nicht geprüft."
+    },
+    {
+      "id": "geltungsbereich-r1383-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1383",
+      "titel": "Fachliche Weisungen zu § 16d SGB II – Arbeitsgelegenheiten (AGH)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba034765.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1383/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba034765.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1384-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1384",
+      "titel": "Fachliche Weisungen § 16e SGB II – Eingliederung von Langzeitleistungsbeziehenden (EVL)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16e-sgb-ii_ba056978.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1384/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16e-sgb-ii_ba056978.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1385-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1385",
+      "titel": "Fachliche Weisungen zu § 16f SGB II – Freie Förderung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/verfahrensregelungen-p16f-sgb_ba034540.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1385/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/verfahrensregelungen-p16f-sgb_ba034540.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1386-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1386",
+      "titel": "Fachliche Weisungen zu § 16h SGB II – Förderung schwer zu erreichender junger Menschen (FseJ)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16h_ba059944.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1386/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16h_ba059944.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1387-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1387",
+      "titel": "Fachliche Weisungen § 16i SGB II – Teilhabe am Arbeitsmarkt (TaAM)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16i-sgb-ii_ba056973.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1387/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16i-sgb-ii_ba056973.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1388-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1388",
+      "titel": "Fachliche Weisungen zu § 16j SGB II – Bürgergeldbonus",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-16j-sgb-ii-buergergeldbonus_ba044346.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1388/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-16j-sgb-ii-buergergeldbonus_ba044346.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1389-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1389",
+      "titel": "Fachliche Weisungen zu § 16k SGB II – Ganzheitliche Betreuung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-zu-p-16k-sgb-ii_ba044156.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1389/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-zu-p-16k-sgb-ii_ba044156.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1390-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1390",
+      "titel": "Fachliche Weisungen zu § 18a SGB II – Zusammenarbeit mit den für die Arbeitsförderung zuständigen Stellen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-18a_ba023610.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1390/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-18a_ba023610.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1391-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1391",
+      "titel": "Fachliche Weisungen zu § 19 SGB II – Bürgergeld und Leistungen für Bildung und Teilhabe",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-19_ba034420.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1391/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-19_ba034420.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1392-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1392",
+      "titel": "Fachliche Weisungen zu § 20 SGB II – Regelbedarf zur Sicherung des Lebensunterhalts",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-20_ba034455.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1392/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-20_ba034455.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1393-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1393",
+      "titel": "Fachliche Weisungen zu § 21 SGB II – Mehrbedarfe",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba034415.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1393/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba034415.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1351-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1351",
+      "titel": "Beratung – Fachliche Weisung § 14 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-14_ba023945.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1351/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-14_ba023945.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1352-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1352",
+      "titel": "Antragstellung – Fachliche Weisung § 16 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-16_ba023635.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1352/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-16_ba023635.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1353-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1353",
+      "titel": "Handlungsfähigkeit – Fachliche Weisung § 36 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-36_ba023330.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1353/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-36_ba023330.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1354-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1354",
+      "titel": "Vorschüsse – Fachliche Weisung § 42 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-42_ba023435.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1354/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-42_ba023435.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1355-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1355",
+      "titel": "Verzicht – Fachliche Weisung § 46 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-46_ba023370.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1355/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-46_ba023370.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1356-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1356",
+      "titel": "Auszahlung bei Verletzung der Unterhaltspflicht – Fachliche Weisung § 48 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-48_ba023580.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1356/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-48_ba023580.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1357-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1357",
+      "titel": "Auszahlung bei Unterbringung – Fachliche Weisung § 49 SGBI",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-49_ba023485.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1357/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-49_ba023485.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1358-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1358",
+      "titel": "Aufrechnung – Fachliche Weisung § 51 SGB I",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-51_ba023555.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1358/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-51_ba023555.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1359-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1359",
+      "titel": "Verrechnung – Fachliche Weisung § 52 SGBI",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-52_ba023375.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1359/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-52_ba023375.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1360-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1360",
+      "titel": "Übertragung und Verpfändung – Fachliche Weisung § 53 SGBI",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-53_ba023360.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1360/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-53_ba023360.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1361-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1361",
+      "titel": "Pfändung – Fachliche Weisung § 54 SGBI",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-54_ba034295.pdf",
+        "https://www.arbeitsagentur.de/veroeffentlichungen/gesetze-und-weisungen",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1361/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-i-54_ba034295.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel ausdrücklich als Fachliche Weisung und verlinkt auf das PDF der BA-Zentrale. Vorschlag nur für die Bundesagentur für Arbeit (bs158); andere SGB-I-Leistungsträger werden aus der BA-Veröffentlichung nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1362-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1362",
+      "titel": "Fachliche Weisungen zu § 5 SGB II – Verhältnis zu anderen Leistungen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-5_ba033985.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1362/dokument.md",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-5_ba033985.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1363-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1363",
+      "titel": "Fachliche Weisungen zu § 6 SGB II – Träger der Grundsicherung für Arbeitsuchende - Außendienst (Stand 01.07.2026)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba029350.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1363/dokument.md",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029350.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1364-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1364",
+      "titel": "Fachliche Weisungen zu § 7 SGB II – Leistungsberechtigte",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba035645.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1364/dokument.md",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba035645.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1365-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1365",
+      "titel": "Fachliche Weisungen zu § 7b SGB II – Erreichbarkeit",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-erreichbarkeit-37-sgbiii_ba045689.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1365/dokument.md",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-erreichbarkeit-37-sgbiii_ba045689.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1366-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1366",
+      "titel": "Fachliche Weisungen zu § 8 SGB II – Erwerbsfähigkeit (Stand 18.09.2026)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba035535.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1366/dokument.md",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba035535.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1367-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1367",
+      "titel": "Fachliche Weisungen zu § 9 SGB II – Hilfebedürftigkeit",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba033590.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1367/dokument.md",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba033590.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1368-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1368",
+      "titel": "Fachliche Weisungen zu § 10 SGB II – Zumutbarkeit",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-10_ba032565.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1368/dokument.md",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-10_ba032565.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1369-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1369",
+      "titel": "Fachliche Weisungen zu § 11 - 11b SGB II – Zu berücksichtigendes Einkommen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-p11-11b-sgb-ii-stand-01072023_ba044381.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1369/dokument.md",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-p11-11b-sgb-ii-stand-01072023_ba044381.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1370-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1370",
+      "titel": "Fachliche Weisungen zu § 12 SGB II – Zu berücksichtigendes Vermögen (bis 30.06.2026)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba023900.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1370/dokument.md",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba023900.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet. Die gespeicherte Fassung gilt laut Titel nur bis 30.06.2026; keine Aussage zur heutigen Geltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:26 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den SGB-II-Fachlichen Weisungen; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Aus der Veröffentlichung allein werden keine einzelnen gemeinsamen Einrichtungen oder zugelassenen kommunalen Träger abgeleitet. Die gespeicherte Fassung gilt laut Titel nur bis 30.06.2026; keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "geltungsbereich-r957-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r957",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein über die Grundsätze für Zusammenarbeit und Führung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r957/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK vom 26.03.2026 nennt den genauen Titel als im eigenen Haus geltende Vereinbarung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK vom 26.03.2026 nennt den genauen Titel als im eigenen Haus geltende Vereinbarung."
+    },
+    {
+      "id": "geltungsbereich-r958-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r958",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein zur Rückmeldung für Führungskräfte",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r958/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK vom 26.03.2026 nennt den genauen Titel als im eigenen Haus geltende Vereinbarung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK vom 26.03.2026 nennt den genauen Titel als im eigenen Haus geltende Vereinbarung."
+    },
+    {
+      "id": "geltungsbereich-r960-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r960",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein über das IT-Verfahren IT-Service-Management-System (ITSM-SH)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r960/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK nennt den genauen Titel für das eigene Haus; die Vereinbarung knüpft die weitere Reichweite an die Nutzung von ITSM-SH."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK nennt den genauen Titel für das eigene Haus; die Vereinbarung knüpft die weitere Reichweite an die Nutzung von ITSM-SH."
+    },
+    {
+      "id": "geltungsbereich-r961-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r961",
+      "titel": "Vereinbarung nach § 59 MBG SH über den Einsatz einer Software zur Unterstützung des Lizenzmanagements",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r961/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt den genauen Titel für das eigene Haus auf; daraus wird keine Geltung an weiteren Dienststellen abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt den genauen Titel für das eigene Haus auf; daraus wird keine Geltung an weiteren Dienststellen abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1041-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1041",
+      "titel": "Vereinbarung zur Integration schwerbehinderter Menschen im FM (Integrationsvereinbarung) vom 24. April 2003",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-finanzen-baden-wuerttemberg/",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1041/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs6161",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-finanzen-baden-wuerttemberg/",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des Ministeriums vom 17.02.2026 führt genau diese Integrationsvereinbarung als bestehende Regel des Hauses auf."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs6161. Die Antwort des Ministeriums vom 17.02.2026 führt genau diese Integrationsvereinbarung als bestehende Regel des Hauses auf."
+    },
+    {
+      "id": "geltungsbereich-r1289-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1289",
+      "titel": "Vorgehensweise bei vermuteter Suchtmittelgefährdung oder Suchtmittelabhängigkeit",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1289/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs1218",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "§ 1 des veröffentlichten Originals beschränkt die Vereinbarung auf Beschäftigte des damaligen MKULNV NRW. Das belegt die historische Zuordnung zum Ministerium (bs1218), nicht die heutige Geltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs1218. § 1 des veröffentlichten Originals beschränkt die Vereinbarung auf Beschäftigte des damaligen MKULNV NRW. Das belegt die historische Zuordnung zum Ministerium (bs1218), nicht die heutige Geltung."
+    },
+    {
+      "id": "geltungsbereich-r1320-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1320",
+      "titel": "Projektbegleitende Dienstvereinbarung zur Personalanpassung (DV P)",
+      "fundstellen": [
+        "https://fakultaetspersonalrat.charite.de/infos_fuer_beschaeftigte/dienstvereinbarungen",
+        "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2007DVPersonalanpassung.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1320/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs1982",
+            "fundstelle": "https://fakultaetspersonalrat.charite.de/infos_fuer_beschaeftigte/dienstvereinbarungen",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Charité führt die projektbegleitende DV vom 15.05.2006 als durch die DV Personalanpassung vom 02.02.2007 abgelöst; belegt ist die historische Geltungsstelle, keine heutige Geltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs1982. Die Charité führt die projektbegleitende DV vom 15.05.2006 als durch die DV Personalanpassung vom 02.02.2007 abgelöst; belegt ist die historische Geltungsstelle, keine heutige Geltung."
+    },
+    {
+      "id": "geltungsbereich-r1331-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1331",
+      "titel": "Vereinbarung über moderne Büro- und Raumkonzepte in der Landesverwaltung Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1331/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK nennt den genauen Titel für das eigene Haus; die Ausnahmen im Original bleiben unberührt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK nennt den genauen Titel für das eigene Haus; die Ausnahmen im Original bleiben unberührt."
+    },
+    {
+      "id": "geltungsbereich-r1332-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1332",
+      "titel": "Vereinbarung über Teilzeitbeschäftigung in Form eines Sabbatjahres in der schleswig-holsteinischen Landesverwaltung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1332/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt den Sabbatjahr-Titel ausdrücklich als für das eigene Haus geltend auf."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt den Sabbatjahr-Titel ausdrücklich als für das eigene Haus geltend auf."
+    },
+    {
+      "id": "geltungsbereich-r1333-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1333",
+      "titel": "Vereinbarung nach § 59 MBG SH über die Einführung und den Einsatz der elektronischen Akte (E-Akte)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1333/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt den E-Akte-Titel für das eigene Haus auf; die technischen Teilnahmevoraussetzungen des Originals bleiben maßgeblich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt den E-Akte-Titel für das eigene Haus auf; die technischen Teilnahmevoraussetzungen des Originals bleiben maßgeblich."
+    },
+    {
+      "id": "geltungsbereich-r1334-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1334",
+      "titel": "Vereinbarung nach § 59 MBG SH zur Einführung eines Betrieblichen Gesundheitsmanagements in der schleswig-holsteinischen Landesverwaltung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1334/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Vereinbarung zum Betrieblichen Gesundheitsmanagement für das eigene Haus auf; daraus folgt keine Zuordnung zu Hochschulen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Vereinbarung zum Betrieblichen Gesundheitsmanagement für das eigene Haus auf; daraus folgt keine Zuordnung zu Hochschulen."
+    },
+    {
+      "id": "geltungsbereich-r1335-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1335",
+      "titel": "Vereinbarung nach § 59 MBG SH zur Überführung von papierbasierten in elektronische Personalakten durch Digitalisierung (DigiPA)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1335/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die DigiPA-Vereinbarung für das eigene Haus auf; keine pauschale Zuordnung an weitere Stellen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die DigiPA-Vereinbarung für das eigene Haus auf; keine pauschale Zuordnung an weitere Stellen."
+    },
+    {
+      "id": "geltungsbereich-r1336-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1336",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein über Rechtsschutz in Straf- und Zivilsachen für Beschäftigte des Landes Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1336/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Rechtsschutzvereinbarung für das eigene Haus auf; die Empfehlung zur Anwendung bei anderen Körperschaften wird nicht übernommen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Rechtsschutzvereinbarung für das eigene Haus auf; die Empfehlung zur Anwendung bei anderen Körperschaften wird nicht übernommen."
+    },
+    {
+      "id": "geltungsbereich-r1337-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1337",
+      "titel": "Vereinbarung über das IT-Verfahren PERMIS-V-neu nach § 59 MBG Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1337/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK nennt PERMIS-V-neu für das eigene Haus; weitere Reichweite richtet sich nach der Nutzung des Verfahrens."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK nennt PERMIS-V-neu für das eigene Haus; weitere Reichweite richtet sich nach der Nutzung des Verfahrens."
+    },
+    {
+      "id": "geltungsbereich-r1338-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1338",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein: Richtlinie zur Nutzung von Internet und E-Mail",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1338/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Internet-/E-Mail-Vereinbarung für das eigene Haus auf; Ausnahmen im Original bleiben unberührt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Internet-/E-Mail-Vereinbarung für das eigene Haus auf; Ausnahmen im Original bleiben unberührt."
+    },
+    {
+      "id": "geltungsbereich-r1339-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1339",
+      "titel": "Richtlinien zur Förderung der Mobilität der Mitarbeiterinnen und Mitarbeiter in der Landesverwaltung (Mobilitäts-RL)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1339/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Mobilitäts-Richtlinie als für das eigene Haus geltend auf."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Mobilitäts-Richtlinie als für das eigene Haus geltend auf."
+    },
+    {
+      "id": "geltungsbereich-r1340-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1340",
+      "titel": "Vereinbarung über die Grundsätze der variablen Arbeitszeit nach § 59 MBG Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1340/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK nennt den Titel für das eigene Haus; die Beschränkung auf Landesbehörden in Kiel ist berücksichtigt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK nennt den Titel für das eigene Haus; die Beschränkung auf Landesbehörden in Kiel ist berücksichtigt."
+    },
+    {
+      "id": "geltungsbereich-r1341-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1341",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein über Rahmenbedingungen für flexible Arbeitsformen in der Landesverwaltung Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1341/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Rahmenvereinbarung für das eigene Haus auf; örtliche Umsetzung und Reichweite folgen dem Original."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Rahmenvereinbarung für das eigene Haus auf; örtliche Umsetzung und Reichweite folgen dem Original."
+    },
+    {
+      "id": "geltungsbereich-r1342-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1342",
+      "titel": "Vereinbarung über die Beurteilung der Beschäftigten des Landes Schleswig-Holstein (Beurteilungsrichtlinien – BURL) nach § 59 MBG Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1342/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Beurteilungsrichtlinien für das eigene Haus auf; die im Original genannten Ausnahmen bleiben bestehen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Beurteilungsrichtlinien für das eigene Haus auf; die im Original genannten Ausnahmen bleiben bestehen."
+    },
+    {
+      "id": "geltungsbereich-r1343-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1343",
+      "titel": "Dienstvereinbarung über die Mitbestimmung bei Abordnungen aus dem Bereich der Schulen in den Bereich der Verwaltung und der Hochschulen",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1343/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Vereinbarung zur Mitbestimmung bei Abordnungen von Schulen in Verwaltung/Hochschulen für das eigene Haus auf."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Vereinbarung zur Mitbestimmung bei Abordnungen von Schulen in Verwaltung/Hochschulen für das eigene Haus auf."
+    },
+    {
+      "id": "geltungsbereich-r891-20261213",
+      "art": "regel",
+      "dokument_id": "r891",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Informationssicherheitsrichtlinie „Verantwortungsvoller Einsatz von Künstlicher Intelligenz (KI)“ (KI-Richtlinie MS)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r891/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r892-20261213",
+      "art": "regel",
+      "dokument_id": "r892",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Informationssicherheitsrichtlinie \"Richtlinie zur Nutzung von Video- und Konferenzsystemen\"",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r892/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r893-20261213",
+      "art": "regel",
+      "dokument_id": "r893",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Informationssicherheitsrichtlinie „Nutzung von Hard- und Software“",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r893/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r894-20261213",
+      "art": "regel",
+      "dokument_id": "r894",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Dienstanweisung Internet",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r894/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r895-20261213",
+      "art": "regel",
+      "dokument_id": "r895",
+      "titel": "Organisationsverfügung zur Umsetzung der Datenschutz-Grundverordnung (DSGVO)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r895/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r896-20261213",
+      "art": "regel",
+      "dokument_id": "r896",
+      "titel": "Organisationsverfügung Einhaltung der Mitteilungsverordnung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r896/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r897-20261213",
+      "art": "regel",
+      "dokument_id": "r897",
+      "titel": "Organisationsverfügung zu ressortspezifischen Zeichnungsregelungen gem. §§ 32 bis 35 in Abschnitt 5 der Gemeinsamen Geschäftsordnung der Ministerien - Allgemeiner Teil - (GGO LSA I)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r897/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r898-20261213",
+      "art": "regel",
+      "dokument_id": "r898",
+      "titel": "Organisationsverfügung zur Durchführung von Vergaben im Sinne von § 55 LHO im MS",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r898/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r942-20261213",
+      "art": "regel",
+      "dokument_id": "r942",
+      "titel": "Rahmen-Dienstvereinbarung über ein betriebliches Eingliederungsmanagement für den Geschäftsbereich des Ministeriums für Wissenschaft und Wirtschaft",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+        "https://www.personalrat.uni-halle.de/dienstvereinbarungen/",
+        "https://wcms.itz.uni-halle.de/download.php?down=41150&elem=2934786",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r942/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4717",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Wirtschaftsministerium Sachsen-Anhalt führt diese Rahmen-Dienstvereinbarung in seiner Antwort vom 03.12.2026 als im eigenen Haus geltend auf."
+          },
+          {
+            "stellen_id": "bs4953",
+            "fundstelle": "https://www.personalrat.uni-halle.de/dienstvereinbarungen/",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Der Personalrat der Martin-Luther-Universität Halle-Wittenberg führt das verlinkte Original unter den dort geltenden HPR-Vereinbarungen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4717, bs4953 (Wirtschaftsministerium Sachsen-Anhalt und Martin-Luther-Universität Halle-Wittenberg). Die Antwort des Wirtschaftsministeriums vom 03.12.2026 führt genau diese Rahmen-Dienstvereinbarung unter den im Ministerium geltenden Vereinbarungen auf. Die Universität führt das zugehörige PDF in ihrer Liste der auch für die MLU geltenden HPR-Vereinbarungen."
+    },
+    {
+      "id": "geltungsbereich-r946-20261213",
+      "art": "regel",
+      "dokument_id": "r946",
+      "titel": "Vereinbarung nach § 59 MBG SH über die weitere Einführung und den Einsatz der ressortübergreifenden digitalen Personalmanagementverfahren KoPers (Produktivvereinbarung)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://verkuendungsportal.schleswig-holstein.de/home/amtsblatt/ab_veroeffentlichungen/2025/01_2025/2025-29.pdf?__blob=publicationFile#page=1",
+        "https://recht.nulegal.eu/verwaltungsvorschriften/vereinbarung-nach-59-mbg-sh-ueber-die-weitere-einfuehrung-2024",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r946/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Nr. 2 der Produktivvereinbarung beschreibt den Einsatzbereich. Die direkte Zuordnung stützt sich auf die namentliche Bestätigung des Ministeriums."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Nr. 2 der Produktivvereinbarung beschreibt den Einsatzbereich. Die direkte Zuordnung stützt sich auf die namentliche Bestätigung des Ministeriums."
+    },
+    {
+      "id": "geltungsbereich-r947-20261213",
+      "art": "regel",
+      "dokument_id": "r947",
+      "titel": "Vereinbarung zur Übernahme des Tarifvertrages vom 25. Januar 1990 über die Arbeitsbedingungen von Arbeitnehmern auf Arbeitsplätzen mit Geräten der Informations- und Kommunikationstechnik",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/01_Informations_und_Kommunikationstechnik_UEbernahme_TV.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r947/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Stelle führt die §-59-Übernahmevereinbarung auf. Die im zugrunde liegenden Tariftext beschriebenen Voraussetzungen für die Beschäftigtengruppen sind weiterhin zu beachten."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Stelle führt die §-59-Übernahmevereinbarung auf. Die im zugrunde liegenden Tariftext beschriebenen Voraussetzungen für die Beschäftigtengruppen sind weiterhin zu beachten."
+    },
+    {
+      "id": "geltungsbereich-r948-20261213",
+      "art": "regel",
+      "dokument_id": "r948",
+      "titel": "Vereinbarung vom 12. Juli 1995: Richtlinien für die Nutzung privater Datenverarbeitungsanlagen (DVA) zu dienstlichen Zwecken außerhalb der Diensträume",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://recht.nulegal.eu/verwaltungsvorschriften/vereinbarung-nach-59-mitbestimmungsgesetz-mbg-vom-12-juli-1995",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r948/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Zuordnung betrifft die auf S. 513 des Amtsblatts 1995 veröffentlichte Vereinbarung, die das Ministerium unter genauer Fundstelle nennt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Zuordnung betrifft die auf S. 513 des Amtsblatts 1995 veröffentlichte Vereinbarung, die das Ministerium unter genauer Fundstelle nennt."
+    },
+    {
+      "id": "geltungsbereich-r949-20261213",
+      "art": "regel",
+      "dokument_id": "r949",
+      "titel": "Vereinbarung über die Gemeinsame Geschäftsordnung für die Staatskanzlei und die Ministerien des Landes Schleswig-Holstein (GGO)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://recht.nulegal.eu/verwaltungsvorschriften/ggo-2021-sh",
+        "https://verkuendungsportal.schleswig-holstein.de/mm/ab_jahrgang_2022/II_Amtsblatt_2022.pdf#page=2",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r949/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die GGO nennt die Staatskanzlei und Ministerien. Die zwei vorgeschlagenen Stellen bilden diesen weiteren Geltungsbereich nur teilweise ab."
+          },
+          {
+            "stellen_id": "bs4420",
+            "fundstelle": "https://recht.nulegal.eu/verwaltungsvorschriften/ggo-2021-sh",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Nr. 2.1 der GGO benennt die Staatskanzlei und die Ministerien als unmittelbaren Geltungsbereich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876, bs4420 (Schleswig-holsteinisches Bildungsministerium und Staatskanzlei). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die GGO nennt die Staatskanzlei und Ministerien. Die zwei vorgeschlagenen Stellen bilden diesen weiteren Geltungsbereich nur teilweise ab."
+    },
+    {
+      "id": "geltungsbereich-r950-20261213",
+      "art": "regel",
+      "dokument_id": "r950",
+      "titel": "Vereinbarung über die Regelung des Einsatzes eines ressortübergreifenden Intranets in den obersten Landesbehörden Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://recht.nulegal.eu/verwaltungsvorschriften/intranet-in-der-landesregierung-1998",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r950/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Der veröffentlichte Text erfasst oberste Landesbehörden und bei erteiltem Einvernehmen Landtagsverwaltung und Landesrechnungshof. Die vorgeschlagenen Stellen sind einzeln belegt."
+          },
+          {
+            "stellen_id": "bs4469",
+            "fundstelle": "https://recht.nulegal.eu/verwaltungsvorschriften/intranet-in-der-landesregierung-1998",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Bekanntmachung vom 01.07.1998: Der Präsident des Schleswig-Holsteinischen Landtages erteilte das Einvernehmen zur Geltung im eigenen Haus."
+          },
+          {
+            "stellen_id": "bs4459",
+            "fundstelle": "https://recht.nulegal.eu/verwaltungsvorschriften/intranet-in-der-landesregierung-1998",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Bekanntmachung vom 01.07.1998: Der Landesrechnungshof erteilte das Einvernehmen zur Geltung im eigenen Haus."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876, bs4469, bs4459 (Schleswig-holsteinisches Bildungsministerium, Landtagsverwaltung und Landesrechnungshof). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Der veröffentlichte Text erfasst oberste Landesbehörden und bei erteiltem Einvernehmen Landtagsverwaltung und Landesrechnungshof. Die vorgeschlagenen Stellen sind einzeln belegt."
+    },
+    {
+      "id": "geltungsbereich-r951-20261213",
+      "art": "regel",
+      "dokument_id": "r951",
+      "titel": "Vereinbarung über die Unterstützung und Absicherung der Teilnahme an der Modernisierung der Landesverwaltung (Modernisierungsvereinbarung und Beteiligung der Gewerkschaften)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/11._Modernisierungsvereinbarung.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r951/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die textliche Regelung erfasst Landesbeschäftigte und bei Übernahme auch Beschäftigte bestimmter Körperschaften, Anstalten und Stiftungen. Die vorgeschlagene Zuordnung betrifft nur die direkt bestätigte Stelle."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die textliche Regelung erfasst Landesbeschäftigte und bei Übernahme auch Beschäftigte bestimmter Körperschaften, Anstalten und Stiftungen. Die vorgeschlagene Zuordnung betrifft nur die direkt bestätigte Stelle."
+    },
+    {
+      "id": "geltungsbereich-r952-20261213",
+      "art": "regel",
+      "dokument_id": "r952",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein zum Anforderungsprofil für Führungskräfte",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/20._Personalentwicklungskonzept_alle_end.pdf#page=41",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r952/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die eigenständige Vereinbarung zum Anforderungsprofil, Amtsblatt 1998 S. 1053."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die eigenständige Vereinbarung zum Anforderungsprofil, Amtsblatt 1998 S. 1053."
+    },
+    {
+      "id": "geltungsbereich-r953-20261213",
+      "art": "regel",
+      "dokument_id": "r953",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein zum Mitarbeiter- und Vorgesetztengespräch",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/20._Personalentwicklungskonzept_alle_end.pdf#page=23",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r953/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die eigenständige Vereinbarung, Amtsblatt 1998 S. 1042, mit ihrer Änderung von 1999."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die eigenständige Vereinbarung, Amtsblatt 1998 S. 1042, mit ihrer Änderung von 1999."
+    },
+    {
+      "id": "geltungsbereich-r954-20261213",
+      "art": "regel",
+      "dokument_id": "r954",
+      "titel": "Vereinbarung zur Umsetzung der Grundsätze für Zusammenarbeit und Führung, des Mitarbeiter- und Vorgesetztengesprächs, des Anforderungsprofils für Führungskräfte und der Rückmeldung für Führungskräfte",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/20._Personalentwicklungskonzept_alle_end.pdf#page=57",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r954/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die Umsetzungsvereinbarung, Amtsblatt 1998 S. 1063, mit ihrer Änderung von 1999. Sie ist von den einzelnen Instrumenten zu unterscheiden."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die Umsetzungsvereinbarung, Amtsblatt 1998 S. 1063, mit ihrer Änderung von 1999. Sie ist von den einzelnen Instrumenten zu unterscheiden."
+    },
+    {
+      "id": "geltungsbereich-r955-20261213",
+      "art": "regel",
+      "dokument_id": "r955",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein: Fortbildungskonzept für eine moderne Landesverwaltung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://recht.nulegal.eu/verwaltungsvorschriften/vereinbarung-nach-59-mitbestimmungsgesetz-schleswig-2001-2",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r955/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die Bekanntmachung vom 10.09.2001, Amtsblatt S. 502. Der Text beschreibt einen weiteren Geltungsbereich in der Landesverwaltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die Bekanntmachung vom 10.09.2001, Amtsblatt S. 502. Der Text beschreibt einen weiteren Geltungsbereich in der Landesverwaltung."
+    },
+    {
+      "id": "geltungsbereich-r956-20261213",
+      "art": "regel",
+      "dokument_id": "r956",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein zur Personalentwicklung der Landesverwaltung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/20._Personalentwicklungskonzept_alle_end.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r956/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste identifiziert die Bekanntmachung auf Amtsblatt S. 1031 mit der eingearbeiteten Änderung von 1999. Sie führt die einzelnen Personalentwicklungsinstrumente teilweise gesondert auf."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste identifiziert die Bekanntmachung auf Amtsblatt S. 1031 mit der eingearbeiteten Änderung von 1999. Sie führt die einzelnen Personalentwicklungsinstrumente teilweise gesondert auf."
+    },
+    {
+      "id": "geltungsbereich-r881-20261213",
+      "art": "regel",
+      "dokument_id": "r881",
+      "titel": "Organisationsverfügung Verfahren bei der Übertragung von Aufgaben auf Landesbehörden und Einrichtungen des nachgeordneten Bereichs",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r881/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt nachgeordnete Behörden und Einrichtungen als Gegenstand der Aufgabenübertragung. Eine einzelne nachgeordnete Stelle wird in der Namensliste nicht identifiziert."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt nachgeordnete Behörden und Einrichtungen als Gegenstand der Aufgabenübertragung. Eine einzelne nachgeordnete Stelle wird in der Namensliste nicht identifiziert."
+    },
+    {
+      "id": "geltungsbereich-r882-20261213",
+      "art": "regel",
+      "dokument_id": "r882",
+      "titel": "Organisationsverfügung Sicherstellung der Arbeitsfähigkeit der Organisationseinheiten während der Funktionszeit",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r882/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Die einzelnen Organisationseinheiten sind in der Namensliste nicht aufgeführt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Die einzelnen Organisationseinheiten sind in der Namensliste nicht aufgeführt."
+    },
+    {
+      "id": "geltungsbereich-r883-20261213",
+      "art": "regel",
+      "dokument_id": "r883",
+      "titel": "Organisationsverfügung Einführung der elektronischen Verwaltungsarbeit im MS (EVA-MS)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r883/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt die Einführung der elektronischen Verwaltungsarbeit im MS ausdrücklich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt die Einführung der elektronischen Verwaltungsarbeit im MS ausdrücklich."
+    },
+    {
+      "id": "geltungsbereich-r884-20261213",
+      "art": "regel",
+      "dokument_id": "r884",
+      "titel": "Organisationsverfügung Verfahren bei der Erarbeitung von Gesetzen, Staatsverträgen, Rechtsverordnungen und Richtlinien",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r884/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Eine Geltung des Verfahrens für andere Ressorts ist aus der Namensliste nicht belegt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Eine Geltung des Verfahrens für andere Ressorts ist aus der Namensliste nicht belegt."
+    },
+    {
+      "id": "geltungsbereich-r885-20261213",
+      "art": "regel",
+      "dokument_id": "r885",
+      "titel": "Organisationsverfügung zur Bereitstellung von Verwaltungsleistungen im Rahmen des Onlinezugangsgesetzes (OZG) nach dem EfA-Prinzip",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r885/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Das EfA-Prinzip ist Teil der Bezeichnung. Beteiligte Behörden außerhalb des Ministeriums werden nicht genannt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Das EfA-Prinzip ist Teil der Bezeichnung. Beteiligte Behörden außerhalb des Ministeriums werden nicht genannt."
+    },
+    {
+      "id": "geltungsbereich-r886-20261213",
+      "art": "regel",
+      "dokument_id": "r886",
+      "titel": "Organisationsverfügung Identitäts- und Berechtigungsmanagement",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r886/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der genaue Geltungsbereich innerhalb des Ministeriums geht aus der Namensliste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der genaue Geltungsbereich innerhalb des Ministeriums geht aus der Namensliste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r887-20261213",
+      "art": "regel",
+      "dokument_id": "r887",
+      "titel": "Organisationsverfügung Redaktion des Internet / Extranet / Intranet des MS",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r887/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt die Internet-, Extranet- und Intranetredaktion des MS ausdrücklich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt die Internet-, Extranet- und Intranetredaktion des MS ausdrücklich."
+    },
+    {
+      "id": "geltungsbereich-r888-20261213",
+      "art": "regel",
+      "dokument_id": "r888",
+      "titel": "Organisationsverfügung Allgemeine Hinweise zur Erstellung des Geschäftsverteilungsplans",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r888/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der genaue Geltungsbereich innerhalb des Ministeriums geht aus der Namensliste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der genaue Geltungsbereich innerhalb des Ministeriums geht aus der Namensliste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r889-20261213",
+      "art": "regel",
+      "dokument_id": "r889",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Leitlinie zur Informationssicherheit im Geschäftsbereich des Ministeriums für Arbeit, Soziales, Gesundheit und Gleichstellung (ISL MS)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r889/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt den Geschäftsbereich des MS. Nachgeordnete Stellen und ein Datum des Inkrafttretens sind in der Namensliste nicht angegeben."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt den Geschäftsbereich des MS. Nachgeordnete Stellen und ein Datum des Inkrafttretens sind in der Namensliste nicht angegeben."
+    },
+    {
+      "id": "geltungsbereich-r890-20261213",
+      "art": "regel",
+      "dokument_id": "r890",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Richtlinie zur Organisation des Informationssicherheitsmanagements im Geschäftsbereich des Ministeriums für Arbeit, Soziales, Gesundheit und Gleichstellung (Rili ISMS-Organisation MS)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r890/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt den Geschäftsbereich des MS. Nachgeordnete Stellen und ein Datum des Inkrafttretens sind in der Namensliste nicht angegeben."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:45 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Das Ministerium für Arbeit, Soziales, Gesundheit und Gleichstellung Sachsen-Anhalt nennt den exakten Titel in seiner amtlichen Namensliste geltender Organisationsverfügungen zu Geschäftsabläufen im eigenen Haus. Der Titel nennt den Geschäftsbereich des MS. Nachgeordnete Stellen und ein Datum des Inkrafttretens sind in der Namensliste nicht angegeben."
+    },
+    {
+      "id": "geltungsbereich-r101-20261213",
+      "art": "regel",
+      "dokument_id": "r101",
+      "titel": "Geschäftsanweisung 4/2018 zum Umgang mit Anträgen auf Zugang zu amtlichen Informationen nach dem HDSIG",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstanweisungen-handlungsempfehlungen-zur-bearbeitung-von-ifg-anfragen-nach-dem-hdsig/606578/anhang/AnlageGeschftsanweisung.pdf",
+        "https://fragdenstaat.de/anfrage/dienstanweisungen-handlungsempfehlungen-zur-bearbeitung-von-ifg-anfragen-nach-dem-hdsig/#nachricht-606578",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r101/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs7112",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-handlungsempfehlungen-zur-bearbeitung-von-ifg-anfragen-nach-dem-hdsig/606578/anhang/AnlageGeschftsanweisung.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 1 richtet die Anweisung an die Mitarbeitenden im Haus und legt die Antragsbearbeitung im damaligen Hessischen Ministerium des Innern und für Sport fest. Das Ministerium bestätigt in seiner Antwort die Zuordnung zur Geschäftsanweisung 4/2018 vom 06.07.2018."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs7112 (Hessisches Innenministerium). PDF-S. 1 und amtliche Antwort."
+    },
+    {
+      "id": "geltungsbereich-r192-20261213",
+      "art": "regel",
+      "dokument_id": "r192",
+      "titel": "Vereinbarung zur Integration schwerbehinderter Menschen (Integrationsvereinbarung)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r192/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs51",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste führt unter Nr. 6 die Integrationsvereinbarung vom 18.03.2013 als im Bundeskanzleramt zum Zeitpunkt der Antwort geltende Vereinbarung auf. Die Liste nennt keinen detaillierten persönlichen Geltungsbereich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs51 (Bundeskanzleramt). Namensliste, S. 2, Nr. 6."
+    },
+    {
+      "id": "geltungsbereich-r771-20261213",
+      "art": "regel",
+      "dokument_id": "r771",
+      "titel": "Vereinbarung zur Weiterentwicklung des Personalwesens durch Reorganisation und Technikunterstützung in der Freien und Hansestadt Hamburg",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Propers.pdf#page=7",
+        "https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf#page=3",
+        "https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r771/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs2161",
+            "fundstelle": "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Propers.pdf#page=7",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "§ 7 Abs. 1 erfasst das Personalwesen der Hamburger Dienststellen. § 8 Abs. 2 weist dem Personalamt ausdrücklich zentrale Personaldienste zu."
+          },
+          {
+            "stellen_id": "bs2167",
+            "fundstelle": "https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf#page=3",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Rahmendienstvereinbarung der Universität Hamburg nennt in § 5 Abs. 1 ProPers ausdrücklich als Grundlage ihrer Personaldatenverarbeitung. Auf PDF-S. 1 bezeichnet sie die Universität als Dienststelle und grenzt die Personalratsseite ohne UKE ab."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs2161, bs2167 (Hamburger Personalamt und Universität Hamburg). Original, § 7 und § 8 Abs. 2. Belegte Einzelstellen innerhalb eines breiteren Geltungsbereichs. § 7 erfasst auch Personalräte mit Datenzugriff und unter bestimmten Voraussetzungen selbständige öffentliche Einrichtungen. Weitere Stellen und heutige Weitergeltung offen."
+    },
+    {
+      "id": "geltungsbereich-r858-20261213",
+      "art": "regel",
+      "dokument_id": "r858",
+      "titel": "Organisationsverfügung zur elektronischen Aktenführung und Vorgangsbearbeitung in der Staatskanzlei und Ministerium für Kultur des Landes Sachsen-Anhalt",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstanweisungen-422/#nachricht-1171886",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r858/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4672",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstanweisungen-422/#nachricht-1171886",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Nr. 12 der amtlichen Antwort auf die Frage nach den in der Staatskanzlei geltenden Weisungen nennt die Organisationsverfügung mit genauer Bezeichnung der betroffenen Stelle. Der Wortlaut wurde mit dieser Antwort nicht veröffentlicht."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4672 (Staatskanzlei und Ministerium für Kultur Sachsen-Anhalt). Amtliche Namensliste, Nr. 12."
+    },
+    {
+      "id": "geltungsbereich-r865-20261213",
+      "art": "regel",
+      "dokument_id": "r865",
+      "titel": "Vereinbarung zur Inklusion schwerbehinderter Menschen für den Geschäftsbereich der Staatskanzlei und Ministerium für Kultur des Landes Sachsen-Anhalt (Inklusionsvereinbarung) vom 2. Juli 2026",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-102/#nachricht-1171887",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r865/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4672",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-102/#nachricht-1171887",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Nr. 7 der amtlichen Antwort nennt die Vereinbarung vom 02.07.2026 für den Geschäftsbereich der Staatskanzlei und des Ministeriums für Kultur. Einzelne weitere Stellen im Geschäftsbereich sind in dieser Antwort nicht bezeichnet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4672 (Staatskanzlei und Ministerium für Kultur Sachsen-Anhalt). Amtliche Namensliste, Nr. 7."
+    },
+    {
+      "id": "geltungsbereich-r876-20261213",
+      "art": "regel",
+      "dokument_id": "r876",
+      "titel": "Organisationsverfügung zur Berufung in Funktionen und Besetzung von Gremien",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r876/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Sozialministerium Sachsen-Anhalt führt die Organisationsverfügung zur Berufung in Funktionen und Besetzung von Gremien ausdrücklich in seiner amtlichen Namensliste der aktuell geltenden Organisationsverfügungen zu Geschäftsabläufen im Ministerium auf. Detailgeltung und konkrete weitere Stellen gehen aus dieser Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Amtliche Namensliste des Ministeriums."
+    },
+    {
+      "id": "geltungsbereich-r877-20261213",
+      "art": "regel",
+      "dokument_id": "r877",
+      "titel": "Organisationsverfügung zur Vermeidung von Interessenkollisionen im Geschäftsbereich des MS",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r877/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Sozialministerium Sachsen-Anhalt führt die Organisationsverfügung zur Vermeidung von Interessenkollisionen im Geschäftsbereich des MS ausdrücklich in seiner amtlichen Namensliste der aktuell geltenden Organisationsverfügungen zu Geschäftsabläufen im Ministerium auf. Detailgeltung und konkrete weitere Stellen gehen aus dieser Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Amtliche Namensliste des Ministeriums."
+    },
+    {
+      "id": "geltungsbereich-r878-20261213",
+      "art": "regel",
+      "dokument_id": "r878",
+      "titel": "Organisationsverfügung zum Umgang mit Anträgen nach dem Informationszugangsgesetz Sachsen-Anhalt, dem Umweltinformationsgesetz und dem Verbraucherinformationsgesetz",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://fragdenstaat.de/dokumente/278037-ov-02-2020-koordinierung-ifg_geschwaerzt/?page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r87/dokument.md",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r878/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Sozialministerium Sachsen-Anhalt führt die Organisationsverfügung zum Umgang mit IZG-, UIG- und VIG-Anträgen ausdrücklich in seiner amtlichen Namensliste der aktuell geltenden Organisationsverfügungen zu Geschäftsabläufen im Ministerium auf. Detailgeltung und konkrete weitere Stellen gehen aus dieser Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Amtliche Namensliste des Ministeriums. Vor der Übernahme die mögliche Dublette r87 (OV 02/2020) abgleichen. Der identische Langtitel verbindet beide Fundstellen, die Namensliste nennt jedoch keine Nummer und kein Datum."
+    },
+    {
+      "id": "geltungsbereich-r879-20261213",
+      "art": "regel",
+      "dokument_id": "r879",
+      "titel": "Organisationsverfügung zur Stabsdienstordnung des Einsatzstabs Pandemie",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r879/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Sozialministerium Sachsen-Anhalt führt die Organisationsverfügung zur Stabsdienstordnung des Einsatzstabs Pandemie ausdrücklich in seiner amtlichen Namensliste der aktuell geltenden Organisationsverfügungen zu Geschäftsabläufen im Ministerium auf. Detailgeltung und konkrete weitere Stellen gehen aus dieser Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Amtliche Namensliste des Ministeriums."
+    },
+    {
+      "id": "geltungsbereich-r880-20261213",
+      "art": "regel",
+      "dokument_id": "r880",
+      "titel": "Organisationsverfügung zum Innerbehördlichen Pandemieplan",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r880/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Sozialministerium Sachsen-Anhalt führt die Organisationsverfügung zum Innerbehördlichen Pandemieplan ausdrücklich in seiner amtlichen Namensliste der aktuell geltenden Organisationsverfügungen zu Geschäftsabläufen im Ministerium auf. Detailgeltung und konkrete weitere Stellen gehen aus dieser Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:25 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Amtliche Namensliste des Ministeriums."
+    },
+    {
       "id": "geltungsbereich-r3-20261213",
       "art": "regel",
       "dokument_id": "r3",
