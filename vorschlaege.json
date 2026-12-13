@@ -16,9 +16,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs51",
-            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "Namensliste, S. 2–3, Nr. 11. Die amtliche Antwort nennt die Vereinbarung vom 27.03.2026 unter den im Bundeskanzleramt zum Zeitpunkt der Antwort geltenden Vereinbarungen. Der genaue Personenkreis ist aus der Liste nicht ersichtlich."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Namensliste, S. 2–3, Nr. 11. Die amtliche Antwort nennt die Vereinbarung vom 27.03.2026 unter den im Bundeskanzleramt zum Zeitpunkt der Antwort geltenden Vereinbarungen. Der genaue Personenkreis ist aus der Liste nicht ersichtlich."
+              }
+            ]
           }
         ]
       },
@@ -39,9 +43,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs66",
-            "fundstelle": "https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/1131044/anhang/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 3, Abschnitt I Nr. 1. Die Fassung gilt grundsätzlich für Beschäftigte des damaligen BMBF. Anlage 1 regelt Ausnahmen für Beschäftigtengruppen. Der Organisationserlass belegt die Umbenennung in BMFTR. Eine Weitergeltung nach der Ressortneuordnung ist gesondert zu prüfen."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/1131044/anhang/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 3, Abschnitt I Nr. 1. Die Fassung gilt grundsätzlich für Beschäftigte des damaligen BMBF. Anlage 1 regelt Ausnahmen für Beschäftigtengruppen. Der Organisationserlass belegt die Umbenennung in BMFTR. Eine Weitergeltung nach der Ressortneuordnung ist gesondert zu prüfen."
+              }
+            ]
           }
         ]
       },
@@ -62,9 +70,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs66",
-            "fundstelle": "https://fragdenstaat.de/dokumente/243561-dv-ikt_geschwaerzt/?page=1",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, § 1 Abs. 1. Die DV-IKT nennt ausdrücklich alle Beschäftigten des damaligen BMBF. Für externe Beschäftigte sind entsprechende Vereinbarungen vorgesehen. Der Organisationserlass belegt die Umbenennung in BMFTR. Die Weitergeltung dieser Fassung nach der Ressortneuordnung ist gesondert zu prüfen."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/243561-dv-ikt_geschwaerzt/?page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, § 1 Abs. 1. Die DV-IKT nennt ausdrücklich alle Beschäftigten des damaligen BMBF. Für externe Beschäftigte sind entsprechende Vereinbarungen vorgesehen. Der Organisationserlass belegt die Umbenennung in BMFTR. Die Weitergeltung dieser Fassung nach der Ressortneuordnung ist gesondert zu prüfen."
+              }
+            ]
           }
         ]
       },
@@ -84,9 +96,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs66",
-            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbeurteilungmitanlagen_geschwaerzt.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1–2, Deckblatt und Präambel. Die Vereinbarung regelt das Beurteilungswesen und nennt die Beschäftigten des BMFTR. Die vereinbarten Ausnahmen stehen in der Beurteilungsregelung."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbeurteilungmitanlagen_geschwaerzt.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1–2, Deckblatt und Präambel. Die Vereinbarung regelt das Beurteilungswesen und nennt die Beschäftigten des BMFTR. Die vereinbarten Ausnahmen stehen in der Beurteilungsregelung."
+              }
+            ]
           }
         ]
       },
@@ -106,9 +122,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs541",
-            "fundstelle": "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/702530/anhang/organisationsverfgungifg.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, Nr. 1. Die Organisationsverfügung regelt die IFG-Zuständigkeiten innerhalb des Luftfahrt-Bundesamts und weist Aufgaben unter anderem dem Datenschutzbeauftragten und Fachreferaten zu."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/702530/anhang/organisationsverfgungifg.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Nr. 1. Die Organisationsverfügung regelt die IFG-Zuständigkeiten innerhalb des Luftfahrt-Bundesamts und weist Aufgaben unter anderem dem Datenschutzbeauftragten und Fachreferaten zu."
+              }
+            ]
           }
         ]
       },
@@ -128,9 +148,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs636",
-            "fundstelle": "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=3",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 3, Nr. 2.2.1–2.2.3. Die Hausanordnung beschreibt die Bearbeitung von UIG-Anfragen im Umweltbundesamt und weist die Koordination dem Bürgerservice zu."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=3",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 3, Nr. 2.2.1–2.2.3. Die Hausanordnung beschreibt die Bearbeitung von UIG-Anfragen im Umweltbundesamt und weist die Koordination dem Bürgerservice zu."
+              }
+            ]
           }
         ]
       },
@@ -151,9 +175,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs1218",
-            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-mobbing.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, § 1. Der Geltungsbereich umfasst das damalige NRW-Umweltministerium und die seinerzeit nachgeordneten Dienststellen. Als direkte Stelle ist das Ministerium belegbar. Einzelne nachgeordnete Stellen benennt § 1 nicht. Die Ressortneuordnung von 2022 belegt die spätere Bezeichnung, keine Weitergeltung für heutige Ressortbereiche."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-mobbing.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, § 1. Der Geltungsbereich umfasst das damalige NRW-Umweltministerium und die seinerzeit nachgeordneten Dienststellen. Als direkte Stelle ist das Ministerium belegbar. Einzelne nachgeordnete Stellen benennt § 1 nicht. Die Ressortneuordnung von 2022 belegt die spätere Bezeichnung, keine Weitergeltung für heutige Ressortbereiche."
+              }
+            ]
           }
         ]
       },
@@ -174,9 +202,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs1218",
-            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, Nr. 1. Nr. 1 nennt die Beschäftigten des damaligen Ministeriums für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz. Das heutige NRW-Umweltministerium hat die Fassung übermittelt. Die Zuordnung zur historischen Ministeriumsfassung belegt keine heutige Weitergeltung."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Nr. 1. Nr. 1 nennt die Beschäftigten des damaligen Ministeriums für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz. Das heutige NRW-Umweltministerium hat die Fassung übermittelt. Die Zuordnung zur historischen Ministeriumsfassung belegt keine heutige Weitergeltung."
+              }
+            ]
           }
         ]
       },
@@ -196,9 +228,13 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs2149",
-            "fundstelle": "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, Vertragsparteien und §§ 1–2. Die HAW Hamburg und ihr Personalrat schließen die Vereinbarung. Sie konkretisiert unter anderem die Gleitzeit für Beschäftigte mit gleitender Arbeitszeit an der Hochschule."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Vertragsparteien und §§ 1–2. Die HAW Hamburg und ihr Personalrat schließen die Vereinbarung. Sie konkretisiert unter anderem die Gleitzeit für Beschäftigte mit gleitender Arbeitszeit an der Hochschule."
+              }
+            ]
           }
         ]
       },
@@ -221,111 +257,17 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs4711",
-            "fundstelle": "https://fragdenstaat.de/dokumente/278037-ov-02-2020-koordinierung-ifg_geschwaerzt/?page=1",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "PDF-S. 1, Briefkopf und Adressatenzeile. Die OV 02/2020 vom 20.07.2020 richtet sich an die Mitarbeitenden des damaligen Ministeriums für Arbeit, Soziales und Integration. Die spätere amtliche Namensliste nennt eine Verfügung mit demselben Langtitel ohne Nummer oder Datum. Vor der Übernahme die mögliche Dublette r878 und die Fassungsidentität prüfen."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/278037-ov-02-2020-koordinierung-ifg_geschwaerzt/?page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Briefkopf und Adressatenzeile. Die OV 02/2020 vom 20.07.2020 richtet sich an die Mitarbeitenden des damaligen Ministeriums für Arbeit, Soziales und Integration. Die spätere amtliche Namensliste nennt eine Verfügung mit demselben Langtitel ohne Nummer oder Datum. Vor der Übernahme die mögliche Dublette r878 und die Fassungsidentität prüfen."
+              }
+            ]
           }
         ]
       },
       "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs4711 (damaliges Sozialministerium Sachsen-Anhalt). PDF-S. 1, Briefkopf und Adressatenzeile. Die OV 02/2020 vom 20.07.2020 richtet sich an die Mitarbeitenden des damaligen Ministeriums für Arbeit, Soziales und Integration. Die spätere amtliche Namensliste nennt eine Verfügung mit demselben Langtitel ohne Nummer oder Datum. Vor der Übernahme die mögliche Dublette r878 und die Fassungsidentität prüfen."
-    },
-    {
-      "id": "ba-r1642-geltungsbeginn",
-      "art": "regel",
-      "dokument_id": "r1642",
-      "titel": "SodEG: Schlussabrechnung im SGB II: Geltungsbeginn ergänzen",
-      "fundstellen": [
-        "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg_ba037230.pdf#page=1",
-        "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg_ba037230.pdf#page=3",
-        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1642/dokument.md"
-      ],
-      "abrufdatum": "2026-12-12",
-      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Für das Verfahren im SGB II nennt die Weisung die gemeinsamen Einrichtungen; eine pauschale Zuordnung zu sämtlichen Jobcentern ist damit nicht belegt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt. Die Verfahrensbeschreibung richtet sich im Rechtskreis SGB II an die Leistungsträger bzw. gemeinsamen Einrichtungen. Daraus keine pauschale Zuordnung zu bs158 oder sämtlichen Jobcentern ableiten.",
-      "aenderungen": {
-        "inkrafttreten": "2022-06-03",
-        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg_ba037230.pdf#page=1",
-        "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn."
-      }
-    },
-    {
-      "id": "ba-r1643-geltungsbeginn",
-      "art": "regel",
-      "dokument_id": "r1643",
-      "titel": "SodEG: Schlussabrechnung im SGB III: Geltungsbeginn ergänzen",
-      "fundstellen": [
-        "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=1",
-        "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=5",
-        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1643/dokument.md",
-        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
-      ],
-      "abrufdatum": "2026-12-12",
-      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Die Schlussabrechnung bearbeitet das zentrale SodEG-Team im Operativen Service Leipzig für die Agenturen für Arbeit. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
-      "aenderungen": {
-        "inkrafttreten": "2022-06-07",
-        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=1",
-        "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn.",
-        "gilt_fuer": [
-          {
-            "stellen_id": "bs158",
-            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
-            "abrufdatum": "2026-12-12",
-            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
-          }
-        ]
-      }
-    },
-    {
-      "id": "ba-r1644-geltungsbeginn",
-      "art": "regel",
-      "dokument_id": "r1644",
-      "titel": "SodEG: Verlängerung im SGB II: Geltungsbeginn ergänzen",
-      "fundstellen": [
-        "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf#page=1",
-        "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf#page=14",
-        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1644/dokument.md"
-      ],
-      "abrufdatum": "2026-12-12",
-      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt. Die BA veröffentlicht das PDF. Die gemeinsamen Einrichtungen gewähren danach die Zuschüsse im SGB II. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt. Im Original sind die gemeinsamen Einrichtungen ausdrücklich für die Zuschüsse genannt. Keine pauschale Zuordnung zu bs158 oder sämtlichen Jobcentern ableiten.",
-      "aenderungen": {
-        "inkrafttreten": "2022-03-20",
-        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-sodeg-sgb-ii_ba036435.pdf#page=1",
-        "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn."
-      }
-    },
-    {
-      "id": "ba-r1645-geltungsbeginn",
-      "art": "regel",
-      "dokument_id": "r1645",
-      "titel": "SodEG: Verlängerung im SGB III: Geltungsbeginn ergänzen",
-      "fundstellen": [
-        "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=1",
-        "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=6",
-        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1645/dokument.md",
-        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
-      ],
-      "abrufdatum": "2026-12-12",
-      "bemerkung": "Das Deckblatt des amtlichen Originals belegt den Geltungsbeginn. Die heutige Geltung bleibt unverändert. Ist im aktiven Bestand: inkrafttreten fehlt; titel = Fachliche Weisung Verlängerung SodEG bis 30.06.2022 (Rechtskreis SGB III) – Fachliche Weisung zur Umsetzung des Sozialdienstleister-Einsatzgesetzes – SodEG in den gemeinsamen Einrichtungen. Die BA veröffentlicht das PDF. Inhaltlich geht es um die Umsetzung durch die BA im SGB III. Der angehängte Text zu den gemeinsamen Einrichtungen im Bestandstitel widerspricht dem Deckblatt. Im Bestand ist bereitgestellt_von = bs158 bereits korrekt. Geltungszuordnung zu bs158 nach eigener amtlicher Veröffentlichung; keine Aussage zur heutigen Geltung.",
-      "aenderungen": {
-        "inkrafttreten": "2022-03-20",
-        "inkrafttreten.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=1",
-        "inkrafttreten.abrufdatum": "2026-12-12",
-        "inkrafttreten.bemerkung": "Das Deckblatt nennt dieses Datum als Geltungsbeginn.",
-        "titel": "Fachliche Weisung – Verlängerung SodEG bis 30.06.2022 (Rechtskreis SGB III)",
-        "titel.fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-verlaengerung-sodeg-sgb-iii_ba036475.pdf#page=1",
-        "titel.abrufdatum": "2026-12-12",
-        "titel.bemerkung": "Sachbezeichnung und Rechtskreis stehen auf dem Deckblatt des Original-PDFs.",
-        "gilt_fuer": [
-          {
-            "stellen_id": "bs158",
-            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
-            "abrufdatum": "2026-12-12",
-            "bemerkung": "Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen."
-          }
-        ]
-      }
     },
     {
       "id": "ba-alt-r1659-familienkasse",
@@ -442,23 +384,6 @@
       "bemerkung": "Die Bekanntmachung auf PDF-Seite 1 nennt PROKURA ausdrücklich, der Vereinbarungstext beginnt auf Seite 2 und trägt auf Seite 12 das Datum 01.08.1991. Das ist die Grundvereinbarung nach § 94 HmbPersVG a. F., keine der späteren Ergänzungen. Keine Aussage zur heutigen Geltung."
     },
     {
-      "id": "r1722-herakles-aenderung-zuordnen",
-      "art": "regel",
-      "dokument_id": "r1722",
-      "titel": "Herakles: Änderungsvereinbarung zur Neufassung verlinken",
-      "fundstellen": [
-        "https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles",
-        "https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-it-herakles-neufassung-vom-15-6-2018",
-        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1722/dokument.md",
-        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1723/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Die Hamburger Veröffentlichungen unterscheiden zwei Dokumente vom 15. Juni 2018: die Neufassung (r1722) und den sie vorbereitenden Änderungsvertrag (Archiv r1723). Nur die Bemerkung zur Titelfundstelle der Neufassung erhält einen klickbaren Querverweis auf den Änderungsvertrag; der Haupttextlink und die Geltung bleiben unverändert.",
-      "aenderungen": {
-        "titel.bemerkung": "Die Hamburger Titelseite nennt § 94 HmbPersVG a. F. und bezeichnet den Text als Neufassung vom 15. Juni 2018. Die separat veröffentlichte Änderungsvereinbarung, mit der die Grundvereinbarung vom 15. Januar 2014 geändert wurde, ist unter https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles veröffentlicht (Archiv r1723). Sie ist nicht der hier verlinkte Haupttext. Keine Aussage zur heutigen Geltung."
-      }
-    },
-    {
       "id": "alt-r1731-prokura-mit-ergaenzungen",
       "art": "regel",
       "dokument_id": "r1731",
@@ -500,74 +425,6 @@
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das geschwärzte Original bezeichnet IA 7.1.2 auf Seite 1 ausdrücklich als Dienstvereinbarung zwischen Präsidium und Personalrat des BIBB, Stand 31.01.2020. Nr. 5.1 auf Seite 5 nennt das Inkrafttreten mit Unterzeichnung und den Ersatz der Fassung vom 01.07.2015. Das BIBB hat diese Fassung in seiner Antwort als aktuell geltend übersandt. Keine Geltung außerhalb des BIBB abgeleitet."
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4450",
-      "art": "stelle",
-      "stellen_id": "bs4450",
-      "titel": "Landesamt für Bergbau, Energie und Geologie (LBEG) · Gemeinsame Behörde",
-      "bemerkung": "MEKUN: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.lbeg.niedersachsen.de/bergbau/taetigkeiten_zustaendigkeiten/taetigkeiten-und-zustaendigkeiten-108174.html",
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4450.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Gemeinsame Behörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im Plan als gemeinsame Behörde geführt; keine Unterordnung unter das schleswig-holsteinische Ministerium behauptet.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.lbeg.niedersachsen.de/bergbau/taetigkeiten_zustaendigkeiten/taetigkeiten-und-zustaendigkeiten-108174.html",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Für Schleswig-Holstein als gemeinsame Bergbehörde zuständig. Keine Unterstellung unter ein schleswig-holsteinisches Ministerium."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs2165",
-      "art": "stelle",
-      "stellen_id": "bs2165",
-      "titel": "Statistikamt Nord · Gemeinsame Behörde",
-      "bemerkung": "MIKWS: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.statistik-nord.de/fileadmin/user_upload/Staatsvertrag_Statistikamt_Nord_-_konsolidierte_Fassung_08.05.2025.pdf#page=3",
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2165.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Gemeinsame Behörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im Plan als gemeinsame Behörde Hamburgs und Schleswig-Holsteins geführt.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Hamburg",
-                "fundstelle": "https://www.statistik-nord.de/fileadmin/user_upload/Staatsvertrag_Statistikamt_Nord_-_konsolidierte_Fassung_08.05.2025.pdf#page=3",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Nach § 1 und § 2 des Staatsvertrags wird das Statistikamt von beiden Ländern getragen."
-              },
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.statistik-nord.de/fileadmin/user_upload/Staatsvertrag_Statistikamt_Nord_-_konsolidierte_Fassung_08.05.2025.pdf#page=3",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Nach § 1 und § 2 des Staatsvertrags wird das Statistikamt von beiden Ländern getragen."
-              }
-            ]
-          }
-        ]
-      }
     },
     {
       "id": "alt-r157",
@@ -630,94 +487,6 @@
       "bemerkung": "Interne Leitlinie zur laufenden Datenpflege. Der vollständige Vorschlag mit Prüfintervallen, Auslösern, Links und Prüfschritten steht in der Beschreibung des Vorschlags-PRs. Keine neue Automation und keine Geltung für externe Stellen."
     },
     {
-      "id": "lsa-amtsgericht-bs4520",
-      "art": "stelle",
-      "stellen_id": "bs4520",
-      "titel": "Amtsgericht Dessau-Roßlau · Amtsgericht",
-      "bemerkung": "Das amtliche Justizportal Sachsen-Anhalt führt diese Stelle in der Liste der Amtsgerichte. Der Vorschlag ergänzt nur die Stellenart; er ändert weder Zuständigkeit noch Regelgeltung.",
-      "fundstellen": [
-        "https://justiz.sachsen-anhalt.de/gericht/ordentliche-gerichtsbarkeit/amtsgerichte",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4520.md"
-      ],
-      "abrufdatum": "2026-12-13",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://justiz.sachsen-anhalt.de/gericht/ordentliche-gerichtsbarkeit/amtsgerichte",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Liste der Amtsgerichte Sachsen-Anhalts mit eigener Gerichtsseite aufgeführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "lsa-amtsgericht-bs4525",
-      "art": "stelle",
-      "stellen_id": "bs4525",
-      "titel": "Amtsgericht Halle (Saale) · Amtsgericht",
-      "bemerkung": "Das amtliche Justizportal Sachsen-Anhalt führt diese Stelle in der Liste der Amtsgerichte. Der Vorschlag ergänzt nur die Stellenart; er ändert weder Zuständigkeit noch Regelgeltung.",
-      "fundstellen": [
-        "https://justiz.sachsen-anhalt.de/gericht/ordentliche-gerichtsbarkeit/amtsgerichte",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4525.md"
-      ],
-      "abrufdatum": "2026-12-13",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://justiz.sachsen-anhalt.de/gericht/ordentliche-gerichtsbarkeit/amtsgerichte",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Liste der Amtsgerichte Sachsen-Anhalts mit eigener Gerichtsseite aufgeführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "lsa-amtsgericht-bs4527",
-      "art": "stelle",
-      "stellen_id": "bs4527",
-      "titel": "Amtsgericht Magdeburg · Amtsgericht",
-      "bemerkung": "Das amtliche Justizportal Sachsen-Anhalt führt diese Stelle in der Liste der Amtsgerichte. Der Vorschlag ergänzt nur die Stellenart; er ändert weder Zuständigkeit noch Regelgeltung.",
-      "fundstellen": [
-        "https://justiz.sachsen-anhalt.de/gericht/ordentliche-gerichtsbarkeit/amtsgerichte",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4527.md"
-      ],
-      "abrufdatum": "2026-12-13",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://justiz.sachsen-anhalt.de/gericht/ordentliche-gerichtsbarkeit/amtsgerichte",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Liste der Amtsgerichte Sachsen-Anhalts mit eigener Gerichtsseite aufgeführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "lsa-amtsgericht-bs4535",
-      "art": "stelle",
-      "stellen_id": "bs4535",
-      "titel": "Amtsgericht Stendal · Amtsgericht",
-      "bemerkung": "Das amtliche Justizportal Sachsen-Anhalt führt diese Stelle in der Liste der Amtsgerichte. Der Vorschlag ergänzt nur die Stellenart; er ändert weder Zuständigkeit noch Regelgeltung.",
-      "fundstellen": [
-        "https://justiz.sachsen-anhalt.de/gericht/ordentliche-gerichtsbarkeit/amtsgerichte",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4535.md"
-      ],
-      "abrufdatum": "2026-12-13",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://justiz.sachsen-anhalt.de/gericht/ordentliche-gerichtsbarkeit/amtsgerichte",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "In der amtlichen Liste der Amtsgerichte Sachsen-Anhalts mit eigener Gerichtsseite aufgeführt."
-          }
-        ]
-      }
-    },
-    {
       "id": "regelpruefung-r6-20261213",
       "art": "regel",
       "dokument_id": "r6",
@@ -731,31 +500,17 @@
         "gilt_fuer": [
           {
             "stellen_id": "bs65",
-            "fundstelle": "https://fragdenstaat.de/dokumente/142668-dv-fortbildung/",
-            "abrufdatum": "2026-12-13",
-            "bemerkung": "§ 1 und Fußnote 1: Beschäftigte des BMAS bis einschließlich Abteilungsleitung, auch aus anderen Behörden ins Haus abgeordnete Beschäftigte. Ausgenommen sind Praktikantinnen und Praktikanten sowie Rechtsreferendarinnen und Rechtsreferendare. Für die Fortbildung der Auszubildenden verweist § 1 auf die Dienstvereinbarung zur Fortentwicklung der Berufsausbildung."
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/142668-dv-fortbildung/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "§ 1 und Fußnote 1: Beschäftigte des BMAS bis einschließlich Abteilungsleitung, auch aus anderen Behörden ins Haus abgeordnete Beschäftigte. Ausgenommen sind Praktikantinnen und Praktikanten sowie Rechtsreferendarinnen und Rechtsreferendare. Für die Fortbildung der Auszubildenden verweist § 1 auf die Dienstvereinbarung zur Fortentwicklung der Berufsausbildung."
+              }
+            ]
           }
         ]
       },
       "bemerkung": "§ 1 und Fußnote 1: Beschäftigte des BMAS bis einschließlich Abteilungsleitung, auch aus anderen Behörden ins Haus abgeordnete Beschäftigte. Ausgenommen sind Praktikantinnen und Praktikanten sowie Rechtsreferendarinnen und Rechtsreferendare. Für die Fortbildung der Auszubildenden verweist § 1 auf die Dienstvereinbarung zur Fortentwicklung der Berufsausbildung."
-    },
-    {
-      "id": "regelpruefung-r7-20261213",
-      "art": "regel",
-      "dokument_id": "r7",
-      "titel": "Rahmendienstvereinbarung Datenschutz bei Personaldaten",
-      "fundstellen": [
-        "https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf#page=8",
-        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r7/dokument.md"
-      ],
-      "abrufdatum": "2026-12-13",
-      "aenderungen": {
-        "inkrafttreten": "2002-12-20",
-        "inkrafttreten.fundstelle": "https://www.tvpr.uni-hamburg.de/dokumente/dv-personaldaten-datenschutz.pdf#page=8",
-        "inkrafttreten.abrufdatum": "2026-12-13",
-        "inkrafttreten.bemerkung": "Ziffer 20 Abs. 2 nennt Inkrafttreten mit Unterzeichnung; die Datumszeile der Vereinbarung lautet 20. Dezember 2002. Die heutige Geltung ist nicht geprüft."
-      },
-      "bemerkung": "Ziffer 20 Abs. 2 nennt Inkrafttreten mit Unterzeichnung; die Datumszeile der Vereinbarung lautet 20. Dezember 2002. Die heutige Geltung ist nicht geprüft."
     },
     {
       "id": "alt-r1702",
