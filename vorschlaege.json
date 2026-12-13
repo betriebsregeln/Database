@@ -2,6 +2,485 @@
   "schema_version": 1,
   "vorschlaege": [
     {
+      "id": "geltungsbereich-r891-20261213",
+      "art": "regel",
+      "dokument_id": "r891",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Informationssicherheitsrichtlinie „Verantwortungsvoller Einsatz von Künstlicher Intelligenz (KI)“ (KI-Richtlinie MS)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r891/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r892-20261213",
+      "art": "regel",
+      "dokument_id": "r892",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Informationssicherheitsrichtlinie \"Richtlinie zur Nutzung von Video- und Konferenzsystemen\"",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r892/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r893-20261213",
+      "art": "regel",
+      "dokument_id": "r893",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Informationssicherheitsrichtlinie „Nutzung von Hard- und Software“",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r893/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r894-20261213",
+      "art": "regel",
+      "dokument_id": "r894",
+      "titel": "Organisationsverfügung zum Inkrafttreten der Dienstanweisung Internet",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r894/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r895-20261213",
+      "art": "regel",
+      "dokument_id": "r895",
+      "titel": "Organisationsverfügung zur Umsetzung der Datenschutz-Grundverordnung (DSGVO)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r895/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r896-20261213",
+      "art": "regel",
+      "dokument_id": "r896",
+      "titel": "Organisationsverfügung Einhaltung der Mitteilungsverordnung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r896/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r897-20261213",
+      "art": "regel",
+      "dokument_id": "r897",
+      "titel": "Organisationsverfügung zu ressortspezifischen Zeichnungsregelungen gem. §§ 32 bis 35 in Abschnitt 5 der Gemeinsamen Geschäftsordnung der Ministerien - Allgemeiner Teil - (GGO LSA I)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r897/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r898-20261213",
+      "art": "regel",
+      "dokument_id": "r898",
+      "titel": "Organisationsverfügung zur Durchführung von Vergaben im Sinne von § 55 LHO im MS",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r898/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4711 (Sozialministerium Sachsen-Anhalt). Die amtliche Namensliste vom 03.12.2026 nennt den genauen Titel als geltende Organisationsverfügung zu Geschäftsabläufen im Sozialministerium. Der persönliche Geltungsbereich und konkrete weitere Stellen gehen aus der Liste nicht hervor."
+    },
+    {
+      "id": "geltungsbereich-r942-20261213",
+      "art": "regel",
+      "dokument_id": "r942",
+      "titel": "Rahmen-Dienstvereinbarung über ein betriebliches Eingliederungsmanagement für den Geschäftsbereich des Ministeriums für Wissenschaft und Wirtschaft",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+        "https://www.personalrat.uni-halle.de/dienstvereinbarungen/",
+        "https://wcms.itz.uni-halle.de/download.php?down=41150&elem=2934786",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r942/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4717",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Wirtschaftsministerium Sachsen-Anhalt führt diese Rahmen-Dienstvereinbarung in seiner Antwort vom 03.12.2026 als im eigenen Haus geltend auf."
+          },
+          {
+            "stellen_id": "bs4953",
+            "fundstelle": "https://www.personalrat.uni-halle.de/dienstvereinbarungen/",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Der Personalrat der Martin-Luther-Universität Halle-Wittenberg führt das verlinkte Original unter den dort geltenden HPR-Vereinbarungen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4717, bs4953 (Wirtschaftsministerium Sachsen-Anhalt und Martin-Luther-Universität Halle-Wittenberg). Die Antwort des Wirtschaftsministeriums vom 03.12.2026 führt genau diese Rahmen-Dienstvereinbarung unter den im Ministerium geltenden Vereinbarungen auf. Die Universität führt das zugehörige PDF in ihrer Liste der auch für die MLU geltenden HPR-Vereinbarungen."
+    },
+    {
+      "id": "geltungsbereich-r946-20261213",
+      "art": "regel",
+      "dokument_id": "r946",
+      "titel": "Vereinbarung nach § 59 MBG SH über die weitere Einführung und den Einsatz der ressortübergreifenden digitalen Personalmanagementverfahren KoPers (Produktivvereinbarung)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://verkuendungsportal.schleswig-holstein.de/home/amtsblatt/ab_veroeffentlichungen/2025/01_2025/2025-29.pdf?__blob=publicationFile#page=1",
+        "https://recht.nulegal.eu/verwaltungsvorschriften/vereinbarung-nach-59-mbg-sh-ueber-die-weitere-einfuehrung-2024",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r946/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Nr. 2 der Produktivvereinbarung beschreibt den Einsatzbereich. Die direkte Zuordnung stützt sich auf die namentliche Bestätigung des Ministeriums."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Nr. 2 der Produktivvereinbarung beschreibt den Einsatzbereich. Die direkte Zuordnung stützt sich auf die namentliche Bestätigung des Ministeriums."
+    },
+    {
+      "id": "geltungsbereich-r947-20261213",
+      "art": "regel",
+      "dokument_id": "r947",
+      "titel": "Vereinbarung zur Übernahme des Tarifvertrages vom 25. Januar 1990 über die Arbeitsbedingungen von Arbeitnehmern auf Arbeitsplätzen mit Geräten der Informations- und Kommunikationstechnik",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/01_Informations_und_Kommunikationstechnik_UEbernahme_TV.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r947/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Stelle führt die §-59-Übernahmevereinbarung auf. Die im zugrunde liegenden Tariftext beschriebenen Voraussetzungen für die Beschäftigtengruppen sind weiterhin zu beachten."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Stelle führt die §-59-Übernahmevereinbarung auf. Die im zugrunde liegenden Tariftext beschriebenen Voraussetzungen für die Beschäftigtengruppen sind weiterhin zu beachten."
+    },
+    {
+      "id": "geltungsbereich-r948-20261213",
+      "art": "regel",
+      "dokument_id": "r948",
+      "titel": "Vereinbarung vom 12. Juli 1995: Richtlinien für die Nutzung privater Datenverarbeitungsanlagen (DVA) zu dienstlichen Zwecken außerhalb der Diensträume",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://recht.nulegal.eu/verwaltungsvorschriften/vereinbarung-nach-59-mitbestimmungsgesetz-mbg-vom-12-juli-1995",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r948/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Zuordnung betrifft die auf S. 513 des Amtsblatts 1995 veröffentlichte Vereinbarung, die das Ministerium unter genauer Fundstelle nennt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Zuordnung betrifft die auf S. 513 des Amtsblatts 1995 veröffentlichte Vereinbarung, die das Ministerium unter genauer Fundstelle nennt."
+    },
+    {
+      "id": "geltungsbereich-r949-20261213",
+      "art": "regel",
+      "dokument_id": "r949",
+      "titel": "Vereinbarung über die Gemeinsame Geschäftsordnung für die Staatskanzlei und die Ministerien des Landes Schleswig-Holstein (GGO)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://recht.nulegal.eu/verwaltungsvorschriften/ggo-2021-sh",
+        "https://verkuendungsportal.schleswig-holstein.de/mm/ab_jahrgang_2022/II_Amtsblatt_2022.pdf#page=2",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r949/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die GGO nennt die Staatskanzlei und Ministerien. Die zwei vorgeschlagenen Stellen bilden diesen weiteren Geltungsbereich nur teilweise ab."
+          },
+          {
+            "stellen_id": "bs4420",
+            "fundstelle": "https://recht.nulegal.eu/verwaltungsvorschriften/ggo-2021-sh",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Nr. 2.1 der GGO benennt die Staatskanzlei und die Ministerien als unmittelbaren Geltungsbereich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876, bs4420 (Schleswig-holsteinisches Bildungsministerium und Staatskanzlei). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die GGO nennt die Staatskanzlei und Ministerien. Die zwei vorgeschlagenen Stellen bilden diesen weiteren Geltungsbereich nur teilweise ab."
+    },
+    {
+      "id": "geltungsbereich-r950-20261213",
+      "art": "regel",
+      "dokument_id": "r950",
+      "titel": "Vereinbarung über die Regelung des Einsatzes eines ressortübergreifenden Intranets in den obersten Landesbehörden Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://recht.nulegal.eu/verwaltungsvorschriften/intranet-in-der-landesregierung-1998",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r950/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Der veröffentlichte Text erfasst oberste Landesbehörden und bei erteiltem Einvernehmen Landtagsverwaltung und Landesrechnungshof. Die vorgeschlagenen Stellen sind einzeln belegt."
+          },
+          {
+            "stellen_id": "bs4469",
+            "fundstelle": "https://recht.nulegal.eu/verwaltungsvorschriften/intranet-in-der-landesregierung-1998",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Bekanntmachung vom 01.07.1998: Der Präsident des Schleswig-Holsteinischen Landtages erteilte das Einvernehmen zur Geltung im eigenen Haus."
+          },
+          {
+            "stellen_id": "bs4459",
+            "fundstelle": "https://recht.nulegal.eu/verwaltungsvorschriften/intranet-in-der-landesregierung-1998",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Bekanntmachung vom 01.07.1998: Der Landesrechnungshof erteilte das Einvernehmen zur Geltung im eigenen Haus."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876, bs4469, bs4459 (Schleswig-holsteinisches Bildungsministerium, Landtagsverwaltung und Landesrechnungshof). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Der veröffentlichte Text erfasst oberste Landesbehörden und bei erteiltem Einvernehmen Landtagsverwaltung und Landesrechnungshof. Die vorgeschlagenen Stellen sind einzeln belegt."
+    },
+    {
+      "id": "geltungsbereich-r951-20261213",
+      "art": "regel",
+      "dokument_id": "r951",
+      "titel": "Vereinbarung über die Unterstützung und Absicherung der Teilnahme an der Modernisierung der Landesverwaltung (Modernisierungsvereinbarung und Beteiligung der Gewerkschaften)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/11._Modernisierungsvereinbarung.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r951/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die textliche Regelung erfasst Landesbeschäftigte und bei Übernahme auch Beschäftigte bestimmter Körperschaften, Anstalten und Stiftungen. Die vorgeschlagene Zuordnung betrifft nur die direkt bestätigte Stelle."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die textliche Regelung erfasst Landesbeschäftigte und bei Übernahme auch Beschäftigte bestimmter Körperschaften, Anstalten und Stiftungen. Die vorgeschlagene Zuordnung betrifft nur die direkt bestätigte Stelle."
+    },
+    {
+      "id": "geltungsbereich-r952-20261213",
+      "art": "regel",
+      "dokument_id": "r952",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein zum Anforderungsprofil für Führungskräfte",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/20._Personalentwicklungskonzept_alle_end.pdf#page=41",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r952/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die eigenständige Vereinbarung zum Anforderungsprofil, Amtsblatt 1998 S. 1053."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die eigenständige Vereinbarung zum Anforderungsprofil, Amtsblatt 1998 S. 1053."
+    },
+    {
+      "id": "geltungsbereich-r953-20261213",
+      "art": "regel",
+      "dokument_id": "r953",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein zum Mitarbeiter- und Vorgesetztengespräch",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/20._Personalentwicklungskonzept_alle_end.pdf#page=23",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r953/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die eigenständige Vereinbarung, Amtsblatt 1998 S. 1042, mit ihrer Änderung von 1999."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die eigenständige Vereinbarung, Amtsblatt 1998 S. 1042, mit ihrer Änderung von 1999."
+    },
+    {
+      "id": "geltungsbereich-r954-20261213",
+      "art": "regel",
+      "dokument_id": "r954",
+      "titel": "Vereinbarung zur Umsetzung der Grundsätze für Zusammenarbeit und Führung, des Mitarbeiter- und Vorgesetztengesprächs, des Anforderungsprofils für Führungskräfte und der Rückmeldung für Führungskräfte",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/20._Personalentwicklungskonzept_alle_end.pdf#page=57",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r954/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die Umsetzungsvereinbarung, Amtsblatt 1998 S. 1063, mit ihrer Änderung von 1999. Sie ist von den einzelnen Instrumenten zu unterscheiden."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die Umsetzungsvereinbarung, Amtsblatt 1998 S. 1063, mit ihrer Änderung von 1999. Sie ist von den einzelnen Instrumenten zu unterscheiden."
+    },
+    {
+      "id": "geltungsbereich-r955-20261213",
+      "art": "regel",
+      "dokument_id": "r955",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein: Fortbildungskonzept für eine moderne Landesverwaltung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://recht.nulegal.eu/verwaltungsvorschriften/vereinbarung-nach-59-mitbestimmungsgesetz-schleswig-2001-2",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r955/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die Bekanntmachung vom 10.09.2001, Amtsblatt S. 502. Der Text beschreibt einen weiteren Geltungsbereich in der Landesverwaltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste nennt die Bekanntmachung vom 10.09.2001, Amtsblatt S. 502. Der Text beschreibt einen weiteren Geltungsbereich in der Landesverwaltung."
+    },
+    {
+      "id": "geltungsbereich-r956-20261213",
+      "art": "regel",
+      "dokument_id": "r956",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein zur Personalentwicklung der Landesverwaltung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://nord.dgb.de/fileadmin/download_center/Uploads/20._Personalentwicklungskonzept_alle_end.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r956/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste identifiziert die Bekanntmachung auf Amtsblatt S. 1031 mit der eingearbeiteten Änderung von 1999. Sie führt die einzelnen Personalentwicklungsinstrumente teilweise gesondert auf."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:48 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876 (Schleswig-holsteinisches Bildungsministerium). Das schleswig-holsteinische Bildungsministerium führt diese Vereinbarung in seiner Antwort ausdrücklich als im eigenen Haus geltend auf. Die Liste identifiziert die Bekanntmachung auf Amtsblatt S. 1031 mit der eingearbeiteten Änderung von 1999. Sie führt die einzelnen Personalentwicklungsinstrumente teilweise gesondert auf."
+    },
+    {
       "id": "geltungsbereich-r881-20261213",
       "art": "regel",
       "dokument_id": "r881",
