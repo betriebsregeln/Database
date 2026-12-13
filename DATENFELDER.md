@@ -314,25 +314,32 @@ Jede neue oder geänderte Zuordnung enthält genau eine `beziehungsart`. Für `z
 
 ### Zulässige Stellentypen
 
-Die Tabelle beschreibt den geplanten Katalog für `ist_eine[].bezeichnung` und `hat_regeltypen[].gilt_auch_fuer[].auswahl.ist_eine`. Für den aktiven Bestand zählt die Liste `stellentypen` im [Prüfschema des Basisbranches](PRUEFSCHEMA-V2.json). Sie beschränkt weder `wikidata.P31` noch `wikidata.P1454`.
+Diese Tabelle nennt die im [Prüfschema](PRUEFSCHEMA-V2.json) zugelassenen Werte für `ist_eine[].bezeichnung` und `hat_regeltypen[].gilt_auch_fuer[].auswahl.ist_eine`. Sie beschränkt weder `wikidata.P31` noch `wikidata.P1454`.
 
 | Stellentyp (exakte Schreibweise)   | Gruppe                           | Oberbegriff         |
 | ---------------------------------- | -------------------------------- | ------------------- |
-| `Oberste Landesbehörde`            | Allgemeine Verwaltungsebene      | `Behörde`           |
-| `Landesoberbehörde`                | Allgemeine Verwaltungsebene      | `Behörde`           |
-| `Untere Landesbehörde`             | Allgemeine Verwaltungsebene      | `Behörde`           |
-| `Landesbehörde`                    | Allgemeine Verwaltungsebene      | `Behörde`           |
-| `Amt`                              | Organisation                     | `Behörde`           |
-| `Zugeordnetes Amt`                 | Organisation                     | `Behörde`           |
-| `Gemeinsame Behörde`               | Organisation                     | `Behörde`           |
-| `Amtsgericht`                      | Fachliche Stellenart             | `Behörde`           |
-| `Institut`                         | Fachliche Stellenart             |                     |
-| `Justizvollzugsanstalt`            | Fachliche Stellenart             | `Behörde`           |
-| `Landesarchiv`                     | Fachliche Stellenart             | `Behörde`           |
-| `Landeskriminalamt`                | Fachliche Stellenart             | `Behörde`           |
-| `Landespolizeiamt`                 | Fachliche Stellenart             | `Behörde`           |
-| `Polizeidirektion`                 | Fachliche Stellenart             | `Behörde`           |
-| `Schulamt`                         | Fachliche Stellenart             | `Behörde`           |
+| `Oberste Landesbehörde` | Allgemeine Verwaltungsebene      | `Behörde`           |
+| `Landesoberbehörde` | Allgemeine Verwaltungsebene      | `Behörde`           |
+| `Untere Landesbehörde` | Allgemeine Verwaltungsebene      | `Behörde`           |
+| `Landesbehörde` | Allgemeine Verwaltungsebene      | `Behörde`           |
+| `Amt` | Organisation                     | `Behörde`           |
+| `Zugeordnetes Amt` | Organisation                     | `Behörde`           |
+| `Gemeinsame Behörde` | Organisation                     | `Behörde`           |
+| `Amtsgericht` | Fachliche Stellenart             | `Behörde`           |
+| `Institut` | Fachliche Stellenart             |                     |
+| `Justizvollzugsanstalt` | Fachliche Stellenart             | `Behörde`           |
+| `Landesarchiv` | Fachliche Stellenart             | `Behörde`           |
+| `Landeskriminalamt` | Fachliche Stellenart             | `Behörde`           |
+| `Landespolizeiamt` | Fachliche Stellenart             | `Behörde`           |
+| `Polizeidirektion` | Fachliche Stellenart             | `Behörde`           |
+| `Schulamt` | Fachliche Stellenart             | `Behörde`           |
+
+### Vorgeschlagene Stellentypen und Oberbegriffe
+
+Diese Einträge sind noch keine zulässigen Werte. Neue Stellentypen werden erst mit einer passenden Änderung am Prüfschema freigegeben. Oberbegriffe dienen hier der Beschreibung, nicht als zusätzlicher Eingabewert.
+
+| Stellentyp (exakte Schreibweise)   | Gruppe                           | Oberbegriff         |
+| ---------------------------------- | -------------------------------- | ------------------- |
 | `AöR`                              | Öffentlich-rechtliche Rechtsform |                     |
 | `Landesbetrieb`                    | Öffentliche Organisationsform    | `Staatliche Stelle` |
 | `Einzelunternehmen`                | Unternehmensform                 | `Unternehmen`       |
