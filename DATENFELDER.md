@@ -69,14 +69,14 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | In welcher Sprache der Haupttext verfasst ist                                 |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`bereitgestellt_von`** | **Liste:** Ein Eintrag pro bereitstellender Stelle. Die Bereitstellung sagt nicht, für wen die Regel gilt. | Genau eine `stellen_id` pro Eintrag. Geltung separat unter `gilt_fuer` erfassen. |
+| **`bereitgestellt_von`** | **Liste:** Ein Eintrag pro bereitstellender Stelle. Die Bereitstellung sagt nicht, für wen die Regel gilt. | Pflicht. Genau eine `stellen_id` pro Eintrag. Geltung separat unter `gilt_fuer` erfassen. |
 | ↳ `belege` | **Liste:** Belege für die Bereitstellung durch diese Stelle. | Mindestens ein Beleg je Eintrag. |
 | │ ↳ `fundstelle`                       | Link zur Veröffentlichung oder zur Nachricht mit dem Dokument                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Wer das Dokument auf welchem Weg bereitgestellt hat                           |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
 | `dokument_id`                          | Eindeutige interne `r…`-ID                                                    | Pflicht. Darf sich nicht doppelt. muss mit r anfangen |
-| **`gilt_fuer`**                        | **Liste** der direkt genannten Stellen, Interne `bs…`-ID der Stelle           | Jede Stelle darf nur einmal eingetragen werden. Eine Stelle darf nicht direkt eingetragen werden, wenn sie bereits über hat_regeltypen[].gilt_auch_fuer einer anderen direkt eingetragenen Stelle für denselben regeltyp im Geltungsbereich enthalten ist. Dabei sind auch Zuordnungen über auswahl zu berücksichtigen.|
+| **`gilt_fuer`**                        | **Liste** der direkt genannten Stellen, Interne `bs…`-ID der Stelle           | Pflicht, außer Regeltyp steht unter [Zuordnung regelntypen](#zugeordnete-regeltypen). Jede Stelle darf nur einmal eingetragen werden. Eine Stelle darf nicht direkt eingetragen werden, wenn sie bereits über hat_regeltypen[].gilt_auch_fuer einer anderen direkt eingetragenen Stelle für denselben regeltyp im Geltungsbereich enthalten ist. Dabei sind auch Zuordnungen über auswahl zu berücksichtigen.|
 | ↳ `belege`                             | **Liste** · Geltung für diese Stelle                                          | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zum Geltungsabschnitt oder zur bestätigenden Antwort                     | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
@@ -112,7 +112,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Woraus sich das tatsächliche Ende dieser Fassung ergibt                       |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`heutige_geltung`** | Belegter Status dieser Fassung: „gilt noch“ oder „gilt nicht mehr“. | Ohne Beleg weglassen. Anzeige: „Nicht geprüft“. |
+| **`heutige_geltung`** | Belegter Status dieser Fassung: „gilt noch“ oder „gilt nicht mehr“. | Pflicht. gilt noch, gilt nicht |
 | ↳ `heutige_geltung.belege`             | **Liste** · Aktueller Status dieser Fassung                                   | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zur Statusbestätigung, Aufhebung oder Nachfolgeregelung                  | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
@@ -138,10 +138,10 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `belege`                             | **Liste** · Ablösung der Vorgängerregel                                       | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zur Ablösungsklausel oder zur bestätigenden Mitteilung                   | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
-| │ ↳ `bemerkung`                        | Welche frühere Regel die aktuelle Fassung ablöst und wo das steht             |  |
+| │ ↳ `bemerkung`                        | Welche frühere Regel die aktuelle Fassung ablöst und wo das steht             | Die Zielregel darf nicht heute_geltung= gilt noch haben |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
 | **`ergaenzt`**                         | Liste der ergänzten Hauptregeln                                               | Bei `regeltyp: ergaenzung` mindestens ein Eintrag, sonst weglassen. |
-| ↳ `dokument_id`                        | `r…`-ID einer vorhandenen anderen Regel                                       | Jede Zielregel nur einmal angeben. |
+| ↳ `dokument_id`                        | `r…`-ID einer vorhandenen anderen Regel                                       | Jede Zielregel nur einmal angeben.   |
 | ↳ `belege`                             | **Liste** · Ergänzung der angegebenen Hauptregel                              | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zur Ergänzung oder zur ausdrücklichen Bestätigung                        | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
@@ -158,6 +158,7 @@ Eine Ergänzung liegt einmal als selbstständige Regel unter `Vereinbarungen/`, 
 | `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `ergaenzung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93`, `schleswig_holstein_regelung_paragraf_59`, `satzung`, `verhaltenskodex`, `leitbild`, `tarifvertrag` |
 | `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `fachliche_weisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift`, `hausanordnung`, `hausordnung`, `schulordnung`, `belehrungsinhalte` |
 
+### Zuordnung Regeltypen
 
 ### Zuordnung Tarifgebiete und Stellen
 
@@ -165,7 +166,7 @@ Eine Ergänzung liegt einmal als selbstständige Regel unter `Vereinbarungen/`, 
 | --- | --- |
 
 
-### Zuordnung Regeltypen 
+### Zuordnung Gesetze 
 > Nur § 93 HmbPersVG & § 59 MBG
 
 | Name | zugeordnete Stellen |
