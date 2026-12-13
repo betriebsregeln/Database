@@ -2,6 +2,515 @@
   "schema_version": 1,
   "vorschlaege": [
     {
+      "id": "geltungsbereich-r1371-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1371",
+      "titel": "Fachliche Weisungen zu § 12 SGB II – Zu berücksichtigendes Vermögen (ab 01.07.2026)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-zu-par-12-sgb2-beruecksichtigung-von-vermoegen_ba058027.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1371/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-zu-par-12-sgb2-beruecksichtigung-von-vermoegen_ba058027.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1372-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1372",
+      "titel": "Fachliche Weisungen zu § 12a SGB II – Vorrangige Leistungen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba029240.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1372/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029240.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1373-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1373",
+      "titel": "Fachliche Weisungen zu §§ 15, 15a SGB II – Potenzialanalyse, Kooperationsplan und Verpflichtung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisungen-zu-pp-15-15a-sgb2_ba057749.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1373/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisungen-zu-pp-15-15a-sgb2_ba057749.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1375-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1375",
+      "titel": "Fachliche Weisungen zum Vermittlungsbudget nach § 16 Absatz 1 SGB II i. V. m. § 44 SGB III – Vermittlungsbudget (VB)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/vermittlungsbudget_ba056012.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1375/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/vermittlungsbudget_ba056012.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1376-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1376",
+      "titel": "Fachliche Weisungen nach § 16 Abs. 1 SGB II in Verbindung mit §§ 81 ff. SGB III – Förderung der beruflichen Weiterbildung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba031610.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1376/dokument.md",
+        "https://www.arbeitsagentur.de/datei/weisung-202512002_ba055346.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen-2025"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba031610.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Historische Zuordnung zur BA als erlassender Stelle. Die BA hob die Fachlichen Weisungen zur FbW im SGB II mit Weisung 202512002 zum 01.12.2025 auf; laut Aufhebungshinweis sind sie nicht mehr anzuwenden. Der Vorschlag behauptet keine heutige Geltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Historische Zuordnung zur BA als erlassender Stelle. Die BA hob die Fachlichen Weisungen zur FbW im SGB II mit Weisung 202512002 zum 01.12.2025 auf; laut Aufhebungshinweis sind sie nicht mehr anzuwenden. Der Vorschlag behauptet keine heutige Geltung."
+    },
+    {
+      "id": "geltungsbereich-r1379-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1379",
+      "titel": "Fachliche Weisungen zu § 16 SGB II – Leistungen zur Eingliederung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgbii-16-ivm-81ff-sgbiii_ba033990.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1379/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgbii-16-ivm-81ff-sgbiii_ba033990.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1380-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1380",
+      "titel": "Maßnahmen bei einem Träger (MAT) – Fachliche Weisungen Maßnahmen zur Aktivierung und beruflichen Eingliederung bei einem Träger (MAT) nach § 16 Absatz 1 SGB II in Verbindung mit § 45 Absatz 1",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16-mat_ba035035.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1380/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16-mat_ba035035.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1381-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1381",
+      "titel": "Fachliche Weisungen zu § 16b SGB II – Einstiegsgeld",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16b_ba034550.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1381/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16b_ba034550.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1382-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1382",
+      "titel": "Fachliche Weisungen zu § 16c SGB II – Leistungen zur Eingliederung von Selbstständigen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-16c-sgb-2_ba057902.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1382/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-16c-sgb-2_ba057902.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt die Fachliche Weisung zu § 16c SGB II; bs158 ist als BA-Trägerin der begrenzte Vorschlag. Am 11.12.2026 veröffentlichte die BA zusätzlich Weisung 202612006 zu De-minimis-Beihilfen bei § 16c; ob die gespeicherte Fassung dadurch weiter geändert wurde, ist nicht geprüft."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt die Fachliche Weisung zu § 16c SGB II; bs158 ist als BA-Trägerin der begrenzte Vorschlag. Am 11.12.2026 veröffentlichte die BA zusätzlich Weisung 202612006 zu De-minimis-Beihilfen bei § 16c; ob die gespeicherte Fassung dadurch weiter geändert wurde, ist nicht geprüft."
+    },
+    {
+      "id": "geltungsbereich-r1383-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1383",
+      "titel": "Fachliche Weisungen zu § 16d SGB II – Arbeitsgelegenheiten (AGH)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba034765.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1383/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba034765.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1384-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1384",
+      "titel": "Fachliche Weisungen § 16e SGB II – Eingliederung von Langzeitleistungsbeziehenden (EVL)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16e-sgb-ii_ba056978.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1384/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16e-sgb-ii_ba056978.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1385-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1385",
+      "titel": "Fachliche Weisungen zu § 16f SGB II – Freie Förderung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/verfahrensregelungen-p16f-sgb_ba034540.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1385/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/verfahrensregelungen-p16f-sgb_ba034540.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1386-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1386",
+      "titel": "Fachliche Weisungen zu § 16h SGB II – Förderung schwer zu erreichender junger Menschen (FseJ)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16h_ba059944.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1386/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-16h_ba059944.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1387-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1387",
+      "titel": "Fachliche Weisungen § 16i SGB II – Teilhabe am Arbeitsmarkt (TaAM)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16i-sgb-ii_ba056973.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1387/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisungen-p-16i-sgb-ii_ba056973.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1388-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1388",
+      "titel": "Fachliche Weisungen zu § 16j SGB II – Bürgergeldbonus",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-16j-sgb-ii-buergergeldbonus_ba044346.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1388/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-16j-sgb-ii-buergergeldbonus_ba044346.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1389-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1389",
+      "titel": "Fachliche Weisungen zu § 16k SGB II – Ganzheitliche Betreuung",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-zu-p-16k-sgb-ii_ba044156.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1389/dokument.md",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-zu-p-16k-sgb-ii_ba044156.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1390-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1390",
+      "titel": "Fachliche Weisungen zu § 18a SGB II – Zusammenarbeit mit den für die Arbeitsförderung zuständigen Stellen",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-18a_ba023610.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1390/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-18a_ba023610.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1391-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1391",
+      "titel": "Fachliche Weisungen zu § 19 SGB II – Bürgergeld und Leistungen für Bildung und Teilhabe",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-19_ba034420.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1391/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-19_ba034420.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1392-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1392",
+      "titel": "Fachliche Weisungen zu § 20 SGB II – Regelbedarf zur Sicherung des Lebensunterhalts",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-ii-20_ba034455.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1392/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-ii-20_ba034455.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1393-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1393",
+      "titel": "Fachliche Weisungen zu § 21 SGB II – Mehrbedarfe",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba034415.pdf",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbii-grundsicherung",
+        "https://www.gesetze-im-internet.de/sgb_2/__6.html",
+        "https://www.gesetze-im-internet.de/sgb_2/__44b.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r1393/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba034415.pdf",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:31 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs158 (Bundesagentur für Arbeit). Die BA-Sammlung führt den Titel unter den Fachlichen Weisungen zum SGB II; § 6 SGB II nennt die Bundesagentur als Trägerin. Vorschlag nur für bs158. Einzelne gemeinsame Einrichtungen oder zugelassene kommunale Träger werden aus der BA-Veröffentlichung allein nicht abgeleitet."
+    },
+    {
       "id": "geltungsbereich-r1351-2026-12-13",
       "art": "regel",
       "dokument_id": "r1351",
