@@ -2,6 +2,447 @@
   "schema_version": 1,
   "vorschlaege": [
     {
+      "id": "geltungsbereich-r957-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r957",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein über die Grundsätze für Zusammenarbeit und Führung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r957/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK vom 26.03.2026 nennt den genauen Titel als im eigenen Haus geltende Vereinbarung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK vom 26.03.2026 nennt den genauen Titel als im eigenen Haus geltende Vereinbarung."
+    },
+    {
+      "id": "geltungsbereich-r958-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r958",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein zur Rückmeldung für Führungskräfte",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r958/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK vom 26.03.2026 nennt den genauen Titel als im eigenen Haus geltende Vereinbarung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK vom 26.03.2026 nennt den genauen Titel als im eigenen Haus geltende Vereinbarung."
+    },
+    {
+      "id": "geltungsbereich-r960-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r960",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein über das IT-Verfahren IT-Service-Management-System (ITSM-SH)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r960/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK nennt den genauen Titel für das eigene Haus; die Vereinbarung knüpft die weitere Reichweite an die Nutzung von ITSM-SH."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK nennt den genauen Titel für das eigene Haus; die Vereinbarung knüpft die weitere Reichweite an die Nutzung von ITSM-SH."
+    },
+    {
+      "id": "geltungsbereich-r961-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r961",
+      "titel": "Vereinbarung nach § 59 MBG SH über den Einsatz einer Software zur Unterstützung des Lizenzmanagements",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r961/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt den genauen Titel für das eigene Haus auf; daraus wird keine Geltung an weiteren Dienststellen abgeleitet."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt den genauen Titel für das eigene Haus auf; daraus wird keine Geltung an weiteren Dienststellen abgeleitet."
+    },
+    {
+      "id": "geltungsbereich-r1041-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1041",
+      "titel": "Vereinbarung zur Integration schwerbehinderter Menschen im FM (Integrationsvereinbarung) vom 24. April 2003",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-finanzen-baden-wuerttemberg/",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1041/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs6161",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-finanzen-baden-wuerttemberg/",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des Ministeriums vom 17.02.2026 führt genau diese Integrationsvereinbarung als bestehende Regel des Hauses auf."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs6161. Die Antwort des Ministeriums vom 17.02.2026 führt genau diese Integrationsvereinbarung als bestehende Regel des Hauses auf."
+    },
+    {
+      "id": "geltungsbereich-r1289-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1289",
+      "titel": "Vorgehensweise bei vermuteter Suchtmittelgefährdung oder Suchtmittelabhängigkeit",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1289/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs1218",
+            "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "§ 1 des veröffentlichten Originals beschränkt die Vereinbarung auf Beschäftigte des damaligen MKULNV NRW. Das belegt die historische Zuordnung zum Ministerium (bs1218), nicht die heutige Geltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs1218. § 1 des veröffentlichten Originals beschränkt die Vereinbarung auf Beschäftigte des damaligen MKULNV NRW. Das belegt die historische Zuordnung zum Ministerium (bs1218), nicht die heutige Geltung."
+    },
+    {
+      "id": "geltungsbereich-r1320-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1320",
+      "titel": "Projektbegleitende Dienstvereinbarung zur Personalanpassung (DV P)",
+      "fundstellen": [
+        "https://fakultaetspersonalrat.charite.de/infos_fuer_beschaeftigte/dienstvereinbarungen",
+        "https://klinikpersonalrat.charite.de/fileadmin/user_upload/microsites/sonstige/Klinikpersonalrat/Dienstvereinbarungen/2007DVPersonalanpassung.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1320/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs1982",
+            "fundstelle": "https://fakultaetspersonalrat.charite.de/infos_fuer_beschaeftigte/dienstvereinbarungen",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Charité führt die projektbegleitende DV vom 15.05.2006 als durch die DV Personalanpassung vom 02.02.2007 abgelöst; belegt ist die historische Geltungsstelle, keine heutige Geltung."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs1982. Die Charité führt die projektbegleitende DV vom 15.05.2006 als durch die DV Personalanpassung vom 02.02.2007 abgelöst; belegt ist die historische Geltungsstelle, keine heutige Geltung."
+    },
+    {
+      "id": "geltungsbereich-r1331-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1331",
+      "titel": "Vereinbarung über moderne Büro- und Raumkonzepte in der Landesverwaltung Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1331/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK nennt den genauen Titel für das eigene Haus; die Ausnahmen im Original bleiben unberührt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK nennt den genauen Titel für das eigene Haus; die Ausnahmen im Original bleiben unberührt."
+    },
+    {
+      "id": "geltungsbereich-r1332-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1332",
+      "titel": "Vereinbarung über Teilzeitbeschäftigung in Form eines Sabbatjahres in der schleswig-holsteinischen Landesverwaltung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1332/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt den Sabbatjahr-Titel ausdrücklich als für das eigene Haus geltend auf."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt den Sabbatjahr-Titel ausdrücklich als für das eigene Haus geltend auf."
+    },
+    {
+      "id": "geltungsbereich-r1333-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1333",
+      "titel": "Vereinbarung nach § 59 MBG SH über die Einführung und den Einsatz der elektronischen Akte (E-Akte)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1333/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt den E-Akte-Titel für das eigene Haus auf; die technischen Teilnahmevoraussetzungen des Originals bleiben maßgeblich."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt den E-Akte-Titel für das eigene Haus auf; die technischen Teilnahmevoraussetzungen des Originals bleiben maßgeblich."
+    },
+    {
+      "id": "geltungsbereich-r1334-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1334",
+      "titel": "Vereinbarung nach § 59 MBG SH zur Einführung eines Betrieblichen Gesundheitsmanagements in der schleswig-holsteinischen Landesverwaltung",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1334/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Vereinbarung zum Betrieblichen Gesundheitsmanagement für das eigene Haus auf; daraus folgt keine Zuordnung zu Hochschulen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Vereinbarung zum Betrieblichen Gesundheitsmanagement für das eigene Haus auf; daraus folgt keine Zuordnung zu Hochschulen."
+    },
+    {
+      "id": "geltungsbereich-r1335-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1335",
+      "titel": "Vereinbarung nach § 59 MBG SH zur Überführung von papierbasierten in elektronische Personalakten durch Digitalisierung (DigiPA)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1335/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die DigiPA-Vereinbarung für das eigene Haus auf; keine pauschale Zuordnung an weitere Stellen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die DigiPA-Vereinbarung für das eigene Haus auf; keine pauschale Zuordnung an weitere Stellen."
+    },
+    {
+      "id": "geltungsbereich-r1336-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1336",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein über Rechtsschutz in Straf- und Zivilsachen für Beschäftigte des Landes Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1336/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Rechtsschutzvereinbarung für das eigene Haus auf; die Empfehlung zur Anwendung bei anderen Körperschaften wird nicht übernommen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Rechtsschutzvereinbarung für das eigene Haus auf; die Empfehlung zur Anwendung bei anderen Körperschaften wird nicht übernommen."
+    },
+    {
+      "id": "geltungsbereich-r1337-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1337",
+      "titel": "Vereinbarung über das IT-Verfahren PERMIS-V-neu nach § 59 MBG Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1337/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK nennt PERMIS-V-neu für das eigene Haus; weitere Reichweite richtet sich nach der Nutzung des Verfahrens."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK nennt PERMIS-V-neu für das eigene Haus; weitere Reichweite richtet sich nach der Nutzung des Verfahrens."
+    },
+    {
+      "id": "geltungsbereich-r1338-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1338",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein: Richtlinie zur Nutzung von Internet und E-Mail",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1338/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Internet-/E-Mail-Vereinbarung für das eigene Haus auf; Ausnahmen im Original bleiben unberührt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Internet-/E-Mail-Vereinbarung für das eigene Haus auf; Ausnahmen im Original bleiben unberührt."
+    },
+    {
+      "id": "geltungsbereich-r1339-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1339",
+      "titel": "Richtlinien zur Förderung der Mobilität der Mitarbeiterinnen und Mitarbeiter in der Landesverwaltung (Mobilitäts-RL)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1339/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Mobilitäts-Richtlinie als für das eigene Haus geltend auf."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Mobilitäts-Richtlinie als für das eigene Haus geltend auf."
+    },
+    {
+      "id": "geltungsbereich-r1340-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1340",
+      "titel": "Vereinbarung über die Grundsätze der variablen Arbeitszeit nach § 59 MBG Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1340/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK nennt den Titel für das eigene Haus; die Beschränkung auf Landesbehörden in Kiel ist berücksichtigt."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK nennt den Titel für das eigene Haus; die Beschränkung auf Landesbehörden in Kiel ist berücksichtigt."
+    },
+    {
+      "id": "geltungsbereich-r1341-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1341",
+      "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein über Rahmenbedingungen für flexible Arbeitsformen in der Landesverwaltung Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1341/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Rahmenvereinbarung für das eigene Haus auf; örtliche Umsetzung und Reichweite folgen dem Original."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Rahmenvereinbarung für das eigene Haus auf; örtliche Umsetzung und Reichweite folgen dem Original."
+    },
+    {
+      "id": "geltungsbereich-r1342-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1342",
+      "titel": "Vereinbarung über die Beurteilung der Beschäftigten des Landes Schleswig-Holstein (Beurteilungsrichtlinien – BURL) nach § 59 MBG Schleswig-Holstein",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1342/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Beurteilungsrichtlinien für das eigene Haus auf; die im Original genannten Ausnahmen bleiben bestehen."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Beurteilungsrichtlinien für das eigene Haus auf; die im Original genannten Ausnahmen bleiben bestehen."
+    },
+    {
+      "id": "geltungsbereich-r1343-2026-12-13",
+      "art": "regel",
+      "dokument_id": "r1343",
+      "titel": "Dienstvereinbarung über die Mitbestimmung bei Abordnungen aus dem Bereich der Schulen in den Bereich der Verwaltung und der Hochschulen",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1343/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4876",
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-ministerium-fuer-allgemeine-und-berufliche-bildung-wissenschaft-forschung-und-kultur/#nachricht-1102844",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Antwort des MBWFK führt die Vereinbarung zur Mitbestimmung bei Abordnungen von Schulen in Verwaltung/Hochschulen für das eigene Haus auf."
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 01:00 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag: bs4876. Die Antwort des MBWFK führt die Vereinbarung zur Mitbestimmung bei Abordnungen von Schulen in Verwaltung/Hochschulen für das eigene Haus auf."
+    },
+    {
       "id": "geltungsbereich-r891-20261213",
       "art": "regel",
       "dokument_id": "r891",
