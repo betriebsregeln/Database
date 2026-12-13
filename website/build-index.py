@@ -120,6 +120,8 @@ assert len({r.get('stellen_id') or r.get('dokument_id') for r in out})==len(out)
 meta={'commit':commit,'build':dt.date.today().isoformat(),'anzahl':len(out),'stellen':len(names),'regeln':len(out)-len(names)}
 dest=Path('dist'); dest.mkdir(exist_ok=True)
 (dest/'datenfelder-stand.md').write_bytes((root/'DATENFELDER.md').read_bytes())
+schema = json.loads((root/'PRUEFSCHEMA-V2.json').read_text(encoding='utf-8'))
+(dest/'datenfelder-hinweise.json').write_text(json.dumps(schema.get('feldhinweise', {}), ensure_ascii=False)+'\n', encoding='utf-8')
 def save(file, rows):
     file.write_bytes(gzip.compress(json.dumps({**meta,'eintraege':rows},ensure_ascii=False,separators=(',',':'),allow_nan=False).encode(),mtime=0))
 save(dest/'daten.json.gz',out)

@@ -60,3 +60,13 @@
   .fields-table td:nth-child(n+3)::before{content:attr(data-label) ': ';font-weight:650;color:var(--muted)}
 }
 .fields-layout.fields-filter-empty .fields-toc{display:none}
+.fields-fold-table tbody:nth-of-type(even) tr:first-child{background:#f4f7f2}
+.fields-fold-table tbody tr:not(:first-child){background:#f7faf6}
+.fields-fold-table tbody tr.fields-field-note{background:#e8f1eb}
+.fields-fold-table tbody+tbody{border-top:1px solid var(--line)}
+.fields-fold-table tbody[hidden],.fields-fold-table tr[hidden]{display:none}
+.fields-field-toggle{display:inline-flex;align-items:center;gap:.45rem;background:none;color:inherit;border:0;padding:0;cursor:pointer;font:inherit;text-align:left;overflow-wrap:anywhere;min-height:1.75rem}
+.fields-field-toggle::before{content:'';flex:none;width:.43rem;height:.43rem;border:solid var(--green);border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.fields-field-toggle[aria-expanded=true]::before{transform:rotate(45deg)}
+.fields-field-toggle:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.fields-field-badge{display:inline-block;margin:.15rem .25rem .15rem .4rem;padding:0 .32rem;border:1px solid #87a191;border-radius:.28rem;color:#204338;font-size:.73rem}

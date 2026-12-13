@@ -63,7 +63,19 @@ export function headings(markdown){
   return found;
 }
 
-export function renderReference(doc,markdown,{reading=false,resolve=sourceURL,imageURL}={}){
+const hintLabels={muss:'Muss',darf_nicht:'Darf nicht',ableitung:'Ableitung'};
+const fieldName=value=>/^\*?\*?`([\p{L}\p{N}_.]+)`\*?\*?$/u.exec(value)?.[1];
+const nested=value=>/^[↳│]/.test(value);
+export function fieldGroups(rows){
+  const groups=[];
+  for(const row of rows){
+    if(nested(row[0])&&groups.length)groups.at(-1).push(row);
+    else groups.push([row]);
+  }
+  return groups;
+}
+const toggles=new WeakMap();
+export function renderReference(doc,markdown,{reading=false,resolve=sourceURL,imageURL,hints={}}={}){
   const out=doc.createDocumentFragment(),lines=markdown.replace(/\r\n?/g,'\n').split('\n');
   const sections=headings(markdown),local=new Set(sections.map(x=>x.id));
   const aliases=new Set();let fence=false;
@@ -74,7 +86,7 @@ export function renderReference(doc,markdown,{reading=false,resolve=sourceURL,im
     if(alias&&!local.has(alias)){local.add(alias);aliases.add(alias);}
   }
   const append=(parent,tag,value)=>{const n=doc.createElement(tag);if(value)inline(doc,n,value,local,resolve,imageURL);parent.append(n);return n;};
-  let chapter=out,position=0,nChapters=0,pendingAliases=[];
+  let chapter=out,position=0,nChapters=0,pendingAliases=[],kind;
   const attachAliases=target=>{
     for(const alias of pendingAliases){
       const marker=append(target,'span');marker.id=alias;marker.className='fields-anchor-alias';
@@ -92,6 +104,7 @@ export function renderReference(doc,markdown,{reading=false,resolve=sourceURL,im
     }
     if(heading.test(line)){
       const item=sections[position++];
+      if(item.level===2)kind={regeln:'regel',stellen:'stelle'}[item.id];
       if(item.level===2&&!reading){
         const details=append(out,'details');details.className='fields-chapter';details.id=item.id;
         details.open=nChapters++===0;
@@ -118,15 +131,48 @@ export function renderReference(doc,markdown,{reading=false,resolve=sourceURL,im
       const head=append(thead,'tr');head.setAttribute('role','row');
       const labels=cells(line);
       labels.forEach(x=>{const cell=append(head,'th',x);cell.scope='col';cell.setAttribute('role','columnheader');});i+=2;
-      const body=append(table,'tbody');body.setAttribute('role','rowgroup');
-      while(i<lines.length&&lines[i].trim().startsWith('|')){
+      const rows=[];
+      while(i<lines.length&&lines[i].trim().startsWith('|'))rows.push(cells(lines[i++]));
+      const addRow=(body,values)=>{
         const row=append(body,'tr');row.setAttribute('role','row');
-        cells(lines[i++]).forEach((value,k)=>{
+        values.forEach((value,k)=>{
           const cell=append(row,k===0?'th':'td',value);
           if(k===0)cell.scope='row';
           cell.setAttribute('role',k===0?'rowheader':'cell');
           if(labels[k])cell.dataset.label=labels[k];
         });
+        return row;
+      };
+      const tbody=()=>{const body=append(table,'tbody');body.setAttribute('role','rowgroup');return body;};
+      if(reading||!kind||labels[0]!=='Datenfeld'||labels.length!==2){
+        const body=tbody();rows.forEach(row=>addRow(body,row));continue;
+      }
+      wrap.className+=' fields-fold-table';
+      for(const [main,...children] of fieldGroups(rows)){
+        const body=tbody();body.className='fields-field-group';
+        const row=addRow(body,main);
+        const info=hints[kind]?.[fieldName(main[0])];
+        const notes=Object.entries(hintLabels).flatMap(([key,label])=>
+          Array.isArray(info?.[key])?info[key].filter(x=>typeof x?.text==='string').map(x=>[label,x]):[]);
+        const detailRows=notes.map(([label,note])=>{
+          const t=addRow(body,[label,note.text+(typeof note.ausnahme==='string'?' **Ausnahme:** '+note.ausnahme:'')]);
+          t.className='fields-field-note';return t;
+        }).concat(children.map(child=>addRow(body,child)));
+        if(!detailRows.length)continue;
+        const cell=row.children[0],button=doc.createElement('button');
+        button.type='button';button.className='fields-field-toggle';
+        inline(doc,button,main[0],local,resolve,imageURL);
+        cell.replaceChildren(button);
+        if(notes.some(([label])=>label==='Muss')){
+          const badge=append(cell,'span','Pflicht');badge.className='fields-field-badge';
+        }
+        let open=false;
+        const set=value=>{
+          open=value;button.setAttribute('aria-expanded',String(open));
+          for(const detail of detailRows)detail.hidden=!open;
+        };
+        toggles.set(body,{get open(){return open;},set});
+        button.addEventListener('click',()=>set(!open));set(false);
       }
       continue;
     }
@@ -154,21 +200,30 @@ function renderTools(doc,body){
     let context='';
     const blocks=Array.from(chapter.querySelector('.fields-chapter-content').children).flatMap(node=>{
       if(/^H[3-6]$/.test(node.tagName))context=node.textContent;
-      const leaves=node.matches('.fields-table')?Array.from(node.querySelectorAll('tbody tr')):
+      const leaves=node.matches('.fields-fold-table')?Array.from(node.querySelectorAll('.fields-field-group')):
+        node.matches('.fields-table')?Array.from(node.querySelectorAll('tbody tr')):
         node.matches('ul')?Array.from(node.children):[node];
       return [{node,context,leaves:leaves.map(leaf=>({leaf,text:normalizedText(leaf.textContent+' '+context)}))}];
     });
     return {chapter,li,title:normalizedText(title),blocks};
   });
-  let before=null;
+  let before=null,savedFields;
   function filter(){
     const {active,matches}=fieldQuery(input.value);
-    if(active&&!before)before=entries.map(({chapter})=>chapter.open);
+    if(active&&!before){
+      before=entries.map(({chapter})=>chapter.open);
+      savedFields=new Map(Array.from(body.querySelectorAll('.fields-field-group')).filter(x=>toggles.has(x)).map(x=>[x,toggles.get(x).open]));
+    }
     let count=0;
     entries.forEach(({chapter,li,title,blocks},index)=>{
       let hasMatch=matches(title);
       for(const {node,leaves} of blocks){
-        for(const entry of leaves)entry.leaf.hidden=active&&!matches(title+' '+entry.text);
+        for(const entry of leaves){
+          entry.leaf.hidden=active&&!matches(title+' '+entry.text);
+          const toggle=toggles.get(entry.leaf);
+          if(toggle&&active)toggle.set(!entry.leaf.hidden);
+          else if(toggle&&savedFields?.has(entry.leaf))toggle.set(savedFields.get(entry.leaf));
+        }
         node.hidden=active&&leaves.every(x=>x.leaf.hidden);
         if(!node.hidden)hasMatch=true;
       }
@@ -177,7 +232,7 @@ function renderTools(doc,body){
       if(active)chapter.open=hasMatch;
       else if(before)chapter.open=before[index];
     });
-    if(!active)before=null;
+    if(!active){before=null;savedFields=null;}
     reset.hidden=input.value.length===0;results.hidden=!active;
     results.textContent=count===0?'Nichts gefunden. Such zum Beispiel nach einem kürzeren Wort.':
       count===1?'1 passender Abschnitt.':count+' passende Abschnitte.';
@@ -228,7 +283,12 @@ export async function showReference(doc,request=fetch){
       live=false;
       markdown=await read('./datenfelder-stand.md');
     }
-    body.replaceChildren(renderReference(doc,markdown));
+    let hints={};
+    try{
+      const response=await request('./datenfelder-hinweise.json',{credentials:'omit',signal:AbortSignal.timeout(4000)});
+      if(response.ok)hints=(await response.json())||{};
+    }catch{/* Older deployments still show the field rows. */}
+    body.replaceChildren(renderReference(doc,markdown,{hints}));
     const jump=renderTools(doc,body);
     doc.getElementById('fields-layout').hidden=false;
     doc.getElementById('fields-tools').hidden=false;

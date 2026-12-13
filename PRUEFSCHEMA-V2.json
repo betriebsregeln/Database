@@ -1,5 +1,51 @@
 {
   "version": 2,
+  "feldhinweise": {
+    "regel": {
+      "titel": {
+        "muss": [
+          {
+            "text": "Wortlaut des Titels eintragen und mit Fundstelle belegen."
+          }
+        ]
+      },
+      "gilt_fuer": {
+        "muss": [
+          {
+            "text": "Bei neu aufgenommenen Regeln mindestens eine existierende Stellen-ID mit Beleg für ihre Zuordnung eintragen.",
+            "bei": "neuaufnahme",
+            "ausgenommen_regeltypen": [
+              "tarifvertrag"
+            ],
+            "ausnahme": "Bei Tarifverträgen ist das Feld optional. Eingetragene Zuordnungen brauchen trotzdem einen Beleg."
+          }
+        ]
+      }
+    },
+    "stelle": {
+      "ist_eine": {
+        "darf_nicht": [
+          {
+            "text": "Amt und Unternehmen nicht für dieselbe Stelle kombinieren. Das gilt auch bei abgeleiteten Typen. Der Name allein entscheidet nicht.",
+            "kombination": [
+              "Amt",
+              "Unternehmen"
+            ]
+          }
+        ],
+        "ableitung": [
+          {
+            "text": "GmbH und OHG zählen als Unternehmen. Umgekehrt lässt Unternehmen allein nicht auf eine Rechtsform schließen.",
+            "aus_einem_von": [
+              "GmbH",
+              "OHG"
+            ],
+            "ergibt": "Unternehmen"
+          }
+        ]
+      }
+    }
+  },
   "stellentypen": [
     "Oberste Landesbehörde",
     "Landesoberbehörde",

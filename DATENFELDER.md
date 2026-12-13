@@ -15,7 +15,7 @@ Einzelwerte bleiben einfache YAML-Felder: Der Titel steht unter `titel`, sein Be
 
 `dokument_id`, `titel` und `regeltyp` sind Pflicht. `art` wird für die JSON-Datei aus dem Regeltyp abgeleitet und nicht ins Markdown eingetragen.
 
-Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML.
+Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML. In der Website lassen sich die Feldzeilen aufklappen. „Muss“, „Darf nicht“ und „Ableitung“ zeigen die im Prüfschema dokumentierten Feldhinweise; sie sind keine zusätzlichen Datenfelder. Die Hinweise zur Neuaufnahme und zu Stellenarten dokumentieren den geplanten Prüfablauf und ändern den automatischen Check nicht.
 
 | Datenfeld | Was kommt rein? |
 | --- | --- |

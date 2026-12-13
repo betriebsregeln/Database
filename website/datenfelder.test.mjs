@@ -1,5 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {source,sourceURL,headings,decodeAnchor,normalizedText,fieldQuery,renderReference} from './dist/datenfelder.mjs';
 
 test('Navigation wird aus der aktuellen Datei erzeugt und ignoriert YAML-Inhalt',()=>{
@@ -31,6 +32,8 @@ function element(tagName){
  const children=[];
  return {tagName,children,dataset:{},attributes:{},
   append(...items){children.push(...items);},
+  replaceChildren(...items){children.splice(0,children.length,...items);},
+  addEventListener(name,fn){this[name]=fn;},
   setAttribute(name,value){this.attributes[name]=value;},
  };
 }
@@ -60,4 +63,45 @@ test('Nur exakte Alias-Tags werden unsichtbare und sichere Sprungziele',()=>{
  assert.equal(links[0].href,'#alt');
  assert.match(walk(out,'p').at(-1).children.join(''),/onclick/);
  assert.equal(walk(out,'code')[0].textContent,'<a id="beispiel"></a>');
+});
+
+test('Felder bündeln ihre Belege, und nur vorhandene Hinweise werden eingeblendet',()=>{
+ const doc={createDocumentFragment:()=>element('fragment'),createElement:element};
+ const md=[
+ '# Datenfelder', '## Regeln', '| Datenfeld | Was kommt rein? |', '| --- | --- |',
+ '| **`titel`** | Wortlaut |','| ↳ `fundstelle` | Original |',
+ '| **`gilt_fuer`** | Stellen |','| ↳ `stellen_id` | Interne ID |',
+ '## Stellen','| Datenfeld | Was kommt rein? |','| --- | --- |',
+ '| **`ist_eine`** | Typ |','| ↳ `bezeichnung` | Anzeigename |',
+ ].join('\n');
+ const hints={regel:{gilt_fuer:{muss:[{text:'Belegt.',ausnahme:'Tarifvertrag.'}]}},
+  stelle:{ist_eine:{darf_nicht:[{text:'Amt und Unternehmen.'}],ableitung:[{text:'GmbH ist Unternehmen.'}]}}};
+ const out=renderReference(doc,md,{hints});
+ const groups=walk(out,'tbody'),buttons=walk(out,'button');
+ assert.equal(groups.length,3);
+ assert.deepEqual(groups.map(g=>g.children.length),[2,3,4]);
+ assert.ok(buttons.every(x=>x.attributes['aria-expanded']==='false'));
+ assert.ok(groups.every(x=>x.children.slice(1).every(row=>row.hidden)));
+ buttons[1].click();
+ assert.equal(buttons[1].attributes['aria-expanded'],'true');
+ assert.ok(groups[1].children.slice(1).every(row=>!row.hidden));
+ assert.ok(groups[0].children[1].hidden);
+ assert.equal(groups[1].children[1].children[0].children[0],'Muss');
+ assert.equal(walk(groups[1],'strong').at(-1).children.join(''),'Ausnahme:');
+ assert.equal(groups[2].children[1].children[0].children[0],'Darf nicht');
+ assert.equal(groups[2].children[2].children[0].children[0],'Ableitung');
+ buttons[1].click();
+ assert.equal(buttons[1].attributes['aria-expanded'],'false');
+ assert.ok(groups[1].children.slice(1).every(row=>row.hidden));
+});
+
+test('Die Datenfelder-Dokumentation verwendet alle strukturierten Hinweise aus der Build-Ausgabe',()=>{
+ const doc={createDocumentFragment:()=>element('fragment'),createElement:element};
+ const md=readFileSync(new URL('./dist/datenfelder-stand.md',import.meta.url),'utf8');
+ const hints=JSON.parse(readFileSync(new URL('./dist/datenfelder-hinweise.json',import.meta.url),'utf8'));
+ const out=renderReference(doc,md,{hints});
+ const checked=walk(out,'tr').filter(n=>n.className==='fields-field-note');
+ assert.deepEqual(checked.map(n=>n.children[0].children[0]),['Muss','Muss','Darf nicht','Ableitung']);
+ assert.ok(checked.every(n=>n.hidden));
+ assert.deepEqual(hints.regel.gilt_fuer.muss[0].ausgenommen_regeltypen,['tarifvertrag']);
 });
