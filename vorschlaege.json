@@ -582,9 +582,10 @@
       "dokument_id": "r492",
       "regeltyp": "rahmendienstvereinbarung",
       "titel": "Rahmendienstvereinbarung über die Gewährung von Leistungsprämien im Geschäftsbereich des BMAS (RDV Leistungsprämien)",
-      "bemerkung": "Die BAuA führt diesen Titel in ihrer Namensliste vom 23.09.2026 unter den für sie geltenden Vereinbarungen (Überörtliche Ebene, Seite 2). Das bestätigt die Geltung an der BAuA zu diesem Datum, nicht den genauen Personenkreis oder ein Inkrafttretensdatum.",
+      "bemerkung": "Die Leistungsprämien-RDV ist auf Regel-Ebene dem BMAS (bs65) zugeordnet. Die BAuA (bs188) wird über den separaten BMAS-Eintrag für Rahmendienstvereinbarungen erfasst, nicht zusätzlich in gilt_fuer. Die BAuA-Auskunft bestätigt den Listenstand vom 23.09.2026.",
       "fundstellen": [
-        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013"
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-arbeit-und-soziales/#nachricht-1091862"
       ],
       "abrufdatum": "2026-12-13",
       "aenderungen": {
@@ -599,12 +600,12 @@
         ],
         "gilt_fuer": [
           {
-            "stellen_id": "bs188",
+            "stellen_id": "bs65",
             "belege": [
               {
-                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013",
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-fuer-arbeit-und-soziales/#nachricht-1091862",
                 "abrufdatum": "2026-12-13",
-                "bemerkung": "Die BAuA nennt diese Vereinbarung am 23.09.2026 ausdrücklich als bei ihr geltend (Überörtliche Ebene, Seite 2). Keine Folgerung für weitere Stellen aus dieser Auskunft."
+                "bemerkung": "Die BMAS-Namensliste führt die Rahmendienstvereinbarung über die Gewährung von Leistungsprämien. Die BAuA-Namensliste führt sie auf Seite 2 unter der überörtlichen Ebene im Geschäftsbereich des BMAS. Die BAuA-Zuordnung wird separat beim Regeltyp des BMAS erfasst."
               }
             ]
           }
