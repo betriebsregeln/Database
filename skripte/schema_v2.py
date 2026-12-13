@@ -304,7 +304,10 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
         if not quelle_erlaubt(url, schema["quellendomains"]):
             raise ValueError(f"{path}: keine zulässige Quelle oder direkter Download.")
 
-    def belegt(row, path, datum_pflicht=False):
+        if domain_erlaubt(urlparse(url).hostname, {"github.com"}):
+            raise ValueError(f"{path}: GitHub ist keine zulässige Quelle.")
+
+    def belegt(row, path, datum_pflicht=False, *, feld=None):
         if "belege" in row:
             if any(k in row for k in ("fundstelle", "abrufdatum", "bemerkung")):
                 raise ValueError(f"{path}: Einzelbeleg und Belegliste nicht mischen.")
@@ -312,12 +315,7 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                 raise ValueError(f"{path}.belege: Mindestens ein Beleg erforderlich.")
             for i, proof in enumerate(row["belege"], 1):
                 name = f"{path}.belege[{i}]"
-                belegt(proof, name)
-                if art == "stelle" and path == "name":
-                    domains = spec["felder"].get("wikidata", {}).get("quellendomains", ())
-                    if quelle_erlaubt(proof["fundstelle"], domains):
-                        continue
-                quelle(proof["fundstelle"], name)
+                belegt(proof, name, feld=path)
             return
         if datum_pflicht and not row.get("abrufdatum"):
             raise ValueError(f"{path}: Abrufdatum fehlt.")
@@ -327,6 +325,13 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
             raise ValueError(f"{path}: Abrufdatum liegt in der Zukunft.")
         if not row.get("abrufdatum") and row["fundstelle"] not in old_urls:
             raise ValueError(f"{path}: Abrufdatum für neuen Beleg fehlt.")
+
+        if feld is not None or schema.get("einzelbelege_pruefen"):
+            if art == "stelle" and (feld or path) == "name":
+                domains = spec["felder"].get("wikidata", {}).get("quellendomains", ())
+                if quelle_erlaubt(row["fundstelle"], domains):
+                    return
+            quelle(row["fundstelle"], path)
 
     for k in spec["skalare_mit_beleg"]:
         proof = {suffix: meta[k+"."+suffix] for suffix in ("fundstelle","abrufdatum","bemerkung","belege")
@@ -396,9 +401,7 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
                 beziehungsart = ref.get("beziehungsart")
                 artfelder = spec["felder"]["ist_eine"]["eintrag"]["felder"]
                 if not beziehungsart and "beziehungsart" in artfelder["zugeordnet_zu"]["eintrag"]["felder"]:
-                    if not any(prev.get("bezeichnung") == row["bezeichnung"] and
-                               ref in alte_objekte(prev, "zugeordnet_zu") for prev in alte_objekte(old, "ist_eine")):
-                        raise ValueError(f"{q}.beziehungsart: Pflicht bei neuen oder geänderten Zuordnungen.")
+                    raise ValueError(f"{q}.beziehungsart: Pflichtfeld fehlt.")
                 if beziehungsart and (beziehungsart == "zugehoerigkeit") != bool(jurisdiction):
                     raise ValueError(f"{q}: Ziel passt nicht zur Beziehungsart.")
                 if beziehungsart != "beteiligung" and ("kapitalanteil" in ref or "stimmrechtsanteil" in ref):

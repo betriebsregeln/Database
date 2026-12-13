@@ -6,8 +6,8 @@ from pathlib import Path
 from neue_regeln import Formatfehler, pruefen, tracking_links
 
 
-CLEAN = "https://example.org/datei(2).pdf?page=1#abschnitt"
-TRACKED = "https://example.org/datei(2).pdf?page=1&utm_source=chatgpt.com"
+CLEAN = "https://dgb.de/datei(2).pdf?page=1#abschnitt"
+TRACKED = "https://dgb.de/datei(2).pdf?page=1&utm_source=chatgpt.com"
 
 
 class TrackingLinks(unittest.TestCase):

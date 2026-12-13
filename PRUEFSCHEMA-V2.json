@@ -501,10 +501,17 @@
       }
     }
   },
+  "einzelbelege_pruefen": true,
   "quellendomains": [
     "fragdenstaat.de",
     "dgb.de",
     "igmetall.de",
-    "dbb-hamburg.de"
+    "dbb-hamburg.de",
+    "aho.de",
+    "chaos.jetzt",
+    "gesetze-im-internet.de",
+    "evg-online.org",
+    "bundesregierung.de",
+    "neumuenster.de"
   ]
 }

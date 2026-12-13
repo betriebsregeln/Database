@@ -35,6 +35,25 @@ class QuellenTest(unittest.TestCase):
                                      "regeltyp": "tarifvertrag", "regeltyp.belege": belege(host),
                                      "tarifgebiet": [{"gebiet": "Hamburg", "belege": belege(host)}]})
 
+    def test_quellen_auch_bei_einzelbelegen(self):
+        def stelle(host):
+            proof = belege(host)[0]
+            return {"stellen_id": "bs1", "name": "Test", **{"name." + k: v for k, v in proof.items()}}
+
+        for host in ("www.aho.de", "chaos.jetzt", "www.gesetze-im-internet.de", "www.evg-online.org",
+                     "www.bundesregierung.de", "www.neumuenster.de", "www.wikidata.org"):
+            with self.subTest(host=host):
+                self.pruefe("stelle", stelle(host))
+                self.pruefe("stelle", {"stellen_id": "bs1", "name": "Test", "name.belege": belege(host)})
+        with self.assertRaisesRegex(ValueError, "keine zulässige Quelle"):
+            self.pruefe("stelle", stelle("fremd.example"))
+        self.schema["quellendomains"].append("github.com")
+        for host in ("github.com", "www.github.com"):
+            with self.assertRaisesRegex(ValueError, "keine zulässige Quelle"):
+                self.pruefe("stelle", stelle(host))
+            with self.assertRaisesRegex(ValueError, "keine zulässige Quelle"):
+                self.pruefe("stelle", {"stellen_id": "bs1", "name": "Test", "name.belege": belege(host)})
+
     def test_wikidata_fuer_stellennamen(self):
         for host in ("wikidata.org", "www.wikidata.org"):
             self.pruefe("stelle", {"stellen_id": "bs1", "name": "Volkswagen", "name.belege": belege(host),

@@ -4,7 +4,7 @@ from pathlib import Path
 
 from schema_v2 import pruefen_v2, schema_laden, stellentypen_doku_pruefen, trifft_geltungsauswahl_zu
 
-URL="https://example.org/beleg"
+URL="https://fragdenstaat.de/anfrage/test/"
 BELEG={"fundstelle":URL,"abrufdatum":"2020-01-01","bemerkung":"Fund in § 1."}
 
 class NeueForm(unittest.TestCase):
@@ -323,6 +323,7 @@ class SchleswigHolsteinParagraf59(unittest.TestCase):
         rule = {"dokument_id": "r1", "regeltyp": typ, "titel": "Vereinbarung nach § 59 MBG Schleswig-Holstein"}
         for k in ("titel", "regeltyp"):
             rule.update({f"{k}.{part}": val for part, val in BELEG.items()})
+        schema["quellendomains"].append("schleswig-holstein.de")
         rule["regeltyp.fundstelle"] = (
             "https://verkuendungsportal.schleswig-holstein.de/home/amtsblatt/"
             "ab_veroeffentlichungen/2025/09_September/2025-335"
@@ -487,7 +488,7 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
         def check():
             pruefen_v2(self.place, self.place, "stelle", self.schema, self.mapping, **self.opts)
         self.typ["bezeichnung"] = "Untere Landesbehörde"
-        ref = {"stellen_id": "bs1", **BELEG}
+        ref = {"stellen_id": "bs1", "beziehungsart": "geschaeftsbereich", **BELEG}
         self.typ["zugeordnet_zu"] = [ref]
         check()
         for field in ("fundstelle", "abrufdatum", "bemerkung"):
