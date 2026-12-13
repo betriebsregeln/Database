@@ -1,4 +1,5 @@
 """Prüfung des neuen Markdown-Formats anhand des Schemas vom Basiscommit."""
+from ipaddress import ip_address
 import json
 import re
 from unicodedata import normalize
@@ -11,6 +12,51 @@ IDs = {"stellenid": r"bs[1-9][0-9]*", "regelid": r"r[1-9][0-9]*",
        "qid": r"Q[1-9][0-9]*", "email": r"[^\s@]+@[^\s@]+\.[^\s@]+"}
 ENUMS = {"transkriptionsstatus": {"nicht_transkribiert", "teilweise", "vollstaendig"},
          "listenstatus": {"vollstaendig", "teilweise", "unbekannt"}}
+
+
+def domainname(host):
+    if not isinstance(host, str) or not host:
+        return None
+    host = host.lower().removesuffix(".")
+    try:
+        return str(ip_address(host))
+    except ValueError:
+        pass
+    try:
+        host = host.encode("idna").decode("ascii")
+    except UnicodeError:
+        return None
+    labels = host.split(".")
+    if len(labels) < 2 or len(host) > 253 or labels[-1].isdigit():
+        return None
+    if all(re.fullmatch(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?", label) for label in labels):
+        return host
+    return None
+
+
+def domain_erlaubt(host, domains):
+    name = domainname(host)
+    if not name:
+        return False
+    if ":" in name or name.replace(".", "").isdigit():
+        return name in domains
+    labels = name.split(".")
+    for i in range(len(labels) - 1):
+        kandidat = ".".join(labels[i:])
+        if kandidat in domains or "www." + kandidat in domains:
+            return True
+    return False
+
+
+def quelle_erlaubt(url, domains):
+    parts = urlparse(url)
+    host = domainname(parts.hostname)
+    if not host or not domain_erlaubt(host, domains):
+        return False
+    if domain_erlaubt(host, {"media.fragdenstaat.de", "media.frag-den-staat.de", "media.fds"}):
+        return False
+    return not (host in {"fragdenstaat.de", "www.fragdenstaat.de"} and
+                parts.path.lower().split("/")[:2] == ["", "files"])
 
 
 def schema_laden(raw):
@@ -34,8 +80,9 @@ def schema_laden(raw):
 
     if "belegliste" in doc:
         domains = doc.get("quellendomains")
-        if not isinstance(domains, list) or not domains or not all(isinstance(d, str) and d for d in domains):
-            raise ValueError(f"{SCHEMA_V2}: Quellendomains fehlen.")
+        if not isinstance(domains, list) or not all(domainname(d) for d in domains):
+            raise ValueError(f"{SCHEMA_V2}: Ungültige Quellendomains.")
+        doc["quellendomains"] = [domainname(d) for d in domains]
 
     def aufloesen(spec):
         if spec == "belegliste":
@@ -47,6 +94,13 @@ def schema_laden(raw):
         if isinstance(spec, list):
             return [aufloesen(v) for v in spec]
         return spec
+
+    wikidata = doc["stelle"]["felder"].get("wikidata", {})
+    if isinstance(wikidata, dict) and "quellendomains" in wikidata:
+        domains = wikidata["quellendomains"]
+        if not isinstance(domains, list) or not all(domainname(d) for d in domains):
+            raise ValueError(f"{SCHEMA_V2}: Ungültige Wikidata-Quellendomains.")
+        wikidata["quellendomains"] = [domainname(d) for d in domains]
 
     for art in ("regel", "stelle"):
         doc[art]["felder"] = aufloesen(doc[art]["felder"])
@@ -247,8 +301,7 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
     old_urls = set(alte_nachweise(old))
 
     def quelle(url, path):
-        parts = urlparse(url)
-        if parts.hostname not in schema["quellendomains"] or parts.path.split("/")[:2] == ["", "files"]:
+        if not quelle_erlaubt(url, schema["quellendomains"]):
             raise ValueError(f"{path}: keine zulässige Quelle oder direkter Download.")
 
     def belegt(row, path, datum_pflicht=False):
@@ -260,6 +313,10 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
             for i, proof in enumerate(row["belege"], 1):
                 name = f"{path}.belege[{i}]"
                 belegt(proof, name)
+                if art == "stelle" and path == "name":
+                    domains = spec["felder"].get("wikidata", {}).get("quellendomains", ())
+                    if quelle_erlaubt(proof["fundstelle"], domains):
+                        continue
                 quelle(proof["fundstelle"], name)
             return
         if datum_pflicht and not row.get("abrufdatum"):
