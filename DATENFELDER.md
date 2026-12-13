@@ -1,88 +1,26 @@
 # Datenfelder
 
-[Belege](#belege) · [Regeln](#regeln) · [Stellen](#stellen) · [Beziehungsarten](#beziehungsarten)
+[Regeln](#regeln) · [Stellen](#stellen)
+
+
 [Importanleitung](IMPORT.md) · [Prüfanleitung](PRUEFEN.md)
 
-Diese Seite beschreibt das geplante Markdown-Format für Betriebsregeln. Für die Arbeit am aktiven Bestand gilt bis zur technischen Umstellung das [Prüfschema des Basisbranches](PRUEFSCHEMA-V2.json). Die Beleglisten, die neuen Beziehungsfelder und die erweiterten Stellentypen sind hier als Entwurf dokumentiert. Altregeln liegen im [separaten Archiv](https://github.com/betriebsregeln/Database-Archive/tree/main/regeln.alt).
-
-## Belege
-
-Optionale, unbekannte Angaben werden weggelassen und nicht mit `null` aufgefüllt.
-
-Jede belegpflichtige Aussage benötigt mindestens einen Beleg.
-Für dieselbe Aussage dürfen beliebig viele Belege hinterlegt werden.
-
-Jeder Eintrag in `belege` enthält drei Angaben.
-
-- `fundstelle`: Öffentlich zugängliche URL der Quelle.
-- `abrufdatum`: Tatsächliches Datum des Abrufs (`JJJJ-MM-TT`).
-- `bemerkung`: Beschreibung, welche konkrete Aussage die Quelle belegt
-  und an welcher Stelle diese zu finden ist.
-
-Bei bereits im Altbestand vorhandenen Belegen darf ein unbekanntes
-Abrufdatum fehlen.
-
-Jede belegpflichtige Aussage hat eine eigene Liste `belege`. Auch ein einzelner Beleg steht in einer Liste. Wer eine weitere Quelle für dieselbe Aussage findet, ergänzt die Liste am bestehenden Wert. Jede Quelle erhält ihr eigenes Abrufdatum und ihre eigene Bemerkung.
-
-- **Einzelwert** – Die Liste steht im YAML-Kopf neben dem Wert. Der Punkt in `titel.belege`, `name.belege` oder `volltext.belege` gehört zum Schlüssel.
-- **Listeneintrag** – Die Liste `belege` steht eingerückt neben der jeweiligen ID oder Bezeichnung. Ein Beleg für die Stellenart gilt nur für diese Stellenart. Jede Beziehung erhält eine eigene Liste.
-- **Verschachtelter Block** – Der Stand einer Namensliste erhält seine eigenen `belege` innerhalb von `namensliste`. Die Belege für den Regeltyp stehen eine Ebene höher.
-
-Beim späteren Umstellen werden vorhandene Angaben zu Fundstelle, Abrufdatum und Bemerkung gemeinsam zum ersten Listeneintrag. Fehlende Daten werden nicht erfunden. Ohne belegte Aussage entfällt die zugehörige Liste. Interne IDs und redaktionelle Schlagwörter benötigen keinen eigenen Nachweis. Die Zuordnung zu einer ID muss dagegen belegt sein.
+Diese Seite beschreibt das Markdown-Format für Betriebsregeln.
 
 Widersprüchliche Belege müssen redaktionell geprüft werden.
 Die Anzahl der Belege entscheidet nicht über die Richtigkeit einer Aussage.
 
-Der aktuelle Datenbestand bildet den zuletzt redaktionell bestätigten
-Sachstand ab. Historische Änderungen sind über die Versionsgeschichte
-des Git-Repositories nachvollziehbar. Das Commit-Datum dokumentiert die Änderung am Datensatz. Wann die Änderung in der Realität wirksam wurde, ergibt sich nur aus den Quellen.
+Der aktuelle Datenbestand bildet den zuletzt redaktionell bestätigten Sachstand ab. Historische Änderungen sind über die Versionsgeschichte des Git-Repositories nachvollziehbar. Das Commit-Datum dokumentiert die Änderung am Datensatz. Wann die Änderung in der Realität wirksam wurde, ergibt sich nur aus den Quellen.
 
-Der GitHub-Check prüft das Format, nicht die inhaltliche Richtigkeit
-der Quellen.
+Der GitHub-Check prüft das Format, nicht anhand der Datenfelder.md sondern anhand der pruefschema-v.json
 
 Neue oder geänderte Links in Stellen und Regeln ohne Tracking-Parameter eintragen (z. B. `utm_source`, `gclid` oder `fbclid`). Nötige Parameter wie `?page=1` bleiben erhalten. Unveränderte Links im Bestand müssen nicht nachträglich bereinigt werden.
 
-### Beispiele für Beleglisten
+## Regeln
 
-Die folgenden YAML-Ausschnitte verwenden fiktive IDs und Beispieladressen. Zwei Quellen belegen denselben Titel. Der Geltungsbereich hat einen eigenen Nachweis.
+`dokument_id`, `titel` und `regeltyp` sind Pflicht. `art` wird für die JSON-Datei aus dem Regeltyp abgeleitet und nicht ins Markdown eingetragen. Die zusätzlichen Anforderungen an `gilt_fuer` stehen unter [Geplante Geltungsregeln](#geplante-geltungsregeln).
 
-```yaml
-titel: Dienstvereinbarung über mobiles Arbeiten
-titel.belege:
-  - fundstelle: https://example.org/vereinbarung.pdf
-    abrufdatum: '2026-12-10'
-    bemerkung: Wortlaut der Überschrift auf Seite 1.
-  - fundstelle: https://example.org/namensliste
-    abrufdatum: '2026-12-13'
-    bemerkung: Die Stelle nennt denselben Titel unter Nummer 17.
-gilt_fuer:
-  - stellen_id: bs123
-    belege:
-      - fundstelle: https://example.org/vereinbarung.pdf
-        abrufdatum: '2026-12-10'
-        bemerkung: § 1 nennt die Stelle ausdrücklich.
-```
-
-Die Stellenart und die Zuordnung sind getrennte Aussagen. Hier bestätigen zwei Quellen dieselbe Zuordnung.
-
-```yaml
-ist_eine:
-  - bezeichnung: Amt
-    belege:
-      - fundstelle: https://example.org/amt
-        abrufdatum: '2026-12-10'
-        bemerkung: Die Organisationsseite bezeichnet die Einrichtung als Amt.
-    zugeordnet_zu:
-      - stellen_id: bs456
-        beziehungsart: nachordnung
-        belege:
-          - fundstelle: https://example.org/organisationsplan
-            abrufdatum: '2026-12-11'
-            bemerkung: Der Plan führt das Amt als nachgeordnete Stelle.
-          - fundstelle: https://example.org/errichtung
-            abrufdatum: '2026-12-13'
-            bemerkung: Abschnitt 2 bestätigt die Nachordnung.
-```
+Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML.
 
 ## Regeln
 
