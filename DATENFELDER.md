@@ -315,13 +315,6 @@ Diese Tabelle nennt die im [Prüfschema](PRUEFSCHEMA-V2.json) zugelassenen Werte
 | `Landespolizeiamt` | Fachliche Stellenart             | `Behörde`           |
 | `Polizeidirektion` | Fachliche Stellenart             | `Behörde`           |
 | `Schulamt` | Fachliche Stellenart             | `Behörde`           |
-
-### Vorgeschlagene Stellentypen und Oberbegriffe
-
-Diese Einträge sind noch keine zulässigen Werte. Neue Stellentypen werden erst mit einer passenden Änderung am Prüfschema freigegeben. Oberbegriffe dienen hier der Beschreibung, nicht als zusätzlicher Eingabewert.
-
-| Stellentyp (exakte Schreibweise)   | Gruppe                           | Oberbegriff         |
-| ---------------------------------- | -------------------------------- | ------------------- |
 | `AöR`                              | Öffentlich-rechtliche Rechtsform |                     |
 | `Landesbetrieb`                    | Öffentliche Organisationsform    | `Staatliche Stelle` |
 | `Einzelunternehmen`                | Unternehmensform                 | `Unternehmen`       |
