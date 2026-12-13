@@ -1,8 +1,6 @@
 # Datenfelder
 
 [Regeln](#regeln) · [Stellen](#stellen)
-
-
 [Importanleitung](IMPORT.md) · [Prüfanleitung](PRUEFEN.md)
 
 Diese Seite beschreibt das Markdown-Format für Betriebsregeln.
@@ -31,7 +29,11 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | Datenfeld                              | Was kommt rein? |
 | -------------------------------------- | --- |
 | **`titel`**                            | Wortlaut des Titels |
-| ↳ `titel.belege`                       | [Belegliste](#belege) · Titel im Original oder in der Namensliste, mit Seite oder Eintragsnummer. |
+| ↳ `titel.belege`                       | Titel im Original oder in der Namensliste, mit Seite oder Eintragsnummer. |
+|  ↳ `fundstelle`                        | Link zum Original oder zur Namensliste |
+|  ↳ `abrufdatum`                        | Datum des Abrufs (`JJJJ-MM-TT`) |
+|  ↳ `bemerkung`                         | Wo der Titel steht, z. B. „Seite 1, Überschrift“ |
+|  ↳ `Belegart`                          | Ist es z.B. eine Korrektur, Ergänzung oder Bestätigung |
 | **`regeltyp`**                         | Dokumenttyp, z. B. `rahmendienstvereinbarung`. |
 | Muss                                   | Ein [zulässiger Regeltyp](#zulässige-regeltypen) sein. |
 | ↳ `regeltyp.belege`                    | [Belegliste](#belege) · Woran der Typ der konkreten Fassung erkennbar ist. |
