@@ -114,7 +114,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ Dokumentenlink                       | Link zur Vorschau den Dokuments                                               | Nur URLs aus [zulässigen Quellen](#zulässige-quellen).
 | ↳ transkribition                       | Text der Tanskribition
 |  ↳ Stauts                              | Status der Transkribition,                                                    | 
-|   ↳ Datum                              | Errechnet durch den Git Commit
+| ↳ `transkription_zuletzt_geprueft_am` | Datum des letzten Abgleichs mit dem Original (`JJJJ-MM-TT`). | Nur nach tatsächlicher Prüfung eintragen. Das Änderungsdatum kann separat aus Git angezeigt werden. |
 |  ↳ Bermerkung                          | Bemerkungsfeld
 | ↳ `belege`                             | **Liste** · Anlage oder deren Erwähnung im Hauptdokument                      | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zur Anlage oder, wenn sie fehlt, zum Hauptdokument                       | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
