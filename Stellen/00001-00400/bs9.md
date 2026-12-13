@@ -3,6 +3,7 @@ stellen_id: bs9
 name: Luftfahrtamt der Bundeswehr
 fragdenstaat:
   id: 13
+  url: "http://www.luftwaffe.de"
   name: Luftfahrtamt der Bundeswehr
   jurisdiction: Bund
   letzter_abgleich: '2026-12-07'
