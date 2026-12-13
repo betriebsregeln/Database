@@ -4,7 +4,7 @@ Diese Website ist eine statische Suchvorschau der öffentlichen Datenbank. Der I
 
 ## GitHub Pages
 
-Der Workflow `website-pages.yml` testet und baut die Website bei Änderungen an Daten oder Website-Dateien auf `main` und veröffentlicht sie mit GitHub Pages. Vor dem ersten Deployment muss ein Repository-Admin einmalig unter **Settings → Pages → Build and deployment → Source** „GitHub Actions“ auswählen. Der Suchindex enthält eine begrenzte öffentliche Projektion; Volltexte und interne Felder werden nicht indiziert. Regel-Detailseiten werden als statische Routen erzeugt, sodass beispielsweise `/r42` auch auf GitHub Pages erreichbar ist.
+Der Workflow `website-pr-check.yml` testet und baut die Website für jeden Pull Request gegen `main`, ohne etwas zu veröffentlichen. `website-pages.yml` wiederholt diese Tests nach Änderungen auf `main` und veröffentlicht anschließend. Vor dem ersten Deployment muss ein Repository-Admin einmalig unter **Settings → Pages → Build and deployment → Source** „GitHub Actions“ auswählen. Der Suchindex enthält eine begrenzte öffentliche Projektion; Volltexte und interne Felder werden nicht indiziert. Regel-Detailseiten werden als statische Routen erzeugt, sodass beispielsweise `/r42` auch auf GitHub Pages erreichbar ist.
 
 Die Pages-Adresse kann nach dem ersten erfolgreichen Deployment im Repository unter **Settings → Pages** abgerufen werden. Eine spätere eigene Domain wie `betriebsregeln.org` wird dort hinterlegt; nach Kauf der Domain müssen außerdem die passenden DNS-Einträge beim Domainanbieter gesetzt werden. Die Seitenstruktur verwendet relative Links und unterstützt sowohl die Projektadresse als auch eine Domain am Root-Pfad.
 
