@@ -57,6 +57,404 @@
       ],
       "abrufdatum": "2026-12-12",
       "bemerkung": "Der Datensatz liegt im Altarchiv. Stand November 2011 und Familienkasse Direktion laut Deckblatt. Heutige Geltung der Fassung prüfen. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Zuordnung zur Veröffentlichung: bs158. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "fds195-block1-1-bs188",
+      "art": "namensliste",
+      "stellen_id": "bs188",
+      "titel": "Block 1 · 1/5: Namensliste BAuA",
+      "bemerkung": "Die PDF-Liste mit Stand September 2026 nennt zehn veröffentlichte örtliche Dienstvereinbarungen und eine überörtliche Dienstvereinbarung im Geschäftsbereich des BMAS. Weitere, nicht veröffentlichte Titel sind damit nicht ausgeschlossen. Seite 2 nennt zwei überörtliche Rahmendienstvereinbarungen zu Leistungsprämien und Personalentwicklung. Diese konkreten Fälle sind der Beleg für den gesonderten Zuordnungsvorschlag beim BMAS (bs65).",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "hat_regeltypen": [
+          {
+            "regeltyp": "dienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die PDF-Liste mit Stand September 2026 nennt zehn veröffentlichte örtliche Dienstvereinbarungen und eine überörtliche Dienstvereinbarung im Geschäftsbereich des BMAS. Weitere, nicht veröffentlichte Titel sind damit nicht ausgeschlossen."
+              }
+            ],
+            "namensliste": {
+              "status": "teilweise",
+              "eingegangen_am": "2026-09-23",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013",
+                  "abrufdatum": "2026-12-13",
+                  "bemerkung": "Die PDF-Liste mit Stand September 2026 nennt zehn veröffentlichte örtliche Dienstvereinbarungen und eine überörtliche Dienstvereinbarung im Geschäftsbereich des BMAS. Weitere, nicht veröffentlichte Titel sind damit nicht ausgeschlossen."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013"
+                }
+              ]
+            }
+          },
+          {
+            "regeltyp": "rahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Seite 2 nennt zwei überörtliche Rahmendienstvereinbarungen zu Leistungsprämien und Personalentwicklung. Diese konkreten Fälle sind der Beleg für den gesonderten Zuordnungsvorschlag beim BMAS (bs65)."
+              }
+            ],
+            "namensliste": {
+              "status": "teilweise",
+              "eingegangen_am": "2026-09-23",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013",
+                  "abrufdatum": "2026-12-13",
+                  "bemerkung": "Seite 2 nennt zwei überörtliche Rahmendienstvereinbarungen zu Leistungsprämien und Personalentwicklung. Diese konkreten Fälle sind der Beleg für den gesonderten Zuordnungsvorschlag beim BMAS (bs65)."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-block1-bmas-baua-rahmendienstvereinbarungen",
+      "art": "stelle",
+      "stellen_id": "bs65",
+      "titel": "Block 1 · BAuA: Rahmendienstvereinbarungen des BMAS zuordnen",
+      "bemerkung": "Die BAuA führt auf Seite 2 ihrer Namensliste zwei überörtlich geltende Rahmendienstvereinbarungen aus dem Geschäftsbereich des BMAS auf: Leistungsprämien und Personalentwicklung. Daraus wird nach der Redaktionsregel die Zuordnung für den Regeltyp beim BMAS abgeleitet. Ausdrückliche Ausnahmen bleiben an der jeweiligen Vereinbarung; die Liste belegt keine heutige Geltung jeder einzelnen Fassung.",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "hat_regeltypen": [
+          {
+            "regeltyp": "rahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die BAuA führt auf Seite 2 ihrer Namensliste zwei überörtlich geltende Rahmendienstvereinbarungen aus dem Geschäftsbereich des BMAS auf: Leistungsprämien und Personalentwicklung. Daraus wird nach der Redaktionsregel die Zuordnung für den Regeltyp beim BMAS abgeleitet. Ausdrückliche Ausnahmen bleiben an der jeweiligen Vereinbarung; die Liste belegt keine heutige Geltung jeder einzelnen Fassung."
+              }
+            ],
+            "gilt_auch_fuer": [
+              {
+                "stellen_id": "bs188",
+                "belege": [
+                  {
+                    "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-78/#nachricht-1155013",
+                    "abrufdatum": "2026-12-13",
+                    "bemerkung": "Die BAuA führt auf Seite 2 ihrer Namensliste zwei überörtlich geltende Rahmendienstvereinbarungen aus dem Geschäftsbereich des BMAS auf: Leistungsprämien und Personalentwicklung. Daraus wird nach der Redaktionsregel die Zuordnung für den Regeltyp beim BMAS abgeleitet. Ausdrückliche Ausnahmen bleiben an der jeweiligen Vereinbarung; die Liste belegt keine heutige Geltung jeder einzelnen Fassung."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-block1-2-bs4674",
+      "art": "namensliste",
+      "stellen_id": "bs4674",
+      "titel": "Block 1 · 2/5: Namensliste Landesamt für Geologie und Bergwesen Sachsen-Anhalt",
+      "bemerkung": "Die Textantwort nennt vier Dienstvereinbarungen: Dienststellenschließung im Dezember 2026, mobile Arbeit, Arbeitszeit und Suchtprävention. Die Textantwort nennt zwei Rahmendienstvereinbarungen: betriebliches Eingliederungsmanagement und Konfliktbewältigung. Sie benennt keine übergeordnete Abschlussstelle. Die Textantwort nennt eine Inklusionsvereinbarung zur Eingliederung und Beschäftigung von Menschen mit Behinderung.",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "hat_regeltypen": [
+          {
+            "regeltyp": "dienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die Textantwort nennt vier Dienstvereinbarungen: Dienststellenschließung im Dezember 2026, mobile Arbeit, Arbeitszeit und Suchtprävention."
+              }
+            ],
+            "namensliste": {
+              "status": "teilweise",
+              "eingegangen_am": "2026-12-09",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488",
+                  "abrufdatum": "2026-12-13",
+                  "bemerkung": "Die Textantwort nennt vier Dienstvereinbarungen: Dienststellenschließung im Dezember 2026, mobile Arbeit, Arbeitszeit und Suchtprävention."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488"
+                }
+              ]
+            }
+          },
+          {
+            "regeltyp": "rahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die Textantwort nennt zwei Rahmendienstvereinbarungen: betriebliches Eingliederungsmanagement und Konfliktbewältigung. Sie benennt keine übergeordnete Abschlussstelle."
+              }
+            ],
+            "namensliste": {
+              "status": "teilweise",
+              "eingegangen_am": "2026-12-09",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488",
+                  "abrufdatum": "2026-12-13",
+                  "bemerkung": "Die Textantwort nennt zwei Rahmendienstvereinbarungen: betriebliches Eingliederungsmanagement und Konfliktbewältigung. Sie benennt keine übergeordnete Abschlussstelle."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488"
+                }
+              ]
+            }
+          },
+          {
+            "regeltyp": "inklusionsvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die Textantwort nennt eine Inklusionsvereinbarung zur Eingliederung und Beschäftigung von Menschen mit Behinderung."
+              }
+            ],
+            "namensliste": {
+              "status": "teilweise",
+              "eingegangen_am": "2026-12-09",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488",
+                  "abrufdatum": "2026-12-13",
+                  "bemerkung": "Die Textantwort nennt eine Inklusionsvereinbarung zur Eingliederung und Beschäftigung von Menschen mit Behinderung."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-block1-3-bs49",
+      "art": "namensliste",
+      "stellen_id": "bs49",
+      "titel": "Block 1 · 3/5: Namensliste Bundesinstitut für Sportwissenschaft",
+      "bemerkung": "Die Antwort nennt nach derzeitigem Kenntnisstand fünf Dienstvereinbarungen. Anlage zur Telearbeit und Ergänzung zur gleitenden Arbeitszeit sind erwähnt, aber nicht mit eigenständigen Titeln belegt.",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-70/#nachricht-1174402"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "hat_regeltypen": [
+          {
+            "regeltyp": "dienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-70/#nachricht-1174402",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die Antwort nennt nach derzeitigem Kenntnisstand fünf Dienstvereinbarungen. Anlage zur Telearbeit und Ergänzung zur gleitenden Arbeitszeit sind erwähnt, aber nicht mit eigenständigen Titeln belegt."
+              }
+            ],
+            "namensliste": {
+              "status": "teilweise",
+              "eingegangen_am": "2026-12-08",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-70/#nachricht-1174402",
+                  "abrufdatum": "2026-12-13",
+                  "bemerkung": "Die Antwort nennt nach derzeitigem Kenntnisstand fünf Dienstvereinbarungen. Anlage zur Telearbeit und Ergänzung zur gleitenden Arbeitszeit sind erwähnt, aber nicht mit eigenständigen Titeln belegt."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-70/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-70/#nachricht-1174402"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-block1-4-bs2137",
+      "art": "namensliste",
+      "stellen_id": "bs2137",
+      "titel": "Block 1 · 4/5: Namensliste Hamburger Wissenschaftsbehörde (BWFG)",
+      "bemerkung": "Die Behörde nennt acht örtliche Vereinbarungen mit dem Personalrat. Diese Antwort erfasst nicht die gesondert beantworteten stadtweiten Vereinbarungen. Die spätere Textantwort bestätigt die Kategorie § 93 HmbPersVG und liefert eine nach Themen geordnete Liste. Die Aussage ersetzt nicht die Prüfung des konkreten Geltungsbereichs oder der Fassung einzelner Vereinbarungen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1093152",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "hat_regeltypen": [
+          {
+            "regeltyp": "dienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1093152",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die Behörde nennt acht örtliche Vereinbarungen mit dem Personalrat. Diese Antwort erfasst nicht die gesondert beantworteten stadtweiten Vereinbarungen."
+              }
+            ],
+            "namensliste": {
+              "status": "teilweise",
+              "eingegangen_am": "2026-02-23",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1093152",
+                  "abrufdatum": "2026-12-13",
+                  "bemerkung": "Die Behörde nennt acht örtliche Vereinbarungen mit dem Personalrat. Diese Antwort erfasst nicht die gesondert beantworteten stadtweiten Vereinbarungen."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1093152"
+                }
+              ]
+            }
+          },
+          {
+            "regeltyp": "hamburger_regelung_paragraf_93",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die spätere Textantwort bestätigt die Kategorie § 93 HmbPersVG und liefert eine nach Themen geordnete Liste. Die Aussage ersetzt nicht die Prüfung des konkreten Geltungsbereichs oder der Fassung einzelner Vereinbarungen."
+              }
+            ],
+            "namensliste": {
+              "status": "teilweise",
+              "eingegangen_am": "2026-12-08",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361",
+                  "abrufdatum": "2026-12-13",
+                  "bemerkung": "Die spätere Textantwort bestätigt die Kategorie § 93 HmbPersVG und liefert eine nach Themen geordnete Liste. Die Aussage ersetzt nicht die Prüfung des konkreten Geltungsbereichs oder der Fassung einzelner Vereinbarungen."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-behoerde-fuer-wissenschaft-forschung-und-gleichstellung/#nachricht-1174361"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-block1-5-bs51",
+      "art": "namensliste",
+      "stellen_id": "bs51",
+      "titel": "Block 1 · 5/5: Namensliste Bundeskanzleramt",
+      "bemerkung": "Die amtliche Antwort nennt geltende Vereinbarungen mit Datum und Aktenzeichen. Die öffentliche PDF-Fassung ist nicht in allen Zeilen vollständig lesbar; die vorhandene Fundstelle zur Arbeitszeit bleibt erhalten. Nr. 6 auf Seite 2 nennt die Integrationsvereinbarung vom 18. März 2013 unter den zum Antwortzeitpunkt geltenden Vereinbarungen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "hat_regeltypen": [
+          {
+            "regeltyp": "dienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://www.bundesregierung.de/breg-de/suche/groesserer-regierungssitz-1799034",
+                "abrufdatum": "2026-12-11",
+                "bemerkung": "Die Bundesregierung bestätigt eine Dienstvereinbarung des Bundeskanzleramts zu Arbeitszeit, Telearbeit und mobilem Arbeiten."
+              },
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Die amtliche Antwort nennt geltende Vereinbarungen mit Datum und Aktenzeichen. Die öffentliche PDF-Fassung ist nicht in allen Zeilen vollständig lesbar; die vorhandene Fundstelle zur Arbeitszeit bleibt erhalten."
+              }
+            ],
+            "namensliste": {
+              "status": "teilweise",
+              "eingegangen_am": "2026-12-05",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526",
+                  "abrufdatum": "2026-12-13",
+                  "bemerkung": "Die amtliche Antwort nennt geltende Vereinbarungen mit Datum und Aktenzeichen. Die öffentliche PDF-Fassung ist nicht in allen Zeilen vollständig lesbar; die vorhandene Fundstelle zur Arbeitszeit bleibt erhalten."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526"
+                }
+              ]
+            }
+          },
+          {
+            "regeltyp": "integrationsvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Nr. 6 auf Seite 2 nennt die Integrationsvereinbarung vom 18. März 2013 unter den zum Antwortzeitpunkt geltenden Vereinbarungen."
+              }
+            ],
+            "namensliste": {
+              "status": "teilweise",
+              "eingegangen_am": "2026-12-05",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526",
+                  "abrufdatum": "2026-12-13",
+                  "bemerkung": "Nr. 6 auf Seite 2 nennt die Integrationsvereinbarung vom 18. März 2013 unter den zum Antwortzeitpunkt geltenden Vereinbarungen."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526"
+                }
+              ]
+            }
+          }
+        ]
+      }
     }
   ]
 }
