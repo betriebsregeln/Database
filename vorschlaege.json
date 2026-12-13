@@ -3216,6 +3216,396 @@
           }
         ]
       }
+    },
+    {
+      "id": "hamburg-organisation-bs11698",
+      "art": "stelle",
+      "stellen_id": "bs11698",
+      "titel": "Amtsgericht Hamburg (Mitte) · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11698.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39240",
+      "art": "stelle",
+      "stellen_id": "bs39240",
+      "titel": "Amtsgericht Hamburg-Altona · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39240.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39241",
+      "art": "stelle",
+      "stellen_id": "bs39241",
+      "titel": "Amtsgericht Hamburg-Barmbek · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39241.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39242",
+      "art": "stelle",
+      "stellen_id": "bs39242",
+      "titel": "Amtsgericht Hamburg-Bergedorf · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39242.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39243",
+      "art": "stelle",
+      "stellen_id": "bs39243",
+      "titel": "Amtsgericht Hamburg-Blankenese · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39243.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39244",
+      "art": "stelle",
+      "stellen_id": "bs39244",
+      "titel": "Amtsgericht Hamburg-Harburg · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39244.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39245",
+      "art": "stelle",
+      "stellen_id": "bs39245",
+      "titel": "Amtsgericht Hamburg-St. Georg · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39245.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs39246",
+      "art": "stelle",
+      "stellen_id": "bs39246",
+      "titel": "Amtsgericht Hamburg-Wandsbek · Amtsgericht",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39246.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "fundstelle": "https://justiz.hamburg.de/resource/blob/637374/bfa688cb0a196beb5d1c31fc5a045ede/amtsgericht-hamburg-organigramm-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amtsgericht. Das Organigramm führt das Amtsgericht Hamburg (-Mitte) und die sieben Stadtteilgerichte als Amtsgerichte auf.",
+            "zugeordnet_zu": [
+              {
+                "fragdenstaat.jurisdiction": "Hamburg",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/amtsgericht-hamburg/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal führt die Hamburger Amtsgerichte als Gerichte der Zuständigkeit Hamburg; die sieben Stadtteilgerichte werden nicht als direkte Unterstellen von bs11698 behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12143",
+      "art": "stelle",
+      "stellen_id": "bs12143",
+      "titel": "Landeskriminalamt Hamburg · Landeskriminalamt",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Das Organigramm der Polizei Hamburg führt das LKA als eigene Organisationseinheit. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.polizei.hamburg/resource/blob/1053738/68a61405d77d7b72ea288ba7772c2f58/organigramm-stand2025-data.pdf#page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12143.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landeskriminalamt",
+            "fundstelle": "https://www.polizei.hamburg/resource/blob/1053738/68a61405d77d7b72ea288ba7772c2f58/organigramm-stand2025-data.pdf#page=1",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Landeskriminalamt. Das Organigramm der Polizei Hamburg führt das LKA als eigene Organisationseinheit.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2170",
+                "fundstelle": "https://www.polizei.hamburg/resource/blob/1053738/68a61405d77d7b72ea288ba7772c2f58/organigramm-stand2025-data.pdf#page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Organigramm der Polizei Hamburg führt das Landeskriminalamt als einen der nachgeordneten Bereiche der Polizei Hamburg auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11762",
+      "art": "stelle",
+      "stellen_id": "bs11762",
+      "titel": "Bezirksamt Hamburg-Bergedorf – Fachamt Gesundheit · Amt",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Die offizielle Bezirksamtsstruktur benennt das Fachamt Gesundheit im Dezernat Soziales, Jugend und Gesundheit. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/dezernat-soziales-56022",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11762.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/dezernat-soziales-56022",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amt. Die offizielle Bezirksamtsstruktur benennt das Fachamt Gesundheit im Dezernat Soziales, Jugend und Gesundheit.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2139",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/bezirksamtsstruktur-55818",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Bezirksamt Bergedorf verortet; die Quelle beschreibt die Fachämter innerhalb der Dezernate. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11763",
+      "art": "stelle",
+      "stellen_id": "bs11763",
+      "titel": "Bezirksamt Hamburg-Eimsbüttel – Gesundheits- und Umweltamt · Amt",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Die offizielle Seite bezeichnet die Einheit als Fachamt Gesundheit des Bezirksamts Eimsbüttel. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/fachamt-gesundheit-58410",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11763.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/fachamt-gesundheit-58410",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amt. Die offizielle Seite bezeichnet die Einheit als Fachamt Gesundheit des Bezirksamts Eimsbüttel.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2140",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bezirksamt-eimsbuettel/ihr-bezirksamt/dezernat-soziales-jugend-und-gesundheit-58406",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Bezirksamt Eimsbüttel verortet; ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs11766",
+      "art": "stelle",
+      "stellen_id": "bs11766",
+      "titel": "Bezirksamt Hamburg-Wandsbek – Gesundheits- und Umweltamt · Amt",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Die offizielle Bezirksstruktur benennt Gesundheit als Fachamt des Dezernats Soziales, Jugend und Gesundheit. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/wandsbek/ihr-bezirksamt/fachamt-gesundheit-75180",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/11601-12000/bs11766.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/wandsbek/ihr-bezirksamt/fachamt-gesundheit-75180",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amt. Die offizielle Bezirksstruktur benennt Gesundheit als Fachamt des Dezernats Soziales, Jugend und Gesundheit.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2143",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/wandsbek/ihr-bezirksamt/aufgaben-und-struktur/bezirksamtsstruktur-wandsbek-75144",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Bezirksamt Wandsbek verortet; die Quelle nennt das Fachamt innerhalb des Dezernats Soziales, Jugend und Gesundheit. Ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12338",
+      "art": "stelle",
+      "stellen_id": "bs12338",
+      "titel": "Bezirksamt Bergedorf – Fachamt Verbraucherschutz, Gewerbe und Umwelt · Amt",
+      "bemerkung": "Amtliche Organisationsquelle geprüft. Die offizielle Seite führt das Fachamt Verbraucherschutz, Gewerbe und Umwelt im Dezernat Wirtschaft, Bauen und Umwelt. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/dezernat-wirtschaft-bauen-umwelt-56028",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12338.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/dezernat-wirtschaft-bauen-umwelt-56028",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die amtliche Quelle belegt die organisatorische Einordnung als Amt. Die offizielle Seite führt das Fachamt Verbraucherschutz, Gewerbe und Umwelt im Dezernat Wirtschaft, Bauen und Umwelt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2139",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/bezirksamt/bezirksamtsstruktur-55818",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Bezirksamt Bergedorf verortet; ein gegebenenfalls dazwischenliegendes Dezernat bleibt unberührt."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
