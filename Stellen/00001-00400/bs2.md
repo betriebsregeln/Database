@@ -1,9 +1,10 @@
 ---
 stellen_id: bs2
 name: Absatzförderungsfonds der deutschen Land- und Ernährungswirtschaft - Absatzfonds
-name.fundstelle: https://fragdenstaat.de/behoerde/3/absatzforderungsfonds-der-deutschen-land-und-ernahrungswirtschaft-absatzfonds/
-name.abrufdatum: '2026-12-11'
-name.bemerkung: Name laut FragDenStaat-Behördenprofil.
+name.belege:
+- fundstelle: https://fragdenstaat.de/behoerde/3/absatzforderungsfonds-der-deutschen-land-und-ernahrungswirtschaft-absatzfonds/
+  abrufdatum: '2026-12-11'
+  bemerkung: Name laut FragDenStaat-Behördenprofil.
 fragdenstaat:
   id: 3
   name: Absatzförderungsfonds der deutschen Land- und Ernährungswirtschaft - Absatzfonds
