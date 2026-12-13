@@ -3606,6 +3606,161 @@
           }
         ]
       }
+    },
+    {
+      "id": "hamburg-organisation-bs13960",
+      "art": "stelle",
+      "stellen_id": "bs13960",
+      "titel": "Sozialtherapeutische Anstalt Hamburg · Justizvollzugsanstalt",
+      "bemerkung": "Die BJV führt die Sozialtherapeutische Anstalt Hamburg separat in ihrer Übersicht der Vollzugsanstalten. Im Geschäftsbereich der BJV geführt; keine Aussage zur unmittelbaren Berichtslinie. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/sozialtherapeutische-anstalt",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13601-14000/bs13960.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/sozialtherapeutische-anstalt",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BJV führt die Sozialtherapeutische Anstalt Hamburg separat in ihrer Übersicht der Vollzugsanstalten.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Geschäftsbereich der BJV geführt; keine Aussage zur unmittelbaren Berichtslinie."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13964",
+      "art": "stelle",
+      "stellen_id": "bs13964",
+      "titel": "Untersuchungshaftanstalt Hamburg · Justizvollzugsanstalt",
+      "bemerkung": "Die BJV führt die Untersuchungshaftanstalt als eigene Hamburger Vollzugsanstalt. Im Geschäftsbereich der BJV geführt; keine Aussage zur unmittelbaren Berichtslinie. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/untersuchungshaftanstalt",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13601-14000/bs13964.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/justizvollzugsanstalten/untersuchungshaftanstalt",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die BJV führt die Untersuchungshaftanstalt als eigene Hamburger Vollzugsanstalt.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Geschäftsbereich der BJV geführt; keine Aussage zur unmittelbaren Berichtslinie."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs42119",
+      "art": "stelle",
+      "stellen_id": "bs42119",
+      "titel": "Generalstaatsanwaltschaft Hamburg · Landesbehörde",
+      "bemerkung": "Das Justizportal dokumentiert die Generalstaatsanwaltschaft Hamburg als eigene Stelle der Landesjustiz. Im Einzelplan der BJV im Aufgabenbereich Staatsanwaltschaften erfasst; Geschäftsbereich, keine organisatorische Direktlinie behauptet. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/staatsanwaltschaften/generalstaatsanwaltschaft-hamburg",
+        "https://www.hamburg.de/resource/blob/1024354/0d0676529a7e13087277513804f1a778/25-26-ep-2-data.pdf#page=10",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/42001-42400/bs42119.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://justiz.hamburg.de/staatsanwaltschaften/generalstaatsanwaltschaft-hamburg",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Das Justizportal dokumentiert die Generalstaatsanwaltschaft Hamburg als eigene Stelle der Landesjustiz.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs2133",
+                "fundstelle": "https://www.hamburg.de/resource/blob/1024354/0d0676529a7e13087277513804f1a778/25-26-ep-2-data.pdf#page=10",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Im Einzelplan der BJV im Aufgabenbereich Staatsanwaltschaften erfasst; Geschäftsbereich, keine organisatorische Direktlinie behauptet."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs12873",
+      "art": "stelle",
+      "stellen_id": "bs12873",
+      "titel": "Staatsanwaltschaft Hamburg · Landesbehörde",
+      "bemerkung": "Die Staatsanwaltschaft Hamburg wird im amtlichen Justizportal als eigenständige Hamburger Justizbehörde beschrieben. Das Justizportal nennt die Staatsanwaltschaft nachgeordnet und benennt die Dienst- und Fachaufsicht der Generalstaatsanwaltschaft ausdrücklich. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/staatsanwaltschaften/staatsanwaltschaft-hamburg/staatsanwaltschaft-hamburg-642142",
+        "https://justiz.hamburg.de/staatsanwaltschaften/generalstaatsanwaltschaft-hamburg",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs12873.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesbehörde",
+            "fundstelle": "https://justiz.hamburg.de/staatsanwaltschaften/staatsanwaltschaft-hamburg/staatsanwaltschaft-hamburg-642142",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Die Staatsanwaltschaft Hamburg wird im amtlichen Justizportal als eigenständige Hamburger Justizbehörde beschrieben.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs42119",
+                "fundstelle": "https://justiz.hamburg.de/staatsanwaltschaften/generalstaatsanwaltschaft-hamburg",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Justizportal nennt die Staatsanwaltschaft nachgeordnet und benennt die Dienst- und Fachaufsicht der Generalstaatsanwaltschaft ausdrücklich."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hamburg-organisation-bs13049",
+      "art": "stelle",
+      "stellen_id": "bs13049",
+      "titel": "Justizprüfungsamt bei dem Hanseatischen Oberlandesgericht · Amt",
+      "bemerkung": "Amt für die staatliche Pflichtfachprüfung; nicht das Gemeinsame Prüfungsamt für das zweite Examen. Das Oberlandesgericht führt das Justizprüfungsamt ausdrücklich bei sich; keine direkte Zuordnung zur BJV. Keine Regelgeltung abgeleitet.",
+      "fundstellen": [
+        "https://justiz.hamburg.de/gerichte/oberlandesgericht/jpa/start-635176",
+        "https://justiz.hamburg.de/gerichte/oberlandesgericht/justizverwaltung",
+        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs13049.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amt",
+            "fundstelle": "https://justiz.hamburg.de/gerichte/oberlandesgericht/jpa/start-635176",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "Amt für die staatliche Pflichtfachprüfung; nicht das Gemeinsame Prüfungsamt für das zweite Examen.",
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs13051",
+                "fundstelle": "https://justiz.hamburg.de/gerichte/oberlandesgericht/justizverwaltung",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Das Oberlandesgericht führt das Justizprüfungsamt ausdrücklich bei sich; keine direkte Zuordnung zur BJV."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
