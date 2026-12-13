@@ -14,6 +14,18 @@
     "volltext.fundstelle": "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=1",
     "volltext.abrufdatum": "2026-12-11",
     "volltext.bemerkung": "Öffentliche Fassung der geprüften Regel.",
+    "gilt_fuer": [
+      {
+        "stellen_id": "bs636",
+        "belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=3",
+            "abrufdatum": "2026-12-13",
+            "bemerkung": "PDF-S. 3, Nr. 2.2.1–2.2.3. Die Hausanordnung beschreibt die Bearbeitung von UIG-Anfragen im Umweltbundesamt und weist die Koordination dem Bürgerservice zu."
+          }
+        ]
+      }
+    ],
     "art": "weisung"
   },
   "text_markdown": "",
