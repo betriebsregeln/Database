@@ -17,4 +17,10 @@ volltext.transkriptionsstatus: nicht_transkribiert
 volltext.fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf
 volltext.abrufdatum: '2026-12-11'
 volltext.bemerkung: Öffentliche Fassung der geprüften Regel.
+gilt_fuer:
+- stellen_id: bs1218
+  belege:
+  - fundstelle: https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf
+    abrufdatum: '2026-12-13'
+    bemerkung: PDF-S. 1, Nr. 1. Nr. 1 nennt die Beschäftigten des damaligen Ministeriums für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz. Das heutige NRW-Umweltministerium hat die Fassung übermittelt. Die Zuordnung zur historischen Ministeriumsfassung belegt keine heutige Weitergeltung.
 ---
