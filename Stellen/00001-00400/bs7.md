@@ -15,9 +15,10 @@ fragdenstaat:
   - https://fragdenstaat.de/api/v1/law/31/
   - https://fragdenstaat.de/api/v1/law/30/
   - https://fragdenstaat.de/api/v1/law/3/
-name.fundstelle: https://fragdenstaat.de/behoerde/11/alfred-wegener-institut-fur-polar-und-meeresforschung-in-der-helmholz-gemeinschaft/
-name.abrufdatum: '2026-12-11'
-name.bemerkung: Name laut FragDenStaat-API, direkt abgerufen am 11. Dezember 2026.
+name.belege:
+- fundstelle: https://fragdenstaat.de/behoerde/11/alfred-wegener-institut-fur-polar-und-meeresforschung-in-der-helmholz-gemeinschaft/
+  abrufdatum: '2026-12-11'
+  bemerkung: Name laut FragDenStaat-API, direkt abgerufen am 11. Dezember 2026.
 wikidata:
   id: Q536656
 ---
