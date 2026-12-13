@@ -215,7 +215,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │ │ ↳ `abrufdatum`                | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ │ ↳ `bemerkung`                 | Welche Beziehung oder Quote die Quelle für welchen Stichtag bestätigt                       | Jede angegebene Quote muss mindestens einmal belegt sein. |
 | │ │ ↳ `Belegart`                  | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`wikidata`**                    | Angaben aus Wikidata                                                                        |  |
+| **`wikidata`**                    | Angaben aus Wikidata                                                                        | Die Werte dürfen aus wikidata.com übernommen werden |
 | ↳ `id`                            | Wikidata-Q-ID                                                                               |  |
 | ↳ `P31`                           | **Liste** von Q-IDs: Stellenarten, z. B. Schule, Unternehmen oder Gewerkschaft.             |  |
 | ↳ `P1454`                         | **Liste** von Q-IDs: Rechtsformen, z. B. GmbH oder eingetragener Verein.                    |  |
