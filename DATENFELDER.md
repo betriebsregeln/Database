@@ -23,7 +23,8 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `fundstelle` | Link zum Original oder zur Namensliste |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wo der Titel steht, z. B. „Seite 1, Überschrift“ |
-| **`regeltyp`** | Dokumenttyp, z. B. `rahmendienstvereinbarung`. Siehe [zulässige Regeltypen](#zulässige-regeltypen). |
+| **`regeltyp`** | Dokumenttyp, z. B. `rahmendienstvereinbarung`. |
+| Muss | Ein [zulässiger Regeltyp](#zulässige-regeltypen) sein. Jeder zulässige Wert ist genau einer `art` zugeordnet. |
 | ↳ `fundstelle` | Link zur Quelle, die den Typ belegt. Kann dieselbe wie beim Titel sein. |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Woran der Typ erkennbar ist |
@@ -36,7 +37,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wie die Bereitstellung erkennbar ist |
 | `dokument_id` | Eindeutige interne `r…`-ID, passend zum Ordnernamen. **Kein Beleg nötig.** |
-| **`gilt_fuer`** | **Liste:** Ein Eintrag pro direkt genannter Stelle. |
+| **`gilt_fuer`** | **Liste:** Ein Eintrag pro direkt genannter Stelle. Siehe [geplante Geltungsregeln](#geplante-geltungsregeln). |
 | ↳ `stellen_id` | Interne `bs…`-ID der Stelle, nicht ihre FragDenStaat-ID. |
 | ↳ `fundstelle` | Link zum Beleg, dass die Regel für die direkt genannte Stelle gilt, z. B. zum Geltungsabschnitt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
@@ -46,7 +47,8 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `fundstelle` | Link zum Beleg für die jeweilige Ausnahme |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Warum die Stelle ausgenommen ist |
-| **`tarifgebiet`** | **Liste:** Ein Eintrag pro räumlichem Tarifgebiet laut Vertrag. |
+| **`tarifgebiet`** | **Liste:** Ein Eintrag pro räumlichem Tarifgebiet laut Vertrag. Die geplante Abgrenzung zu `gilt_fuer` steht unter [geplante Geltungsregeln](#geplante-geltungsregeln). |
+| ↳ `gebiet` | Räumliches Tarifgebiet laut Quelle. |
 | ↳ `fundstelle` | Link zur Quelle, die das jeweilige Tarifgebiet belegt, z. B. zur Klausel im Original. |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wo das Gebiet genannt ist und welche räumlichen Einschränkungen die Quelle nennt. |
@@ -114,10 +116,26 @@ Eine Ergänzungliegt einmal als selbstständige Regel unter `Vereinbarungen/`, a
 
 **§ 59 MBG Schleswig-Holstein** (`schleswig_holstein_regelung_paragraf_59`) bezeichnet Vereinbarungen nach § 59 des Mitbestimmungsgesetzes Schleswig-Holstein. Sie liegen unter `Vereinbarungen/`. Das konkrete Dokument oder seine amtliche Veröffentlichung muss die Rechtsgrundlage belegen. Eine örtliche Dienstvereinbarung, die eine solche Vereinbarung nur umsetzt, behält ihren eigenen Typ. Geltungsbereich und heutige Geltung werden nicht aus dem Regeltyp abgeleitet. [Amtliches Beispiel](https://verkuendungsportal.schleswig-holstein.de/home/amtsblatt/ab_veroeffentlichungen/2025/09_September/2025-335).
 
+### Geplante Geltungsregeln
+
+Die folgenden Regeln sind ein Vorschlag für die Redaktion. Dieser Stand der Dokumentation ändert weder den GitHub-Check noch die Anzeige auf der Website. `regeltyp` bleibt in allen Fällen Pflicht; `heutige_geltung` wird separat belegt.
+
+| Fall | Geplanter Umgang mit `gilt_fuer` |
+| --- | --- |
+| Neu aufgenommene Regel | Mindestens eine direkt belegte Stelle. |
+| `tarifvertrag` | `gilt_fuer` ist nicht Pflicht. `tarifgebiet` und `gilt_fuer` nicht gleichzeitig eintragen. Das Tarifgebiet allein erzeugt keine Stellenliste. Fehlen beide Angaben, ist die Zuordnung offen. |
+| `hamburger_regelung_paragraf_93` und `schleswig_holstein_regelung_paragraf_59` | `gilt_fuer` soll bei diesen Typen nicht Pflicht sein. Ein automatischer Grundbereich ist erst möglich, wenn die Kriterien und Ausnahmen je Typ belegt und technisch umgesetzt sind. Bis dahin nur belegte Stellen zuordnen. |
+
+**Hamburg (§ 93 HmbPersVG):** Prüfen, welche Behörden und nachgeordneten Stellen tatsächlich in den Grundbereich fallen. Eine Hamburger Zuständigkeit, eine organisatorische Zuordnung oder der Oberbegriff „Behörde“ reichen dafür allein nicht. Ob `bs2145` allgemein ausgeschlossen ist oder nur bei einzelnen Vereinbarungen, bleibt offen.
+
+**Schleswig-Holstein (§ 59 MBG):** Kriterien und Ausnahmen für einen Grundbereich sind noch offen. Aus dem Regeltyp allein folgt keine automatische Zuordnung.
+
+Wenn später ein Grundbereich umgesetzt wird, stehen **allgemeine Ausnahmen** bei dessen Definition. **Ausnahmen einzelner Dokumente** stehen mit Beleg in `gilt_nicht_fuer`. Eine Stelle zugleich direkt in `gilt_fuer` zu nennen und auszuschließen, ist ein Widerspruch.
+
 ### Hinweise zur Anwendung
 
 - **Geltung:** Die Website soll die belegten weiteren Stellen beim Regeltyp ergänzen und danach die Ausnahmen dieser Regel abziehen. Bloße Unterstellung oder ein passendes Tarifgebiet belegen nicht, dass die Regel für eine Stelle gilt.
-- **Auswahl nach Stellenart und Zuständigkeit:** Innerhalb eines Eintrags müssen beide Bezeichnungen vollständig übereinstimmen, unabhängig von Groß- und Kleinschreibung. Mehrere Einträge werden zusammengeführt. Fehlt bei der Stelle eine der beiden Angaben oder der Beleg für die Stellenart, zählt sie nicht. `gilt_nicht_fuer` zieht belegte Ausnahmen von der Auswahl ab. Eine Zuständigkeit allein oder eine gemeinsame übergeordnete Stelle beweist weder Stellenart noch Geltung. Regeln mit weiteren Voraussetzungen erst dann nach Auswahl zuordnen, wenn die Auswahl und ihre Ausnahmen diese Voraussetzungen abbilden.
+- **Auswahl in `gilt_auch_fuer`:** Alle gesetzten Kriterien eines Eintrags müssen vollständig zutreffen, ohne Beachtung der Groß- und Kleinschreibung. Nicht gesetzte Kriterien sind keine Pflicht. Mehrere Einträge werden zusammengeführt. `fragdenstaat.jurisdiction` meint die eigene FragDenStaat-Zuständigkeit der Zielstelle, nicht ihre organisatorische Zuordnung unter `zugeordnet_zu`. Die Auswahl braucht einen Beleg für die Weitergeltung; ein passender Filter allein reicht nicht.
 - **Original und Kopie:** FragDenStaat-Links führen zur öffentlichen Dokumentvorschau (`/dokumente/…`) oder zur Anhangsvorschau im Anfrageverlauf (`/anfrage/…/anhang/…`). Direkte URLs der Medien-Domain `media.frag-den-staat.de` und der Pfad `fragdenstaat.de/files/…` sind in den Textdaten verboten, auch bei Titelbelegen, im Regeltext und in `vorschlaege.json`. Zum Prüfen des Originals darf das auf der Vorschauseite eingebettete PDF geöffnet werden; gespeichert wird die Vorschau-Adresse. Für eine vorhandene PDF-Kopie in `dokumente/` reicht im Feld `link_zum_dokument_im_repo` der Dateiname. Bilder liegen in `bilder/` und werden nur im Markdown-Transkript eingebunden.
 - **Fehlende Anlage:** Fundstelle und Abrufdatum der Anlage bleiben leer. In der Bemerkung kann die Stelle im Hauptdokument stehen, an der die Anlage genannt wird. Anfragen gehören nicht in den Regel-Datensatz.
 
@@ -203,8 +221,6 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `fundstelle` | Beleg für die Zuordnung der Stelle zu diesem Tarifbereich |
 | ↳ `abrufdatum` | Datum des Abrufs |
 | ↳ `bemerkung` | Warum die Zuordnung passt, ggf. für welchen Standort |
-        bemerkung: Beispiel für Weitergeltung bei beiden Kriterien.
-```
 
 **Status je Stelle und Regeltyp:** In `hat_regeltypen` bedeutet **gilt**, in `hat_regeltypen_nicht` bedeutet **gilt nicht**. Steht ein Typ in keiner Liste, ist er **unbekannt** (noch zu prüfen). Dieser Status wird berechnet, nicht gespeichert. „Unbekannt“ ist kein Beleg für Geltung. Der Stand der Namensliste und die Weitergeltung einzelner Regeln werden getrennt erfasst.
 
@@ -231,5 +247,7 @@ Diese Liste gilt für die redaktionell belegte Stellenart (`ist_eine[].bezeichnu
 | `Landespolizeiamt` | Fachliche Stellenart | Amtlich als Landespolizeiamt geführte Polizeibehörde. |
 | `Polizeidirektion` | Fachliche Stellenart | Amtlich als Polizeidirektion geführte Stelle. |
 | `Schulamt` | Fachliche Stellenart | Amtlich als Schulamt geführte Stelle. |
+
+„Behörde“ kann als Oberbegriff dienen, beispielsweise für eine belegte `Landesoberbehörde`. Es ist derzeit kein zulässiger Wert für `ist_eine[].bezeichnung` oder für `gilt_auch_fuer[].auswahl.ist_eine`. Ein `Institut` ist nicht allein aufgrund seiner Bezeichnung eine Behörde. Oberbegriffe sind kein Beleg für den Geltungsbereich einer Regel.
 
 Der GitHub-Check verwendet die Liste `stellentypen` in [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json) vom Basisbranch. Diese Tabelle und die technische Liste bei Erweiterungen im selben PR anpassen. Bis der Schema-PR gemergt ist, steht der neue Typ nicht zur Verfügung. Schon vorhandene, unveränderte Altbezeichnungen dürfen bestehen bleiben; neue oder umbenannte Werte müssen in der Liste stehen.
