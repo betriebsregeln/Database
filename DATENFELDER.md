@@ -315,33 +315,33 @@ Diese Tabelle nennt die im [Prüfschema](PRUEFSCHEMA-V2.json) zugelassenen Werte
 | `Landespolizeiamt` | Fachliche Stellenart             | `Behörde`           |
 | `Polizeidirektion` | Fachliche Stellenart             | `Behörde`           |
 | `Schulamt` | Fachliche Stellenart             | `Behörde`           |
-| `AöR`                              | Öffentlich-rechtliche Rechtsform |                     |
-| `Landesbetrieb`                    | Öffentliche Organisationsform    | `Staatliche Stelle` |
-| `Einzelunternehmen`                | Unternehmensform                 | `Unternehmen`       |
-| `e.K.`                             | Registerzusatz                   | `Unternehmen`       |
-| `GbR`                              | Personengesellschaft             | `Unternehmen`       |
-| `eGbR`                             | Personengesellschaft             | `Unternehmen`       |
-| `OHG`                              | Personengesellschaft             | `Unternehmen`       |
-| `KG`                               | Personengesellschaft             | `Unternehmen`       |
-| `GmbH & Co. KG`                    | Personengesellschaft             | `Unternehmen`       |
+| `AöR` | Öffentlich-rechtliche Rechtsform |                     |
+| `Landesbetrieb` | Öffentliche Organisationsform    | `Staatliche Stelle` |
+| `Einzelunternehmen` | Unternehmensform                 | `Unternehmen`       |
+| `e.K.` | Registerzusatz                   | `Unternehmen`       |
+| `GbR` | Personengesellschaft             | `Unternehmen`       |
+| `eGbR` | Personengesellschaft             | `Unternehmen`       |
+| `OHG` | Personengesellschaft             | `Unternehmen`       |
+| `KG` | Personengesellschaft             | `Unternehmen`       |
+| `GmbH & Co. KG` | Personengesellschaft             | `Unternehmen`       |
 | `UG (haftungsbeschränkt) & Co. KG` | Personengesellschaft             | `Unternehmen`       |
-| `AG & Co. KG`                      | Personengesellschaft             | `Unternehmen`       |
-| `Stiftung & Co. KG`                | Personengesellschaft             |                     |
-| `PartG`                            | Personengesellschaft             |                     |
-| `PartG mbB`                        | Personengesellschaft             |                     |
-| `GmbH`                             | Kapitalgesellschaft              | `Unternehmen`       |
-| `gGmbH`                            | Kapitalgesellschaft              | `Unternehmen`       |
-| `UG (haftungsbeschränkt)`          | Kapitalgesellschaft              | `Unternehmen`       |
-| `gUG (haftungsbeschränkt)`         | Kapitalgesellschaft              | `Unternehmen`       |
-| `AG`                               | Kapitalgesellschaft              | `Unternehmen`       |
-| `gAG`                              | Kapitalgesellschaft              | `Unternehmen`       |
-| `KGaA`                             | Kapitalgesellschaft              | `Unternehmen`       |
-| `GmbH & Co. KGaA`                  | Kapitalgesellschaft              | `Unternehmen`       |
-| `eG`                               | Genossenschaft                   | `Unternehmen`       |
-| `VVaG`                             | Versicherungsverein              |                     |
-| `Staatliche Stelle`                | Überbegriff                      |                     |
-| `Behörde`                          | Überbegriff                      | `Staatliche Stelle` |
-| `Verein`                           |                                  |                     |
+| `AG & Co. KG` | Personengesellschaft             | `Unternehmen`       |
+| `Stiftung & Co. KG` | Personengesellschaft             |                     |
+| `PartG` | Personengesellschaft             |                     |
+| `PartG mbB` | Personengesellschaft             |                     |
+| `GmbH` | Kapitalgesellschaft              | `Unternehmen`       |
+| `gGmbH` | Kapitalgesellschaft              | `Unternehmen`       |
+| `UG (haftungsbeschränkt)` | Kapitalgesellschaft              | `Unternehmen`       |
+| `gUG (haftungsbeschränkt)` | Kapitalgesellschaft              | `Unternehmen`       |
+| `AG` | Kapitalgesellschaft              | `Unternehmen`       |
+| `gAG` | Kapitalgesellschaft              | `Unternehmen`       |
+| `KGaA` | Kapitalgesellschaft              | `Unternehmen`       |
+| `GmbH & Co. KGaA` | Kapitalgesellschaft              | `Unternehmen`       |
+| `eG` | Genossenschaft                   | `Unternehmen`       |
+| `VVaG` | Versicherungsverein              |                     |
+| `Staatliche Stelle` | Überbegriff                      |                     |
+| `Behörde` | Überbegriff                      | `Staatliche Stelle` |
+| `Verein` |                                  |                     |
 
 Die Spalte „Oberbegriff“ dient der Orientierung und Suche. Ein leeres Feld lässt die Einordnung offen. Aus einem Oberbegriff folgt keine automatische Erweiterung des Geltungsbereichs.
 

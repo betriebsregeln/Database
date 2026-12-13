@@ -50,7 +50,7 @@ class BelegTests(unittest.TestCase):
             git("config", "user.email", "test@example.org")
             git("config", "user.name", "Test")
             schema = root / "DATENFELDER.md"
-            schema.write_bytes((Path(__file__).resolve().parents[1] / "DATENFELDER.md").read_bytes())
+            schema.write_bytes((Path(__file__).with_name("testdaten_gruppen.md")).read_bytes())
             path = root / "Stellen/00001-00400/bs1.md"
             path.parent.mkdir(parents=True)
             old = ("---\nstellen_id: bs1\nname: Beispiel\nwikidata_id: Q1\n"

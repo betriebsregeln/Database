@@ -359,6 +359,7 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
     def test_stellentypen_doku_stimmt_mit_schema_ueberein(self):
         doc = (Path(__file__).resolve().parents[1] / "DATENFELDER.md").read_text(encoding="utf-8")
         stellentypen_doku_pruefen(doc, self.schema)
+        stellentypen_doku_pruefen(doc.replace("`GmbH` |", "`GmbH`       |"), self.schema)
         with self.assertRaisesRegex(ValueError, "Zulässige Stellentypen"):
             stellentypen_doku_pruefen(doc.replace("| `Polizeidirektion` |", "| `Sonstiges` |"), self.schema)
 
@@ -506,8 +507,8 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
     def test_organisatorische_zuordnung_zu_fragdenstaat_zustaendigkeit(self):
         def check():
             pruefen_v2(self.place, {}, "stelle", self.schema, self.mapping, **self.opts)
-        ref = {"fragdenstaat.jurisdiction": "Schleswig-Holstein", **BELEG}
-        self.typ["zugeordnet_zu"] = [ref, {"stellen_id": "bs1", **BELEG}]
+        ref = {"fragdenstaat.jurisdiction": "Schleswig-Holstein", "beziehungsart": "zugehoerigkeit", **BELEG}
+        self.typ["zugeordnet_zu"] = [ref, {"stellen_id": "bs1", "beziehungsart": "nachordnung", **BELEG}]
         check()
         for bad in ({**ref, "stellen_id":"bs1"}, {**BELEG}, {**ref, "fragdenstaat.jurisdiction":"  "}):
             self.typ["zugeordnet_zu"] = [bad]

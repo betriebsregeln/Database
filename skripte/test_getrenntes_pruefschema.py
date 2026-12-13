@@ -75,6 +75,24 @@ class GetrenntesPruefschema(unittest.TestCase):
         with self.assertRaisesRegex(Formatfehler, r"(?s)Stellen/bs1.*name: Fundstelle und Bemerkung fehlen.*Vereinbarungen/r1.*titel: Fundstelle und Bemerkung fehlen"):
             pruefen(self.root, "HEAD")
 
+    def test_beleglisten_bleiben_im_export_erhalten(self):
+        stelle = self.root / "Stellen/00001-00400/bs1.md"
+        stelle.parent.mkdir(parents=True)
+        beleg = {"fundstelle": "https://fragdenstaat.de/anfrage/test/", "abrufdatum": "2025-01-02",
+                 "bemerkung": "Seite 1", "Belegart": "Bestätigung"}
+        meta = {"stellen_id": "bs1", "name": "Test", "name.belege": [beleg]}
+        stelle.write_text("---\n" + json.dumps(meta) + "\n---\n")
+        regel = self.root / "Vereinbarungen/r1/dokument.md"
+        regel.parent.mkdir(parents=True)
+        meta = {"dokument_id": "r1", "titel": "Test", "regeltyp": "dienstvereinbarung",
+                "titel.belege": [beleg, {**beleg, "Belegart": "Ergänzung", "bemerkung": "Seite 2"}],
+                "regeltyp.belege": [beleg], "bereitgestellt_von": [{"stellen_id": "bs1", "belege": [beleg]}]}
+        regel.write_text("---\n" + json.dumps(meta) + "\n---\n")
+        self.git("add", ".")
+        result = pruefen(self.root, "HEAD")
+        self.assertEqual(len(result), 1)
+        self.assertEqual(json.loads(next(iter(result.values())))["metadaten"], {**meta, "art": "vereinbarung"})
+
     def test_neues_altarchiv_wird_abgelehnt(self):
         archive = self.root / "regeln.alt"
         archive.mkdir()

@@ -26,7 +26,7 @@ class Gruppentest(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
-        self.schema = (Path(__file__).resolve().parents[1] / "DATENFELDER.md").read_text()
+        self.schema = (Path(__file__).with_name("testdaten_gruppen.md")).read_text()
         self.git("init", "-q")
         self.git("config", "user.email", "test@example.org")
         self.git("config", "user.name", "Test")
