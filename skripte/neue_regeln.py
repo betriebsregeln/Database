@@ -36,6 +36,30 @@ class Formatfehler(ValueError):
     pass
 
 
+def geltungsvorgaben_geaendert(meta, old):
+    def als_belegliste(obj):
+        if isinstance(obj, list):
+            return [als_belegliste(item) for item in obj]
+        if not isinstance(obj, dict):
+            return obj
+        felder = ("fundstelle", "abrufdatum", "bemerkung")
+        if "belege" in obj:
+            return obj
+        wert = {k: als_belegliste(v) for k, v in obj.items()}
+        if "fundstelle" in wert and "bemerkung" in wert:
+            wert["belege"] = [{k: wert.pop(k) for k in felder if k in wert}]
+        return wert
+
+    def geaendert(neu, alt):
+        return neu != alt and neu != als_belegliste(alt)
+
+    return (geaendert(belegte_regeltypen(meta), belegte_regeltypen(old))
+            or bool(old.get("geltung_auch_fuer"))
+            or geaendert(meta.get("ist_eine"), old.get("ist_eine"))
+            or geaendert(meta.get("tarifbereiche"), old.get("tarifbereiche"))
+            or fragdenstaat_zustaendigkeit(meta) != fragdenstaat_zustaendigkeit(old))
+
+
 def transkriptionsdatum_pruefen(meta, text):
     tr = meta.get("transkription")
     if not isinstance(tr, dict) or "zuletzt_geprueft_am" not in tr:
@@ -1385,11 +1409,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                     pruefen_v2(meta, old, "stelle", v2, mapping, url_ok=ist_beleg_url,
                                stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok)
                     places_v2.add(path)
-                    if (belegte_regeltypen(meta) != belegte_regeltypen(old)
-                            or old.get("geltung_auch_fuer")
-                            or meta.get("ist_eine") != old.get("ist_eine")
-                            or meta.get("tarifbereiche") != old.get("tarifbereiche")
-                            or fragdenstaat_zustaendigkeit(meta) != fragdenstaat_zustaendigkeit(old)):
+                    if geltungsvorgaben_geaendert(meta, old):
                         v2_defaults_changed.add(path.stem)
                 elif nur_v2 or not old or format_v2(old, "stelle"):
                     raise Formatfehler("Neue oder bereits umgestellte Stellen brauchen das neue Datenformat.")

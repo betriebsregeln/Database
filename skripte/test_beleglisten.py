@@ -2,7 +2,7 @@ import unittest
 from copy import deepcopy
 from pathlib import Path
 
-from neue_regeln import ist_beleg_url, lesen_md
+from neue_regeln import geltungsvorgaben_geaendert, ist_beleg_url, lesen_md
 from schema_v2 import pruefen_v2, schema_laden
 
 
@@ -16,6 +16,29 @@ def ziel(sid):
 
 
 class Beleglisten(unittest.TestCase):
+    def test_nur_belegformat_ohne_geltungsaenderung(self):
+        quelle = beleg()
+        del quelle["Belegart"]
+        kurz = {"fundstelle": quelle["fundstelle"], "bemerkung": "Liste"}
+        alt = {"ist_eine": [{"bezeichnung": "Amt", **quelle}],
+               "hat_regeltypen": [{"regeltyp": "dienstvereinbarung", **kurz,
+                                   "namensliste": {"status": "teilweise", **kurz}}]}
+        neu = {"ist_eine": [{"bezeichnung": "Amt", "belege": [quelle]}],
+               "hat_regeltypen": [{"regeltyp": "dienstvereinbarung", "belege": [kurz],
+                                   "namensliste": {"status": "teilweise", "belege": [kurz]}}]}
+        self.assertFalse(geltungsvorgaben_geaendert(neu, alt))
+        self.assertEqual(alt["ist_eine"][0]["fundstelle"], quelle["fundstelle"])
+        for feld, wert in (("bezeichnung", "Ministerium"), ("belege", [beleg(2)]),
+                           ("belege", [quelle, beleg(2)]), ("belege", [])):
+            anders = deepcopy(neu)
+            anders["ist_eine"][0][feld] = wert
+            self.assertTrue(geltungsvorgaben_geaendert(anders, alt))
+        anders = deepcopy(neu)
+        anders["hat_regeltypen"][0]["namensliste"]["status"] = "vollstaendig"
+        self.assertTrue(geltungsvorgaben_geaendert(anders, alt))
+        self.assertTrue(geltungsvorgaben_geaendert({}, alt))
+        self.assertTrue(geltungsvorgaben_geaendert({**neu, "fragdenstaat": {"jurisdiction": "Hamburg"}}, alt))
+
     def setUp(self):
         self.schema = schema_laden((Path(__file__).resolve().parents[1] / "PRUEFSCHEMA-V2.json").read_text())
         self.regel = {"dokument_id": "r1", "titel": "Test", "titel.belege": [beleg(), beleg(2)],
