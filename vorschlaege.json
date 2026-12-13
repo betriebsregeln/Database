@@ -795,6 +795,19 @@
       ],
       "abrufdatum": "2026-12-13",
       "bemerkung": "PDF-Seite 2 belegt den vollständigen Titel und § 94 HmbPersVG a. F. Die Unterschriftsseite nennt den 01.08.1991; der spätere Stand des IT-Handbuchs ist kein Abschlussdatum. § 2 erfasst nach Aufgaben abgegrenzte Beschäftigte der Kataster- und Vermessungsverwaltung. Keine pauschale Zuordnung zu Hamburger Stellen und keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1717",
+      "art": "regel",
+      "dokument_id": "r1717",
+      "titel": "NGN (Next Generation Network) – und einzelne Leistungsmerkmale UC (Unified Communication) – Regelungspunkte",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Telekommunikation_2._Ergaenzung_NGN_UC.pdf#page=1",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1717/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "bemerkung": "Das Original vom 16.06.2014 bezeichnet sich als zweite Ergänzung der Telekommunikationsvereinbarung nach § 94 HmbPersVG a. F. Es ergänzt Nr. 3 der ersten Ergänzung vom 09.01.2013 um Sofortnachrichten. Die dritte Ergänzung ist separat als r1718 erfasst. Keine Aussage zur heutigen Geltung und keine pauschale Stellenzuordnung."
     }
   ]
 }
