@@ -58,7 +58,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | In welcher Sprache der Haupttext verfasst ist                                 |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`bereitgestellt_von`** | **Liste:** Ein Eintrag pro bereitstellender Stelle. Die Bereitstellung sagt nicht, für wen die Regel gilt. | Muss per Stellenid erfasst werdenGeltung separat unter `gilt_fuer` erfassen. |
+| **`bereitgestellt_von`** | **Liste:** Ein Eintrag pro bereitstellender Stelle. Die Bereitstellung sagt nicht, für wen die Regel gilt. | Genau eine `stellen_id` pro Eintrag. Geltung separat unter `gilt_fuer` erfassen. |
 | ↳ `belege` | **Liste:** Belege für die Bereitstellung durch diese Stelle. | Mindestens ein Beleg je Eintrag. |
 | │ ↳ `fundstelle`                       | Link zur Veröffentlichung oder zur Nachricht mit dem Dokument                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
