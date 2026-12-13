@@ -5,7 +5,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from neue_regeln import Formatfehler, pruefen, typen_aus_tabelle
+from neue_regeln import Formatfehler, fragdenstaat_domains, pruefen, typen_aus_tabelle
+from schema_v2 import domainname, quelle_erlaubt
 
 REPO = Path(__file__).resolve().parents[1]
 
@@ -92,6 +93,41 @@ class GetrenntesPruefschema(unittest.TestCase):
         result = pruefen(self.root, "HEAD")
         self.assertEqual(len(result), 1)
         self.assertEqual(json.loads(next(iter(result.values())))["metadaten"], {**meta, "art": "vereinbarung"})
+
+    def test_fragdenstaat_webseiten_nur_aus_basis(self):
+        stellen = self.root / "Stellen/00001-00400"
+        stellen.mkdir(parents=True)
+        for i, url in enumerate(("https://Amt.Example/seite", "http://-", "https://x@y.example/"), 1):
+            meta = {"stellen_id": f"bs{i}", "name": "Test", "fragdenstaat": {"id": i, "url": url,
+                    "parent": "https://parent.example/1/"}, "name.fundstelle": "https://quelle.example/"}
+            (stellen / f"bs{i}.md").write_text("---\n" + json.dumps(meta) + "\n---\n")
+        self.commit()
+        self.assertEqual(fragdenstaat_domains(self.root, "HEAD"), {"amt.example"})
+        path = stellen / "bs1.md"
+        meta = {"stellen_id": "bs1", "name": "Test", "fragdenstaat": {"id": 1, "url": "https://neu.example/"},
+                "name.belege": [{"fundstelle": "https://neu.example/a", "abrufdatum": "2025-01-01",
+                                 "bemerkung": "Impressum"}]}
+        path.write_text("---\n" + json.dumps(meta) + "\n---\n")
+        self.git("add", ".")
+        with self.assertRaisesRegex(Formatfehler, "keine zulässige Quelle"):
+            pruefen(self.root, "HEAD")
+        meta["name.belege"][0]["fundstelle"] = "https://a.b.amt.example/files/bericht.pdf"
+        path.write_text("---\n" + json.dumps(meta) + "\n---\n")
+        self.assertEqual(pruefen(self.root, "HEAD"), {})
+
+    def test_domain_grenzen_und_direktlinks(self):
+        domains = {"fragdenstaat.de", "amt.example", "www.uni.example", "xn--mnchen-3ya.example"}
+        for url in ("https://amt.example/", "https://A.B.Amt.EXAMPLE.:443/doku",
+                    "https://presse.www.uni.example/", "https://a.münchen.example/"):
+            with self.subTest(url=url):
+                self.assertTrue(quelle_erlaubt(url, domains))
+        for url in ("https://falschamt.example/", "https://amt.example.falsch.de/", "https://uni.example/",
+                    "https://presse.uni.example/", "https://media.fragdenstaat.de/a.pdf",
+                    "https://fragdenstaat.de/files/datei", "https://www.fragdenstaat.de/files"):
+            with self.subTest(url=url):
+                self.assertFalse(quelle_erlaubt(url, domains))
+        for wert in ("-", "de", "*.example.org", "https://example.org", "amt..de"):
+            self.assertIsNone(domainname(wert))
 
     def test_neues_altarchiv_wird_abgelehnt(self):
         archive = self.root / "regeln.alt"

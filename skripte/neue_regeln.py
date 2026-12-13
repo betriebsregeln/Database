@@ -13,7 +13,7 @@ import yaml
 
 from datenfelder import (LESEFASSUNG, PRUEFSCHEMA, aussagen, belegpflicht_aktiv,
                          feldbelege_pruefen, feldschema, felder_pruefen, pruefschema_datei)
-from schema_v2 import (SCHEMA_V2, belegte_regeltypen, format_v2, fragdenstaat_zustaendigkeit, pruefen_v2,
+from schema_v2 import (SCHEMA_V2, belegte_regeltypen, domainname, format_v2, fragdenstaat_zustaendigkeit, pruefen_v2,
                        schema_laden, stellentypen_doku_pruefen)
 from stellengeltung import regelgeltung, stellenmodell, weitergeltung
 from gruppengeltung import Gruppennetz, bemerkung_aktiv, gruppenmodell
@@ -287,6 +287,47 @@ def feldformat(meta, folder, mapping, *, stellenaktiv=False):
         target = next(k for k, v in KATEGORIEN.items() if v == art)
         raise Formatfehler(f"regeltyp {typ} gehört nach {target}/.")
     return art
+
+
+def fragdenstaat_domains(root, base):
+    treffer = subprocess.run(
+        ["git", "grep", "-l", "-z", "-F", "url", base, "--", "Stellen/*.md"],
+        cwd=root, stdout=subprocess.PIPE)
+    if treffer.returncode == 1:
+        return set()
+    treffer.check_returncode()
+    pfade = [entry for entry in treffer.stdout.split(b"\0")
+             if re.fullmatch(rb"[^:\n]+:Stellen/(?:[^/\n]+/)?bs[0-9]+\.md", entry)]
+    daten = subprocess.check_output(["git", "cat-file", "--batch"], cwd=root,
+                                    input=b"".join(path + b"\n" for path in pfade))
+    domains = set()
+    pos = 0
+    for pfad in pfade:
+        ende = daten.index(b"\n", pos)
+        _, typ, size = daten[pos:ende].split()
+        pos = ende + 1
+        raw = daten[pos:pos+int(size)]
+        pos += int(size) + 1
+        if typ != b"blob" or not raw.startswith(b"---"):
+            continue
+        try:
+            meta, _ = lesen_md(raw.decode("utf-8"))
+        except (ValueError, yaml.YAMLError) as exc:
+            raise Formatfehler(f"{pfad.decode()}: Stellenprofil nicht lesbar.") from exc
+        profil = meta.get("fragdenstaat")
+        if not isinstance(profil, dict) or type(profil.get("id")) is not int or profil["id"] <= 0:
+            continue
+        url = profil.get("url")
+        if ist_beleg_url(url):
+            host = domainname(urlsplit(url).hostname)
+            if host:
+                domains.add(host)
+    return domains
+
+
+def quellen_erweitern(schema, root, base):
+    if "quellendomains" in schema:
+        schema["quellendomains"] = set(schema["quellendomains"]) | fragdenstaat_domains(root, base)
 
 
 def stellen_index(root):
@@ -1277,6 +1318,8 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                                "--no-renames", "-z", base, "--", "Stellen") if ist_stellendatei(p)]
     stellenpfade = [p for p in git_paths(root, "diff", "--name-only", "--no-renames",
                    "-z", base, "--", "Stellen") if ist_stellendatei(p)] if stellenaktiv or v2 else []
+    if v2 and (changed or stellenpfade):
+        quellen_erweitern(v2, root, base)
     regel_markdown = {p for members in regel_ordner(changed).values() for p in members if p.suffix == ".md"}
     fds_direktlinks_pruefen(root, base)
     if nur_v2 and git_paths(root, "diff", "--diff-filter=AMTUC", "--name-only",

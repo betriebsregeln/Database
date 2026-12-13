@@ -49,6 +49,16 @@ class RegelnMigrieren(unittest.TestCase):
             with self.subTest(extra=extra), self.assertRaises(ValueError):
                 migrieren({**self.alt, **extra}, self.schema)
 
+    def test_subdomains_beider_quellenlisten(self):
+        self.schema["quellendomains"] = {"fragdenstaat.de", "amt.example"}
+        self.alt["titel.fundstelle"] = "https://a.b.amt.example/bericht"
+        self.alt["regeltyp.fundstelle"] = "https://archiv.fragdenstaat.de/antwort"
+        neu = migrieren(self.alt, self.schema)
+        self.assertEqual(neu["titel.belege"][0]["fundstelle"], self.alt["titel.fundstelle"])
+        self.alt["titel.fundstelle"] = "https://amt.example.org/bericht"
+        with self.assertRaisesRegex(ValueError, "außerhalb"):
+            migrieren(self.alt, self.schema)
+
     def test_markdown_bleibt_bytegleich(self):
         for eol in ("\n", "\r\n"):
             body = eol + "# Titel" + eol + "Text  " + eol + "---"

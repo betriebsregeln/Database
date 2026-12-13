@@ -55,3 +55,9 @@ Der Lauf nennt offene Fälle mit Pfad und Grund. Exitcode 1 bedeutet, dass minde
 Einzelbelege werden zu Listen. Fehlende Abrufdaten, Belegarten und Bestätigungsdaten werden nicht ergänzt. Belegte Volltexte und Anlagen erhalten fortlaufende Dokument-IDs innerhalb der Regel. Der transkribierte Text bleibt im Markdown. Statusangaben ohne Quelle und lokale PDF-Verweise bleiben in den bisherigen Feldern erhalten. Bei einer unvollständig belegten Anlagenliste bleibt die ganze Liste in ihrer ursprünglichen Reihenfolge unter `anlagen`.
 
 Vor dem Commit mit `git diff` und `python3 skripte/neue_regeln.py --basis HEAD` prüfen. Die zugehörigen JSON-Dateien erzeugt die bestehende PR-Prüfung. Das Migrationsskript erstellt keinen Commit.
+
+### Zulässige Webseiten für Beleglisten und Dokumentenlinks
+
+Die Prüfung kombiniert die Extraliste `quellendomains` in `PRUEFSCHEMA-V2.json` mit den Websites aus `fragdenstaat.url` der gespeicherten Stellenprofile mit FragDenStaat-ID. Der PR-Check liest beide aus dem Basiscommit. Das Migrationsskript liest die Stellen aus dem lokalen Git-Stand `HEAD` und die Extraliste aus der lokalen Schemadatei. Neue FragDenStaat-Websites werden nach Übernahme der aktualisierten Stellenprofile automatisch berücksichtigt.
+
+Pro Eintrag gilt der genaue Hostname für alle Pfade und beliebig tiefe Subdomains. Bei `amt.example.org` ist etwa `archiv.alt.amt.example.org` zugelassen. Für `example.org` und `stadt.example.org` braucht es eine eigene Freigabe. Auch `www` zählt als Subdomain. Die Sperren für FragDenStaat-Direktdownloads und die Prüfung auf Tracking-Parameter gelten weiter.

@@ -1,4 +1,5 @@
 """Prüfung des neuen Markdown-Formats anhand des Schemas vom Basiscommit."""
+from ipaddress import ip_address
 import json
 import re
 from unicodedata import normalize
@@ -11,6 +12,47 @@ IDs = {"stellenid": r"bs[1-9][0-9]*", "regelid": r"r[1-9][0-9]*",
        "qid": r"Q[1-9][0-9]*", "email": r"[^\s@]+@[^\s@]+\.[^\s@]+"}
 ENUMS = {"transkriptionsstatus": {"nicht_transkribiert", "teilweise", "vollstaendig"},
          "listenstatus": {"vollstaendig", "teilweise", "unbekannt"}}
+
+
+def domainname(host):
+    if not isinstance(host, str) or not host:
+        return None
+    host = host.lower().removesuffix(".")
+    try:
+        return str(ip_address(host))
+    except ValueError:
+        pass
+    try:
+        host = host.encode("idna").decode("ascii")
+    except UnicodeError:
+        return None
+    labels = host.split(".")
+    if len(labels) < 2 or len(host) > 253 or labels[-1].isdigit():
+        return None
+    if all(re.fullmatch(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?", label) for label in labels):
+        return host
+    return None
+
+
+def domain_erlaubt(host, domains):
+    name = domainname(host)
+    if not name:
+        return False
+    if name in domains:
+        return True
+    labels = name.split(".")
+    return any(".".join(labels[i:]) in domains for i in range(1, len(labels)-1))
+
+
+def quelle_erlaubt(url, domains):
+    parts = urlparse(url)
+    host = domainname(parts.hostname)
+    if not host or not domain_erlaubt(host, domains):
+        return False
+    if domain_erlaubt(host, {"media.fragdenstaat.de", "media.frag-den-staat.de", "media.fds"}):
+        return False
+    return not (host in {"fragdenstaat.de", "www.fragdenstaat.de"} and
+                parts.path.lower().split("/")[:2] == ["", "files"])
 
 
 def schema_laden(raw):
@@ -34,8 +76,9 @@ def schema_laden(raw):
 
     if "belegliste" in doc:
         domains = doc.get("quellendomains")
-        if not isinstance(domains, list) or not domains or not all(isinstance(d, str) and d for d in domains):
-            raise ValueError(f"{SCHEMA_V2}: Quellendomains fehlen.")
+        if not isinstance(domains, list) or not all(domainname(d) for d in domains):
+            raise ValueError(f"{SCHEMA_V2}: Ungültige Quellendomains.")
+        doc["quellendomains"] = [domainname(d) for d in domains]
 
     def aufloesen(spec):
         if spec == "belegliste":
@@ -247,8 +290,7 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
     old_urls = set(alte_nachweise(old))
 
     def quelle(url, path):
-        parts = urlparse(url)
-        if parts.hostname not in schema["quellendomains"] or parts.path.split("/")[:2] == ["", "files"]:
+        if not quelle_erlaubt(url, schema["quellendomains"]):
             raise ValueError(f"{path}: keine zulässige Quelle oder direkter Download.")
 
     def belegt(row, path, datum_pflicht=False):

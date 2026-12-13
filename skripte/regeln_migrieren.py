@@ -14,8 +14,8 @@ from urllib.parse import urlsplit
 import yaml
 
 from neue_regeln import (KATEGORIEN, git_paths, ist_beleg_url, lesen, lesen_md,
-                         regel_ordner, stellen_index)
-from schema_v2 import SCHEMA_V2, pruefen_v2, schema_laden
+                         quellen_erweitern, regel_ordner, stellen_index)
+from schema_v2 import SCHEMA_V2, domain_erlaubt, pruefen_v2, schema_laden
 
 BELEG = ("fundstelle", "abrufdatum", "bemerkung")
 
@@ -78,7 +78,7 @@ def migrieren(alt, schema):
             for row in value:
                 if isinstance(row, dict):
                     domains.update(urlsplit(b["fundstelle"]).hostname for b in row.get("belege", []))
-    fremd = domains - set(schema["quellendomains"])
+    fremd = {host for host in domains if not domain_erlaubt(host, schema["quellendomains"])}
     if fremd:
         raise ValueError("Quelle außerhalb der Liste: " + ", ".join(sorted(map(str, fremd))))
     sortiert = {}
@@ -118,6 +118,7 @@ def ersetzen(path, vorher, nachher):
 
 def lauf(root, ids, schreiben):
     schema = schema_laden((root / SCHEMA_V2).read_text(encoding="utf-8"))
+    quellen_erweitern(schema, root, "HEAD")
     ordner = regel_ordner(git_paths(root, "ls-files", "-z", "--", *KATEGORIEN))
     dateien = [f / "dokument.md" for f, files in ordner.items() if f / "dokument.md" in files]
     regeln = Counter(p.parent.name for p in dateien)
