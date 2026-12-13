@@ -36,7 +36,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
 | ↳ `bemerkung` | Wie die Bereitstellung erkennbar ist |
 | `dokument_id` | Eindeutige interne `r…`-ID, passend zum Ordnernamen. **Kein Beleg nötig.** |
-| **`gilt_fuer`** | **Liste:** Ein Eintrag pro direkt genannter Stelle. |
+| **`gilt_fuer`** | **Liste:** Ein Eintrag pro direkt genannter Stelle. Siehe [Pflicht und Ausnahme bei `gilt_fuer`](#pflicht-und-ausnahme-bei-gilt_fuer). |
 | ↳ `stellen_id` | Interne `bs…`-ID der Stelle, nicht ihre FragDenStaat-ID. |
 | ↳ `fundstelle` | Link zum Beleg, dass die Regel für die direkt genannte Stelle gilt, z. B. zum Geltungsabschnitt |
 | ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
@@ -99,6 +99,11 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 
 Eine Ergänzungliegt einmal als selbstständige Regel unter `Vereinbarungen/`, auch wenn sie mehrere Hauptregeln ergänzt. Gültigkeit, Volltext und Anlagen gehören zur Ergänzung selbst. Die Ansicht kann bei jeder Hauptregel unter „Ergänzungsvereinbarungen“ auf denselben Datensatz zurückverweisen; der Rückverweis wird nicht im Markdown der Hauptregel gepflegt. Gültigkeit und Geltungsbereich werden zwischen den Regeln nicht automatisch übertragen.
 
+### Pflicht und Ausnahme bei `gilt_fuer`
+
+- **Muss:** Bei neu aufgenommenen Regeln mindestens eine existierende Stellen-ID mit Beleg für ihre Zuordnung eintragen.
+- **Ausnahme:** Bei Tarifverträgen ist das Feld optional. Eingetragene Zuordnungen brauchen trotzdem einen Beleg.
+
 ### Zulässige Regeltypen
 
 | Abgeleitete Art | Werte für `regeltyp` |
@@ -147,7 +152,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `parent` | API-Link zur übergeordneten Stelle, falls hinterlegt |
 | ↳ `wikidata_item` | Q-ID des verknüpften Wikidata-Eintrags laut FragDenStaat, falls hinterlegt. |
 | ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
-| **`ist_eine`** | **Optionale Liste:** eine Zeile pro belegter Stellenart, unabhängig von möglicherweise zusätzlichen Wikidata-P31-Angaben. |
+| **`ist_eine`** | **Optionale Liste:** eine Zeile pro belegter Stellenart, unabhängig von möglicherweise zusätzlichen Wikidata-P31-Angaben. Siehe [Ableitung und Widerspruch bei `ist_eine`](#ableitung-und-widerspruch-bei-ist_eine). |
 | ↳ `bezeichnung` | Exakte Schreibweise aus der Liste [Zulässige Stellentypen](#zulässige-stellentypen). |
 | ↳ `fundstelle` | Öffentliche Quelle, die die Zuordnung dieser Stelle belegt. |
 | ↳ `abrufdatum` | Abrufdatum des Belegs (`JJJJ-MM-TT`). |
@@ -209,6 +214,13 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 **Status je Stelle und Regeltyp:** In `hat_regeltypen` bedeutet **gilt**, in `hat_regeltypen_nicht` bedeutet **gilt nicht**. Steht ein Typ in keiner Liste, ist er **unbekannt** (noch zu prüfen). Dieser Status wird berechnet, nicht gespeichert. „Unbekannt“ ist kein Beleg für Geltung. Der Stand der Namensliste und die Weitergeltung einzelner Regeln werden getrennt erfasst.
 
 Bei Stellen ist nur `hat_regeltypen` die Positivliste. Für die Auswahl nach einem direkt belegten positiven Regeltyp gilt der Pfad `hat_regeltypen.regeltyp`. Der Schlüssel `regeltyp` benennt den konkreten Typ innerhalb eines Listeneintrags.
+
+### Ableitung und Widerspruch bei `ist_eine`
+
+- **Ableitung:** GmbH und OHG zählen als Unternehmen. Umgekehrt lässt Unternehmen allein nicht auf eine Rechtsform schließen.
+- **Darf nicht:** Amt und Unternehmen nicht für dieselbe Stelle kombinieren. Das gilt auch bei abgeleiteten Typen. Der Name allein entscheidet nicht.
+
+Die Hinweise beschreiben die vorgesehene Typzuordnung. Sie erweitern noch nicht die Liste der im Check zulässigen Stellentypen.
 
 ### Zulässige Stellentypen
 
