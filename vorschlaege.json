@@ -782,6 +782,19 @@
       ],
       "abrufdatum": "2026-12-13",
       "bemerkung": "Das beim DGB Nord veröffentlichte Original nennt im Anschluss an das Vorwort den vollständigen Titel und § 94 HmbPersVG a. F. Die Allgemeinen Regeln der Bürokommunikation sind die Anlage zum Haupttext; der separate Archivtitel r1704 sollte nicht als eigenständige Vereinbarung übernommen werden. Keine Zuordnung zu einzelnen Stellen und keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1712",
+      "art": "regel",
+      "dokument_id": "r1712",
+      "titel": "Vereinbarung nach § 94 HmbPersVG über die Einführung des automatisierten Verfahrens Digitale Stadtgrundkarte",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Digitalisierte_Stadtkarte.pdf#page=2",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1712/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "bemerkung": "PDF-Seite 2 belegt den vollständigen Titel und § 94 HmbPersVG a. F. Die Unterschriftsseite nennt den 01.08.1991; der spätere Stand des IT-Handbuchs ist kein Abschlussdatum. § 2 erfasst nach Aufgaben abgegrenzte Beschäftigte der Kataster- und Vermessungsverwaltung. Keine pauschale Zuordnung zu Hamburger Stellen und keine Aussage zur heutigen Geltung."
     }
   ]
 }
