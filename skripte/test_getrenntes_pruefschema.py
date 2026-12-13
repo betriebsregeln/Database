@@ -97,12 +97,12 @@ class GetrenntesPruefschema(unittest.TestCase):
     def test_fragdenstaat_webseiten_nur_aus_basis(self):
         stellen = self.root / "Stellen/00001-00400"
         stellen.mkdir(parents=True)
-        for i, url in enumerate(("https://Amt.Example/seite", "http://-", "https://x@y.example/"), 1):
+        for i, url in enumerate(("https://WWW.Amt.Example/seite", "http://-", "https://x@y.example/"), 1):
             meta = {"stellen_id": f"bs{i}", "name": "Test", "fragdenstaat": {"id": i, "url": url,
                     "parent": "https://parent.example/1/"}, "name.fundstelle": "https://quelle.example/"}
             (stellen / f"bs{i}.md").write_text("---\n" + json.dumps(meta) + "\n---\n")
         self.commit()
-        self.assertEqual(fragdenstaat_domains(self.root, "HEAD"), {"amt.example"})
+        self.assertEqual(fragdenstaat_domains(self.root, "HEAD"), {"www.amt.example"})
         path = stellen / "bs1.md"
         meta = {"stellen_id": "bs1", "name": "Test", "fragdenstaat": {"id": 1, "url": "https://neu.example/"},
                 "name.belege": [{"fundstelle": "https://neu.example/a", "abrufdatum": "2025-01-01",
@@ -115,14 +115,22 @@ class GetrenntesPruefschema(unittest.TestCase):
         path.write_text("---\n" + json.dumps(meta) + "\n---\n")
         self.assertEqual(pruefen(self.root, "HEAD"), {})
 
+    def test_nur_ein_fuehrendes_www_entfaellt(self):
+        domains = {"www.fachbereich.uni.example", "www2.amt.example", "www.www.test.example"}
+        self.assertTrue(quelle_erlaubt("https://archiv.fachbereich.uni.example/", domains))
+        for url in ("https://uni.example/", "https://amt.example/", "https://test.example/"):
+            with self.subTest(url=url):
+                self.assertFalse(quelle_erlaubt(url, domains))
+
     def test_domain_grenzen_und_direktlinks(self):
         domains = {"fragdenstaat.de", "amt.example", "www.uni.example", "xn--mnchen-3ya.example"}
         for url in ("https://amt.example/", "https://A.B.Amt.EXAMPLE.:443/doku",
-                    "https://presse.www.uni.example/", "https://a.münchen.example/"):
+                    "https://presse.www.uni.example/", "https://a.münchen.example/",
+                    "https://presse.uni.example/", "https://uni.example/", "https://www.uni.example/"):
             with self.subTest(url=url):
                 self.assertTrue(quelle_erlaubt(url, domains))
-        for url in ("https://falschamt.example/", "https://amt.example.falsch.de/", "https://uni.example/",
-                    "https://presse.uni.example/", "https://media.fragdenstaat.de/a.pdf",
+        for url in ("https://falschamt.example/", "https://amt.example.falsch.de/", "https://falschuni.example/",
+                    "https://uni.example.evil.org/", "https://media.fragdenstaat.de/a.pdf",
                     "https://fragdenstaat.de/files/datei", "https://www.fragdenstaat.de/files"):
             with self.subTest(url=url):
                 self.assertFalse(quelle_erlaubt(url, domains))

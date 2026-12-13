@@ -38,10 +38,14 @@ def domain_erlaubt(host, domains):
     name = domainname(host)
     if not name:
         return False
-    if name in domains:
-        return True
+    if ":" in name or name.replace(".", "").isdigit():
+        return name in domains
     labels = name.split(".")
-    return any(".".join(labels[i:]) in domains for i in range(1, len(labels)-1))
+    for i in range(len(labels) - 1):
+        kandidat = ".".join(labels[i:])
+        if kandidat in domains or "www." + kandidat in domains:
+            return True
+    return False
 
 
 def quelle_erlaubt(url, domains):

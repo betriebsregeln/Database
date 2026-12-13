@@ -50,7 +50,7 @@ class RegelnMigrieren(unittest.TestCase):
                 migrieren({**self.alt, **extra}, self.schema)
 
     def test_subdomains_beider_quellenlisten(self):
-        self.schema["quellendomains"] = {"fragdenstaat.de", "amt.example"}
+        self.schema["quellendomains"] = {"fragdenstaat.de", "www.amt.example"}
         self.alt["titel.fundstelle"] = "https://a.b.amt.example/bericht"
         self.alt["regeltyp.fundstelle"] = "https://archiv.fragdenstaat.de/antwort"
         neu = migrieren(self.alt, self.schema)
