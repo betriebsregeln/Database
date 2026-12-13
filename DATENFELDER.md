@@ -91,7 +91,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `bemerkung`                        | Welche Stelle die Quelle in welchem Umfang ausnimmt                           |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
 | **`tarifbereich`** | **Liste:** Ein Eintrag pro Tarifbereich | Pflicht bei `regeltyp: tarifvertrag`. Das Tarifbereich muss in [Tarifbereich](#tarifbereiche). aufgeführt sein |
-| ↳ `belege`                             | **Liste** · Räumlicher Geltungsbereich                                        | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| ↳ `belege`                             | **Liste** Belege für Tarifbereiche für diese Stelle                           | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zum Tarifvertrag oder zur Gebietsklausel                                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Wo das Gebiet und mögliche räumliche Einschränkungen stehen                   |  |
