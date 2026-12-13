@@ -1,9 +1,10 @@
 ---
 stellen_id: bs1
 name: Absatzförderungsfonds der deutschen Forst- und Holzwirtschaft - Holzabsatzfonds
-name.fundstelle: https://fragdenstaat.de/behoerde/2/absatzforderungsfonds-der-deutschen-forst-und-holzwirtschaft-holzabsatzfonds/
-name.abrufdatum: '2026-12-11'
-name.bemerkung: Name laut FragDenStaat-Behördenprofil.
+name.belege:
+- fundstelle: https://fragdenstaat.de/behoerde/2/absatzforderungsfonds-der-deutschen-forst-und-holzwirtschaft-holzabsatzfonds/
+  abrufdatum: '2026-12-11'
+  bemerkung: Name laut FragDenStaat-Behördenprofil.
 fragdenstaat:
   id: 2
   name: Absatzförderungsfonds der deutschen Forst- und Holzwirtschaft - Holzabsatzfonds
@@ -20,7 +21,4 @@ fragdenstaat:
   - https://fragdenstaat.de/api/v1/law/4/
   - https://fragdenstaat.de/api/v1/law/3/
   - https://fragdenstaat.de/api/v1/law/125/
-regeltypen_unbelegt:
-  - regeltyp: hausanordnung
-    bemerkung: Hausanordnungen gelten im Ministerium, dem die Stelle untersteht, deshalb ist die Wahrscheinlichkeit hoch, dass sie hier auch gelten.
 ---

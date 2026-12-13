@@ -1,221 +1,359 @@
 # Datenfelder
 
-[Regeln](#regeln) · [Stellen](#stellen)  
+[Regeln](#regeln) · [Stellen](#stellen)
 [Importanleitung](IMPORT.md) · [Prüfanleitung](PRUEFEN.md)
 
-Diese Seite beschreibt alle Eingabefelder des **neuen Markdown-Formats**. Der GitHub-Check prüft dieses Format anhand von [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json). Noch nicht umgestellte Datensätze können das [Altformat](PRUEFSCHEMA.md) verwenden. Die dort aufgeführten Altfelder gehören nicht in neue Datensätze.
+Diese Seite beschreibt das Markdown-Format für Betriebsregeln.
 
-Optionale, unbekannte Angaben weglassen und nicht mit `null` auffüllen. Ein neuer Beleg besteht aus der öffentlich zugänglichen Fundstelle, dem tatsächlichen Abrufdatum (`JJJJ-MM-TT`) und einer Bemerkung dazu, was die Quelle zeigt. Bei einem bereits im Altdatensatz vorhandenen Beleg darf ein unbekanntes Abrufdatum fehlen. Der Check prüft das Format, nicht die Aussage der Quelle.
+Widersprüchliche Belege müssen redaktionell geprüft werden.
+Die Anzahl der Belege entscheidet nicht über die Richtigkeit einer Aussage.
 
-Neue oder geänderte Links in Stellen und Regeln ohne Tracking-Parameter eintragen (z. B. `utm_source`, `gclid` oder `fbclid`). Nötige Parameter wie `?page=1` bleiben erhalten. Unveränderte Links im Bestand müssen nicht nachträglich bereinigt werden.
+Der aktuelle Datenbestand bildet den zuletzt redaktionell bestätigten Sachstand ab. Historische Änderungen sind über die Versionsgeschichte des Git-Repositories nachvollziehbar. Das Commit-Datum dokumentiert die Änderung am Datensatz. Wann die Änderung in der Realität wirksam wurde, ergibt sich nur aus den Quellen.
 
-Einzelwerte bleiben einfache YAML-Felder: Der Titel steht unter `titel`, sein Beleg in drei eigenen Schlüsseln daneben: `titel.fundstelle`, `titel.abrufdatum` und `titel.bemerkung`. Bei Listen gehören Wert und Beleg eingerückt in denselben Eintrag.
+Der GitHub-Check prüft das Format anhand von [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json). Die hier beschriebenen Beleglisten und Belegarten sind ein Entwurf.
+
+## Zulässige Quellen
+
+Für jede `fundstelle` ist eine öffentlich zugängliche URL erforderlich. Verlinke möglichst direkt auf die Passage, das Dokument oder die konkrete Antwort. In `bemerkung` steht, welche Aussage die Quelle belegt und wo sie zu finden ist. Mehrere Quellen zur selben Aussage erhalten jeweils einen eigenen Eintrag in der Belegliste.
+
+| Quelle                                    | Wofür eignet sie sich? |
+| ----------------------------------------- | --- |
+| fragdenstaat.de   | für alles |
+| dgb.de | - |
+| igmetall.de | - |
+| dbb-hamburg.de | - |
+| aho.de                                    | - |
+| chaos.jetzt                               | - |
+| gesetze-im-internet.de                    | - |
+| evg-online.org                            | - |
+| bundesregierung.de                        | - |
+| neumuenster.de                            | - |
+
+Zusätzlich gelten die in `fragdenstaat.url` gespeicherten Websites aus dem Basiscommit. Ein führendes `www.` ist für beide Listen optional. Subdomains sind eingeschlossen. GitHub ist als Belegquelle ausgeschlossen. Die Quellenprüfung gilt für Einzelbelege, Beleglisten und Dokumentenlinks.
+
+Neue oder geänderte Links in Stellen und Regeln ohne Tracking-Parameter eintragen (z. B. `utm_source`, `gclid` oder `fbclid`). Nötige Parameter wie `?page=1` bleiben erhalten. 
+
+Bei Dokumenten auf FragDenStaat führt der Link zur öffentlichen Dokumentvorschau (`/dokumente/…`) oder zur Anhangsvorschau im Anfrageverlauf (`/anfrage/…/anhang/…`). Direkte URLs der Medien-Domain `media.frag-den-staat.de` und der Pfad `fragdenstaat.de/files/…` sind in den Textdaten verboten, auch bei Titelbelegen, im Regeltext und in `vorschlaege.json`. Zum Prüfen des Originals darf das auf der Vorschauseite eingebettete PDF geöffnet werden. Gespeichert wird die Vorschau-Adresse.
+
+## Zulässige Belegarten
+
+`Belegart` beschreibt die Funktion des einzelnen Belegs für die jeweilige Aussage. Verwende genau eine der folgenden Schreibweisen, wenn du eine Belegart angibst.
+
+| Wert          | Wann verwenden?                                                           | Beispiel |
+| ------------- | ------------------------------------------------------------------------- | --- |
+| `Bestätigung` | Die Quelle stützt den erfassten Wert. Das gilt auch für den ersten Beleg. | Eine Namensliste nennt den erfassten Titel. |
+| `Ergänzung`   | Die Quelle liefert ein zusätzliches Detail zur selben Aussage.            | Das Original präzisiert den in der Namensliste abgekürzten Titel. |
+| `Korrektur`   | Die Quelle belegt, dass eine bisherige Angabe berichtigt werden muss.     | Die Stelle korrigiert ein zuvor falsch angegebenes Datum. |
 
 ## Regeln
 
-`dokument_id`, `titel` und `regeltyp` sind Pflicht. `art` wird für die JSON-Datei aus dem Regeltyp abgeleitet und nicht ins Markdown eingetragen.
-
 Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML.
 
-| Datenfeld | Was kommt rein? |
-| --- | --- |
-| **`titel`** | Wortlaut des Titels |
-| ↳ `fundstelle` | Link zum Original oder zur Namensliste |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Wo der Titel steht, z. B. „Seite 1, Überschrift“ |
-| **`regeltyp`** | Dokumenttyp, z. B. `rahmendienstvereinbarung`. Siehe [zulässige Regeltypen](#zulässige-regeltypen). |
-| ↳ `fundstelle` | Link zur Quelle, die den Typ belegt. Kann dieselbe wie beim Titel sein. |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Woran der Typ erkennbar ist |
-| **`sprache`** | Sprache des Dokuments, z. B. `de` |
-| ↳ `fundstelle` | Link zum Dokument, an dem die Sprache geprüft wurde |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Z. B. „Der Haupttext ist auf Deutsch.“ |
-| **`bereitgestellt_von`** | `bs…`-ID der bereitstellenden Stelle. Das sagt nicht, für wen die Regel gilt. |
-| ↳ `fundstelle` | Link zur Veröffentlichung oder zur Nachricht mit dem bereitgestellten Dokument |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Wie die Bereitstellung erkennbar ist |
-| `dokument_id` | Eindeutige interne `r…`-ID, passend zum Ordnernamen. **Kein Beleg nötig.** |
-| **`gilt_fuer`** | **Liste:** Ein Eintrag pro direkt genannter Stelle. |
-| ↳ `stellen_id` | Interne `bs…`-ID der Stelle, nicht ihre FragDenStaat-ID. |
-| ↳ `fundstelle` | Link zum Beleg, dass die Regel für die direkt genannte Stelle gilt, z. B. zum Geltungsabschnitt |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Warum die Stelle erfasst ist |
-| **`gilt_nicht_fuer`** | **Optionale Liste:** Ein Eintrag pro `bs…`-ID, die die Regel ausdrücklich ausnimmt. |
-| ↳ `stellen_id` | Interne `bs…`-ID einer Stelle, die über eine Auswahl oder über „Gilt auch für“ hinzukäme. Eine direkt unter `gilt_fuer` genannte Stelle kann hier nicht noch einmal stehen. |
-| ↳ `fundstelle` | Link zum Beleg für die jeweilige Ausnahme |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Warum die Stelle ausgenommen ist |
-| **`tarifgebiet`** | **Liste:** Ein Eintrag pro räumlichem Tarifgebiet laut Vertrag. |
-| ↳ `fundstelle` | Link zur Quelle, die das jeweilige Tarifgebiet belegt, z. B. zur Klausel im Original. |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Wo das Gebiet genannt ist und welche räumlichen Einschränkungen die Quelle nennt. |
-| **`unterzeichnet_am`** | Datum der Unterzeichnung (`JJJJ-MM-TT`) |
-| ↳ `fundstelle` | Link zur Quelle mit dem Unterzeichnungsdatum |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Wo das Datum steht, z. B. „Letzte Seite, über den Unterschriften“ |
-| **`inkrafttreten`** | Beginn der Geltung (`JJJJ-MM-TT`), nicht automatisch das Unterzeichnungsdatum |
-| ↳ `fundstelle` | Link zur Quelle, die den Beginn der Geltung belegt |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Wo der Beginn steht, z. B. „§ 12 Abs. 1“ |
-| **`gueltig_bis`** | Belegtes Ende der Geltung (`JJJJ-MM-TT`). Ein Kündigungstermin allein reicht nicht. |
-| ↳ `fundstelle` | Link zur Befristung, Aufhebung oder sonstigen Quelle für das Ende |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Warum die Geltung an diesem Datum endet |
-| **`heutige_geltung`** | Gilt noch oder gilt nicht mehr. Ohne Beleg bleibt das Feld leer; die Anzeige lautet „Nicht geprüft“. |
-| ↳ `fundstelle` | Link zum Beleg für den Status genau dieser Fassung |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Was die Quelle bestätigt |
-| **Volltext** | Transkribierter Wortlaut im Markdown-Text unter dem YAML-Kopf. Es gibt keinen YAML-Schlüssel `volltext`; die folgenden Angaben stehen als Schlüssel mit Punkt im YAML-Kopf. |
-| ↳ `volltext.fundstelle` | Link zum Original der erfassten Fassung, auch wenn noch keine Transkription vorliegt |
-| ↳ `volltext.abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `volltext.bemerkung` | Was transkribiert oder nur verlinkt ist |
-| ↳ `volltext.link_zum_dokument_im_repo` | Optional: Dateiname der vorhandenen PDF-Kopie in `dokumente/`, z. B. `original.pdf` |
-| ↳ `volltext.transkriptionsstatus` | `nicht_transkribiert`, `teilweise` oder `vollstaendig`. Gilt nur für das Hauptdokument. |
-| **`anlagen`** | **Liste:** Ein eigener Eintrag pro Anlage, in der Reihenfolge des Originals. |
-| ↳ `bezeichnung` | Bezeichnung laut Original, z. B. „Anlage 1: Antragsformular“ |
-| ↳ `fundstelle` | Link zum Original dieser Anlage |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Z. B. „Vordruck, nur verlinkt“ oder „Im Hauptdokument genannt, liegt nicht vor“ |
-| ↳ `link_zum_dokument_im_repo` | Optional: Dateiname der vorhandenen PDF-Kopie dieser Anlage in `dokumente/`, z. B. `anlage-1.pdf` |
-| ↳ `transkriptionsstatus` | Derselbe Status wie beim Volltext, aber nur für diese Anlage |
-| **`verwandte_themen`** | **Liste:** Redaktionelle Schlagwörter, z. B. „Homeoffice“ oder „Datenschutz“. **Kein Beleg nötig.** |
-| **`ersetzt`** | **Optionale Liste:** Ein Eintrag pro `r…`-ID einer abgelösten Regel. |
-| ↳ `dokument_id` | `r…`-ID der vorhandenen Vorgängerregel. |
-| ↳ `fundstelle` | Link zur Quelle, die die Ablösung nennt |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Wo die Ablösung steht |
-| **`ersetzt_durch`** | **Optionale Liste:** Ein Eintrag pro `r…`-ID einer Nachfolgeregel. |
-| ↳ `dokument_id` | `r…`-ID der vorhandenen Nachfolgeregel. |
-| ↳ `fundstelle` | Link zur Quelle, die die Nachfolgeregel nennt |
-| ↳ `abrufdatum` | Datum des Abrufs (`JJJJ-MM-TT`) |
-| ↳ `bemerkung` | Wo steht, dass die neuere Regel diese Regel ablöst |
+| Datenfeld                              | Was kommt rein?                                                               | Bedingungen |
+| -------------------------------------- | ----------------------------------------------------------------------------- | --- |
+| **`titel`**                            | Wortlaut des Titels                                                           | Pflicht. |
+| ↳ `titel.belege`                       | **Liste** · Titel im Original oder in der Namensliste                         | Mindestens ein Beleg. |
+| │ ↳ `fundstelle`                       | Link zum Original oder zur Namensliste                                        | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Wo der Titel steht, z. B. „Seite 1, Überschrift“                              |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`regeltyp`**                         | Dokumenttyp, z. B. `rahmendienstvereinbarung`.                                | Pflicht. Nur [zulässige Regeltypen](#zulässige-regeltypen). |
+| ↳ `regeltyp.belege`                    | **Liste** · Einordnung der konkreten Fassung                                  | Mindestens ein Beleg. |
+| │ ↳ `fundstelle`                       | Link zum Dokument oder zur amtlichen Einordnung                               | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Woran der Typ erkennbar ist, z. B. „Präambel, Absatz 2“                       |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`sprache`**                          | Sprache des Dokuments, z. B. `de`                                             |  |
+| ↳ `sprache.belege`                     | **Liste** · Sprache des Haupttextes                                           | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zur geprüften Fassung                                                    | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | In welcher Sprache der Haupttext verfasst ist                                 |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`bereitgestellt_von`** | **Liste:** Ein Eintrag pro bereitstellender Stelle. Die Bereitstellung sagt nicht, für wen die Regel gilt. | Genau eine `stellen_id` pro Eintrag. Geltung separat unter `gilt_fuer` erfassen. |
+| ↳ `belege` | **Liste:** Belege für die Bereitstellung durch diese Stelle. | Mindestens ein Beleg je Eintrag. |
+| │ ↳ `fundstelle`                       | Link zur Veröffentlichung oder zur Nachricht mit dem Dokument                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Wer das Dokument auf welchem Weg bereitgestellt hat                           |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| `dokument_id`                          | Eindeutige interne `r…`-ID                                                    | Pflicht. Darf sich nicht doppelt. muss mit r anfangen |
+| **`gilt_fuer`**                        | **Liste** der direkt genannten Stellen, Interne `bs…`-ID der Stelle           | Jede Stelle darf nur einmal eingetragen werden. Eine Stelle darf nicht direkt eingetragen werden, wenn sie bereits über hat_regeltypen[].gilt_auch_fuer einer anderen direkt eingetragenen Stelle für denselben regeltyp im Geltungsbereich enthalten ist. Dabei sind auch Zuordnungen über auswahl zu berücksichtigen.|
+| ↳ `belege`                             | **Liste** · Geltung für diese Stelle                                          | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zum Geltungsabschnitt oder zur bestätigenden Antwort                     | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Wo die Stelle genannt wird und warum die Regel für sie gilt                   |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`gilt_nicht_fuer`**                  | **Liste** der ausdrücklich ausgenommenen Stellen, Interne `bs…`-ID            | Optional. Je Stelle ein Eintrag. Darf nicht zugleich direkt in `gilt_fuer` stehen. Darf nur Stellen beinhalten, die durch die zuordnung über hat_regeltypen[].gilt_auch_fuer kommen |
+| ↳ `belege`                             | **Liste** · Ausnahme für diese Stelle                                         | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zur Ausnahmeklausel oder zur ausdrücklichen Bestätigung                  | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Welche Stelle die Quelle in welchem Umfang ausnimmt                           |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`tarifgebiet`**                      | **Liste:** Ein Eintrag pro räumlichem Tarifgebiet laut Vertrag.               | Pflicht, wenn `regeltyp`=Tarifvertrag Nur [zulässige Tarifgebiete](#zuordnung-tarifgebiete-und-stellen). |
+| ↳ `belege`                             | **Liste** · Räumlicher Geltungsbereich                                        | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zum Tarifvertrag oder zur Gebietsklausel                                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Wo das Gebiet und mögliche räumliche Einschränkungen stehen                   |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`unterzeichnet_am`**                 | Datum der Unterzeichnung (`JJJJ-MM-TT`)                                       |  |
+| ↳ `unterzeichnet_am.belege`            | **Liste** · Datum der Unterzeichnung                                          | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zur unterzeichneten Fassung                                              | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Wo das Datum steht, z. B. „Letzte Seite, über den Unterschriften“             |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`inkrafttreten`**                    | Beginn der Geltung (`JJJJ-MM-TT`)                                             | Nicht automatisch mit der Unterzeichnung gleichsetzen. |
+| ↳ `inkrafttreten.belege`               | **Liste** · Beginn der Geltung                                                | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zur Bestimmung über das Inkrafttreten                                    | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Welche Passage den Beginn festlegt und wie sich das Datum ergibt              |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`gueltig_bis`**                      | Belegtes Ende der Geltung (`JJJJ-MM-TT`)                                      | Ein Kündigungstermin allein reicht nicht. |
+| ↳ `gueltig_bis.belege`                 | **Liste** · Ende der Geltung                                                  | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zur Befristung, Aufhebung oder sonstigen Bestätigung                     | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Woraus sich das tatsächliche Ende dieser Fassung ergibt                       |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`heutige_geltung`** | Belegter Status dieser Fassung: „gilt noch“ oder „gilt nicht mehr“. | Ohne Beleg weglassen. Anzeige: „Nicht geprüft“. |
+| ↳ `heutige_geltung.belege`             | **Liste** · Aktueller Status dieser Fassung                                   | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zur Statusbestätigung, Aufhebung oder Nachfolgeregelung                  | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Welche Fassung die Quelle zu welchem Stand bestätigt                          |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| ↳ `heutige_geltung.bestaetigt_am` | Datum, an dem die zuständige Stelle den Status zuletzt bestätigt hat (`JJJJ-MM-TT`). | Pflicht, wenn der Status „gilt noch“ ist. |
+| **Dokumente**                          | **Liste** Aller Dokumente der Regel, Dokumentenid `r...-d---`                 | Doku |
+| ↳ Bezeichnung                          | Bezeichnung laut Dokument                                                     |
+| ↳ Dokumentenart                        | z.B. Volltext, Anlagen                                                        |
+| ↳ Dokumentenlink                       | Link zur Vorschau den Dokuments                                               | Nur URLs aus [zulässigen Quellen](#zulässige-quellen).
+| ↳ transkribition                       | Text der Tanskribition
+|  ↳ Stauts                              | Status der Transkribition,                                                    | 
+| ↳ `transkription_zuletzt_geprueft_am` | Datum des letzten Abgleichs mit dem Original (`JJJJ-MM-TT`). | Nur nach tatsächlicher Prüfung eintragen. Das Änderungsdatum kann separat aus Git angezeigt werden. |
+|  ↳ Bermerkung                          | Bemerkungsfeld
+| ↳ `belege`                             | **Liste** · Anlage oder deren Erwähnung im Hauptdokument                      | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zur Anlage oder, wenn sie fehlt, zum Hauptdokument                       | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Wo die Anlage steht oder erwähnt wird und ob sie vorliegt                     |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`verwandte_themen`**                 | Liste redaktioneller Schlagwörter, z. B. „Homeoffice“ oder „Datenschutz“      | Kein Beleg nötig. |
+| **`ersetzt`**                          | **Optionale Liste:** Ein Eintrag pro `r…`-ID einer abgelösten Regel.          |  |
+| ↳ `dokument_id`                        | `r…`-ID der vorhandenen Vorgängerregel.                                       |  |
+| ↳ `belege`                             | **Liste** · Ablösung der Vorgängerregel                                       | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zur Ablösungsklausel oder zur bestätigenden Mitteilung                   | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Welche frühere Regel die aktuelle Fassung ablöst und wo das steht             |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`ergaenzt`**                         | Liste der ergänzten Hauptregeln                                               | Bei `regeltyp: ergaenzung` mindestens ein Eintrag, sonst weglassen. |
+| ↳ `dokument_id`                        | `r…`-ID einer vorhandenen anderen Regel                                       | Jede Zielregel nur einmal angeben. |
+| ↳ `belege`                             | **Liste** · Ergänzung der angegebenen Hauptregel                              | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                       | Link zur Ergänzung oder zur ausdrücklichen Bestätigung                        | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                        | Welche Passage der Hauptregel ergänzt wird oder wo der Bezug steht            |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
+
+
+Eine Ergänzung liegt einmal als selbstständige Regel unter `Vereinbarungen/`, auch wenn sie mehrere Hauptregeln ergänzt. Gültigkeit, Volltext und Anlagen gehören zur Ergänzung selbst. Die Ansicht kann bei jeder Hauptregel unter „Ergänzungsvereinbarungen“ auf denselben Datensatz zurückverweisen; der Rückverweis wird nicht im Markdown der Hauptregel gepflegt. Gültigkeit und Geltungsbereich werden zwischen den Regeln nicht automatisch übertragen.
 
 ### Zulässige Regeltypen
 
 | Abgeleitete Art | Werte für `regeltyp` |
-| --- | --- |
-| `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93`, `schleswig_holstein_regelung_paragraf_59`, `satzung`, `verhaltenskodex`, `leitbild`, `tarifvertrag` |
+| --------------- | --- |
+| `vereinbarung` | `dienstvereinbarung`, `rahmendienstvereinbarung`, `einzelrahmendienstvereinbarung`, `ergaenzung`, `betriebsvereinbarung`, `gesamtbetriebsvereinbarung`, `konzernbetriebsvereinbarung`, `integrationsvereinbarung`, `inklusionsvereinbarung`, `hamburger_regelung_paragraf_93`, `schleswig_holstein_regelung_paragraf_59`, `satzung`, `verhaltenskodex`, `leitbild`, `tarifvertrag` |
 | `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `fachliche_weisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift`, `hausanordnung`, `hausordnung`, `schulordnung`, `belehrungsinhalte` |
 
-`fachliche_weisung` steht für Dokumente, die sich ausdrücklich so bezeichnen, etwa in den [Weisungssammlungen der Bundesagentur für Arbeit](https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen). Die Fundstelle muss den Typ der konkreten Fassung belegen. Die Ablage ist `Weisungen/`. Nicht aus dem Herausgeber oder der Überschrift einer Webseite allein ableiten.
 
-`hausanordnung` steht für eine von der herausgebenden Stelle als Hausanordnung bezeichnete interne Weisung. Sie ist keine `hausordnung` und nicht gleichbedeutend mit einer Hausmitteilung. Eine belegte Verwendung der Bezeichnung beim Ministerium gilt nicht automatisch für nachgeordnete Stellen; `fragdenstaat.parent` ist nur eine organisatorische Zuordnung. Einzelne Anordnungen liegen unter `Weisungen/`.
+### Zuordnung Tarifgebiete und Stellen
 
-`belehrungsinhalte` bezeichnet veröffentlichte Inhalte einer Belehrung, zum Beispiel Verhaltens- und Sicherheitsregeln für Schülerinnen und Schüler. Eine allgemeine Informationsseite oder ein bloßer Hinweis auf eine Belehrung genügt dafür nicht. Die Belehrungsinhalte werden getrennt von Schul- und Hausordnungen unter `Weisungen/` erfasst.
+| Name Tarifgebiet | zugeordnete Stellen |
+| --- | --- |
 
-**§ 59 MBG Schleswig-Holstein** (`schleswig_holstein_regelung_paragraf_59`) bezeichnet Vereinbarungen nach § 59 des Mitbestimmungsgesetzes Schleswig-Holstein. Sie liegen unter `Vereinbarungen/`. Das konkrete Dokument oder seine amtliche Veröffentlichung muss die Rechtsgrundlage belegen. Eine örtliche Dienstvereinbarung, die eine solche Vereinbarung nur umsetzt, behält ihren eigenen Typ. Geltungsbereich und heutige Geltung werden nicht aus dem Regeltyp abgeleitet. [Amtliches Beispiel](https://verkuendungsportal.schleswig-holstein.de/home/amtsblatt/ab_veroeffentlichungen/2025/09_September/2025-335).
 
-### Hinweise zur Anwendung
+### Zuordnung Regeltypen 
+> Nur § 93 HmbPersVG & § 59 MBG
 
-- **Geltung:** Die Website soll die belegten weiteren Stellen beim Regeltyp ergänzen und danach die Ausnahmen dieser Regel abziehen. Bloße Unterstellung oder ein passendes Tarifgebiet belegen nicht, dass die Regel für eine Stelle gilt.
-- **Auswahl nach Stellenart und Zuständigkeit:** Innerhalb eines Eintrags müssen beide Bezeichnungen vollständig übereinstimmen, unabhängig von Groß- und Kleinschreibung. Mehrere Einträge werden zusammengeführt. Fehlt bei der Stelle eine der beiden Angaben oder der Beleg für die Stellenart, zählt sie nicht. `gilt_nicht_fuer` zieht belegte Ausnahmen von der Auswahl ab. Eine Zuständigkeit allein oder eine gemeinsame übergeordnete Stelle beweist weder Stellenart noch Geltung. Regeln mit weiteren Voraussetzungen erst dann nach Auswahl zuordnen, wenn die Auswahl und ihre Ausnahmen diese Voraussetzungen abbilden.
-- **Original und Kopie:** FragDenStaat-Links führen zur öffentlichen Dokumentvorschau (`/dokumente/…`) oder zur Anhangsvorschau im Anfrageverlauf (`/anfrage/…/anhang/…`). Direkte URLs der Medien-Domain `media.frag-den-staat.de` und der Pfad `fragdenstaat.de/files/…` sind in den Textdaten verboten, auch bei Titelbelegen, im Regeltext und in `vorschlaege.json`. Zum Prüfen des Originals darf das auf der Vorschauseite eingebettete PDF geöffnet werden; gespeichert wird die Vorschau-Adresse. Für eine vorhandene PDF-Kopie in `dokumente/` reicht im Feld `link_zum_dokument_im_repo` der Dateiname. Bilder liegen in `bilder/` und werden nur im Markdown-Transkript eingebunden.
-- **Fehlende Anlage:** Fundstelle und Abrufdatum der Anlage bleiben leer. In der Bemerkung kann die Stelle im Hauptdokument stehen, an der die Anlage genannt wird. Anfragen gehören nicht in den Regel-Datensatz.
+| Name | zugeordnete Stellen |
+| --- | --- |
+| § 93 HmbPersVG |
+| § 59 MBG | 
+
+
+
+
 
 ## Stellen
 
-`stellen_id` und der belegte Anzeigename `name` sind Pflicht. `name.fundstelle`, `name.abrufdatum` und `name.bemerkung` stehen daneben als eigene YAML-Schlüssel. Als Namensbeleg reicht die Quelle, aus der der Anzeigename tatsächlich stammt, etwa das FragDenStaat-Profil oder der Wikidata-Eintrag. Der FragDenStaat-Name steht zusätzlich unter `fragdenstaat.name`. Ein separates Feld `wikidata.name` ist im aktuellen Format noch nicht vorgesehen.
+`stellen_id` und der belegte Anzeigename `name` sind Pflicht. Die Nachweise für den Anzeigenamen stehen in `name.belege`. Als Namensbeleg reicht die Quelle, aus der der Anzeigename tatsächlich stammt, etwa das FragDenStaat-Profil oder der Wikidata-Eintrag. Der FragDenStaat-Name steht zusätzlich unter `fragdenstaat.name`. Ein separates Feld `wikidata.name` ist im aktuellen Format noch nicht vorgesehen.
 
 Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben den Stand der jeweiligen Quelle wieder. `letzter_abgleich` ist unser Abrufdatum, nicht das Datum der letzten Änderung an der Quelle.
 
-| Datenfeld | Was kommt rein? |
-| --- | --- |
-| `stellen_id` | Unsere eindeutige `bs…`-ID. Kein Beleg nötig. |
-| **`name`** | Name, den Betriebsregeln anzeigt |
-| ↳ `fundstelle` | Link zur Quelle, die den Namen belegt |
-| ↳ `abrufdatum` | Datum des Abrufs |
-| ↳ `bemerkung` | Wo der Name steht oder warum diese Namensform gewählt wurde |
-| **`fragdenstaat`** | Angaben aus der FragDenStaat-Behördenliste |
-| ↳ `id` | Numerische Behörden-ID. Den FragDenStaat-Profillink erzeugen wir daraus. |
-| ↳ `name` | Name laut FragDenStaat |
-| ↳ `address` | Anschrift als Text |
-| ↳ `url` | Website der Stelle selbst |
-| ↳ `email` | Öffentliches Funktionspostfach, falls hinterlegt |
-| ↳ **`jurisdiction`** | Zuständigkeit laut FragDenStaat, entweder als Text oder als Objekt mit den folgenden Feldern. |
-| │ ↳ `id` | Numerische ID der Zuständigkeit, nicht die ID der Behörde. |
-| │ ↳ `name` | Name der Zuständigkeit, z. B. „Bund“. |
-| ↳ `laws` | **Liste** öffentlicher URLs zu den bei FragDenStaat zugeordneten Informationszugangsregeln. |
-| ↳ `parent` | API-Link zur übergeordneten Stelle, falls hinterlegt |
-| ↳ `wikidata_item` | Q-ID des verknüpften Wikidata-Eintrags laut FragDenStaat, falls hinterlegt. |
-| ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
-| **`ist_eine`** | **Optionale Liste:** eine Zeile pro belegter Stellenart, unabhängig von möglicherweise zusätzlichen Wikidata-P31-Angaben. |
-| ↳ `bezeichnung` | Exakte Schreibweise aus der Liste [Zulässige Stellentypen](#zulässige-stellentypen). |
-| ↳ `fundstelle` | Öffentliche Quelle, die die Zuordnung dieser Stelle belegt. |
-| ↳ `abrufdatum` | Abrufdatum des Belegs (`JJJJ-MM-TT`). |
-| ↳ `bemerkung` | Wo und wie die Stellenart belegt ist. |
-| ↳ **`zugeordnet_zu`** | Optionale **Liste:** organisatorische Zuordnungen in dieser Funktion. Pro Eintrag genau ein Ziel: eine konkrete Stelle oder eine FragDenStaat-Zuständigkeit. Keine Aussage über die Geltung von Regeln. |
-| │ ↳ `stellen_id` | Interne `bs…`-ID der zugeordneten Stelle, nicht die FragDenStaat-ID. Alternative zur Zuständigkeit. |
-| │ ↳ `fragdenstaat.jurisdiction` | Name der organisatorisch zugeordneten Zuständigkeit wie bei FragDenStaat, z. B. „Schleswig-Holstein“ für ein Landesministerium. Alternative zur Stellen-ID. Keine automatische Zuordnung zu den einzelnen Stellen im Land. |
-| │ ↳ `fundstelle` | Beleg ausdrücklich für die organisatorische Zuordnung. Kann dieselbe Quelle sein wie für die Stellenart. |
-| │ ↳ `abrufdatum` | Abrufdatum des Zuordnungsbelegs (`JJJJ-MM-TT`). |
-| │ ↳ `bemerkung` | Beschreibt die belegte Beziehung, z. B. „Dem Innenministerium nachgeordnet“. |
-| **`wikidata`** | Angaben aus Wikidata |
-| ↳ `id` | Wikidata-Q-ID |
-| ↳ `P31` | **Liste** von Q-IDs: Stellenarten, z. B. Schule, Unternehmen oder Gewerkschaft. |
-| ↳ `P1454` | **Liste** von Q-IDs: Rechtsformen, z. B. GmbH oder eingetragener Verein. |
-| ↳ `P749` | **Liste** von Q-IDs: Übergeordnete Organisationen. |
-| ↳ `P127` | **Liste** von Q-IDs: Eigentümer. |
-| ↳ `P797` | **Liste** von Q-IDs: Aufsichtsbehörden. |
-| ↳ `P159` | **Liste** von Q-IDs: Sitze der Stelle. |
-| ↳ `P6744` | **Liste** numerischer FragDenStaat-IDs laut Wikidata, zum Rückabgleich. |
-| ↳ `letzter_abgleich` | Datum unseres letzten erfolgreichen Abgleichs |
-| **`regeltypen`** | **Liste:** ein Eintrag pro belegtem Regeltyp, der für diese Stelle selbst gilt |
-| ↳ `regeltyp` | Z. B. `dienstvereinbarung` oder `rahmendienstvereinbarung` |
-| ↳ `fundstelle` | Beleg dafür, dass dieser Typ für die Stelle gilt |
-| ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
-| ↳ `bemerkung` | Was der Beleg zeigt |
-| ↳ **`namensliste`** | Block direkt unter diesem Regeltyp |
-| │ ↳ `status` | `vollstaendig`, `teilweise` oder `unbekannt`. Gemeint sind Titel, nicht Volltexte. |
-| │ ↳ `fundstelle` | Link zur Liste oder Antwort, die den Titelstand belegt |
-| │ ↳ `abrufdatum` | Wann wir die Fundstelle geöffnet haben |
-| │ ↳ `eingegangen_am` | Wann die Liste angekommen ist, falls bekannt |
-| │ ↳ `bemerkung` | Z. B. welche Titel fehlen oder welchen Stand die Liste abbildet |
-| │ ↳ **`anfragen`** | Optionale **Liste:** ein Eintrag pro Anfrage zu dieser Namensliste |
-| │  ↳ `url` | Link zur Anfrage |
-| │  ↳ `reaktion` | Z. B. Liste geliefert, Eingrenzung erbeten, Kosten angekündigt, abgelehnt. Sichtbar in Redaktion und GitHub-Markdown, nicht auf der öffentlichen Website. |
-| │  ↳ `antwort` | Link zur konkreten Antwort. Pflicht, wenn eine `reaktion` eingetragen wird. |
-| ↳ **`gilt_auch_fuer`** | Optionale **Liste:** je Eintrag eine weitere Stelle oder eine belegte Auswahl. Die Namensliste selbst wird nicht übertragen. |
-| │ ↳ `stellen_id` | Genau eine weitere `bs…`-ID pro Eintrag |
-| │ ↳ **`auswahl`** | Alternativ zur ID: ein oder mehrere Kriterien. Alle Kriterien eines Eintrags müssen erfüllt sein (UND); mehrere Einträge werden zusammengefasst. |
-| │  ↳ `ist_eine` | Belegte Stellenart aus `ist_eine[].bezeichnung`, für neue Auswahlen in der Schreibweise aus [Zulässige Stellentypen](#zulässige-stellentypen). |
-| │  ↳ `fragdenstaat.jurisdiction` | Exakte FragDenStaat-Zuständigkeit (Name). Keine anderen FragDenStaat- oder Wikidata-Felder. |
-| │  ↳ `tarifbereiche.tarifbereich` | Exakter belegter Tarifbereich. |
-| │  ↳ `regeltypen.regeltyp` | Einer der direkt belegten Regeltypen. Unbelegte Tags und abgeleitete Geltung zählen nicht. |
-| │ ↳ `fundstelle` | Beleg, dass dieser Regeltyp auch für diese Stelle gilt |
-| │ ↳ `abrufdatum` | Datum des Abrufs dieses Belegs |
-| │ ↳ `bemerkung` | Warum dies erfasst ist |
-| **`regeltypen_unbelegt`** | Optionale **Liste:** Regeltyp-Tags ohne Nachweis für die Stelle. Nur Prüfhinweise, keine bestätigte Geltung und keine Grundlage für Weitergeltung. Sobald ein Beleg vorliegt, den Tag in `regeltypen` verschieben. |
-| ↳ `regeltyp` | Zulässiger Regeltyp, der noch nicht unter `regeltypen` für diese Stelle belegt ist. |
-| ↳ `bemerkung` | Optionaler Grund für den Prüfhinweis, etwa eine übergeordnete Stelle laut FragDenStaat. |
-| **`tarifbereiche`** | Optionale **Liste:** ein Eintrag pro belegter Zuordnung. Kein zusätzliches Branchen- oder Tarifgebietsfeld bei der Stelle. |
-| ↳ `tarifbereich` | Z. B. „Metall- und Elektroindustrie in Bayern“ |
-| ↳ `fundstelle` | Beleg für die Zuordnung der Stelle zu diesem Tarifbereich |
-| ↳ `abrufdatum` | Datum des Abrufs |
-| ↳ `bemerkung` | Warum die Zuordnung passt, ggf. für welchen Standort |
-        bemerkung: Beispiel für Weitergeltung bei beiden Kriterien.
-```
+| Datenfeld                         | Was kommt rein?                                                                             | Bedingungen |
+| --------------------------------- | ------------------------------------------------------------------------------------------- | --- |
+| `stellen_id`                      | Eindeutige interne `bs…`-ID                                                                 | Pflicht. Kein Beleg nötig. |
+| **`name`**                        | Name, den Betriebsregeln anzeigt                                                            | Pflicht. |
+| ↳ `name.belege`                   | **Liste** · Schreibweise des Anzeigenamens                                                  | Mindestens ein Beleg. |
+| │ ↳ `fundstelle`                  | Link zur Namensquelle, etwa FragDenStaat, Wikidata oder Impressum                           | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                  | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                   | Wo der Name steht und warum diese Schreibweise gewählt wurde                                |  |
+| │ ↳ `Belegart`                    | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`fragdenstaat`**                | Angaben aus der FragDenStaat-Behördenliste                                                  |  |
+| ↳ `id`                            | Numerische Behörden-ID. Den FragDenStaat-Profillink erzeugen wir daraus.                    |  |
+| ↳ `name`                          | Name laut FragDenStaat                                                                      |  |
+| ↳ `address`                       | Anschrift als Text                                                                          |  |
+| ↳ `url`                           | Website der Stelle selbst                                                                   |  |
+| ↳ `email`                         | Öffentliches Funktionspostfach, falls hinterlegt                                            |  |
+| ↳ **`jurisdiction`**              | Zuständigkeit laut FragDenStaat                                                             | Als Text oder als Objekt mit den folgenden Feldern. |
+| │ ↳ `id`                          | Numerische ID der Zuständigkeit, nicht die ID der Behörde.                                  |  |
+| │ ↳ `name`                        | Name der Zuständigkeit, z. B. „Bund“.                                                       |  |
+| ↳ `laws`                          | **Liste** öffentlicher URLs zu den bei FragDenStaat zugeordneten Informationszugangsregeln. |  |
+| ↳ `parent`                        | API-Link zur übergeordneten Stelle, falls hinterlegt                                        |  |
+| ↳ `wikidata_item`                 | Q-ID des verknüpften Wikidata-Eintrags laut FragDenStaat, falls hinterlegt.                 |  |
+| ↳ `letzter_abgleich`              | Datum unseres letzten erfolgreichen Abgleichs                                               |  |
+| **`ist_eine`**                    | **Optionale Liste:** eine Zeile pro belegter Stellenart.                                    |  |
+| ↳ `bezeichnung`                   | Bezeichnung der Stellenart                                                                  | Exakte Schreibweise aus [Zulässige Stellentypen](#zulässige-stellentypen). |
+| ↳ `belege`                        | **Liste** · Stellenart oder Rechtsform                                                      | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                  | Link etwa zum Organisationsplan, zur Satzung oder zum Register                              | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                  | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                   | Wie die Quelle die konkrete Stellenart oder Rechtsform belegt                               |  |
+| │ ↳ `Belegart`                    | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| ↳ **`zugeordnet_zu`**             | Liste belegter Beziehungen der Stelle in dieser Funktion                                    | Optional. Genau ein Ziel je Eintrag. |
+| │ ↳ `stellen_id`                  | Interne `bs…`-ID der Zielstelle, nicht ihre FragDenStaat-ID                                 | Für alle Beziehungsarten außer `zugehoerigkeit`. |
+| │ ↳ `fragdenstaat.jurisdiction`   | Name der Ziel-Zuständigkeit bei FragDenStaat, z. B. „Schleswig-Holstein“                    | Nur bei `zugehoerigkeit`. Keine Zuordnung zu einzelnen Stellen im Land. |
+| │ ↳ `beziehungsart`               | Art der Beziehung zum Ziel                                                                  | Bei jeder Zuordnung genau eine [Beziehungsart](#beziehungsarten). |
+| │ ↳ `kapitalanteil`               | Kapitalanteil der Stelle am Ziel in Prozent                                                 | Optional. Nur bei `beteiligung`. Zahl von 0 bis 100 ohne Prozentzeichen. |
+| │ ↳ `stimmrechtsanteil`           | Stimmrechtsanteil der Stelle am Ziel in Prozent                                             | Optional. Nur bei `beteiligung`. Zahl von 0 bis 100 ohne Prozentzeichen. |
+| │ ↳ `belege`                      | **Liste** · Art und Richtung der Beziehung sowie belegte Anteile                            | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ │ ↳ `fundstelle`                | Link etwa zum Organisationsplan oder Beteiligungsbericht                                    | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ │ ↳ `abrufdatum`                | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ │ ↳ `bemerkung`                 | Welche Beziehung oder Quote die Quelle für welchen Stichtag bestätigt                       | Jede angegebene Quote muss mindestens einmal belegt sein. |
+| │ │ ↳ `Belegart`                  | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`wikidata`**                    | Angaben aus Wikidata                                                                        | Die Werte dürfen aus wikidata.org übernommen werden |
+| ↳ `id`                            | Wikidata-Q-ID                                                                               |  |
+| ↳ `P31`                           | **Liste** von Q-IDs: Stellenarten, z. B. Schule, Unternehmen oder Gewerkschaft.             |  |
+| ↳ `P1454`                         | **Liste** von Q-IDs: Rechtsformen, z. B. GmbH oder eingetragener Verein.                    |  |
+| ↳ `P749`                          | **Liste** von Q-IDs: Übergeordnete Organisationen.                                          |  |
+| ↳ `P127`                          | **Liste** von Q-IDs: Eigentümer.                                                            |  |
+| ↳ `P797`                          | **Liste** von Q-IDs: Aufsichtsbehörden.                                                     |  |
+| ↳ `P159`                          | **Liste** von Q-IDs: Sitze der Stelle.                                                      |  |
+| ↳ `P6744`                         | **Liste** numerischer FragDenStaat-IDs laut Wikidata, zum Rückabgleich.                     |  |
+| ↳ `letzter_abgleich`              | Datum unseres letzten erfolgreichen Abgleichs                                               |  |
+| **`hat_regeltypen`**              | **Optionale Liste:** ein Eintrag pro belegtem Regeltyp.                                     |  |
+| ↳ `regeltyp`                      | Regeltyp, der für diese Stelle gilt                                                         | Nur [zulässige Regeltypen](#zulässige-regeltypen). |
+| ↳ `belege`                        | **Liste** · Geltung dieses Regeltyps bei der Stelle                                         | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                  | Link zur Antwort, Namensliste oder geltenden Regelung                                       | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                  | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                   | Woraus sich die Geltung dieses Typs für die Stelle ergibt                                   |  |
+| │ ↳ `Belegart`                    | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| ↳ **`namensliste`**               | Block direkt unter diesem Regeltyp                                                          |  |
+| │ ↳ `status`                      | `vollstaendig`, `teilweise` oder `unbekannt`. Gemeint sind Titel, nicht Volltexte.          |  |
+| │ ↳ `belege`                      | **Liste** · Umfang und Stand der Namensliste                                                | Bei `unbekannt` ohne Nachweis weglassen. |
+| │ │ ↳ `fundstelle`                | Link zur Namensliste oder zur Antwort der Stelle                                            | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ │ ↳ `abrufdatum`                | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ │ ↳ `bemerkung`                 | Welchen Stand die Liste abbildet und wie vollständig sie ist                                |  |
+| │ │ ↳ `Belegart`                  | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| │ ↳ `eingegangen_am`              | Wann die Liste angekommen ist, falls bekannt                                                |  |
+| │ ↳ **`anfragen`**                | Optionale **Liste:** ein Eintrag pro Anfrage zu dieser Namensliste                          |  |
+| │ │ ↳ `url`                       | Link zur Anfrage                                                                            |  |
+| │ │ ↳ `reaktion`                  | Z. B. Liste geliefert, Eingrenzung erbeten, Kosten angekündigt, abgelehnt                   | Sichtbar in Redaktion und GitHub-Markdown, nicht auf der öffentlichen Website. |
+| │ │ ↳ `antwort`                   | Link zur konkreten Antwort                                                                  | Pflicht, wenn eine `reaktion` eingetragen ist. |
+| ↳ **`gilt_auch_fuer`**            | Liste weiterer Stellen oder belegter Auswahlen                                              | Optional. Je Eintrag `stellen_id` oder `auswahl`. Keine Übertragung der Namensliste. |
+| │ ↳ `stellen_id`                  | Interne `bs…`-ID der weiteren Stelle                                                        | Genau eine ID, falls keine `auswahl` gesetzt ist. |
+| │ ↳ **`auswahl`**                 | Kriterien für die Auswahl weiterer Stellen                                                  | Ohne `stellen_id` mindestens ein Kriterium. Alle müssen zutreffen (UND). |
+| │ │ ↳ `ist_eine`                  | Belegte Stellenart aus `ist_eine[].bezeichnung`                                             | Für neue Auswahlen gilt [Zulässige Stellentypen](#zulässige-stellentypen). |
+| │ │ ↳ `fragdenstaat.jurisdiction` | Exakter Name der FragDenStaat-Zuständigkeit                                                 | Keine anderen FragDenStaat- oder Wikidata-Felder. |
+| │ │ ↳ `hat_regeltypen.regeltyp`   | Einer der direkt belegten Regeltypen. [Zulässige Regeltypen](#zulässige-regeltypen).        |  |
+| │ ↳ `belege`                      | **Liste** · Weitergeltung für die Zielstelle oder die gesamte Auswahl                       | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ │ ↳ `fundstelle`                | Link zur Regelung oder Antwort über den erweiterten Geltungsbereich                         | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ │ ↳ `abrufdatum`                | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ │ ↳ `bemerkung`                 | Welche Stellen erfasst sind und warum die Auswahl dazu passt                                |  |
+| │ │ ↳ `Belegart`                  | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`hat_regeltypen_nicht`**        | Liste nachweislich nicht geltender Regeltypen                                               | Optional. Ein Eintrag je Typ. Derselbe Typ darf nicht in der Positivliste stehen. |
+| ↳ `regeltyp`                      | Regeltyp, der für diese Stelle nachweislich nicht gilt                                      | Nur [zulässige Regeltypen](#zulässige-regeltypen). |
+| ↳ `belege`                        | **Liste** · Ausdrücklicher Ausschluss dieses Regeltyps                                      | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                  | Link zur konkreten Antwort oder zur ausschließenden Regelung                                | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                  | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                   | Was ausgeschlossen ist. Fehlende eigene Regeln allein reichen nicht aus.                    |  |
+| │ ↳ `Belegart`                    | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
+| **`tarifbereiche`**               | Liste der belegten Zuordnungen zu Tarifbereichen                                            | Optional. Kein zusätzliches Branchen- oder Tarifgebietsfeld bei der Stelle. |
+| ↳ `tarifbereich`                  | Z. B. „Metall- und Elektroindustrie in Bayern“                                              |  |
+| ↳ `belege`                        | **Liste** · Zuordnung zum Tarifbereich                                                      | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| │ ↳ `fundstelle`                  | Link zur Tarifauskunft oder zum Dokument mit der Zuordnung                                  | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `abrufdatum`                  | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| │ ↳ `bemerkung`                   | Warum der Tarifbereich zutrifft und für welchen Standort er belegt ist                      |  |
+| │ ↳ `Belegart`                    | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
+
+**Status je Stelle und Regeltyp:** In `hat_regeltypen` bedeutet **gilt**, in `hat_regeltypen_nicht` bedeutet **gilt nicht**. Steht ein Typ in keiner Liste, ist er **unbekannt** (noch zu prüfen). Dieser Status wird berechnet, nicht gespeichert. „Unbekannt“ ist kein Beleg für Geltung. Der Stand der Namensliste und die Weitergeltung einzelner Regeln werden getrennt erfasst.
+
+Bei Stellen ist nur `hat_regeltypen` die Positivliste. Für die Auswahl nach einem direkt belegten positiven Regeltyp gilt der Pfad `hat_regeltypen.regeltyp`. Der Schlüssel `regeltyp` benennt den konkreten Typ innerhalb eines Listeneintrags.
+
+### Beziehungsarten
+
+Die **Stelle** ist der Datensatz, in dem die Beziehung steht. Das **Ziel** ist die referenzierte Stelle oder Zuständigkeit. Für dasselbe Ziel sind mehrere Einträge möglich, wenn unterschiedliche Beziehungsarten jeweils belegt sind. Die umgekehrte Ansicht wird aus derselben Beziehung erzeugt, nicht als zweiter Datensatz gepflegt.
+
+| Beziehungsart        | Bedeutung |
+| -------------------- | --- |
+| `zugehoerigkeit`     | Die Stelle gehört zur angegebenen FragDenStaat-Zuständigkeit. |
+| `geschaeftsbereich`  | Die Stelle liegt im Geschäftsbereich der Zielstelle. Die unmittelbare Nachordnung bleibt offen. |
+| `nachordnung`        | Die Stelle ist dem Ziel organisatorisch nachgeordnet. |
+| `rechtsaufsicht`     | Die Stelle übt die Rechtsaufsicht über das Ziel aus. |
+| `fachaufsicht`       | Die Stelle übt die Fachaufsicht über das Ziel aus. |
+| `dienstaufsicht`     | Die Stelle übt die Dienstaufsicht über das Ziel aus. |
+| `organaufsicht`      | Die Stelle übt die Organaufsicht über das Ziel aus. |
+| `fachzustaendigkeit` | Die Stelle ist für das Ziel fachlich zuständig. Das allein belegt keine Aufsicht. |
+| `weisungsbefugnis`   | Die Stelle darf dem Ziel im belegten Umfang Weisungen erteilen. |
+| `beteiligung`        | Die Stelle ist unmittelbar am Ziel beteiligt. |
+
+Jede Zuordnung enthält genau eine `beziehungsart`. Für `zugehoerigkeit` ist das Ziel `fragdenstaat.jurisdiction`, für die anderen Beziehungen `stellen_id`. Weitere Quellen für dieselbe Beziehung kommen in deren `belege`. Auch bisherige Zuordnungen brauchen eine belegte Beziehungsart.
+
+`kapitalanteil` und `stimmrechtsanteil` sind nur bei `beziehungsart: beteiligung` zulässig und unabhängig voneinander optional. Die Werte sind Prozentzahlen von 0 bis 100 einschließlich, ohne Prozentzeichen; Dezimalwerte wie `12.5` sind zulässig. `0` bedeutet nachweislich kein entsprechender Anteil. Fehlt der Wert, ist er nicht belegt. Aus einem Anteil wird der andere nicht abgeleitet. In `bemerkung` des jeweiligen Belegs angeben, welche Quote er bestätigt und für welchen Stichtag, sofern bekannt.
+
+**Ableitung:** Eine Rückansicht wie „Rechtsaufsicht durch …“ oder „Beteiligt an dieser Stelle: …“ darf aus dem gespeicherten Eintrag erzeugt werden. Daraus folgen keine weiteren organisatorischen Zuordnungen und kein Geltungsbereich von Regeln.
 
 ### Zulässige Stellentypen
 
-Diese Liste gilt für die redaktionell belegte Stellenart (`ist_eine[].bezeichnung`) und für neue gleichnamige Filterkriterien unter `regeltypen[].gilt_auch_fuer[].auswahl`. Sie ist kein vollständiger Katalog aller deutschen Einrichtungen und beschränkt weder Wikidata-Klassen (`wikidata.P31`) noch Rechtsformen (`wikidata.P1454`).
+Diese Tabelle nennt die im [Prüfschema](PRUEFSCHEMA-V2.json) zugelassenen Werte für `ist_eine[].bezeichnung` und `hat_regeltypen[].gilt_auch_fuer[].auswahl.ist_eine`. Sie beschränkt weder `wikidata.P31` noch `wikidata.P1454`.
 
-| Stellentyp (exakte Schreibweise) | Gruppe | Wann verwenden? |
-| --- | --- | --- |
-| `Oberste Landesbehörde` | Allgemeine Verwaltungsebene | Oberste Behörde eines Landes, z. B. ein Landesministerium. |
-| `Landesoberbehörde` | Allgemeine Verwaltungsebene | Landesbehörde, deren Stellung als Landesoberbehörde belegt ist. |
-| `Untere Landesbehörde` | Allgemeine Verwaltungsebene | Untere Verwaltungsebene des Landes laut Quelle. |
-| `Landesbehörde` | Allgemeine Verwaltungsebene | Oberbegriff, wenn keine genauere Verwaltungsebene belegt ist. |
-| `Amt` | Organisation | Amt ohne belegte genauere Stellenart. |
-| `Zugeordnetes Amt` | Organisation | Im amtlichen Organisationsplan ausdrücklich als zugeordnetes Amt ausgewiesen. |
-| `Gemeinsame Behörde` | Organisation | Von mehreren Trägern oder Ländern gemeinsam betriebene Behörde. |
-| `Amtsgericht` | Fachliche Stellenart | Gericht der ordentlichen Gerichtsbarkeit auf Amtsgerichtsebene. |
-| `Institut` | Fachliche Stellenart | Einrichtung, die eine amtliche Quelle ausdrücklich als Institut einordnet. |
-| `Justizvollzugsanstalt` | Fachliche Stellenart | Amtlich als Justizvollzugsanstalt geführte Einrichtung. |
-| `Landesarchiv` | Fachliche Stellenart | Archiv eines Landes. |
-| `Landeskriminalamt` | Fachliche Stellenart | Amtlich als Landeskriminalamt geführte Polizeibehörde. |
-| `Landespolizeiamt` | Fachliche Stellenart | Amtlich als Landespolizeiamt geführte Polizeibehörde. |
-| `Polizeidirektion` | Fachliche Stellenart | Amtlich als Polizeidirektion geführte Stelle. |
-| `Schulamt` | Fachliche Stellenart | Amtlich als Schulamt geführte Stelle. |
+| Stellentyp (exakte Schreibweise)   | Gruppe                           | Oberbegriff         |
+| ---------------------------------- | -------------------------------- | ------------------- |
+| `Oberste Landesbehörde` | Allgemeine Verwaltungsebene      | `Behörde`           |
+| `Landesoberbehörde` | Allgemeine Verwaltungsebene      | `Behörde`           |
+| `Untere Landesbehörde` | Allgemeine Verwaltungsebene      | `Behörde`           |
+| `Landesbehörde` | Allgemeine Verwaltungsebene      | `Behörde`           |
+| `Amt` | Organisation                     | `Behörde`           |
+| `Zugeordnetes Amt` | Organisation                     | `Behörde`           |
+| `Gemeinsame Behörde` | Organisation                     | `Behörde`           |
+| `Amtsgericht` | Fachliche Stellenart             | `Behörde`           |
+| `Institut` | Fachliche Stellenart             |                     |
+| `Justizvollzugsanstalt` | Fachliche Stellenart             | `Behörde`           |
+| `Landesarchiv` | Fachliche Stellenart             | `Behörde`           |
+| `Landeskriminalamt` | Fachliche Stellenart             | `Behörde`           |
+| `Landespolizeiamt` | Fachliche Stellenart             | `Behörde`           |
+| `Polizeidirektion` | Fachliche Stellenart             | `Behörde`           |
+| `Schulamt` | Fachliche Stellenart             | `Behörde`           |
+| `AöR` | Öffentlich-rechtliche Rechtsform |                     |
+| `Landesbetrieb` | Öffentliche Organisationsform    | `Staatliche Stelle` |
+| `Einzelunternehmen` | Unternehmensform                 | `Unternehmen`       |
+| `e.K.` | Registerzusatz                   | `Unternehmen`       |
+| `GbR` | Personengesellschaft             | `Unternehmen`       |
+| `eGbR` | Personengesellschaft             | `Unternehmen`       |
+| `OHG` | Personengesellschaft             | `Unternehmen`       |
+| `KG` | Personengesellschaft             | `Unternehmen`       |
+| `GmbH & Co. KG` | Personengesellschaft             | `Unternehmen`       |
+| `UG (haftungsbeschränkt) & Co. KG` | Personengesellschaft             | `Unternehmen`       |
+| `AG & Co. KG` | Personengesellschaft             | `Unternehmen`       |
+| `Stiftung & Co. KG` | Personengesellschaft             |                     |
+| `PartG` | Personengesellschaft             |                     |
+| `PartG mbB` | Personengesellschaft             |                     |
+| `GmbH` | Kapitalgesellschaft              | `Unternehmen`       |
+| `gGmbH` | Kapitalgesellschaft              | `Unternehmen`       |
+| `UG (haftungsbeschränkt)` | Kapitalgesellschaft              | `Unternehmen`       |
+| `gUG (haftungsbeschränkt)` | Kapitalgesellschaft              | `Unternehmen`       |
+| `AG` | Kapitalgesellschaft              | `Unternehmen`       |
+| `gAG` | Kapitalgesellschaft              | `Unternehmen`       |
+| `KGaA` | Kapitalgesellschaft              | `Unternehmen`       |
+| `GmbH & Co. KGaA` | Kapitalgesellschaft              | `Unternehmen`       |
+| `eG` | Genossenschaft                   | `Unternehmen`       |
+| `VVaG` | Versicherungsverein              |                     |
+| `Staatliche Stelle` | Überbegriff                      |                     |
+| `Behörde` | Überbegriff                      | `Staatliche Stelle` |
+| `Verein` |                                  |                     |
 
-Der GitHub-Check verwendet die Liste `stellentypen` in [PRUEFSCHEMA-V2.json](PRUEFSCHEMA-V2.json) vom Basisbranch. Diese Tabelle und die technische Liste bei Erweiterungen im selben PR anpassen. Bis der Schema-PR gemergt ist, steht der neue Typ nicht zur Verfügung. Schon vorhandene, unveränderte Altbezeichnungen dürfen bestehen bleiben; neue oder umbenannte Werte müssen in der Liste stehen.
+Die Spalte „Oberbegriff“ dient der Orientierung und Suche. Ein leeres Feld lässt die Einordnung offen. Aus einem Oberbegriff folgt keine automatische Erweiterung des Geltungsbereichs.
+
+Neue Typen sind erst nach ihrer Aufnahme ins Prüfschema für neue Einträge verfügbar. Unveränderte Altbezeichnungen dürfen bestehen bleiben.

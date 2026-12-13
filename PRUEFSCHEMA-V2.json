@@ -15,14 +15,64 @@
     "Landeskriminalamt",
     "Landespolizeiamt",
     "Polizeidirektion",
-    "Schulamt"
+    "Schulamt",
+    "AöR",
+    "Landesbetrieb",
+    "Einzelunternehmen",
+    "e.K.",
+    "GbR",
+    "eGbR",
+    "OHG",
+    "KG",
+    "GmbH & Co. KG",
+    "UG (haftungsbeschränkt) & Co. KG",
+    "AG & Co. KG",
+    "Stiftung & Co. KG",
+    "PartG",
+    "PartG mbB",
+    "GmbH",
+    "gGmbH",
+    "UG (haftungsbeschränkt)",
+    "gUG (haftungsbeschränkt)",
+    "AG",
+    "gAG",
+    "KGaA",
+    "GmbH & Co. KGaA",
+    "eG",
+    "VVaG",
+    "Staatliche Stelle",
+    "Behörde",
+    "Verein"
   ],
-  "typen_ergaenzung": {
+  "regeltypen": {
+    "dienstvereinbarung": "vereinbarung",
+    "rahmendienstvereinbarung": "vereinbarung",
+    "einzelrahmendienstvereinbarung": "vereinbarung",
+    "betriebsvereinbarung": "vereinbarung",
+    "gesamtbetriebsvereinbarung": "vereinbarung",
+    "konzernbetriebsvereinbarung": "vereinbarung",
+    "integrationsvereinbarung": "vereinbarung",
+    "inklusionsvereinbarung": "vereinbarung",
+    "hamburger_regelung_paragraf_93": "vereinbarung",
+    "satzung": "vereinbarung",
+    "verhaltenskodex": "vereinbarung",
+    "leitbild": "vereinbarung",
+    "dienstanweisung": "weisung",
+    "geschaeftsanweisung": "weisung",
+    "dienstvorschrift": "weisung",
+    "organisationsverfuegung": "weisung",
+    "richtlinie": "weisung",
+    "erlass": "weisung",
+    "leitlinie": "weisung",
+    "verwaltungsvorschrift": "weisung",
+    "hausordnung": "weisung",
+    "schulordnung": "weisung",
     "tarifvertrag": "vereinbarung",
     "fachliche_weisung": "weisung",
     "hausanordnung": "weisung",
     "belehrungsinhalte": "weisung",
-    "schleswig_holstein_regelung_paragraf_59": "vereinbarung"
+    "schleswig_holstein_regelung_paragraf_59": "vereinbarung",
+    "ergaenzung": "vereinbarung"
   },
   "regel": {
     "felder": {
@@ -30,7 +80,22 @@
       "titel": "text",
       "regeltyp": "regeltyp",
       "sprache": "text",
-      "bereitgestellt_von": "stellenid",
+      "bereitgestellt_von": {
+        "typ": "beliebig_definiert",
+        "varianten": [
+          "stellenid",
+          {
+            "typ": "liste",
+            "eintrag": {
+              "typ": "objekt",
+              "felder": {
+                "stellen_id": "stellenid",
+                "belege": "belegliste"
+              }
+            }
+          }
+        ]
+      },
       "unterzeichnet_am": "datum",
       "inkrafttreten": "datum",
       "gueltig_bis": "datum",
@@ -43,7 +108,8 @@
             "stellen_id": "stellenid",
             "fundstelle": "url",
             "abrufdatum": "datum",
-            "bemerkung": "text"
+            "bemerkung": "text",
+            "belege": "belegliste"
           }
         }
       },
@@ -55,7 +121,8 @@
             "stellen_id": "stellenid",
             "fundstelle": "url",
             "abrufdatum": "datum",
-            "bemerkung": "text"
+            "bemerkung": "text",
+            "belege": "belegliste"
           }
         }
       },
@@ -67,7 +134,8 @@
             "gebiet": "text",
             "fundstelle": "url",
             "abrufdatum": "datum",
-            "bemerkung": "text"
+            "bemerkung": "text",
+            "belege": "belegliste"
           }
         }
       },
@@ -81,7 +149,8 @@
             "abrufdatum": "datum",
             "bemerkung": "text",
             "link_zum_dokument_im_repo": "pdf",
-            "transkriptionsstatus": "transkriptionsstatus"
+            "transkriptionsstatus": "transkriptionsstatus",
+            "belege": "belegliste"
           }
         }
       },
@@ -97,7 +166,8 @@
             "dokument_id": "regelid",
             "fundstelle": "url",
             "abrufdatum": "datum",
-            "bemerkung": "text"
+            "bemerkung": "text",
+            "belege": "belegliste"
           }
         }
       },
@@ -109,7 +179,21 @@
             "dokument_id": "regelid",
             "fundstelle": "url",
             "abrufdatum": "datum",
-            "bemerkung": "text"
+            "bemerkung": "text",
+            "belege": "belegliste"
+          }
+        }
+      },
+      "ergaenzt": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "dokument_id": "regelid",
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text",
+            "belege": "belegliste"
           }
         }
       },
@@ -141,7 +225,34 @@
       "volltext.abrufdatum": "datum",
       "volltext.bemerkung": "text",
       "volltext.transkriptionsstatus": "transkriptionsstatus",
-      "volltext.link_zum_dokument_im_repo": "pdf"
+      "volltext.link_zum_dokument_im_repo": "pdf",
+      "titel.belege": "belegliste",
+      "regeltyp.belege": "belegliste",
+      "sprache.belege": "belegliste",
+      "bereitgestellt_von.belege": "belegliste",
+      "unterzeichnet_am.belege": "belegliste",
+      "inkrafttreten.belege": "belegliste",
+      "gueltig_bis.belege": "belegliste",
+      "heutige_geltung.belege": "belegliste",
+      "heutige_geltung.bestaetigt_am": "datum",
+      "volltext.belege": "belegliste",
+      "dokumente": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "dokument_id": "dokumentteil",
+            "bezeichnung": "text",
+            "dokumentenart": "text",
+            "dokumentenlink": "url",
+            "transkription": "text",
+            "transkriptionsstatus": "transkriptionsstatus",
+            "transkription_zuletzt_geprueft_am": "datum",
+            "bemerkung": "text",
+            "belege": "belegliste"
+          }
+        }
+      }
     },
     "pflicht": [
       "dokument_id",
@@ -229,9 +340,12 @@
             "eintrag": "positive_int"
           },
           "letzter_abgleich": "datum"
-        }
+        },
+        "quellendomains": [
+          "wikidata.org"
+        ]
       },
-      "regeltypen": {
+      "hat_regeltypen": {
         "typ": "liste",
         "eintrag": {
           "typ": "objekt",
@@ -258,7 +372,8 @@
                       "antwort": "url"
                     }
                   }
-                }
+                },
+                "belege": "belegliste"
               }
             },
             "gilt_auch_fuer": {
@@ -276,22 +391,27 @@
                       "ist_eine": "text",
                       "fragdenstaat.jurisdiction": "text",
                       "tarifbereiche.tarifbereich": "text",
-                      "regeltypen.regeltyp": "regeltyp"
+                      "hat_regeltypen.regeltyp": "regeltyp"
                     }
-                  }
+                  },
+                  "belege": "belegliste"
                 }
               }
-            }
+            },
+            "belege": "belegliste"
           }
         }
       },
-      "regeltypen_unbelegt": {
+      "hat_regeltypen_nicht": {
         "typ": "liste",
         "eintrag": {
           "typ": "objekt",
           "felder": {
             "regeltyp": "regeltyp",
-            "bemerkung": "text"
+            "fundstelle": "url",
+            "abrufdatum": "datum",
+            "bemerkung": "text",
+            "belege": "belegliste"
           }
         }
       },
@@ -303,7 +423,8 @@
             "tarifbereich": "text",
             "fundstelle": "url",
             "abrufdatum": "datum",
-            "bemerkung": "text"
+            "bemerkung": "text",
+            "belege": "belegliste"
           }
         }
       },
@@ -325,13 +446,33 @@
                   "fragdenstaat.jurisdiction": "text",
                   "fundstelle": "url",
                   "abrufdatum": "datum",
-                  "bemerkung": "text"
+                  "bemerkung": "text",
+                  "belege": "belegliste",
+                  "beziehungsart": {
+                    "typ": "auswahl",
+                    "werte": [
+                      "zugehoerigkeit",
+                      "geschaeftsbereich",
+                      "nachordnung",
+                      "rechtsaufsicht",
+                      "fachaufsicht",
+                      "dienstaufsicht",
+                      "organaufsicht",
+                      "fachzustaendigkeit",
+                      "weisungsbefugnis",
+                      "beteiligung"
+                    ]
+                  },
+                  "kapitalanteil": "prozent",
+                  "stimmrechtsanteil": "prozent"
                 }
               }
-            }
+            },
+            "belege": "belegliste"
           }
         }
-      }
+      },
+      "name.belege": "belegliste"
     },
     "pflicht": [
       "stellen_id",
@@ -340,5 +481,37 @@
     "skalare_mit_beleg": [
       "name"
     ]
-  }
+  },
+  "belegliste": {
+    "typ": "liste",
+    "eintrag": {
+      "typ": "objekt",
+      "felder": {
+        "fundstelle": "url",
+        "abrufdatum": "datum",
+        "bemerkung": "text",
+        "Belegart": {
+          "typ": "auswahl",
+          "werte": [
+            "Bestätigung",
+            "Ergänzung",
+            "Korrektur"
+          ]
+        }
+      }
+    }
+  },
+  "einzelbelege_pruefen": true,
+  "quellendomains": [
+    "fragdenstaat.de",
+    "dgb.de",
+    "igmetall.de",
+    "dbb-hamburg.de",
+    "aho.de",
+    "chaos.jetzt",
+    "gesetze-im-internet.de",
+    "evg-online.org",
+    "bundesregierung.de",
+    "neumuenster.de"
+  ]
 }

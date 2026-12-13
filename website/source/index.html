@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#f6f5ef"><title>Betriebsregeln</title><link rel="stylesheet" href="./stil.css"><script type="module" src="./app.mjs"></script></head>
+<body>
+<a class="skip" href="#suche">Zur Suche</a>
+<header class="site-header"><div class="top wrap"><a class="brand" href="./"><span class="mark" aria-hidden="true">B</span> Betriebsregeln</a>
+  <form role="search" id="searchform" class="site-search" aria-label="Gesamtsuche" action="./" method="get">
+   <label class="sr" for="suche">Stellen und Regeln suchen</label>
+   <div class="search"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="suche" name="q" type="search" placeholder="Stellen und Regeln suchen" autocomplete="off" maxlength="160"><button type="submit">Suchen</button></div>
+  </form>
+  <span class="private">Suchvorschau</span></div></header>
+<main id="main">
+ <section class="hero wrap" aria-labelledby="headline"><p class="kicker">STELLEN · VEREINBARUNGEN · WEISUNGEN</p>
+  <h1 id="headline">Betriebsregeln finden</h1>
+  <p class="intro">Suche nach einer Stelle, einem Thema oder dem Titel einer Regel.</p>
+  <div id="examples" class="examples"><span>Ausprobieren:</span></div>
+ </section>
+ <div class="workbench wrap">
+  <aside class="tools" aria-label="Suche eingrenzen">
+   <div class="section"><h2>Filter</h2><p>Grenze die Treffer ein.</p><div id="suggested" class="suggested"></div></div>
+   <details id="advanced" class="section">
+    <summary>Alle Datenfelder <span id="field-count" class="dim"></span></summary>
+    <p>Wähle ein Feld und einen Wert. Mehrere Filter werden kombiniert.</p>
+    <form id="filter-form">
+     <label for="field">Datenfeld</label><select id="field" disabled></select>
+     <label for="operator">Bedingung</label><select id="operator" disabled></select>
+     <div id="value-row"><label for="value">Wert</label><div id="value-control"><input id="value" disabled></div></div>
+     <button id="add-filter" class="outline" type="submit" disabled>Filter anwenden</button>
+    </form>
+   </details>
+   <div class="section"><h2 id="sort-title">Sortieren</h2>
+    <div id="sort-presets" class="chips"></div>
+    <label for="sort">Sortierfeld</label><select id="sort"><option value="">Relevanz</option></select>
+    <label for="direction">Reihenfolge</label><select id="direction" disabled><option value="asc">Aufsteigend</option><option value="desc">Absteigend</option></select>
+    <p class="mini">Fehlende Angaben stehen unten. Bei mehreren Werten zählt der kleinste.</p>
+   </div>
+   <div class="section" id="related-panel" hidden><h2>Verwandte Themen</h2><div id="related" class="chips"></div></div>
+  </aside>
+  <section class="listing" aria-labelledby="results-title">
+   <div class="result-top"><div><p class="kicker">SUCHERGEBNISSE</p><h2 id="results-title" tabindex="-1">Treffer</h2></div><div id="status" role="status" aria-live="polite">Suchindex wird geladen …</div></div>
+   <div id="applied" class="applied" hidden></div>
+   <div id="results" class="results" aria-busy="true"></div>
+   <nav id="pagination" aria-label="Ergebnisseiten" hidden></nav>
+  </section>
+ </div>
+</main>
+<footer class="wrap"><span>Betriebsregeln · Suchvorschau</span><span id="source"></span><a href="https://betriebsregeln2.franktoffee16.chatgpt.site/">Bisherige Website</a><a href="./datenfelder.html">Datenfelder</a><a href="./vorschlagen.html">Beitrag einreichen</a></footer>
+</body></html>

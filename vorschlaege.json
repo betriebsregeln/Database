@@ -2,20 +2,373 @@
   "schema_version": 1,
   "vorschlaege": [
     {
-      "id": "r1760-zweite-ergaenzung-buchhalterqualifizierung",
+      "id": "geltungsbereich-r3-20261213",
       "art": "regel",
-      "dokument_id": "r1760",
-      "titel": "Buchhalterqualifizierung: zweite Ergänzung der Grundvereinbarung zuordnen",
+      "dokument_id": "r3",
+      "titel": "Dienstvereinbarung zum Tragen von Protokollkleidung",
       "fundstellen": [
-        "https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-2-ergaenzung-buchhalterqualifizierung",
-        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1760/dokument.md",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1762/dokument.md"
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/#nachricht-1173526",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r3/dokument.md"
       ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Die amtliche zweite Ergänzung r1762 nennt auf PDF-Seite 3 die Grundvereinbarung r1760 vom 25. Juli 2011 ausdrücklich und lässt sie im Übrigen unberührt. Die Titelfundstelle von r1760 verweist bereits indirekt auf diese Ergänzung: Die Änderung macht den Querverweis in der Bemerkung ausdrücklich und klickbar. Die Ergänzung ist kein Volltext der Grundvereinbarung. Das Datum der Ergänzung bleibt wegen widersprüchlicher Datumsangaben offen.",
+      "abrufdatum": "2026-12-13",
       "aenderungen": {
-        "titel.bemerkung": "Grundvereinbarung vom 25. Juli 2011 (r1760). Die separat veröffentlichte zweite Ergänzung (Archiv r1762) nennt die Grundvereinbarung auf PDF-Seite 3 ausdrücklich mit Titel, Datum und § 94 HmbPersVG a. F. und lässt sie im Übrigen unverändert: https://suche.transparenz.hamburg.de/dataset/93-vereinbarung-2-ergaenzung-buchhalterqualifizierung . Die Ergänzung ist nur ein indirekter Beleg für den Titel und nicht der Volltext der Grundvereinbarung. Ein Unterzeichnungsdatum der Ergänzung und eine heutige Geltung sind nicht belegt."
-      }
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs51",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundeskanzleramt/1173526/anhang/scan-26-12-05-01-42-38_geschwaerzt.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "Namensliste, S. 2–3, Nr. 11. Die amtliche Antwort nennt die Vereinbarung vom 27.03.2026 unter den im Bundeskanzleramt zum Zeitpunkt der Antwort geltenden Vereinbarungen. Der genaue Personenkreis ist aus der Liste nicht ersichtlich."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs51 (Bundeskanzleramt). Namensliste, S. 2–3, Nr. 11. Die amtliche Antwort nennt die Vereinbarung vom 27.03.2026 unter den im Bundeskanzleramt zum Zeitpunkt der Antwort geltenden Vereinbarungen. Der genaue Personenkreis ist aus der Liste nicht ersichtlich."
+    },
+    {
+      "id": "geltungsbereich-r4-20261213",
+      "art": "regel",
+      "dokument_id": "r4",
+      "titel": "Dienstvereinbarung Flexible Arbeit im BMBF",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/1131044/anhang/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf",
+        "https://www.gesetze-im-internet.de/bkorgerl_2025/ii_.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r4/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs66",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/1131044/anhang/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 3, Abschnitt I Nr. 1. Die Fassung gilt grundsätzlich für Beschäftigte des damaligen BMBF. Anlage 1 regelt Ausnahmen für Beschäftigtengruppen. Der Organisationserlass belegt die Umbenennung in BMFTR. Eine Weitergeltung nach der Ressortneuordnung ist gesondert zu prüfen."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs66 (damaliges BMBF). PDF-S. 3, Abschnitt I Nr. 1. Die Fassung gilt grundsätzlich für Beschäftigte des damaligen BMBF. Anlage 1 regelt Ausnahmen für Beschäftigtengruppen. Der Organisationserlass belegt die Umbenennung in BMFTR. Eine Weitergeltung nach der Ressortneuordnung ist gesondert zu prüfen."
+    },
+    {
+      "id": "geltungsbereich-r11-20261213",
+      "art": "regel",
+      "dokument_id": "r11",
+      "titel": "Dienstvereinbarung über den Einsatz und die Nutzung von Informations- und Kommunikationstechnik im BMBF (DV-IKT)",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/243561-dv-ikt_geschwaerzt/?page=1",
+        "https://www.gesetze-im-internet.de/bkorgerl_2025/ii_.html",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r11/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs66",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/243561-dv-ikt_geschwaerzt/?page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, § 1 Abs. 1. Die DV-IKT nennt ausdrücklich alle Beschäftigten des damaligen BMBF. Für externe Beschäftigte sind entsprechende Vereinbarungen vorgesehen. Der Organisationserlass belegt die Umbenennung in BMFTR. Die Weitergeltung dieser Fassung nach der Ressortneuordnung ist gesondert zu prüfen."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs66 (damaliges BMBF). PDF-S. 1, § 1 Abs. 1. Die DV-IKT nennt ausdrücklich alle Beschäftigten des damaligen BMBF. Für externe Beschäftigte sind entsprechende Vereinbarungen vorgesehen. Der Organisationserlass belegt die Umbenennung in BMFTR. Die Weitergeltung dieser Fassung nach der Ressortneuordnung ist gesondert zu prüfen."
+    },
+    {
+      "id": "geltungsbereich-r12-20261213",
+      "art": "regel",
+      "dokument_id": "r12",
+      "titel": "Dienstvereinbarung über die Beurteilung der Mitarbeiterinnen und Mitarbeiter des Bundesministeriums für Forschung, Technologie und Raumfahrt (DV Beurteilung)",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbeurteilungmitanlagen_geschwaerzt.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r12/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs66",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarung-81/1148930/anhang/dvbeurteilungmitanlagen_geschwaerzt.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1–2, Deckblatt und Präambel. Die Vereinbarung regelt das Beurteilungswesen und nennt die Beschäftigten des BMFTR. Die vereinbarten Ausnahmen stehen in der Beurteilungsregelung."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs66 (BMFTR). PDF-S. 1–2, Deckblatt und Präambel. Die Vereinbarung regelt das Beurteilungswesen und nennt die Beschäftigten des BMFTR. Die vereinbarten Ausnahmen stehen in der Beurteilungsregelung."
+    },
+    {
+      "id": "geltungsbereich-r44-20261213",
+      "art": "regel",
+      "dokument_id": "r44",
+      "titel": "Organisationsverfügung 04-2009 des Luftfahrt-Bundesamtes",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/702530/anhang/organisationsverfgungifg.pdf",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r44/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs541",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/mitarbeiter-dienstanweisungen-gebuhren-ifguigvig-anfragen-84/702530/anhang/organisationsverfgungifg.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Nr. 1. Die Organisationsverfügung regelt die IFG-Zuständigkeiten innerhalb des Luftfahrt-Bundesamts und weist Aufgaben unter anderem dem Datenschutzbeauftragten und Fachreferaten zu."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs541 (Luftfahrt-Bundesamt). PDF-S. 1, Nr. 1. Die Organisationsverfügung regelt die IFG-Zuständigkeiten innerhalb des Luftfahrt-Bundesamts und weist Aufgaben unter anderem dem Datenschutzbeauftragten und Fachreferaten zu."
+    },
+    {
+      "id": "geltungsbereich-r45-20261213",
+      "art": "regel",
+      "dokument_id": "r45",
+      "titel": "Verfahren bei Anfragen durch Dritte zur Erlangung von Umweltinformationen",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=3",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r45/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs636",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/278071-hausanordnung03-2017-uig-antrge_geschwaerzt/?page=3",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 3, Nr. 2.2.1–2.2.3. Die Hausanordnung beschreibt die Bearbeitung von UIG-Anfragen im Umweltbundesamt und weist die Koordination dem Bürgerservice zu."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs636 (Umweltbundesamt). PDF-S. 3, Nr. 2.2.1–2.2.3. Die Hausanordnung beschreibt die Bearbeitung von UIG-Anfragen im Umweltbundesamt und weist die Koordination dem Bürgerservice zu."
+    },
+    {
+      "id": "geltungsbereich-r48-20261213",
+      "art": "regel",
+      "dokument_id": "r48",
+      "titel": "Dienstvereinbarung Mobbing am Arbeitsplatz",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-mobbing.pdf",
+        "https://recht.nrw.de/gvnrw/2022-s778c/",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r48/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs1218",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-mobbing.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, § 1. Der Geltungsbereich umfasst das damalige NRW-Umweltministerium und die seinerzeit nachgeordneten Dienststellen. Als direkte Stelle ist das Ministerium belegbar. Einzelne nachgeordnete Stellen benennt § 1 nicht. Die Ressortneuordnung von 2022 belegt die spätere Bezeichnung, keine Weitergeltung für heutige Ressortbereiche."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs1218 (damaliges NRW-Umweltministerium und dessen nachgeordnete Dienststellen). PDF-S. 1, § 1. Der Geltungsbereich umfasst das damalige NRW-Umweltministerium und die seinerzeit nachgeordneten Dienststellen. Als direkte Stelle ist das Ministerium belegbar. Einzelne nachgeordnete Stellen benennt § 1 nicht. Die Ressortneuordnung von 2022 belegt die spätere Bezeichnung, keine Weitergeltung für heutige Ressortbereiche."
+    },
+    {
+      "id": "geltungsbereich-r49-20261213",
+      "art": "regel",
+      "dokument_id": "r49",
+      "titel": "Vereinbarung über ein behördliches Eingliederungsmanagement im Ministerium für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz des Landes Nordrhein-Westfalen",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf",
+        "https://recht.nrw.de/gvnrw/2022-s778c/",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r49/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs1218",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-ministerium-fuer-umwelt-naturschutz-und-verkehr-des-landes-nordrhein-westfalen/1098112/anhang/dienstvereinbarung-bem.pdf",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Nr. 1. Nr. 1 nennt die Beschäftigten des damaligen Ministeriums für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz. Das heutige NRW-Umweltministerium hat die Fassung übermittelt. Die Zuordnung zur historischen Ministeriumsfassung belegt keine heutige Weitergeltung."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs1218 (damaliges NRW-Umweltministerium). PDF-S. 1, Nr. 1. Nr. 1 nennt die Beschäftigten des damaligen Ministeriums für Umwelt und Naturschutz, Landwirtschaft und Verbraucherschutz. Das heutige NRW-Umweltministerium hat die Fassung übermittelt. Die Zuordnung zur historischen Ministeriumsfassung belegt keine heutige Weitergeltung."
+    },
+    {
+      "id": "geltungsbereich-r76-20261213",
+      "art": "regel",
+      "dokument_id": "r76",
+      "titel": "Umgang mit Hitze am Arbeitsplatz an der Hochschule für Angewandte Wissenschaften Hamburg – HAW Hamburg",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r76/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs2149",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/276631-dv-hitze-ps-geschwrzt/?page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Vertragsparteien und §§ 1–2. Die HAW Hamburg und ihr Personalrat schließen die Vereinbarung. Sie konkretisiert unter anderem die Gleitzeit für Beschäftigte mit gleitender Arbeitszeit an der Hochschule."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs2149 (HAW Hamburg). PDF-S. 1, Vertragsparteien und §§ 1–2. Die HAW Hamburg und ihr Personalrat schließen die Vereinbarung. Sie konkretisiert unter anderem die Gleitzeit für Beschäftigte mit gleitender Arbeitszeit an der Hochschule."
+    },
+    {
+      "id": "geltungsbereich-r87-20261213",
+      "art": "regel",
+      "dokument_id": "r87",
+      "titel": "Organisationsverfügung 02/2020 zur Koordinierung von IZG-Anfragen",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/278037-ov-02-2020-koordinierung-ifg_geschwaerzt/?page=1",
+        "https://recherche.landesarchiv.sachsen-anhalt.de/query/detail.aspx?ID=178492",
+        "https://fragdenstaat.de/anfrage/namen-organisationsverfuegungen/#nachricht-1172992",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r878/dokument.md",
+        "https://github.com/betriebsregeln/Database/blob/main/Weisungen/r87/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4711",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/278037-ov-02-2020-koordinierung-ifg_geschwaerzt/?page=1",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "PDF-S. 1, Briefkopf und Adressatenzeile. Die OV 02/2020 vom 20.07.2020 richtet sich an die Mitarbeitenden des damaligen Ministeriums für Arbeit, Soziales und Integration. Die spätere amtliche Namensliste nennt eine Verfügung mit demselben Langtitel ohne Nummer oder Datum. Vor der Übernahme die mögliche Dublette r878 und die Fassungsidentität prüfen."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "2026-12-13 00:12 UTC geprüft. Im Bestand fehlt gilt_fuer. Vorschlag für gilt_fuer: bs4711 (damaliges Sozialministerium Sachsen-Anhalt). PDF-S. 1, Briefkopf und Adressatenzeile. Die OV 02/2020 vom 20.07.2020 richtet sich an die Mitarbeitenden des damaligen Ministeriums für Arbeit, Soziales und Integration. Die spätere amtliche Namensliste nennt eine Verfügung mit demselben Langtitel ohne Nummer oder Datum. Vor der Übernahme die mögliche Dublette r878 und die Fassungsidentität prüfen."
+    },
+    {
+      "id": "ba-alt-r1659-familienkasse",
+      "art": "regel",
+      "dokument_id": "r1659",
+      "titel": "Durchführungsanweisung Kinderzuschlag (DA-KiZ)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-bkgg_ba023130.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-bkgg_ba023130.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1659/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Datensatz liegt im Altarchiv. Fassung vom 20.02.2026 laut Deckblatt. Das Datum bezeichnet den Stand. Die Familienkasse Direktion ist auf Seite 2 angegeben. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Zuordnung zur Veröffentlichung: bs158. Die Direktion der Familienkasse ist im PDF genannt. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "ba-alt-r1660-familienkasse",
+      "art": "regel",
+      "dokument_id": "r1660",
+      "titel": "Durchführungsanweisung zum über- und zwischenstaatlichen Recht",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw_ba022845.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw_ba022845.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1660/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Datensatz liegt im Altarchiv. Die BA-Übersicht nennt den 01.01.2023 als Geltungsbeginn. Die Familienkasse Direktion steht auf dem Deckblatt. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Felder: bereitgestellt_von = bs158, inkrafttreten = 2023-01-01. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "ba-alt-r1661-familienkasse",
+      "art": "regel",
+      "dokument_id": "r1661",
+      "titel": "Durchführungsanweisung zum Bundeskindergeldgesetz (DA-BKGG)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-bkgg_ba023095.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-bkgg_ba023095.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1661/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Datensatz liegt im Altarchiv. Stand Dezember 2018 laut BA-Übersicht. Die Familienkasse Direktion steht auf dem Deckblatt. Heutige Geltung der Fassung prüfen. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Zuordnung zur Veröffentlichung: bs158. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "ba-alt-r1350-familienkasse",
+      "art": "regel",
+      "dokument_id": "r1350",
+      "titel": "Durchführungsanweisungen zum Sozialgesetzbuch I. und X. Buch",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-sgb-x_ba022125.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-i-sgb-x_ba022125.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1350/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Datensatz liegt im Altarchiv. Stand November 2011 und Familienkasse Direktion laut Deckblatt. Heutige Geltung der Fassung prüfen. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Zuordnung zur Veröffentlichung: bs158. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "ba-alt-r1662-regionaldirektionen",
+      "art": "regel",
+      "dokument_id": "r1662",
+      "titel": "Weisung 202402002 vom 13.02.2024 – Übertragung der Aufgabe des Vorstands der BA nach § 112 BetrVG auf die Geschäftsführung der RD",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/weisung-202402002_ba047241.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/weisung-202402002_ba047241.pdf#page=2",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1662/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Datensatz liegt im Altarchiv. Das Deckblatt nennt SGB III und unbefristete Geltung. Die Abschnitte 2 und 3 übertragen die Aufgabe der Vermittlung in Interessenausgleichs- und Sozialplanverfahren an die Geschäftsführungen der Regionaldirektionen. Die BA-Zentrale stellt die Weisung bereit. Die zehn Regionaldirektionen im Bestand entsprechen der angesprochenen Organisationsebene. Vorgeschlagene Felder: bereitgestellt_von = bs158, inkrafttreten = 2024-02-13, gilt_fuer = bs159 bis bs168 (Geschäftsführungen der BA-Regionaldirektionen). Das BA-Original als Volltextquelle verlinken.",
+      "regeltyp": "dienstanweisung"
+    },
+    {
+      "id": "ba-alt-r1666-werkvertragsverfahren",
+      "art": "regel",
+      "dokument_id": "r1666",
+      "titel": "Weisung 202405004 vom 01.05.2024 – Aktualisierung der Fachlichen Weisungen zum Werkvertragsverfahren",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-werkvertragsverfahren_ba029980.pdf",
+        "https://www.arbeitsagentur.de/datei/weisung-202405004_ba049109.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/weisung-202405004_ba049109.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://github.com/betriebsregeln/Database-Archive/blob/eb6f170f6e4032c9e4ec0fd8a6f02a6742ec36dd/regeln.alt/Weisungen/r1666/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Die Liste verlinkt die Anlage. Sie liegt bereits im Altarchiv unter r1666 bei der Einzelweisung. Abschnitt 3 nennt die Zentrale Auslands- und Fachvermittlung (ZAV) als Adressatin. Eine passende eigenständige ZAV-Stellen-ID wurde im aktiven Bestand nicht gefunden. Vorgeschlagene Felder: bereitgestellt_von = bs158, inkrafttreten = 2024-05-01. Als Anlage das verlinkte PDF zum Werkvertragsverfahren aufnehmen. Das BA-Original als Volltextquelle verlinken.",
+      "regeltyp": "dienstanweisung"
+    },
+    {
+      "id": "ba-neu-kschg-fachliche-weisungen",
+      "art": "regel",
+      "dokument_id": "r1770",
+      "titel": "Fachliche Weisungen – Dritter und Vierter Abschnitt Kündigungsschutzgesetz (KSchG)",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-kschg_ba029295.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/weisung201710011_ba022700.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/weisung201710011_ba022700.pdf#page=2",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Der Fachtext wurde weder im aktiven Bestand noch im Altarchiv gefunden. Er ist Anlage zu Weisung 201710011. Deren Befristung bis zum 19.10.2022 gehört zum Einführungsschreiben. Der Fachtext hat eine eigene Angabe zur Geltungsdauer. Die Veröffentlichung dokumentiert die Fassung; die heutige Geltung bleibt offen. r1770 war beim Abgleich frei und ist eine vorläufige ID. Vorgeschlagene Felder: bereitgestellt_von = bs158, inkrafttreten = 2017-10-20. Das BA-Original als Volltextquelle verlinken. Redaktioneller Vorschlag bei Neuanlage: gilt_fuer = bs158; die BA veröffentlicht die fachlichen Weisungen in ihrer eigenen Sammlung. Dies belegt keine heutige Geltung.",
+      "regeltyp": "fachliche_weisung"
     },
     {
       "id": "alt-r1731",
@@ -25,27 +378,10 @@
       "regeltyp": "hamburger_regelung_paragraf_93",
       "fundstellen": [
         "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_Einfuehrung_1991.pdf#page=2",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1731/dokument.md"
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1731/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Die Bekanntmachung auf PDF-Seite 1 nennt PROKURA ausdrücklich, der Vereinbarungstext beginnt auf Seite 2 und trägt auf Seite 12 das Datum 01.08.1991. Das ist die Grundvereinbarung nach § 94 HmbPersVG a. F., keine der späteren Ergänzungen. Keine Aussage zur heutigen Geltung."
-    },
-    {
-      "id": "r1722-herakles-aenderung-zuordnen",
-      "art": "regel",
-      "dokument_id": "r1722",
-      "titel": "Herakles: Änderungsvereinbarung zur Neufassung verlinken",
-      "fundstellen": [
-        "https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles",
-        "https://suche.transparenz.hamburg.de/dataset/94-vereinbarung-it-herakles-neufassung-vom-15-6-2018",
-        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r1722/dokument.md",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1723/dokument.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Die Hamburger Veröffentlichungen unterscheiden zwei Dokumente vom 15. Juni 2018: die Neufassung (r1722) und den sie vorbereitenden Änderungsvertrag (Archiv r1723). Nur die Bemerkung zur Titelfundstelle der Neufassung erhält einen klickbaren Querverweis auf den Änderungsvertrag; der Haupttextlink und die Geltung bleiben unverändert.",
-      "aenderungen": {
-        "titel.bemerkung": "Die Hamburger Titelseite nennt § 94 HmbPersVG a. F. und bezeichnet den Text als Neufassung vom 15. Juni 2018. Die separat veröffentlichte Änderungsvereinbarung, mit der die Grundvereinbarung vom 15. Januar 2014 geändert wurde, ist unter https://suche.transparenz.hamburg.de/dataset/aenderungsvereinbarung-zur-vereinbarung-it-verfahren-herakles veröffentlicht (Archiv r1723). Sie ist nicht der hier verlinkte Haupttext. Keine Aussage zur heutigen Geltung."
-      }
     },
     {
       "id": "alt-r1731-prokura-mit-ergaenzungen",
@@ -57,126 +393,12 @@
         "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_Einfuehrung_1991.pdf",
         "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_2._Ergaenzung.pdf#page=1",
         "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Prokura_3._Ergaenzung.pdf#page=1",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1731/dokument.md",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1729/dokument.md",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r1728/dokument.md"
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1731/dokument.md",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1729/dokument.md",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1728/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "PROKURA als ein Redaktionsvorgang: Der erste Link führt zum vollständigen PDF der Grundvereinbarung r1731 vom 1. August 1991 (Vereinbarung ab PDF-Seite 2). Die zweite Ergänzung r1729 vom 12. Dezember 1994 nennt die Grundvereinbarung ausdrücklich; die dritte Ergänzung r1728 vom 14. März 1995 nennt auch die zweite. Beide Ergänzungen bleiben als gesonderte amtliche Fassungen zum Vergleich verlinkt; sie ersetzen den Grundtext nicht. Die erste Ergänzung vom 22. Juni 1992 wird in der zweiten erwähnt, liegt hier aber nicht als eigenständig geprüftes Original vor. Keine Aussage zur heutigen Geltung."
-    },
-    {
-      "id": "landesbehoerde-sh-bs40616",
-      "art": "stelle",
-      "stellen_id": "bs40616",
-      "titel": "Landesamt für Landwirtschaft und nachhaltige Landentwicklung: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40616: In „ist_eine“ einen Eintrag mit der Bezeichnung „Landesbehörde“ ergänzen. Der amtliche Organisationsplan führt die Stelle als Landesoberbehörde im Geschäftsbereich des Landwirtschaftsministeriums. Die bestehende FragDenStaat-Zuständigkeit „Schleswig-Holstein“ bleibt erhalten. Abruf der Fundstelle: 11.12.2026. Nur Einstufung der Stelle, keine Geltung einer einzelnen Regel und kein Namenslistenstatus abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40616.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40240",
-      "art": "stelle",
-      "stellen_id": "bs40240",
-      "titel": "Landesamt für Zuwanderung und Flüchtlinge Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40240: In „ist_eine“ einen Eintrag mit der Bezeichnung „Landesbehörde“ ergänzen. Der amtliche Organisationsplan führt die Stelle als Landesoberbehörde im Geschäftsbereich des Sozialministeriums. Die bestehende FragDenStaat-Zuständigkeit „Schleswig-Holstein“ bleibt erhalten. Abruf der Fundstelle: 11.12.2026. Nur Einstufung der Stelle, keine Geltung einer einzelnen Regel und kein Namenslistenstatus abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40240.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs13251",
-      "art": "stelle",
-      "stellen_id": "bs13251",
-      "titel": "Landesbetrieb Straßenbau und Verkehr Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs13251: In „ist_eine“ einen Eintrag mit der Bezeichnung „Landesbehörde“ ergänzen. Der amtliche Organisationsplan führt die Stelle als Landesoberbehörde im Geschäftsbereich des Verkehrsministeriums. Die bestehende FragDenStaat-Zuständigkeit „Schleswig-Holstein“ bleibt erhalten. Abruf der Fundstelle: 11.12.2026. Nur Einstufung der Stelle, keine Geltung einer einzelnen Regel und kein Namenslistenstatus abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13251.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4403",
-      "art": "stelle",
-      "stellen_id": "bs4403",
-      "titel": "Amtsgericht Plön: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4403: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4403.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4404",
-      "art": "stelle",
-      "stellen_id": "bs4404",
-      "titel": "Amtsgericht Ratzeburg: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4404: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4404.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4405",
-      "art": "stelle",
-      "stellen_id": "bs4405",
-      "titel": "Amtsgericht Reinbek: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4405: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4405.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4406",
-      "art": "stelle",
-      "stellen_id": "bs4406",
-      "titel": "Amtsgericht Rendsburg: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4406: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4406.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4407",
-      "art": "stelle",
-      "stellen_id": "bs4407",
-      "titel": "Amtsgericht Schleswig: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4407: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4407.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4408",
-      "art": "stelle",
-      "stellen_id": "bs4408",
-      "titel": "Amtsgericht Schwarzenbek: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4408: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4408.md"
-      ],
-      "abrufdatum": "2026-12-11"
     },
     {
       "id": "landesbehoerde-sh-bs4420",
@@ -191,428 +413,6 @@
       "abrufdatum": "2026-12-11"
     },
     {
-      "id": "landesbehoerde-sh-bs4446",
-      "art": "stelle",
-      "stellen_id": "bs4446",
-      "titel": "Ministerium für Inneres, Kommunales, Wohnen und Sport: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4446: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4446.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4452",
-      "art": "stelle",
-      "stellen_id": "bs4452",
-      "titel": "Landesarbeitsgericht Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4452: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Justizstelle als Landesoberbehörde. Die Einordnung sagt nichts über den Geltungsbereich einer Vereinbarung aus. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4452.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4457",
-      "art": "stelle",
-      "stellen_id": "bs4457",
-      "titel": "Landeslabor des Landes Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4457: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4457.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4459",
-      "art": "stelle",
-      "stellen_id": "bs4459",
-      "titel": "Landesrechnungshof Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4459: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4459.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4460",
-      "art": "stelle",
-      "stellen_id": "bs4460",
-      "titel": "Landgericht Flensburg: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4460: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4460.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4461",
-      "art": "stelle",
-      "stellen_id": "bs4461",
-      "titel": "Landgericht Itzehoe: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4461: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4461.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4462",
-      "art": "stelle",
-      "stellen_id": "bs4462",
-      "titel": "Landgericht Kiel: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4462: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4462.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs4463",
-      "art": "stelle",
-      "stellen_id": "bs4463",
-      "titel": "Landgericht Lübeck: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs4463: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4463.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs14005",
-      "art": "stelle",
-      "stellen_id": "bs14005",
-      "titel": "Justizvollzugsanstalt Lübeck: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs14005: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14005.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs14006",
-      "art": "stelle",
-      "stellen_id": "bs14006",
-      "titel": "Justizvollzugsanstalt Neumünster: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs14006: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14006.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs14007",
-      "art": "stelle",
-      "stellen_id": "bs14007",
-      "titel": "Jugendanstalt Schleswig: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs14007: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14007.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs14008",
-      "art": "stelle",
-      "stellen_id": "bs14008",
-      "titel": "Jugendarrestanstalt Moltsfelde: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs14008: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Gruppe als untere Landesbehörden. Die Einrichtung ist in der amtlichen Liste der Justizvollzugseinrichtungen einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14008.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs14217",
-      "art": "stelle",
-      "stellen_id": "bs14217",
-      "titel": "Schleswig-Holsteinisches Finanzgericht: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs14217: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Justizstelle als Landesoberbehörde. Die Einordnung sagt nichts über den Geltungsbereich einer Vereinbarung aus. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14217.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs39373",
-      "art": "stelle",
-      "stellen_id": "bs39373",
-      "titel": "Sozialgericht Schleswig: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs39373: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39373.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs39374",
-      "art": "stelle",
-      "stellen_id": "bs39374",
-      "titel": "Sozialgericht Lübeck: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs39374: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39374.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs39375",
-      "art": "stelle",
-      "stellen_id": "bs39375",
-      "titel": "Sozialgericht Itzehoe: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs39375: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39375.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs39376",
-      "art": "stelle",
-      "stellen_id": "bs39376",
-      "titel": "Sozialgericht Kiel: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs39376: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39376.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs39445",
-      "art": "stelle",
-      "stellen_id": "bs39445",
-      "titel": "Arbeitsgericht Elmshorn: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs39445: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39445.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs39446",
-      "art": "stelle",
-      "stellen_id": "bs39446",
-      "titel": "Arbeitsgericht Flensburg: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs39446: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39446.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs39447",
-      "art": "stelle",
-      "stellen_id": "bs39447",
-      "titel": "Arbeitsgericht Kiel: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs39447: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39447.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs39448",
-      "art": "stelle",
-      "stellen_id": "bs39448",
-      "titel": "Arbeitsgericht Lübeck: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs39448: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39448.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs39449",
-      "art": "stelle",
-      "stellen_id": "bs39449",
-      "titel": "Arbeitsgericht Neumünster: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs39449: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39449.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs39564",
-      "art": "stelle",
-      "stellen_id": "bs39564",
-      "titel": "Schulamt in der Hansestadt Lübeck: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs39564: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt Schulämter unter den unteren Landesbehörden. Die Schulaufsicht des Landes nennt die zuständige Stelle einzeln. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulverwaltung/schulaufsicht",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39564.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40080",
-      "art": "stelle",
-      "stellen_id": "bs40080",
-      "titel": "Staatsanwaltschaft Itzehoe: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40080: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40080.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40081",
-      "art": "stelle",
-      "stellen_id": "bs40081",
-      "titel": "Generalstaatsanwaltschaft Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40081: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Justizstelle als Landesoberbehörde. Die Einordnung sagt nichts über den Geltungsbereich einer Vereinbarung aus. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40081.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40325",
-      "art": "stelle",
-      "stellen_id": "bs40325",
-      "titel": "Ministerium für Landwirtschaft, ländliche Räume, Europa und Verbraucherschutz: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40325: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle als oberste Landesbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40325.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40434",
-      "art": "stelle",
-      "stellen_id": "bs40434",
-      "titel": "Landesarchiv Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40434: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40434.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40435",
-      "art": "stelle",
-      "stellen_id": "bs40435",
-      "titel": "Amt für Planfeststellung Verkehr: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40435: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt das Amt ausdrücklich als zugeordnetes Amt des Landes. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40435.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40505",
-      "art": "stelle",
-      "stellen_id": "bs40505",
-      "titel": "Staatsanwaltschaft bei dem Landgericht Kiel: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40505: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40505.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40506",
-      "art": "stelle",
-      "stellen_id": "bs40506",
-      "titel": "Staatsanwaltschaft bei dem Landgericht Lübeck: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40506: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan zählt diese Gerichte bzw. Staatsanwaltschaften zu den unteren Landesbehörden. Die Einzelstelle ist über das amtliche Justizverzeichnis belegt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40506.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs40562",
-      "art": "stelle",
-      "stellen_id": "bs40562",
-      "titel": "Landessozialgericht Schleswig-Holstein: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs40562: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt diese Justizstelle als Landesoberbehörde. Die Einordnung sagt nichts über den Geltungsbereich einer Vereinbarung aus. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40562.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs41590",
-      "art": "stelle",
-      "stellen_id": "bs41590",
-      "titel": "Amtsgericht Oldenburg i.H.: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs41590: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Amtsgerichte als untere Landesbehörden. Dieses Gericht ist im Justizverzeichnis des Landes einzeln aufgeführt. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41590.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
-      "id": "landesbehoerde-sh-bs42033",
-      "art": "stelle",
-      "stellen_id": "bs42033",
-      "titel": "Landesamt für Arbeitsschutz, Soziales und Gesundheit: als Landesbehörde einordnen",
-      "bemerkung": "Vorschlag für bs42033: In „ist_eine“ die Bezeichnung „Landesbehörde“ ergänzen. Der Organisationsplan führt die Stelle ausdrücklich als Landesoberbehörde. FragDenStaat-Zuständigkeit bleibt „Schleswig-Holstein“. Abruf: 11.12.2026. Nur Einordnung der Stelle; keine Geltung einzelner Regeln abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/42001-42400/bs42033.md"
-      ],
-      "abrufdatum": "2026-12-11"
-    },
-    {
       "id": "alt-r148",
       "art": "regel",
       "dokument_id": "r148",
@@ -621,2293 +421,10 @@
       "fundstellen": [
         "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-regelung-des-stellenbesetzungsverfahrens/1175118/anhang/07-1-2_geschwaerzt.pdf",
         "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-regelung-des-stellenbesetzungsverfahrens/#nachricht-1175118",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r148/dokument.md"
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r148/dokument.md"
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das geschwärzte Original bezeichnet IA 7.1.2 auf Seite 1 ausdrücklich als Dienstvereinbarung zwischen Präsidium und Personalrat des BIBB, Stand 31.01.2020. Nr. 5.1 auf Seite 5 nennt das Inkrafttreten mit Unterzeichnung und den Ersatz der Fassung vom 01.07.2015. Das BIBB hat diese Fassung in seiner Antwort als aktuell geltend übersandt. Keine Geltung außerhalb des BIBB abgeleitet."
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs38180",
-      "art": "stelle",
-      "stellen_id": "bs38180",
-      "titel": "Institut für Qualitätsentwicklung an Schulen Schleswig-Holstein · Zugeordnetes Amt",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet. Zusätzlich ist die konkrete Stellenart „Institut“ belegt.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/38001-38400/bs38180.md",
-        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/IQSH/Organisation/iqsh"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Zugeordnetes Amt",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Dem Bildungsministerium nachgeordnete, nicht rechtsfähige Anstalt des öffentlichen Rechts.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4876",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt."
-              }
-            ]
-          },
-          {
-            "bezeichnung": "Institut",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/IQSH/Organisation/iqsh",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Das IQSH bezeichnet sich als Institut."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs39564",
-      "art": "stelle",
-      "stellen_id": "bs39564",
-      "titel": "Schulamt in der Hansestadt Lübeck · Untere Landesbehörde",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet. Zusätzlich ist die konkrete Stellenart „Schulamt“ belegt.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/fachinhalte/S/schulverwaltung/schulaufsicht.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39564.md",
-        "https://www.luebeck.de/de/stadtleben/familie-und-bildung/schule/schule"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4876",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          },
-          {
-            "bezeichnung": "Schulamt",
-            "fundstelle": "https://www.luebeck.de/de/stadtleben/familie-und-bildung/schule/schule",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Die Hansestadt nennt es Schulamt und untere Schulaufsicht."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40434",
-      "art": "stelle",
-      "stellen_id": "bs40434",
-      "titel": "Landesarchiv Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MBWFK: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet. Zusätzlich ist die konkrete Stellenart „Landesarchiv“ belegt.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40434.md",
-        "https://www.schleswig-holstein.de/DE/fachinhalte/K/kulturpolitik/kulturbehoerden"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4876",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MBWFK geführt."
-              }
-            ]
-          },
-          {
-            "bezeichnung": "Landesarchiv",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/fachinhalte/K/kulturpolitik/kulturbehoerden",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Das Land führt das Landesarchiv als eine seiner Kulturbehörden."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4450",
-      "art": "stelle",
-      "stellen_id": "bs4450",
-      "titel": "Landesamt für Bergbau, Energie und Geologie (LBEG) · Gemeinsame Behörde",
-      "bemerkung": "MEKUN: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.lbeg.niedersachsen.de/bergbau/taetigkeiten_zustaendigkeiten/taetigkeiten-und-zustaendigkeiten-108174.html",
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4450.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Gemeinsame Behörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im Plan als gemeinsame Behörde geführt; keine Unterordnung unter das schleswig-holsteinische Ministerium behauptet.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.lbeg.niedersachsen.de/bergbau/taetigkeiten_zustaendigkeiten/taetigkeiten-und-zustaendigkeiten-108174.html",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Für Schleswig-Holstein als gemeinsame Bergbehörde zuständig. Keine Unterstellung unter ein schleswig-holsteinisches Ministerium."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs2165",
-      "art": "stelle",
-      "stellen_id": "bs2165",
-      "titel": "Statistikamt Nord · Gemeinsame Behörde",
-      "bemerkung": "MIKWS: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.statistik-nord.de/fileadmin/user_upload/Staatsvertrag_Statistikamt_Nord_-_konsolidierte_Fassung_08.05.2025.pdf#page=3",
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/02001-02400/bs2165.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Gemeinsame Behörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im Plan als gemeinsame Behörde Hamburgs und Schleswig-Holsteins geführt.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Hamburg",
-                "fundstelle": "https://www.statistik-nord.de/fileadmin/user_upload/Staatsvertrag_Statistikamt_Nord_-_konsolidierte_Fassung_08.05.2025.pdf#page=3",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Nach § 1 und § 2 des Staatsvertrags wird das Statistikamt von beiden Ländern getragen."
-              },
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.statistik-nord.de/fileadmin/user_upload/Staatsvertrag_Statistikamt_Nord_-_konsolidierte_Fassung_08.05.2025.pdf#page=3",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Nach § 1 und § 2 des Staatsvertrags wird das Statistikamt von beiden Ländern getragen."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4446",
-      "art": "stelle",
-      "stellen_id": "bs4446",
-      "titel": "Ministerium für Inneres, Kommunales, Wohnen und Sport · Oberste Landesbehörde",
-      "bemerkung": "MIKWS: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4446.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4403",
-      "art": "stelle",
-      "stellen_id": "bs4403",
-      "titel": "Amtsgericht Plön · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4403.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4404",
-      "art": "stelle",
-      "stellen_id": "bs4404",
-      "titel": "Amtsgericht Ratzeburg · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4404.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4405",
-      "art": "stelle",
-      "stellen_id": "bs4405",
-      "titel": "Amtsgericht Reinbek · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4405.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4406",
-      "art": "stelle",
-      "stellen_id": "bs4406",
-      "titel": "Amtsgericht Rendsburg · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4406.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4407",
-      "art": "stelle",
-      "stellen_id": "bs4407",
-      "titel": "Amtsgericht Schleswig · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4407.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4408",
-      "art": "stelle",
-      "stellen_id": "bs4408",
-      "titel": "Amtsgericht Schwarzenbek · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4408.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4452",
-      "art": "stelle",
-      "stellen_id": "bs4452",
-      "titel": "Landesarbeitsgericht Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4452.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4460",
-      "art": "stelle",
-      "stellen_id": "bs4460",
-      "titel": "Landgericht Flensburg · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4460.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4461",
-      "art": "stelle",
-      "stellen_id": "bs4461",
-      "titel": "Landgericht Itzehoe · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4461.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4462",
-      "art": "stelle",
-      "stellen_id": "bs4462",
-      "titel": "Landgericht Kiel · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4462.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4463",
-      "art": "stelle",
-      "stellen_id": "bs4463",
-      "titel": "Landgericht Lübeck · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4463.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4466",
-      "art": "stelle",
-      "stellen_id": "bs4466",
-      "titel": "Ministerium für Justiz und Gesundheit Schleswig-Holstein · Oberste Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4466.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4892",
-      "art": "stelle",
-      "stellen_id": "bs4892",
-      "titel": "Schleswig-Holsteinisches Oberlandesgericht · Landesoberbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04801-05200/bs4892.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs13272",
-      "art": "stelle",
-      "stellen_id": "bs13272",
-      "titel": "Schleswig-Holsteinisches Verwaltungsgericht · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13272.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs13273",
-      "art": "stelle",
-      "stellen_id": "bs13273",
-      "titel": "Oberverwaltungsgericht Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13273.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs14002",
-      "art": "stelle",
-      "stellen_id": "bs14002",
-      "titel": "Justizvollzugsanstalt Flensburg · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14002.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs14003",
-      "art": "stelle",
-      "stellen_id": "bs14003",
-      "titel": "Justizvollzugsanstalt Itzehoe · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14003.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs14004",
-      "art": "stelle",
-      "stellen_id": "bs14004",
-      "titel": "Justizvollzugsanstalt Kiel · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14004.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs14005",
-      "art": "stelle",
-      "stellen_id": "bs14005",
-      "titel": "Justizvollzugsanstalt Lübeck · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14005.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs14006",
-      "art": "stelle",
-      "stellen_id": "bs14006",
-      "titel": "Justizvollzugsanstalt Neumünster · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14006.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs14007",
-      "art": "stelle",
-      "stellen_id": "bs14007",
-      "titel": "Jugendanstalt Schleswig · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14007.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs14008",
-      "art": "stelle",
-      "stellen_id": "bs14008",
-      "titel": "Jugendarrestanstalt Moltsfelde · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/landesregierung/themen/justiz/justizvollzug/Einrichtungen/einrichtungen_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14008.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs14217",
-      "art": "stelle",
-      "stellen_id": "bs14217",
-      "titel": "Schleswig-Holsteinisches Finanzgericht · Landesoberbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/14001-14400/bs14217.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs39373",
-      "art": "stelle",
-      "stellen_id": "bs39373",
-      "titel": "Sozialgericht Schleswig · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39373.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs39374",
-      "art": "stelle",
-      "stellen_id": "bs39374",
-      "titel": "Sozialgericht Lübeck · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39374.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs39375",
-      "art": "stelle",
-      "stellen_id": "bs39375",
-      "titel": "Sozialgericht Itzehoe · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39375.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs39376",
-      "art": "stelle",
-      "stellen_id": "bs39376",
-      "titel": "Sozialgericht Kiel · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39376.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs39445",
-      "art": "stelle",
-      "stellen_id": "bs39445",
-      "titel": "Arbeitsgericht Elmshorn · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39445.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs39446",
-      "art": "stelle",
-      "stellen_id": "bs39446",
-      "titel": "Arbeitsgericht Flensburg · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39446.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs39447",
-      "art": "stelle",
-      "stellen_id": "bs39447",
-      "titel": "Arbeitsgericht Kiel · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39447.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs39448",
-      "art": "stelle",
-      "stellen_id": "bs39448",
-      "titel": "Arbeitsgericht Lübeck · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39448.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs39449",
-      "art": "stelle",
-      "stellen_id": "bs39449",
-      "titel": "Arbeitsgericht Neumünster · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39449.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40080",
-      "art": "stelle",
-      "stellen_id": "bs40080",
-      "titel": "Staatsanwaltschaft Itzehoe · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40080.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40081",
-      "art": "stelle",
-      "stellen_id": "bs40081",
-      "titel": "Generalstaatsanwaltschaft Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40081.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40505",
-      "art": "stelle",
-      "stellen_id": "bs40505",
-      "titel": "Staatsanwaltschaft bei dem Landgericht Kiel · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40505.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40506",
-      "art": "stelle",
-      "stellen_id": "bs40506",
-      "titel": "Staatsanwaltschaft bei dem Landgericht Lübeck · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40506.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40562",
-      "art": "stelle",
-      "stellen_id": "bs40562",
-      "titel": "Landessozialgericht Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40562.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs41590",
-      "art": "stelle",
-      "stellen_id": "bs41590",
-      "titel": "Amtsgericht Oldenburg i.H. · Untere Landesbehörde",
-      "bemerkung": "MJG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41590.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Untere Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4466",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MJG geführt. Einzelstelle im verlinkten amtlichen Verzeichnis."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4457",
-      "art": "stelle",
-      "stellen_id": "bs4457",
-      "titel": "Landeslabor des Landes Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MLLEV: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4457.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs40325",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MLLEV geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40325",
-      "art": "stelle",
-      "stellen_id": "bs40325",
-      "titel": "Ministerium für Landwirtschaft, ländliche Räume, Europa und Verbraucherschutz · Oberste Landesbehörde",
-      "bemerkung": "MLLEV: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40325.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40616",
-      "art": "stelle",
-      "stellen_id": "bs40616",
-      "titel": "Landesamt für Landwirtschaft und nachhaltige Landentwicklung · Landesoberbehörde und Untere Landesbehörde",
-      "bemerkung": "MLLEV: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40616.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs40325",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MLLEV geführt."
-              }
-            ]
-          },
-          {
-            "bezeichnung": "Untere Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Nur in der Funktion als untere Forstbehörde.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs40325",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MLLEV geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4467",
-      "art": "stelle",
-      "stellen_id": "bs4467",
-      "titel": "Ministerium für Soziales, Jugend, Familie, Senioren, Integration und Gleichstellung · Oberste Landesbehörde",
-      "bemerkung": "MSJFSIG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4467.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40240",
-      "art": "stelle",
-      "stellen_id": "bs40240",
-      "titel": "Landesamt für Zuwanderung und Flüchtlinge Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MSJFSIG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40240.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4467",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MSJFSIG geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs42033",
-      "art": "stelle",
-      "stellen_id": "bs42033",
-      "titel": "Landesamt für Arbeitsschutz, Soziales und Gesundheit · Landesoberbehörde",
-      "bemerkung": "MSJFSIG: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/42001-42400/bs42033.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4467",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MSJFSIG geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4468",
-      "art": "stelle",
-      "stellen_id": "bs4468",
-      "titel": "Ministerium für Wirtschaft, Verkehr, Arbeit, Technologie und Tourismus · Oberste Landesbehörde",
-      "bemerkung": "MWVATT: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4468.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs13251",
-      "art": "stelle",
-      "stellen_id": "bs13251",
-      "titel": "Landesbetrieb Straßenbau und Verkehr Schleswig-Holstein · Landesoberbehörde",
-      "bemerkung": "MWVATT: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13251.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Landesoberbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Landesoberbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4468",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MWVATT geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs40435",
-      "art": "stelle",
-      "stellen_id": "bs40435",
-      "titel": "Amt für Planfeststellung Verkehr · Zugeordnetes Amt",
-      "bemerkung": "MWVATT: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40401-40800/bs40435.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Zugeordnetes Amt",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Zugeordnetes Amt geführt.",
-            "zugeordnet_zu": [
-              {
-                "stellen_id": "bs4468",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im Organisationsplan beim Ressort MWVATT geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4420",
-      "art": "stelle",
-      "stellen_id": "bs4420",
-      "titel": "Der Ministerpräsident - Staatskanzlei Schleswig-Holstein · Oberste Landesbehörde",
-      "bemerkung": "Oberste Landesbehörden: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4420.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4459",
-      "art": "stelle",
-      "stellen_id": "bs4459",
-      "titel": "Landesrechnungshof Schleswig-Holstein · Oberste Landesbehörde",
-      "bemerkung": "Oberste Landesbehörden: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4459.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-orgplan-bs4469",
-      "art": "stelle",
-      "stellen_id": "bs4469",
-      "titel": "Präsident des Schleswig-Holsteinischen Landtages · Oberste Landesbehörde",
-      "bemerkung": "Oberste Landesbehörden: Einordnung nach Organisationsplan (Stand 01.04.2026). Keine Regelgeltung abgeleitet.",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4469.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Oberste Landesbehörde",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Organisationsplan als Oberste Landesbehörde geführt.",
-            "zugeordnet_zu": [
-              {
-                "fragdenstaat.jurisdiction": "Schleswig-Holstein",
-                "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
-                "abrufdatum": "2026-12-11",
-                "bemerkung": "Im amtlichen Organisationsplan als oberste Landesbehörde des Landes geführt."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-polizeidirektion-bs12160",
-      "art": "stelle",
-      "stellen_id": "bs12160",
-      "titel": "Polizeidirektion Bad Segeberg · zusätzliche Stellenart",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12001-12400/bs12160.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Polizeidirektion als Stellenart. Die bestehende Einordnung und Ressortzuordnung bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Polizeidirektion",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis der acht Polizeidirektionen der Landespolizei genannt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-polizeidirektion-bs12789",
-      "art": "stelle",
-      "stellen_id": "bs12789",
-      "titel": "Polizeidirektion Lübeck · zusätzliche Stellenart",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12401-12800/bs12789.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Polizeidirektion als Stellenart. Die bestehende Einordnung und Ressortzuordnung bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Polizeidirektion",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis der acht Polizeidirektionen der Landespolizei genannt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-polizeidirektion-bs12874",
-      "art": "stelle",
-      "stellen_id": "bs12874",
-      "titel": "Polizeidirektion Ratzeburg · zusätzliche Stellenart",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs12874.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Polizeidirektion als Stellenart. Die bestehende Einordnung und Ressortzuordnung bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Polizeidirektion",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis der acht Polizeidirektionen der Landespolizei genannt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-polizeidirektion-bs13004",
-      "art": "stelle",
-      "stellen_id": "bs13004",
-      "titel": "Polizeidirektion Kiel · zusätzliche Stellenart",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/12801-13200/bs13004.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Polizeidirektion als Stellenart. Die bestehende Einordnung und Ressortzuordnung bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Polizeidirektion",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis der acht Polizeidirektionen der Landespolizei genannt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-polizeidirektion-bs13305",
-      "art": "stelle",
-      "stellen_id": "bs13305",
-      "titel": "Polizeidirektion Neumünster · zusätzliche Stellenart",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/13201-13600/bs13305.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Polizeidirektion als Stellenart. Die bestehende Einordnung und Ressortzuordnung bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Polizeidirektion",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis der acht Polizeidirektionen der Landespolizei genannt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-polizeidirektion-bs39470",
-      "art": "stelle",
-      "stellen_id": "bs39470",
-      "titel": "Polizeidirektion Flensburg · zusätzliche Stellenart",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/39201-39600/bs39470.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Polizeidirektion als Stellenart. Die bestehende Einordnung und Ressortzuordnung bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Polizeidirektion",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis der acht Polizeidirektionen der Landespolizei genannt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-polizeidirektion-bs41288",
-      "art": "stelle",
-      "stellen_id": "bs41288",
-      "titel": "Polizeidirektion für Aus- und Fortbildung und für die Bereitschaftspolizei Schleswig-Holstein · zusätzliche Stellenart",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41201-41600/bs41288.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Polizeidirektion als Stellenart. Die bestehende Einordnung und Ressortzuordnung bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Polizeidirektion",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis der acht Polizeidirektionen der Landespolizei genannt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-polizeidirektion-bs41734",
-      "art": "stelle",
-      "stellen_id": "bs41734",
-      "titel": "Polizeidirektion Itzehoe · zusätzliche Stellenart",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/41601-42000/bs41734.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Polizeidirektion als Stellenart. Die bestehende Einordnung und Ressortzuordnung bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Polizeidirektion",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/POLIZEI/DasSindWir/PDen",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis der acht Polizeidirektionen der Landespolizei genannt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs40291",
-      "art": "stelle",
-      "stellen_id": "bs40291",
-      "titel": "Schulamt Neumünster · Schulamt",
-      "fundstellen": [
-        "https://www.neumuenster.de/gesellschaft-soziales/schulen-sport-2/schulamt",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/40001-40400/bs40291.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Schulamt als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Schulamt",
-            "fundstelle": "https://www.neumuenster.de/gesellschaft-soziales/schulen-sport-2/schulamt",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Schulamt geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4387",
-      "art": "stelle",
-      "stellen_id": "bs4387",
-      "titel": "Amtsgericht Ahrensburg · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4387.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4388",
-      "art": "stelle",
-      "stellen_id": "bs4388",
-      "titel": "Amtsgericht Bad Segeberg · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4388.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4389",
-      "art": "stelle",
-      "stellen_id": "bs4389",
-      "titel": "Amtsgericht Eckernförde · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4389.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4390",
-      "art": "stelle",
-      "stellen_id": "bs4390",
-      "titel": "Amtsgericht Elmshorn · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4390.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4391",
-      "art": "stelle",
-      "stellen_id": "bs4391",
-      "titel": "Amtsgericht Eutin · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4391.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4392",
-      "art": "stelle",
-      "stellen_id": "bs4392",
-      "titel": "Amtsgericht Flensburg · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4392.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4393",
-      "art": "stelle",
-      "stellen_id": "bs4393",
-      "titel": "Amtsgericht Husum · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4393.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4394",
-      "art": "stelle",
-      "stellen_id": "bs4394",
-      "titel": "Amtsgericht Itzehoe · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4394.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4395",
-      "art": "stelle",
-      "stellen_id": "bs4395",
-      "titel": "Amtsgericht Kiel · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4395.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4396",
-      "art": "stelle",
-      "stellen_id": "bs4396",
-      "titel": "Amtsgericht Lübeck · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4396.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4397",
-      "art": "stelle",
-      "stellen_id": "bs4397",
-      "titel": "Amtsgericht Meldorf · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4397.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4398",
-      "art": "stelle",
-      "stellen_id": "bs4398",
-      "titel": "Amtsgericht Neumünster · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4398.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4399",
-      "art": "stelle",
-      "stellen_id": "bs4399",
-      "titel": "Amtsgericht Niebüll · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4399.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4400",
-      "art": "stelle",
-      "stellen_id": "bs4400",
-      "titel": "Amtsgericht Norderstedt · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04001-04400/bs4400.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
-    },
-    {
-      "id": "landesbehoerde-sh-fachtyp-bs4402",
-      "art": "stelle",
-      "stellen_id": "bs4402",
-      "titel": "Amtsgericht Pinneberg · Amtsgericht",
-      "fundstellen": [
-        "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-        "https://github.com/betriebsregeln/Database/blob/main/Stellen/04401-04800/bs4402.md"
-      ],
-      "abrufdatum": "2026-12-11",
-      "bemerkung": "Ergänzt Amtsgericht als fachliche Stellenart. Bestehende Einordnungen und Zuordnungen bleiben unverändert.",
-      "aenderungen": {
-        "ist_eine": [
-          {
-            "bezeichnung": "Amtsgericht",
-            "fundstelle": "https://www.schleswig-holstein.de/DE/justiz/gerichte-und-justizbehoerden/gerichte-und-justizbehoerden_node.html",
-            "abrufdatum": "2026-12-11",
-            "bemerkung": "Im amtlichen Verzeichnis als Amtsgericht geführt."
-          }
-        ]
-      }
     },
     {
       "id": "alt-r157",
@@ -2917,11 +434,122 @@
       "regeltyp": "dienstvereinbarung",
       "fundstellen": [
         "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-einrichtung-eines-hinweisgeberschutzsystems-im-bibb-dv-whistleblowing/1175115/anhang/ia10-12dvwhistleblowing_geschwaerzt.pdf",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r157/dokument.md",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r157/dokument.md",
         "https://fragdenstaat.de/anfrage/ia-dienstvereinbarung-zur-einrichtung-eines-hinweisgeberschutzsystems-im-bibb-dv-whistleblowing/#nachricht-1175115"
       ],
       "abrufdatum": "2026-12-11",
       "bemerkung": "Das geschwärzte Original (IA 10.12, Stand 04.04.2024) belegt Titel und Regeltyp. Das BIBB hat diese Fassung als aktuell geltende Fassung übersandt. Nr. 6 regelt unbefristete Geltung, Kündigung und Nachwirkung. Keine Geltung außerhalb des BIBB abgeleitet."
+    },
+    {
+      "id": "alt-r959",
+      "art": "regel",
+      "dokument_id": "r959",
+      "titel": "Vereinbarung nach § 59 des Mitbestimmungsgesetzes Schleswig-Holstein (MBG Schl.-H.) zum Einsatz von Coaching als ressortübergreifendes Personalentwicklungsinstrument",
+      "regeltyp": "schleswig_holstein_regelung_paragraf_59",
+      "fundstellen": [
+        "https://verkuendungsportal.schleswig-holstein.de/mm/ab_jahrgang_2019/II_Amtsblatt_2019.pdf#page=146",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r959/dokument.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Amtsblatt Schleswig-Holstein 2019 Nr. 4, S. 140 ff.: Die Vereinbarung nach § 59 wurde am 18. Dezember 2018 unterzeichnet und mit Bekanntmachung vom 8. Januar 2019 veröffentlicht. Der Coaching-Leitfaden ist als Anlage 10 des ressortübergreifenden Personalentwicklungskonzepts beigefügt. Keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "projekt-r2343-datenfelder",
+      "art": "regel",
+      "dokument_id": "r2343",
+      "titel": "Datenfelder",
+      "regeltyp": "richtlinie",
+      "fundstellen": [
+        "https://github.com/betriebsregeln/Database/blob/c8f99ef3cf2d435249b39a71fab048b9139fed95/DATENFELDER.md",
+        "https://github.com/betriebsregeln/Database/blob/c8f99ef3cf2d435249b39a71fab048b9139fed95/PRUEFEN.md"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Vorschlag für eine Projektrichtlinie der Betriebsregeln-Datenbank. Die Prüfanleitung bezeichnet DATENFELDER.md als verbindliche Beschreibung. Vorgeschlagen wird eine Lesefassung mit Git-Stand der Originaldatei unter Weisungen/r2343/dokument.md; DATENFELDER.md bleibt die maßgebliche, laufend gepflegte Quelle. Keine Geltungszuordnung zu einer externen Stelle."
+    },
+    {
+      "id": "projekt-r7898-quellen-checkliste",
+      "art": "regel",
+      "dokument_id": "r7898",
+      "titel": "Da müssen wir regelmäßig nachschauen",
+      "regeltyp": "leitlinie",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfragen/erfolgreich/",
+        "https://fragdenstaat.de/anfragen/teilweise-erfolgreich/",
+        "https://fragdenstaat.de/anfragen/tag/namenslistendienstvereinbarungenbetriebsvereinbarungen/",
+        "https://fragdenstaat.de/anfragen/tag/namenslisten_dienstanweisungen_organisationsverfugungen/",
+        "https://fragdenstaat.de/behoerden/",
+        "https://www.schleswig-holstein.de/DE/landesregierung/_startseite_landesregierung/organisationsplan",
+        "https://verkuendungsportal.schleswig-holstein.de/home",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/personalamt/themen-und-veroeffentlichungen/dienst-und-tarifrecht",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/weisungen"
+      ],
+      "abrufdatum": "2026-12-12",
+      "bemerkung": "Interne Leitlinie zur laufenden Datenpflege. Der vollständige Vorschlag mit Prüfintervallen, Auslösern, Links und Prüfschritten steht in der Beschreibung des Vorschlags-PRs. Keine neue Automation und keine Geltung für externe Stellen."
+    },
+    {
+      "id": "regelpruefung-r6-20261213",
+      "art": "regel",
+      "dokument_id": "r6",
+      "titel": "Dienstvereinbarung zur Fortbildung",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/142668-dv-fortbildung/",
+        "https://github.com/betriebsregeln/Database/blob/main/Vereinbarungen/r6/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs65",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/142668-dv-fortbildung/",
+                "abrufdatum": "2026-12-13",
+                "bemerkung": "§ 1 und Fußnote 1: Beschäftigte des BMAS bis einschließlich Abteilungsleitung, auch aus anderen Behörden ins Haus abgeordnete Beschäftigte. Ausgenommen sind Praktikantinnen und Praktikanten sowie Rechtsreferendarinnen und Rechtsreferendare. Für die Fortbildung der Auszubildenden verweist § 1 auf die Dienstvereinbarung zur Fortentwicklung der Berufsausbildung."
+              }
+            ]
+          }
+        ]
+      },
+      "bemerkung": "§ 1 und Fußnote 1: Beschäftigte des BMAS bis einschließlich Abteilungsleitung, auch aus anderen Behörden ins Haus abgeordnete Beschäftigte. Ausgenommen sind Praktikantinnen und Praktikanten sowie Rechtsreferendarinnen und Rechtsreferendare. Für die Fortbildung der Auszubildenden verweist § 1 auf die Dienstvereinbarung zur Fortentwicklung der Berufsausbildung."
+    },
+    {
+      "id": "alt-r1702",
+      "art": "regel",
+      "dokument_id": "r1702",
+      "titel": "Vereinbarung nach § 94 HmbPersVG über den Betrieb und die Weiterentwicklung des Telefonischen HamburgService",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Tel_HamburgService_Betrieb.pdf",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1702/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "bemerkung": "Das beim dbb hamburg veröffentlichte Original nennt auf der Titelseite § 94 HmbPersVG a. F. und den Betrieb und die Weiterentwicklung des Telefonischen HamburgService. Nr. 2 begrenzt den Geltungsbereich auf die am Betrieb beteiligten Beschäftigten, das Service-Center und bestimmte Funktionen in kooperierenden Institutionen. Keine pauschale Zuordnung zu Hamburger Stellen und keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1703",
+      "art": "regel",
+      "dokument_id": "r1703",
+      "titel": "Vereinbarung nach § 94 HmbPersVG über den Prozess zur Einführung und Nutzung allgemeiner automatisierter Bürofunktionen und multimedialer Technik (Bürokommunikation) und zur Entwicklung von E-Government",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://nord.dgb.de/dgb-nord-fileadmin/dateien/Dokumente/Vereinbarungen_nach__93_HmbPerVG/55_Buerokommunikation.pdf",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1703/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "bemerkung": "Das beim DGB Nord veröffentlichte Original nennt im Anschluss an das Vorwort den vollständigen Titel und § 94 HmbPersVG a. F. Die Allgemeinen Regeln der Bürokommunikation sind die Anlage zum Haupttext; der separate Archivtitel r1704 sollte nicht als eigenständige Vereinbarung übernommen werden. Keine Zuordnung zu einzelnen Stellen und keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r1712",
+      "art": "regel",
+      "dokument_id": "r1712",
+      "titel": "Vereinbarung nach § 94 HmbPersVG über die Einführung des automatisierten Verfahrens Digitale Stadtgrundkarte",
+      "regeltyp": "hamburger_regelung_paragraf_93",
+      "fundstellen": [
+        "https://www.dbb-hamburg.de/fileadmin/user_upload/www_dbb-hamburg_de/pdf/dienstvereinbarungen/Digitalisierte_Stadtkarte.pdf#page=2",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r1712/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "bemerkung": "PDF-Seite 2 belegt den vollständigen Titel und § 94 HmbPersVG a. F. Die Unterschriftsseite nennt den 01.08.1991; der spätere Stand des IT-Handbuchs ist kein Abschlussdatum. § 2 erfasst nach Aufgaben abgegrenzte Beschäftigte der Kataster- und Vermessungsverwaltung. Keine pauschale Zuordnung zu Hamburger Stellen und keine Aussage zur heutigen Geltung."
     },
     {
       "id": "alt-r440",
@@ -2930,11 +558,11 @@
       "titel": "Rahmenvereinbarung zur Inklusion der Menschen mit Behinderungen im Bundesministerium der Justiz und in den Behörden seines Geschäftsbereichs (Rahmeninklusionsvereinbarung – RIV)",
       "regeltyp": "inklusionsvereinbarung",
       "fundstellen": [
-        "https://www.bmjv.de/SharedDocs/Downloads/DE/Themen/Nav_Themen/RahmenvereinbarungIntegrationSchwerbehinderterMenschen.pdf?__blob=publicationFile&v=3#page=6",
-        "https://github.com/betriebsregeln/Database/blob/main/regeln.alt/Vereinbarungen/r440/dokument.md"
+        "https://fragdenstaat.de/dokumente/274473-bersicht/?page=1",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r440/dokument.md"
       ],
-      "abrufdatum": "2026-12-12",
-      "bemerkung": "Das amtliche PDF enthält ab Seite 6 die Rahmeninklusionsvereinbarung nach § 166 SGB IX in der Fassung vom 23. Mai 2022 für das Bundesministerium der Justiz und die Behörden seines Geschäftsbereichs. Nr. 13.4 nennt eine unbestimmte Laufzeit; Nr. 13.5 knüpft das Inkrafttreten an den Tag nach der Veröffentlichung. Kein konkretes Inkrafttretensdatum und keine heutige Geltung abgeleitet."
+      "abrufdatum": "2026-12-13",
+      "bemerkung": "Die vom BMJV am 13.02.2026 übersandte Namensliste führt die Rahmenvereinbarung zur Inklusion für das Ministerium und seinen Geschäftsbereich auf. Die dort genannte Vereinbarung entspricht dem Titel im amtlichen Original vom 23.05.2022. Nr. 13.4 nennt eine unbestimmte Laufzeit; Nr. 13.5 knüpft das Inkrafttreten an den Tag nach Veröffentlichung. Die Namensliste ist kein Volltextbeleg. Kein konkretes Inkrafttretensdatum, keine heutige Geltung und keine pauschale Zuordnung einzelner nachgeordneter Stellen erfasst."
     }
   ]
 }

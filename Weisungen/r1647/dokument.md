@@ -17,4 +17,14 @@ volltext.abrufdatum: '2026-12-08'
 volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
 verwandte_themen:
 - sozialversicherung-verwaltung
+inkrafttreten: '2026-07-01'
+inkrafttreten.fundstelle: https://www.arbeitsagentur.de/datei/fw-aueg_ba026870.pdf#page=1
+inkrafttreten.abrufdatum: '2026-12-12'
+inkrafttreten.bemerkung: Das Deckblatt nennt dieses Datum als Geltungsbeginn.
+gilt_fuer:
+- stellen_id: bs158
+  fundstelle: https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen
+  abrufdatum: '2026-12-12'
+  bemerkung: Eigene Weisung der Bundesagentur für Arbeit in ihrer amtlichen Sammlung. Zuordnung zu bs158 nach redaktioneller Belegregel; keine Aussage zur heutigen Geltung oder zur Erfassung einzelner Dienststellen.
+
 ---

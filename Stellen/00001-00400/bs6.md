@@ -16,9 +16,10 @@ fragdenstaat:
   - https://fragdenstaat.de/api/v1/law/4/
   - https://fragdenstaat.de/api/v1/law/3/
   - https://fragdenstaat.de/api/v1/law/125/
-name.fundstelle: https://fragdenstaat.de/behoerde/10/alexander-von-humboldt-stiftung/
-name.abrufdatum: '2026-12-11'
-name.bemerkung: Name laut FragDenStaat-API, direkt abgerufen am 11. Dezember 2026.
+name.belege:
+- fundstelle: https://fragdenstaat.de/behoerde/10/alexander-von-humboldt-stiftung/
+  abrufdatum: '2026-12-11'
+  bemerkung: Name laut FragDenStaat-API, direkt abgerufen am 11. Dezember 2026.
 wikidata:
   id: Q590267
 ---

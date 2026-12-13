@@ -6,8 +6,8 @@ from pathlib import Path
 from neue_regeln import Formatfehler, pruefen, tracking_links
 
 
-CLEAN = "https://example.org/datei(2).pdf?page=1#abschnitt"
-TRACKED = "https://example.org/datei(2).pdf?page=1&utm_source=chatgpt.com"
+CLEAN = "https://dgb.de/datei(2).pdf?page=1#abschnitt"
+TRACKED = "https://dgb.de/datei(2).pdf?page=1&utm_source=chatgpt.com"
 
 
 class TrackingLinks(unittest.TestCase):
@@ -16,7 +16,7 @@ class TrackingLinks(unittest.TestCase):
         self.addCleanup(directory.cleanup)
         self.root = Path(directory.name)
         source = Path(__file__).resolve().parents[1]
-        for name in ("PRUEFSCHEMA.md", "PRUEFSCHEMA-V2.json"):
+        for name in ("DATENFELDER.md", "PRUEFSCHEMA-V2.json"):
             (self.root / name).write_bytes((source / name).read_bytes())
         self.stelle = self.root / "Stellen/bs1.md"
         self.stelle.parent.mkdir()
@@ -51,12 +51,13 @@ class TrackingLinks(unittest.TestCase):
         with self.assertRaisesRegex(Formatfehler, r"Vereinbarungen/r1/dokument.md:3:.*utm_source"):
             pruefen(self.root, "HEAD")
 
-    def test_archiv_links_bleiben_ungeprueft(self):
+    def test_archiv_dateien_gehoeren_nicht_mehr_ins_aktive_repo(self):
         archived = self.root / "regeln.alt/Weisungen/r5/dokument.md"
         archived.parent.mkdir(parents=True)
         archived.write_text(TRACKED, encoding="utf-8")
         self.git("add", ".")
-        self.assertEqual(pruefen(self.root, "HEAD"), {})
+        with self.assertRaisesRegex(Formatfehler, "nicht in den aktiven V2-Bestand"):
+            pruefen(self.root, "HEAD")
 
     def test_fds_media_in_vorschlagsliste_wird_abgewiesen(self):
         queue = self.root / "vorschlaege.json"

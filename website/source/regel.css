@@ -1,0 +1,4 @@
+.regel-main{max-width:76rem}.regel-head{margin:1rem 0 1.25rem}.regel-head h1{overflow-wrap:anywhere;line-height:1.15}.regel-head .place-links,.regel-main #rule-jump{margin:.65rem 0}
+.regel-main #rule-info p:empty,.regel-main #rule-proof:empty,.regel-main #rule-jump:empty{display:none}.regel-text{max-width:80ch;line-height:1.62}.regel-text img{max-width:100%;height:auto}.regel-main section,.regel-text :is(h2,h3,h4,h5,h6){scroll-margin-top:8rem}.regel-main #attachment-list li{margin:.5rem 0}
+
+.regel-contents{max-width:80ch;scroll-margin-top:8rem}.regel-contents ul{list-style:none;padding-inline-start:0;margin-block:.6rem 0}.regel-contents li{margin-block:.35rem;overflow-wrap:anywhere}.regel-contents li[data-depth="1"]{margin-inline-start:.85rem}.regel-contents li[data-depth="2"]{margin-inline-start:1.55rem}.regel-contents li[data-depth="3"]{margin-inline-start:2.1rem}.regel-text #rule-source-contents{scroll-margin-top:8rem}

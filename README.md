@@ -16,9 +16,11 @@ Damit in Zukunft jedes Wesen die Möglichkeit bekommt zu sehen was gilt.
 
 `dokument.md` ist die Quelle für Text und Metadaten; `dokument.json` ist der daraus erzeugte Export.
 
+Die historischen, noch nicht umgestellten Regeldateien liegen im [separaten Archiv](https://github.com/betriebsregeln/Database-Archive/tree/main/regeln.alt).
+
 ## Daten nachprüfen
 
-Die [Prüfanleitung](PRUEFEN.md) erklärt den Ablauf. In [DATENFELDER.md](DATENFELDER.md#felder-im-detail-wert-und-format) steht pro Feld, was hineingehört. Ein grüner GitHub-Check bestätigt die Struktur, nicht den Inhalt eines Belegs.
+Die [Prüfanleitung](PRUEFEN.md) erklärt den Ablauf. In [DATENFELDER.md](DATENFELDER.md) steht pro Feld, was hineingehört. Ein grüner GitHub-Check bestätigt die Struktur, nicht den Inhalt eines Belegs.
 
 ## Mitmachen
 

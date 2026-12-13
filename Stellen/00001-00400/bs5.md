@@ -1,9 +1,10 @@
 ---
 stellen_id: bs5
 name: Akademie für Raumforschung und Landesplanung
-name.fundstelle: https://fragdenstaat.de/behoerde/8/akademie-fur-raumforschung-und-landesplanung/
-name.abrufdatum: '2026-12-11'
-name.bemerkung: Name laut FragDenStaat-Behördenprofil.
+name.belege:
+- fundstelle: https://fragdenstaat.de/behoerde/8/akademie-fur-raumforschung-und-landesplanung/
+  abrufdatum: '2026-12-11'
+  bemerkung: Name laut FragDenStaat-Behördenprofil.
 fragdenstaat:
   id: 8
   name: Akademie für Raumforschung und Landesplanung

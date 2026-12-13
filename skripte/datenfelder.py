@@ -3,7 +3,7 @@ import re
 from collections import defaultdict
 
 LESEFASSUNG = "DATENFELDER.md"
-PRUEFSCHEMA = "PRUEFSCHEMA.md"
+PRUEFSCHEMA = "PRUEFSCHEMA.md"  # Nur für historische Git-Basisstände.
 
 
 def pruefschema_datei(root):
