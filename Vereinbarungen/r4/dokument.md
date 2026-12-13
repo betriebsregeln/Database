@@ -40,6 +40,12 @@ anlagen:
   transkriptionsstatus: nicht_transkribiert
 - bezeichnung: 'Anlage 5: Langzeitkonten'
   bemerkung: Im Hauptdokument genannt; Anlage liegt im Archiv nicht vor.
+gilt_fuer:
+- stellen_id: bs66
+  belege:
+  - fundstelle: https://fragdenstaat.de/anfrage/regelungen-dienstvereinbarungen-kosten-und-statistiken-zur-ausgestaltung-von-home-office-mobilem-arbeiten-und-auslandstaetigkeiten-6/1131044/anhang/dvflexiblearbeit-ersteanpassung_geschwaerzt.pdf
+    abrufdatum: '2026-12-13'
+    bemerkung: PDF-S. 3, Abschnitt I Nr. 1. Die Fassung gilt grundsätzlich für Beschäftigte des damaligen BMBF. Anlage 1 regelt Ausnahmen für Beschäftigtengruppen. Der Organisationserlass belegt die Umbenennung in BMFTR. Eine Weitergeltung nach der Ressortneuordnung ist gesondert zu prüfen.
 ---
 
 <!-- Original: Seite 1 von 19 -->
