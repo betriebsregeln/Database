@@ -57,10 +57,11 @@ class Beleglisten(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.check(self.stelle)
 
-    def test_altzuordnung_nur_unveraendert(self):
+    def test_auch_unveraenderte_altzuordnung_braucht_beziehungsart(self):
         self.amt["zugeordnet_zu"] = [ziel("bs2")]
         alt = deepcopy(self.stelle)
-        self.check(self.stelle, alt)
+        with self.assertRaisesRegex(ValueError, "beziehungsart"):
+            self.check(self.stelle, alt)
         self.amt["zugeordnet_zu"][0]["belege"].append(beleg(2))
         with self.assertRaisesRegex(ValueError, "beziehungsart"):
             self.check(self.stelle, alt)

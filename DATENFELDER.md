@@ -22,6 +22,14 @@ Für jede `fundstelle` ist eine öffentlich zugängliche URL erforderlich. Verli
 | dgb.de | - |
 | igmetall.de | - |
 | dbb-hamburg.de | - |
+| aho.de                                    | - |
+| chaos.jetzt                               | - |
+| gesetze-im-internet.de                    | - |
+| evg-online.org                            | - |
+| bundesregierung.de                        | - |
+| neumuenster.de                            | - |
+
+Zusätzlich gelten die in `fragdenstaat.url` gespeicherten Websites aus dem Basiscommit. Ein führendes `www.` ist für beide Listen optional. Subdomains sind eingeschlossen. GitHub ist als Belegquelle ausgeschlossen. Die Quellenprüfung gilt für Einzelbelege, Beleglisten und Dokumentenlinks.
 
 Neue oder geänderte Links in Stellen und Regeln ohne Tracking-Parameter eintragen (z. B. `utm_source`, `gclid` oder `fbclid`). Nötige Parameter wie `?page=1` bleiben erhalten. 
 
@@ -207,7 +215,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ **`zugeordnet_zu`**             | Liste belegter Beziehungen der Stelle in dieser Funktion                                    | Optional. Genau ein Ziel je Eintrag. |
 | │ ↳ `stellen_id`                  | Interne `bs…`-ID der Zielstelle, nicht ihre FragDenStaat-ID                                 | Für alle Beziehungsarten außer `zugehoerigkeit`. |
 | │ ↳ `fragdenstaat.jurisdiction`   | Name der Ziel-Zuständigkeit bei FragDenStaat, z. B. „Schleswig-Holstein“                    | Nur bei `zugehoerigkeit`. Keine Zuordnung zu einzelnen Stellen im Land. |
-| │ ↳ `beziehungsart`               | Art der Beziehung zum Ziel                                                                  | Bei neuen oder geänderten Zuordnungen genau eine [Beziehungsart](#beziehungsarten). |
+| │ ↳ `beziehungsart`               | Art der Beziehung zum Ziel                                                                  | Bei jeder Zuordnung genau eine [Beziehungsart](#beziehungsarten). |
 | │ ↳ `kapitalanteil`               | Kapitalanteil der Stelle am Ziel in Prozent                                                 | Optional. Nur bei `beteiligung`. Zahl von 0 bis 100 ohne Prozentzeichen. |
 | │ ↳ `stimmrechtsanteil`           | Stimmrechtsanteil der Stelle am Ziel in Prozent                                             | Optional. Nur bei `beteiligung`. Zahl von 0 bis 100 ohne Prozentzeichen. |
 | │ ↳ `belege`                      | **Liste** · Art und Richtung der Beziehung sowie belegte Anteile                            | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
@@ -291,7 +299,7 @@ Die **Stelle** ist der Datensatz, in dem die Beziehung steht. Das **Ziel** ist d
 | `weisungsbefugnis`   | Die Stelle darf dem Ziel im belegten Umfang Weisungen erteilen. |
 | `beteiligung`        | Die Stelle ist unmittelbar am Ziel beteiligt. |
 
-Jede neue oder geänderte Zuordnung enthält genau eine `beziehungsart`. Für `zugehoerigkeit` ist das Ziel `fragdenstaat.jurisdiction`, für die anderen Beziehungen `stellen_id`. Weitere Quellen für dieselbe Beziehung kommen in deren `belege`. Unveränderte Altzuordnungen ohne Typ werden bei der Umstellung nicht automatisch typisiert. Die Beziehungsart wird erst nachgetragen, wenn sie belegt ist.
+Jede Zuordnung enthält genau eine `beziehungsart`. Für `zugehoerigkeit` ist das Ziel `fragdenstaat.jurisdiction`, für die anderen Beziehungen `stellen_id`. Weitere Quellen für dieselbe Beziehung kommen in deren `belege`. Auch bisherige Zuordnungen brauchen eine belegte Beziehungsart.
 
 `kapitalanteil` und `stimmrechtsanteil` sind nur bei `beziehungsart: beteiligung` zulässig und unabhängig voneinander optional. Die Werte sind Prozentzahlen von 0 bis 100 einschließlich, ohne Prozentzeichen; Dezimalwerte wie `12.5` sind zulässig. `0` bedeutet nachweislich kein entsprechender Anteil. Fehlt der Wert, ist er nicht belegt. Aus einem Anteil wird der andere nicht abgeleitet. In `bemerkung` des jeweiligen Belegs angeben, welche Quote er bestätigt und für welchen Stichtag, sofern bekannt.
 
