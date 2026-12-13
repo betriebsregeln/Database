@@ -550,6 +550,19 @@
       ],
       "abrufdatum": "2026-12-13",
       "bemerkung": "PDF-Seite 2 belegt den vollständigen Titel und § 94 HmbPersVG a. F. Die Unterschriftsseite nennt den 01.08.1991; der spätere Stand des IT-Handbuchs ist kein Abschlussdatum. § 2 erfasst nach Aufgaben abgegrenzte Beschäftigte der Kataster- und Vermessungsverwaltung. Keine pauschale Zuordnung zu Hamburger Stellen und keine Aussage zur heutigen Geltung."
+    },
+    {
+      "id": "alt-r440",
+      "art": "regel",
+      "dokument_id": "r440",
+      "titel": "Rahmenvereinbarung zur Inklusion der Menschen mit Behinderungen im Bundesministerium der Justiz und in den Behörden seines Geschäftsbereichs (Rahmeninklusionsvereinbarung – RIV)",
+      "regeltyp": "inklusionsvereinbarung",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/274473-bersicht/?page=1",
+        "https://github.com/betriebsregeln/Database-Archive/blob/main/regeln.alt/Vereinbarungen/r440/dokument.md"
+      ],
+      "abrufdatum": "2026-12-13",
+      "bemerkung": "Die vom BMJV am 13.02.2026 übersandte Namensliste führt die Rahmenvereinbarung zur Inklusion für das Ministerium und seinen Geschäftsbereich auf. Die dort genannte Vereinbarung entspricht dem Titel im amtlichen Original vom 23.05.2022. Nr. 13.4 nennt eine unbestimmte Laufzeit; Nr. 13.5 knüpft das Inkrafttreten an den Tag nach Veröffentlichung. Die Namensliste ist kein Volltextbeleg. Kein konkretes Inkrafttretensdatum, keine heutige Geltung und keine pauschale Zuordnung einzelner nachgeordneter Stellen erfasst."
     }
   ]
 }
