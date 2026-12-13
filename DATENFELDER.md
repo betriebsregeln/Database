@@ -1,4 +1,4 @@
-# Datenfelder
+<img width="1208" height="752" alt="image" src="https://github.com/user-attachments/assets/0319541e-414b-4e5c-81d7-c580d84be358" /># Datenfelder
 
 [Regeln](#regeln) · [Stellen](#stellen)
 [Importanleitung](IMPORT.md) · [Prüfanleitung](PRUEFEN.md)
@@ -16,18 +16,16 @@ Neue oder geänderte Links in Stellen und Regeln ohne Tracking-Parameter eintrag
 
 ## Regeln
 
-`dokument_id`, `titel` und `regeltyp` sind Pflicht. `art` wird für die JSON-Datei aus dem Regeltyp abgeleitet und nicht ins Markdown eingetragen. Die zusätzlichen Anforderungen an `gilt_fuer` stehen unter [Geplante Geltungsregeln](#geplante-geltungsregeln).
-
 Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML.
 
 | Datenfeld                              | Was kommt rein?                                                               | Bedingungen |
 | -------------------------------------- | ----------------------------------------------------------------------------- | --- |
 | **`titel`**                            | Wortlaut des Titels                                                           | Pflicht. |
-| ↳ `titel.belege`                       | **Liste** · Titel im Original oder in der Namensliste                         | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
-| │ ↳ `fundstelle`                       | Link zum Original oder zur Namensliste                                        | Öffentlich zugängliche URL. |
-| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
+| ↳ `titel.belege`                       | **Liste** · Titel im Original oder in der Namensliste                         | Mindestens ein Beleg. |
+| │ ↳ `fundstelle`                       | Link zum Original oder zur Namensliste                                        | Nur URL aus [zulässige Quellen](zulässige-Quellen) |
+| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               |  |
 | │ ↳ `bemerkung`                        | Wo der Titel steht, z. B. „Seite 1, Überschrift“                              |  |
-| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   |  |
+| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten) |
 | **`regeltyp`**                         | Dokumenttyp, z. B. `rahmendienstvereinbarung`.                                | Pflicht. Nur [zulässige Regeltypen](#zulässige-regeltypen). |
 | ↳ `regeltyp.belege`                    | **Liste** · Einordnung der konkreten Fassung                                  | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zum Dokument oder zur amtlichen Einordnung                               | Öffentlich zugängliche URL. |
