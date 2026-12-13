@@ -58,8 +58,9 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | In welcher Sprache der Haupttext verfasst ist                                 |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`bereitgestellt_von`**               | **Liste** `bs…`-ID der bereitstellenden Stelle. Das sagt nicht, für wen die Regel gilt. |  Nur `bs...`-IDs|
-| ↳ `bereitgestellt_von.belege`          | **Liste** · Bereitstellung durch die genannte Stelle                          | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
+| **`bereitgestellt_von`** | **Liste:** Ein Eintrag pro bereitstellender Stelle. Die Bereitstellung sagt nicht, für wen die Regel gilt. | Geltung separat unter `gilt_fuer` erfassen. |
+| ↳ `stellen_id` | Interne `bs…`-ID der bereitstellenden Stelle. | Genau eine ID pro Eintrag. |
+| ↳ `belege` | **Liste:** Belege für die Bereitstellung durch diese Stelle. | Mindestens ein Beleg je Eintrag. |
 | │ ↳ `fundstelle`                       | Link zur Veröffentlichung oder zur Nachricht mit dem Dokument                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Wer das Dokument auf welchem Weg bereitgestellt hat                           |  |
@@ -101,13 +102,13 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Woraus sich das tatsächliche Ende dieser Fassung ergibt                       |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`Geltung`**                          | Gilt oder gilt nicht oder vielleicht.                                         | Ohne Beleg weglassen. Anzeige „Nicht geprüft“. |
+| **`heutige_geltung`** | Belegter Status dieser Fassung: „gilt noch“ oder „gilt nicht mehr“. | Ohne Beleg weglassen. Anzeige: „Nicht geprüft“. |
 | ↳ `heutige_geltung.belege`             | **Liste** · Aktueller Status dieser Fassung                                   | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zur Statusbestätigung, Aufhebung oder Nachfolgeregelung                  | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Welche Fassung die Quelle zu welchem Stand bestätigt                          |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| ↳ `Bestätigungsdatum                   | Status zuletzt von offzizieller stelle bestängit am | pflicht, wenn status = gilt |
+| ↳ `heutige_geltung.bestaetigt_am` | Datum, an dem die zuständige Stelle den Status zuletzt bestätigt hat (`JJJJ-MM-TT`). | Pflicht, wenn der Status „gilt noch“ ist. |
 | **Dokumente**                          | **Liste** Aller Dokumente der Regel, Dokumentenid `r...-d---`                 | Doku |
 | ↳ Bezeichnung                          | Bezeichnung laut Dokument                                                     |
 | ↳ Dokumentenart                        | z.B. Volltext, Anlagen                                                        |
