@@ -20,7 +20,7 @@ Die historischen, noch nicht umgestellten Regeldateien liegen im [separaten Arch
 
 ## Daten nachprüfen
 
-Die [Prüfanleitung](PRUEFEN.md) erklärt den Ablauf. In [DATENFELDER.md](DATENFELDER.md#felder-im-detail-wert-und-format) steht pro Feld, was hineingehört. Ein grüner GitHub-Check bestätigt die Struktur, nicht den Inhalt eines Belegs.
+Die [Prüfanleitung](PRUEFEN.md) erklärt den Ablauf. In [DATENFELDER.md](DATENFELDER.md) steht pro Feld, was hineingehört. Ein grüner GitHub-Check bestätigt die Struktur, nicht den Inhalt eines Belegs.
 
 ## Mitmachen
 

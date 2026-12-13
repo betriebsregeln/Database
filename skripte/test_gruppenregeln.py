@@ -1,6 +1,5 @@
 import json
 from pathlib import Path
-import shutil
 import subprocess
 import tempfile
 import unittest
@@ -14,17 +13,27 @@ class GruppenregelnTest(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name)
-        repo = Path(__file__).resolve().parents[1]
-        (self.root / "DATENFELDER.md").write_text(klassischer_stand((repo / "DATENFELDER.md").read_text()))
+        schema = Path(__file__).with_name("testdaten_gruppen.md")
+        (self.root / "DATENFELDER.md").write_text(klassischer_stand(schema.read_text()))
         (self.root / "Gruppen").mkdir()
-        shutil.copy(repo / "Gruppen/g8.md", self.root / "Gruppen")
+        (self.root / "Gruppen/g8.md").write_text("---\ngruppen_id: g8\nname: Testverein\n---\n")
         self.git("init", "-q")
         self.git("config", "user.email", "test@example.org")
         self.git("config", "user.name", "Test")
         self.git("add", ".")
         self.git("commit", "-qm", "Freigegebene Felder und Gruppen")
         self.base = self.git("rev-parse", "HEAD").strip()
-        shutil.copytree(repo / "Gruppenregeln", self.root / "Gruppenregeln")
+        for rid, typ in (("gr1", "vereinssatzung"), ("gr2", "verhaltenskodex")):
+            folder = self.root / "Gruppenregeln" / rid
+            folder.mkdir(parents=True)
+            meta = {"dokument_id": rid, "titel": "Test", "regeltyp": typ, "gruppen_id": "g8",
+                    "original": "https://example.org/test", "original_status": "nur_verlinkt"}
+            meta["feldbelege"] = [{"felder": list(meta)[1:], "fundstelle": meta["original"],
+                                    "abrufdatum": "2025-01-01"}]
+            yaml = app.yaml.safe_dump(meta, sort_keys=False)
+            (folder / "dokument.md").write_text(f"---\n{yaml}---\n\n# Test\n")
+            data = {"schema_version": 1, "metadaten": meta, "text_markdown": "# Test\n", "bilder": []}
+            (folder / "dokument.json").write_text(json.dumps(data))
         self.git("add", ".")
 
     def git(self, *args):
