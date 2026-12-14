@@ -81,6 +81,292 @@
           }
         ]
       }
+    },
+    {
+      "id": "fds195-bmf-namensliste-bs61",
+      "art": "namensliste",
+      "bemerkung": "Der Bescheid vom 27.02.2026 beantwortet die Anfrage nach allen geltenden Titeln und nennt auf Seite 2 neun im BMF geltende Dienstvereinbarungen. Die Liste betrifft das BMF, nicht pauschal die Bundesfinanzverwaltung.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "stellen_id": "bs61",
+      "titel": "BMF: Vollständige Namensliste der Dienstvereinbarungen",
+      "aenderungen": {
+        "hat_regeltypen": [
+          {
+            "regeltyp": "dienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Der Bescheid vom 27.02.2026 beantwortet die Anfrage nach allen geltenden Titeln und nennt auf Seite 2 neun im BMF geltende Dienstvereinbarungen. Die Liste betrifft das BMF, nicht pauschal die Bundesfinanzverwaltung."
+              }
+            ],
+            "namensliste": {
+              "status": "vollstaendig",
+              "eingegangen_am": "2026-02-27",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+                  "abrufdatum": "2026-12-14",
+                  "bemerkung": "Der Bescheid vom 27.02.2026 beantwortet die Anfrage nach allen geltenden Titeln und nennt auf Seite 2 neun im BMF geltende Dienstvereinbarungen. Die Liste betrifft das BMF, nicht pauschal die Bundesfinanzverwaltung."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-bmf-einzelrahmen-nicht-bs61",
+      "art": "stelle",
+      "bemerkung": "Einzelrahmendienstvereinbarungen wurden ausdrücklich mit erfragt. Das BMF hat der Anfrage vollständig stattgegeben und nennt keinen Titel dieses Typs. Nichtgeltung nach der Arbeitsregel in Issue #195 abgeleitet; kein ausdrücklicher Negativsatz des BMF.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "stellen_id": "bs61",
+      "titel": "BMF: Keine Einzelrahmendienstvereinbarungen laut Auswertung",
+      "aenderungen": {
+        "hat_regeltypen_nicht": [
+          {
+            "regeltyp": "einzelrahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Einzelrahmendienstvereinbarungen wurden ausdrücklich mit erfragt. Das BMF hat der Anfrage vollständig stattgegeben und nennt keinen Titel dieses Typs. Nichtgeltung nach der Arbeitsregel in Issue #195 abgeleitet; kein ausdrücklicher Negativsatz des BMF."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-bmf-geltung-r197",
+      "art": "regel",
+      "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "dokument_id": "r197",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung zur Einführung und Nutzung der E-Akte Bund im BMF",
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-02-27",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-bmf-geltung-r198",
+      "art": "regel",
+      "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "dokument_id": "r198",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung über den Betrieb des einheitlichen Personalverwaltungssystems in der Bundesfinanzverwaltung (DV PVSplus)",
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-02-27",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-bmf-geltung-r199",
+      "art": "regel",
+      "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "dokument_id": "r199",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung über die gleitende Arbeitszeit (DV-Gleitzeit)",
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-02-27",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-bmf-geltung-r200",
+      "art": "regel",
+      "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "dokument_id": "r200",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung zur mobilen Arbeit im BMF",
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-02-27",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-bmf-geltung-r201",
+      "art": "regel",
+      "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "dokument_id": "r201",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung über die Führungs- und Steuerungsunterstützung im BMF",
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-02-27",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-bmf-geltung-r202",
+      "art": "regel",
+      "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "dokument_id": "r202",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung für das Ideenmanagement in der Bundesfinanzverwaltung",
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-02-27",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-bmf-geltung-r8",
+      "art": "regel",
+      "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "dokument_id": "r8",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung über die Nutzung von Internet- und E-Mail-Diensten am Arbeitsplatz",
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-02-27",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-bmf-geltung-r203",
+      "art": "regel",
+      "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "dokument_id": "r203",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung über den Betrieb und die Nutzung der Telekommunikationsanlage im BMF",
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-02-27",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-bmf-geltung-r204",
+      "art": "regel",
+      "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
+      ],
+      "abrufdatum": "2026-12-14",
+      "dokument_id": "r204",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung über die Einführung und Umsetzung der leistungsorientierten Bezahlung gemäß „Tarifvertrag über das Leistungsentgelt für die Beschäftigten des Bundes (LeistungsTV-Bund)“",
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-02-27",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen."
+          }
+        ]
+      }
     }
   ]
 }
