@@ -84,15 +84,15 @@
     },
     {
       "id": "fds195-bmf-namensliste-bs61",
-      "art": "namensliste",
-      "bemerkung": "Der Bescheid vom 27.02.2026 beantwortet die Anfrage nach allen geltenden Titeln und nennt auf Seite 2 neun im BMF geltende Dienstvereinbarungen. Die Liste betrifft das BMF, nicht pauschal die Bundesfinanzverwaltung.",
+      "art": "stelle",
+      "bemerkung": "Der Bescheid vom 27.02.2026 beantwortet die Anfrage nach allen geltenden Titeln und nennt auf Seite 2 neun im BMF geltende Dienstvereinbarungen. Die Liste betrifft das BMF, nicht pauschal die Bundesfinanzverwaltung. Der Anfrage wurde vollständig stattgegeben. Der Bescheid nennt keine Rahmen- oder Einzelrahmendienstvereinbarungen. Beide Negativzuordnungen sind aus der geprüften vollständigen Antwort abgeleitet, nicht ausdrücklich als Nichtgeltung formuliert.",
       "fundstellen": [
         "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
         "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
       ],
       "abrufdatum": "2026-12-14",
       "stellen_id": "bs61",
-      "titel": "BMF: Vollständige Namensliste der Dienstvereinbarungen",
+      "titel": "BMF: Namensliste und Nichtgeltung nach Regeltyp",
       "aenderungen": {
         "hat_regeltypen": [
           {
@@ -123,29 +123,25 @@
               ]
             }
           }
-        ]
-      }
-    },
-    {
-      "id": "fds195-bmf-einzelrahmen-nicht-bs61",
-      "art": "stelle",
-      "bemerkung": "Einzelrahmendienstvereinbarungen wurden ausdrücklich mit erfragt. Das BMF hat der Anfrage vollständig stattgegeben und nennt keinen Titel dieses Typs. Nichtgeltung nach der Arbeitsregel in Issue #195 abgeleitet; kein ausdrücklicher Negativsatz des BMF.",
-      "fundstellen": [
-        "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
-        "https://fragdenstaat.de/anfrage/namen-dienstvereinbarungen-bundesministerium-der-finanzen/#nachricht-1094665"
-      ],
-      "abrufdatum": "2026-12-14",
-      "stellen_id": "bs61",
-      "titel": "BMF: Keine Einzelrahmendienstvereinbarungen laut Auswertung",
-      "aenderungen": {
+        ],
         "hat_regeltypen_nicht": [
+          {
+            "regeltyp": "rahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Rahmendienstvereinbarungen wurden ausdrücklich erfragt. Das BMF hat der Anfrage vom 02.02.2026 vollständig stattgegeben und in seinem Bescheid vom 27.02.2026 keinen Titel dieses Typs genannt. Nichtgeltung für das BMF aus dem vollständigen Bescheid abgeleitet; kein ausdrücklicher Negativsatz."
+              }
+            ]
+          },
           {
             "regeltyp": "einzelrahmendienstvereinbarung",
             "belege": [
               {
                 "fundstelle": "https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2",
                 "abrufdatum": "2026-12-14",
-                "bemerkung": "Einzelrahmendienstvereinbarungen wurden ausdrücklich mit erfragt. Das BMF hat der Anfrage vollständig stattgegeben und nennt keinen Titel dieses Typs. Nichtgeltung nach der Arbeitsregel in Issue #195 abgeleitet; kein ausdrücklicher Negativsatz des BMF."
+                "bemerkung": "Einzelrahmendienstvereinbarungen wurden ausdrücklich erfragt. Das BMF hat der Anfrage vom 02.02.2026 vollständig stattgegeben und in seinem Bescheid vom 27.02.2026 keinen Titel dieses Typs genannt. Nichtgeltung für das BMF aus dem vollständigen Bescheid abgeleitet; kein ausdrücklicher Negativsatz."
               }
             ]
           }
