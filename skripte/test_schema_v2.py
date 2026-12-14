@@ -365,6 +365,24 @@ class StellenartUndZustaendigkeit(unittest.TestCase):
                          stelle_ok=lambda x: x in {"bs1", "bs2"}, regel_ok=lambda _: False,
                          read_stelle=lambda x: self.place if x == "bs2" else self.holder if x == "bs1" else {})
 
+    def test_behoerdentyp_als_auswahl(self):
+        feld = "fragdenstaat.classification.id"
+        self.place["fragdenstaat"].update(id=50361, classification={"id": 330, "name": "Agentur für Arbeit"})
+        self.row["auswahl"] = {feld: 330}
+        links = self.holder["hat_regeltypen"][0]["gilt_auch_fuer"]
+        links.append({"auswahl": {feld: 331}, **BELEG})
+        def check():
+            pruefen_v2(self.holder, {}, "stelle", self.schema, self.mapping, **self.opts)
+        check()
+        for value in [330, "330", 0, True]:
+            links[1]["auswahl"][feld] = value
+            with self.assertRaises(ValueError):
+                check()
+        links.pop()
+        del self.place["fragdenstaat"]["classification"]["name"]
+        with self.assertRaisesRegex(ValueError, "classification"):
+            check()
+
     def test_stellentypen_doku_stimmt_mit_schema_ueberein(self):
         doc = (Path(__file__).resolve().parents[1] / "DATENFELDER.md").read_text(encoding="utf-8")
         stellentypen_doku_pruefen(doc, self.schema)

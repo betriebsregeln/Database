@@ -63,3 +63,24 @@ class ProjectionTest(unittest.TestCase):
             x=rule(m,folder,Path(work),'1'*40,safe,{})
             self.assertIn('g%C3%BCltiger%20Name.pdf',x['original_repo'])
             self.assertEqual(x['geltungsbeleg'],URL)
+
+    def test_type_selection_and_exceptions(self):
+        import sys
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'skripte'))
+        from schema_v2 import trifft_geltungsauswahl_zu
+        from public_v2 import resolve_types
+        proof = {'belege': [{'fundstelle': URL, 'abrufdatum': '2025-01-01', 'bemerkung': 'Quelle'}]}
+        typ = {'regeltyp': 'fachliche_weisung', **proof}
+        ref = {'auswahl': {'fragdenstaat.classification.id': 330}, **proof}
+        target = {'fragdenstaat': {'classification': {'id': 330, 'name': 'Agentur für Arbeit'}}}
+        places = {'bs1': {'hat_regeltypen': [{**typ, 'gilt_auch_fuer': [ref]}]},
+                  'bs2': target, 'bs3': {**target, 'hat_regeltypen_nicht': [typ]}, 'bs4': target, 'bs5': {}}
+        names, linked = {}, {}
+        for key, meta in places.items():
+            names[key], linked[key] = place(meta, safe)
+        resolve_types(places, linked, safe, trifft_geltungsauswahl_zu)
+        rule = {**typ, 'gilt_fuer': [{'stellen_id': 'bs1', **proof}],
+                'gilt_nicht_fuer': [{'stellen_id': 'bs4', **proof}]}
+        self.assertEqual(v2_scope(rule, names, linked, safe), {'bs1', 'bs2'})
+        rule['regeltyp'] = 'dienstvereinbarung'
+        self.assertEqual(v2_scope(rule, names, linked, safe), {'bs1'})

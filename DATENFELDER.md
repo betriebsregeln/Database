@@ -196,6 +196,9 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `address`                       | Anschrift als Text                                                                          |  |
 | ↳ `url`                           | Website der Stelle selbst                                                                   |  |
 | ↳ `email`                         | Öffentliches Funktionspostfach, falls hinterlegt                                            |  |
+| ↳ **`classification`** | Behördentyp laut FragDenStaat | Optional bei Stellen mit FragDenStaat-ID. Beide Unterfelder sind gemeinsam erforderlich. |
+| │ ↳ `id` | ID des Behördentyps | Positive ganze Zahl aus dem Behördenprofil. |
+| │ ↳ `name` | Anzeigename des Behördentyps | Zum Beispiel „Agentur für Arbeit“. |
 | ↳ **`jurisdiction`**              | Zuständigkeit laut FragDenStaat                                                             | Als Text oder als Objekt mit den folgenden Feldern. |
 | │ ↳ `id`                          | Numerische ID der Zuständigkeit, nicht die ID der Behörde.                                  |  |
 | │ ↳ `name`                        | Name der Zuständigkeit, z. B. „Bund“.                                                       |  |
@@ -254,7 +257,8 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │ ↳ `stellen_id`                  | Interne `bs…`-ID der weiteren Stelle                                                        | Genau eine ID, falls keine `auswahl` gesetzt ist. |
 | │ ↳ **`auswahl`**                 | Kriterien für die Auswahl weiterer Stellen                                                  | Ohne `stellen_id` mindestens ein Kriterium. Alle müssen zutreffen (UND). |
 | │ │ ↳ `ist_eine`                  | Belegte Stellenart aus `ist_eine[].bezeichnung`                                             | Für neue Auswahlen gilt [Zulässige Stellentypen](#zulässige-stellentypen). |
-| │ │ ↳ `fragdenstaat.jurisdiction` | Exakter Name der FragDenStaat-Zuständigkeit                                                 | Keine anderen FragDenStaat- oder Wikidata-Felder. |
+| │ │ ↳ `fragdenstaat.jurisdiction` | Exakter Name der FragDenStaat-Zuständigkeit                                                 | Mit weiteren Kriterien kombinierbar. |
+| │ │ ↳ `fragdenstaat.classification.id` | Alle Stellen mit genau dieser Behördentyp-ID | `auswahl: {fragdenstaat.classification.id: 330}` erfasst beim Abgleich alle Agenturen für Arbeit mit diesem Typ unabhängig von Bund, Land und übergeordneter Stelle. Weitere Kriterien müssen ebenfalls zutreffen. Ein Beleg für die Weitergeltung ist nötig. Der Vollständigkeitsstatus der Namensliste bleibt bei der Quelle. |
 | │ │ ↳ `hat_regeltypen.regeltyp`   | Einer der direkt belegten Regeltypen. [Zulässige Regeltypen](#zulässige-regeltypen).        |  |
 | │ ↳ `belege`                      | **Liste** · Weitergeltung für die Zielstelle oder die gesamte Auswahl                       | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ │ ↳ `fundstelle`                | Link zur Regelung oder Antwort über den erweiterten Geltungsbereich                         | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |

@@ -290,6 +290,13 @@
           "address": "text",
           "url": "url",
           "email": "email",
+          "classification": {
+            "typ": "objekt",
+            "felder": {
+              "id": "positive_int",
+              "name": "text"
+            }
+          },
           "jurisdiction": {
             "typ": "beliebig_definiert",
             "varianten": [
@@ -394,6 +401,7 @@
                     "typ": "objekt",
                     "felder": {
                       "ist_eine": "text",
+                      "fragdenstaat.classification.id": "positive_int",
                       "fragdenstaat.jurisdiction": "text",
                       "tarifbereiche.tarifbereich": "text",
                       "hat_regeltypen.regeltyp": "regeltyp"
