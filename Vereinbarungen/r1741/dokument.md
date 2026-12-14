@@ -18,10 +18,6 @@ inkrafttreten: '2017-05-17'
 inkrafttreten.fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/4a1b39f7-ee36-447a-b5c0-6a9cf3fd82f3/Akte_102.70-10.0051.pdf#page=3
 inkrafttreten.abrufdatum: '2026-12-11'
 inkrafttreten.bemerkung: § 3 bestimmt die sofortige Wirkung; Datumszeile Hamburg, 17.05.2017.
-bereitgestellt_von: bs2161
-bereitgestellt_von.fundstelle: https://suche.transparenz.hamburg.de/dataset/vereinbarung-nach-93-hmbpersvg-ueber-die-zulassung-zum-weiterbildungs-master-studiengang-p-2017
-bereitgestellt_von.abrufdatum: '2026-12-11'
-bereitgestellt_von.bemerkung: Das amtliche Transparenzportal nennt das Personalamt als veröffentlichende Dienststelle.
 anlagen:
 - bezeichnung: 'Anlage 1 (Vereinbarung Auswahl): Potenzialbeurteilung'
   fundstelle: https://daten.transparenz.hamburg.de/Dataport.HmbTG.ZS.Webservice.GetRessource100/GetRessource100.svc/4a1b39f7-ee36-447a-b5c0-6a9cf3fd82f3/Akte_102.70-10.0051.pdf#page=4

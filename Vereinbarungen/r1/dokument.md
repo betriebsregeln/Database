@@ -14,9 +14,6 @@ gilt_fuer:
   abrufdatum: '2026-12-08'
   bemerkung: § 1 Abs. 1 § 1 Abs. 1 erfasst ausdrücklich die Beschäftigten des BMJV. Alle Beschäftigten des BMJ; für Auszubildende
     gelten die in § 1 Abs. 1 genannten Voraussetzungen.
-bereitgestellt_von: bs62
-bereitgestellt_von.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-bundesministerium-der-justiz-und-fuer-verbraucherschutz/#nachricht-1095476
-bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
 sprache: de
 sprache.fundstelle: https://fragdenstaat.de/dokumente/274999-dv-ortflex-arbeiten3_geschwaerzt/?page=1
 sprache.abrufdatum: '2026-12-08'

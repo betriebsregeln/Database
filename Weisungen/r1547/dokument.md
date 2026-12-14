@@ -8,9 +8,6 @@ regeltyp: fachliche_weisung
 regeltyp.fundstelle: https://www.arbeitsagentur.de/datei/fw-rv-private_ba035250.pdf#page=1
 regeltyp.abrufdatum: '2026-12-12'
 regeltyp.bemerkung: Das Deckblatt der verlinkten Fassung bezeichnet das Dokument als Fachliche Weisungen.
-bereitgestellt_von: bs158
-bereitgestellt_von.fundstelle: https://www.arbeitsagentur.de/datei/fw-rv-private_ba035250.pdf
-bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
 volltext.transkriptionsstatus: nicht_transkribiert
 volltext.fundstelle: https://www.arbeitsagentur.de/datei/fw-rv-private_ba035250.pdf
 volltext.abrufdatum: '2026-12-08'

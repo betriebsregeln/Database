@@ -8,9 +8,6 @@ regeltyp: fachliche_weisung
 regeltyp.fundstelle: https://www.arbeitsagentur.de/datei/fw-intrecht-alv-grossbritannien-und-briten_ba032445.pdf
 regeltyp.abrufdatum: '2026-12-11'
 regeltyp.bemerkung: Die erste Seite des verlinkten Original-PDF bezeichnet das Dokument als Fachliche Weisung.
-bereitgestellt_von: bs158
-bereitgestellt_von.fundstelle: https://www.arbeitsagentur.de/datei/fw-intrecht-alv-grossbritannien-und-briten_ba032445.pdf
-bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
 volltext.transkriptionsstatus: nicht_transkribiert
 volltext.fundstelle: https://www.arbeitsagentur.de/datei/fw-intrecht-alv-grossbritannien-und-briten_ba032445.pdf
 volltext.abrufdatum: '2026-12-11'

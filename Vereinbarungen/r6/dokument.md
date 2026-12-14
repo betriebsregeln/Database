@@ -13,9 +13,6 @@ gilt_fuer:
   - fundstelle: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/
     abrufdatum: '2026-12-13'
     bemerkung: '§ 1 und Fußnote 1: Beschäftigte des BMAS bis einschließlich Abteilungsleitung, auch aus anderen Behörden ins Haus abgeordnete Beschäftigte. Ausgenommen sind Praktikantinnen und Praktikanten sowie Rechtsreferendarinnen und Rechtsreferendare. Für die Fortbildung der Auszubildenden verweist § 1 auf die Dienstvereinbarung zur Fortentwicklung der Berufsausbildung.'
-bereitgestellt_von: bs65
-bereitgestellt_von.fundstelle: https://fragdenstaat.de/anfrage/interne-weisungen-dokumente-zum-umgang-mit-rassismus-110/
-bereitgestellt_von.bemerkung: Bereitstellende Stelle laut dokumentierter Freigabe.
 sprache: de
 sprache.fundstelle: https://fragdenstaat.de/dokumente/142668-dv-fortbildung/?page=1
 sprache.abrufdatum: '2026-12-08'
