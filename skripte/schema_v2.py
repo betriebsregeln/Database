@@ -84,6 +84,46 @@ def schema_laden(raw):
             raise ValueError(f"{SCHEMA_V2}: Ungültige Quellendomains.")
         doc["quellendomains"] = [domainname(d) for d in domains]
 
+    pflege = doc.get("pflicht_bei_bearbeitung")
+    if pflege is not None:
+        erwartet = {"regel", "stelle", "gilt_fuer_ausnahmen", "zentrale_zuordnungen", "tarifbereiche"}
+        if not isinstance(pflege, dict) or set(pflege) != erwartet:
+            raise ValueError(f"{SCHEMA_V2}: Ungültige Pflichtregeln für Bearbeitungen.")
+
+        def namensliste(werte):
+            return (isinstance(werte, list) and
+                    all(isinstance(wert, str) and wert and wert == wert.strip() for wert in werte)
+                    and len({auswahlwert(wert) for wert in werte}) == len(werte))
+
+        for art in ("regel", "stelle"):
+            felder = pflege[art]
+            if not namensliste(felder) or any(k not in doc[art]["felder"] for k in felder):
+                raise ValueError(f"{SCHEMA_V2}: Unbekanntes Pflichtfeld für {art}.")
+        typen = doc.get("regeltypen", {})
+        ausnahmen = pflege["gilt_fuer_ausnahmen"]
+        if (not namensliste(ausnahmen) or any(t not in typen for t in ausnahmen)
+                or not namensliste(pflege["tarifbereiche"])):
+            raise ValueError(f"{SCHEMA_V2}: Ungültige Tarifbereiche oder Geltungsausnahmen.")
+        zentral = pflege["zentrale_zuordnungen"]
+        if not isinstance(zentral, dict):
+            raise ValueError(f"{SCHEMA_V2}: Zentrale Zuordnungen müssen nach Regeltyp gegliedert sein.")
+        for typ, regeln in zentral.items():
+            if typ not in typen or not isinstance(regeln, dict):
+                raise ValueError(f"{SCHEMA_V2}: Ungültiger Regeltyp für zentrale Zuordnungen.")
+            for rid, eintraege in regeln.items():
+                if not re.fullmatch(IDs["regelid"], rid) or not isinstance(eintraege, list) or not eintraege:
+                    raise ValueError(f"{SCHEMA_V2}: {typ}/{rid} braucht belegte zentrale Stellen.")
+                form_pruefen(eintraege, doc["regel"]["felder"]["gilt_fuer"] | {
+                    "eintrag": {"typ": "objekt", "felder": {
+                        "stellen_id": "stellenid", "belege": doc["belegliste"]
+                    }}
+                }, f"{typ}/{rid}", typen, lambda url: quelle_erlaubt(url, doc["quellendomains"]))
+                if len({r.get("stellen_id") for r in eintraege}) != len(eintraege) or any(
+                        not r.get("stellen_id") or not r.get("belege") or any(
+                            not all(b.get(k) for k in ("fundstelle", "abrufdatum", "bemerkung"))
+                            for b in r["belege"]) for r in eintraege):
+                    raise ValueError(f"{SCHEMA_V2}: {typ}/{rid} braucht eindeutige Stellen und vollständige Belege.")
+
     def aufloesen(spec):
         if spec == "belegliste":
             if "belegliste" not in doc:
@@ -290,12 +330,14 @@ def trifft_geltungsauswahl_zu(auswahl, stelle, url_ok):
     return True
 
 
-def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, read_stelle=None):
+def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok,
+               read_stelle=None, read_regel=None, bei_bearbeitung=False):
     spec = schema[art]
     form_pruefen(meta, {"typ":"objekt", "felder":spec["felder"]}, art, mapping, url_ok)
     for k in spec["pflicht"]:
         if k not in meta:
             raise ValueError(f"{art}.{k}: Pflichtfeld fehlt.")
+    pflege = schema.get("pflicht_bei_bearbeitung", {}) if bei_bearbeitung else {}
     # Altbelege ohne Datum nur übernehmen, wenn diese URL bereits im
     # Basisdatensatz nachgewiesen war. Bei unveränderten V2-Belegen gilt dies weiter.
     old_urls = set(alte_nachweise(old))
@@ -343,6 +385,12 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
             belegt(proof, k)
         elif proof:
             raise ValueError(f"{k}: Beleg ohne zugehörigen Wert.")
+
+    for k in pflege.get(art, ()):
+        if not meta.get(k):
+            raise ValueError(f"{art}.{k}: Pflichtfeld bei neuen und bearbeiteten Datensätzen.")
+    if pflege and art == "regel" and not isinstance(meta.get("bereitgestellt_von"), list):
+        raise ValueError("bereitgestellt_von: Liste mit eigenen Belegen pro Stelle erwartet.")
 
     def stellenliste(parent, key, path):
         out = set()
@@ -471,6 +519,8 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
             vorschau(row, p)
         for row,p in eintraege(meta,"tarifbereiche","tarifbereich","tarifbereiche"):
             belegt(row,p)
+            if pflege and row["tarifbereich"] not in pflege["tarifbereiche"]:
+                raise ValueError(f"{p}.tarifbereich: nicht in der Liste der zulässigen Tarifbereiche.")
         return
 
     if isinstance(meta.get("bereitgestellt_von"), list):
@@ -478,8 +528,23 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
     elif meta.get("bereitgestellt_von") and not stelle_ok(meta["bereitgestellt_von"]):
         raise ValueError("bereitgestellt_von: Stelle fehlt oder ist nicht eindeutig.")
     direct=stellenliste(meta,"gilt_fuer","gilt_fuer")
+    zentral = set()
+    if pflege:
+        zugeordnet = pflege["zentrale_zuordnungen"].get(meta["regeltyp"], {}).get(meta["dokument_id"])
+        if zugeordnet:
+            zentral = stellenliste({"gilt_fuer": zugeordnet}, "gilt_fuer", "zentrale_zuordnung")
+        if not direct and not zentral and meta["regeltyp"] not in pflege["gilt_fuer_ausnahmen"]:
+            raise ValueError("gilt_fuer: mindestens eine belegte Stelle erforderlich.")
+        if "tarifgebiet" in meta:
+            raise ValueError("tarifgebiet: Altformat. Bei Bearbeitung auf tarifbereiche umstellen.")
+        if meta["regeltyp"] == "tarifvertrag" and not meta.get("tarifbereiche"):
+            raise ValueError("tarifbereiche: mindestens ein zugelassener Tarifbereich ist Pflicht.")
+    for row, path in eintraege(meta, "tarifbereiche", "tarifbereich", "tarifbereiche"):
+        belegt({"belege": row.get("belege", [])}, path)
+        if pflege and row["tarifbereich"] not in pflege["tarifbereiche"]:
+            raise ValueError(f"{path}.tarifbereich: nicht in der Liste der zulässigen Tarifbereiche.")
     excluded=stellenliste(meta,"gilt_nicht_fuer","gilt_nicht_fuer")
-    possible=set()
+    possible=zentral - direct
     if read_stelle and (excluded or len(direct) > 1):
         for sid in direct:
             place=read_stelle(sid)
@@ -503,6 +568,14 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
             belegt(row,p)
             if item_key=="dokument_id" and (row[item_key]==meta["dokument_id"] or not regel_ok(row[item_key])):
                 raise ValueError(f"{p}: Bezug braucht eine andere, vorhandene Regel.")
+            if pflege and key == "ersetzt":
+                if read_regel is None:
+                    raise ValueError(f"{p}: Status der Vorgängerregel konnte nicht geprüft werden.")
+                ziel = read_regel(row[item_key])
+                if not ziel:
+                    raise ValueError(f"{p}: Vorgängerregel konnte nicht gelesen werden.")
+                if ziel.get("heutige_geltung") == "gilt noch":
+                    raise ValueError(f"{p}: {row[item_key]} steht noch auf „gilt noch“.")
     if meta["regeltyp"] == "ergaenzung":
         if not meta.get("ergaenzt"):
             raise ValueError("ergaenzt: Eine Ergänzung braucht mindestens eine Hauptregel.")
@@ -518,13 +591,13 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok, 
     if "heutige_geltung.bestaetigt_am" in spec["felder"]:
         status = meta.get("heutige_geltung")
         tag = meta.get("heutige_geltung.bestaetigt_am")
-        if status not in (None, "gilt noch", "gilt nicht mehr") and status != old.get("heutige_geltung"):
+        if status not in (None, "gilt noch", "gilt nicht mehr") and (pflege or status != old.get("heutige_geltung")):
             raise ValueError("heutige_geltung: Unbekannter Status.")
         if tag and (not status or date.fromisoformat(tag) > date.today()):
             raise ValueError("heutige_geltung.bestaetigt_am: Status fehlt oder Datum liegt in der Zukunft.")
         if status == "gilt noch" and not tag:
             raise ValueError("heutige_geltung.bestaetigt_am: Pflicht bei fortbestehender Geltung.")
-    if meta["regeltyp"] == "tarifvertrag" and not meta.get("tarifgebiet") and (
+    if not pflege and meta["regeltyp"] == "tarifvertrag" and not meta.get("tarifgebiet") and (
             old.get("regeltyp") != "tarifvertrag" or old.get("tarifgebiet")):
         raise ValueError("tarifgebiet: Pflicht für Tarifverträge.")
     for row, path in eintraege(meta, "dokumente", "dokument_id", "dokumente"):

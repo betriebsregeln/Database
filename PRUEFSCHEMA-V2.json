@@ -74,6 +74,23 @@
     "schleswig_holstein_regelung_paragraf_59": "vereinbarung",
     "ergaenzung": "vereinbarung"
   },
+  "pflicht_bei_bearbeitung": {
+    "regel": [
+      "bereitgestellt_von",
+      "heutige_geltung"
+    ],
+    "stelle": [
+      "ist_eine"
+    ],
+    "gilt_fuer_ausnahmen": [
+      "tarifvertrag"
+    ],
+    "zentrale_zuordnungen": {
+      "hamburger_regelung_paragraf_93": {},
+      "schleswig_holstein_regelung_paragraf_59": {}
+    },
+    "tarifbereiche": []
+  },
   "regel": {
     "felder": {
       "dokument_id": "regelid",
@@ -122,6 +139,16 @@
             "fundstelle": "url",
             "abrufdatum": "datum",
             "bemerkung": "text",
+            "belege": "belegliste"
+          }
+        }
+      },
+      "tarifbereiche": {
+        "typ": "liste",
+        "eintrag": {
+          "typ": "objekt",
+          "felder": {
+            "tarifbereich": "text",
             "belege": "belegliste"
           }
         }

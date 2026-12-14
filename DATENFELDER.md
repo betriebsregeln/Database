@@ -47,6 +47,8 @@ Bei Dokumenten auf FragDenStaat führt der Link zur öffentlichen Dokumentvorsch
 
 ## Regeln
 
+Die änderungsbezogenen Pflichten für `bereitgestellt_von`, `gilt_fuer`, `tarifbereiche` und `heutige_geltung` gelten für neue oder bearbeitete Regeldateien. Unveränderte Bestandsregeln müssen nicht nachgepflegt werden. Eine reine Neuerzeugung von `dokument.json` ist keine Bearbeitung. Technisch gilt das Prüfschema des Basiscommits.
+
 Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML.
 
 | Datenfeld                              | Was kommt rein?                                                               | Bedingungen |
@@ -69,14 +71,14 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | In welcher Sprache der Haupttext verfasst ist                                 |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`bereitgestellt_von`** | **Liste:** Ein Eintrag pro bereitstellender Stelle. Die Bereitstellung sagt nicht, für wen die Regel gilt. | Genau eine `stellen_id` pro Eintrag. Geltung separat unter `gilt_fuer` erfassen. |
+| **`bereitgestellt_von`** | **Liste:** Ein Eintrag pro bereitstellender Stelle. Die Bereitstellung sagt nicht, für wen die Regel gilt. | Pflicht: mindestens ein Eintrag mit genau einer `stellen_id`. Geltung separat unter `gilt_fuer` erfassen. |
 | ↳ `belege` | **Liste:** Belege für die Bereitstellung durch diese Stelle. | Mindestens ein Beleg je Eintrag. |
-| │ ↳ `fundstelle`                       | Link zur Veröffentlichung oder zur Nachricht mit dem Dokument                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `fundstelle`                       | Link zur Veröffentlichung oder Nachricht mit dem Dokument, nicht nur zum Titelnachweis                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Wer das Dokument auf welchem Weg bereitgestellt hat                           |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
 | `dokument_id`                          | Eindeutige interne `r…`-ID                                                    | Pflicht. Darf sich nicht doppelt. muss mit r anfangen |
-| **`gilt_fuer`**                        | **Liste** der direkt genannten Stellen, Interne `bs…`-ID der Stelle           | Jede Stelle darf nur einmal eingetragen werden. Eine Stelle darf nicht direkt eingetragen werden, wenn sie bereits über hat_regeltypen[].gilt_auch_fuer einer anderen direkt eingetragenen Stelle für denselben regeltyp im Geltungsbereich enthalten ist. Dabei sind auch Zuordnungen über auswahl zu berücksichtigen.|
+| **`gilt_fuer`** | **Liste:** direkt erfasste Stellen, je Eintrag eine interne `bs…`-ID. | Mindestens ein belegter Eintrag. Ausgenommen sind `tarifvertrag` und die unter [Zuordnung der Gesetze](#zuordnung-der-gesetze) genannten Regeltypen mit zentral belegter Zuordnung. Jede Stelle höchstens einmal. Nicht direkt eintragen, wenn sie für denselben Regeltyp bereits über `hat_regeltypen[].gilt_auch_fuer` einer direkt eingetragenen Stelle erfasst ist. Das gilt auch für Zuordnungen über `auswahl`. |
 | ↳ `belege`                             | **Liste** · Geltung für diese Stelle                                          | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zum Geltungsabschnitt oder zur bestätigenden Antwort                     | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
@@ -88,11 +90,12 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Welche Stelle die Quelle in welchem Umfang ausnimmt                           |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`tarifgebiet`**                      | **Liste:** Ein Eintrag pro räumlichem Tarifgebiet laut Vertrag.               | Pflicht, wenn `regeltyp`=Tarifvertrag Nur [zulässige Tarifgebiete](#zuordnung-tarifgebiete-und-stellen). |
-| ↳ `belege`                             | **Liste** · Räumlicher Geltungsbereich                                        | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
-| │ ↳ `fundstelle`                       | Link zum Tarifvertrag oder zur Gebietsklausel                                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| **`tarifbereiche`** | **Liste:** Ein Eintrag pro belegtem Tarifbereich. | Bei neuen oder bearbeiteten Tarifverträgen mindestens ein Eintrag. `tarifgebiet[].gebiet` bleibt ein Bestandsformat. |
+| ↳ `tarifbereich` | Name des Tarifbereichs | Exakt wie in der Liste der [zulässigen Tarifbereiche](#tarifbereiche). |
+| ↳ `belege` | **Liste:** Belege für die Zuordnung dieses Vertrags zum Tarifbereich. | Mindestens ein Beleg je Eintrag. |
+| │ ↳ `fundstelle` | Link zum Tarifvertrag oder zur Klausel, die den Tarifbereich belegt. | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
-| │ ↳ `bemerkung`                        | Wo das Gebiet und mögliche räumliche Einschränkungen stehen                   |  |
+| │ ↳ `bemerkung`                        | Woraus sich der Tarifbereich und mögliche Einschränkungen ergeben                   |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
 | **`unterzeichnet_am`**                 | Datum der Unterzeichnung (`JJJJ-MM-TT`)                                       |  |
 | ↳ `unterzeichnet_am.belege`            | **Liste** · Datum der Unterzeichnung                                          | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
@@ -112,7 +115,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Woraus sich das tatsächliche Ende dieser Fassung ergibt                       |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`heutige_geltung`** | Belegter Status dieser Fassung: „gilt noch“ oder „gilt nicht mehr“. | Ohne Beleg weglassen. Anzeige: „Nicht geprüft“. |
+| **`heutige_geltung`** | Belegter Status dieser Fassung: `gilt noch` oder `gilt nicht mehr`. | Pflicht. |
 | ↳ `heutige_geltung.belege`             | **Liste** · Aktueller Status dieser Fassung                                   | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zur Statusbestätigung, Aufhebung oder Nachfolgeregelung                  | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
@@ -133,7 +136,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `bemerkung`                        | Wo die Anlage steht oder erwähnt wird und ob sie vorliegt                     |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
 | **`verwandte_themen`**                 | Liste redaktioneller Schlagwörter, z. B. „Homeoffice“ oder „Datenschutz“      | Kein Beleg nötig. |
-| **`ersetzt`**                          | **Optionale Liste:** Ein Eintrag pro `r…`-ID einer abgelösten Regel.          |  |
+| **`ersetzt`** | **Optionale Liste:** Ein Eintrag pro `r…`-ID einer abgelösten Regel. | Die Zielregel darf unter `heutige_geltung` nicht als `gilt noch` geführt werden. Die Ablösung belegen; den Status der Zielregel nicht automatisch ändern. |
 | ↳ `dokument_id`                        | `r…`-ID der vorhandenen Vorgängerregel.                                       |  |
 | ↳ `belege`                             | **Liste** · Ablösung der Vorgängerregel                                       | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zur Ablösungsklausel oder zur bestätigenden Mitteilung                   | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
@@ -141,7 +144,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `bemerkung`                        | Welche frühere Regel die aktuelle Fassung ablöst und wo das steht             |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
 | **`ergaenzt`**                         | Liste der ergänzten Hauptregeln                                               | Bei `regeltyp: ergaenzung` mindestens ein Eintrag, sonst weglassen. |
-| ↳ `dokument_id`                        | `r…`-ID einer vorhandenen anderen Regel                                       | Jede Zielregel nur einmal angeben. |
+| ↳ `dokument_id`                        | `r…`-ID einer vorhandenen anderen Regel                                       | Jede Zielregel nur einmal angeben.   |
 | ↳ `belege`                             | **Liste** · Ergänzung der angegebenen Hauptregel                              | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                       | Link zur Ergänzung oder zur ausdrücklichen Bestätigung                        | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
@@ -159,20 +162,21 @@ Eine Ergänzung liegt einmal als selbstständige Regel unter `Vereinbarungen/`, 
 | `weisung` | `dienstanweisung`, `geschaeftsanweisung`, `fachliche_weisung`, `dienstvorschrift`, `organisationsverfuegung`, `richtlinie`, `erlass`, `leitlinie`, `verwaltungsvorschrift`, `hausanordnung`, `hausordnung`, `schulordnung`, `belehrungsinhalte` |
 
 
-### Zuordnung Tarifgebiete und Stellen
+### Zuordnung der Gesetze
 
-| Name Tarifgebiet | zugeordnete Stellen |
-| --- | --- |
+Eine Ausnahme von `gilt_fuer` setzt für die konkrete Regel-ID eine belegte zentrale Zuordnung im Prüfschema voraus (`pflicht_bei_bearbeitung.zentrale_zuordnungen`). Der Regeltyp allein reicht nicht. Bis diese Zuordnung belegt ist, gilt die normale Pflicht.
 
+| Rechtsgrundlage | `regeltyp` | Zugeordnete Stellen | Belege |
+| --- | --- | --- | --- |
+| § 93 HmbPersVG | `hamburger_regelung_paragraf_93` | Noch offen | Noch offen |
+| § 59 MBG Schleswig-Holstein | `schleswig_holstein_regelung_paragraf_59` | Noch offen | Noch offen |
 
-### Zuordnung Regeltypen 
-> Nur § 93 HmbPersVG & § 59 MBG
+### Tarifbereiche
 
-| Name | zugeordnete Stellen |
-| --- | --- |
-| § 93 HmbPersVG |
-| § 59 MBG | 
+Das Prüfschema führt die erlaubten Namen unter `pflicht_bei_bearbeitung.tarifbereiche`. Die Liste ist noch leer: Neue oder bearbeitete Tarifverträge können erst geprüft und übernommen werden, wenn ihr Tarifbereich belegt eingetragen ist. Unveränderte Tarifverträge bleiben im Bestand.
 
+| Name des Tarifbereichs | Zuständige Gewerkschaft | Zuständiger Arbeitgeber oder Arbeitgeberverband | Belege |
+| --- | --- | --- | --- |
 
 
 
@@ -205,7 +209,7 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | ↳ `parent`                        | API-Link zur übergeordneten Stelle, falls hinterlegt                                        |  |
 | ↳ `wikidata_item`                 | Q-ID des verknüpften Wikidata-Eintrags laut FragDenStaat, falls hinterlegt.                 |  |
 | ↳ `letzter_abgleich`              | Datum unseres letzten erfolgreichen Abgleichs                                               |  |
-| **`ist_eine`**                    | **Optionale Liste:** eine Zeile pro belegter Stellenart.                                    |  |
+| **`ist_eine`** | **Liste:** Ein Eintrag pro belegter Stellenart. | Mindestens ein belegter Eintrag bei neuen oder aktualisierten Stellen. Bei unveränderten Bestandsstellen darf die Angabe fehlen. |
 | ↳ `bezeichnung`                   | Bezeichnung der Stellenart                                                                  | Exakte Schreibweise aus [Zulässige Stellentypen](#zulässige-stellentypen). |
 | ↳ `belege`                        | **Liste** · Stellenart oder Rechtsform                                                      | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                  | Link etwa zum Organisationsplan, zur Satzung oder zum Register                              | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
@@ -270,8 +274,8 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │ ↳ `abrufdatum`                  | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                   | Was ausgeschlossen ist. Fehlende eigene Regeln allein reichen nicht aus.                    |  |
 | │ ↳ `Belegart`                    | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`tarifbereiche`**               | Liste der belegten Zuordnungen zu Tarifbereichen                                            | Optional. Kein zusätzliches Branchen- oder Tarifgebietsfeld bei der Stelle. |
-| ↳ `tarifbereich`                  | Z. B. „Metall- und Elektroindustrie in Bayern“                                              |  |
+| **`tarifbereiche`** | **Optionale Liste:** belegte Zuordnungen zu Tarifbereichen. | Nur Namen aus der Tabelle [Tarifbereiche](#tarifbereiche). |
+| ↳ `tarifbereich` | Name des Tarifbereichs, z. B. „Metall- und Elektroindustrie in Bayern“. | Exakte Schreibweise aus der Tabelle [Tarifbereiche](#tarifbereiche). |
 | ↳ `belege`                        | **Liste** · Zuordnung zum Tarifbereich                                                      | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
 | │ ↳ `fundstelle`                  | Link zur Tarifauskunft oder zum Dokument mit der Zuordnung                                  | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                  | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
