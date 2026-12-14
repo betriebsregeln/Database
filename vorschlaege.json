@@ -725,6 +725,56 @@
           }
         ]
       }
+    },
+    {
+      "id": "fds195-bmf-bafin-aufsicht-bs61",
+      "art": "stelle",
+      "stellen_id": "bs61",
+      "titel": "BMF: Rechts- und Fachaufsicht über die BaFin",
+      "bemerkung": "Zwei getrennte Beziehungen vom BMF (bs61) zur BaFin (bs190), ausdrücklich in § 2 FinDAG belegt. Die Rückansicht bei der BaFin wird daraus abgeleitet. Aus der Aufsicht folgt keine Geltung von BMF-Dienstvereinbarungen bei der BaFin.",
+      "fundstellen": [
+        "https://www.gesetze-im-internet.de/findag/__2.html",
+        "https://www.bundesregierung.de/breg-de/bundesregierung/bundesministerien"
+      ],
+      "abrufdatum": "2026-12-14",
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Staatliche Stelle",
+            "belege": [
+              {
+                "fundstelle": "https://www.bundesregierung.de/breg-de/bundesregierung/bundesministerien",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Die Bundesregierung führt das BMF in der offiziellen Übersicht der Bundesministerien."
+              }
+            ],
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs190",
+                "beziehungsart": "rechtsaufsicht",
+                "belege": [
+                  {
+                    "fundstelle": "https://www.gesetze-im-internet.de/findag/__2.html",
+                    "abrufdatum": "2026-12-14",
+                    "bemerkung": "§ 2 FinDAG ordnet die Rechtsaufsicht über die BaFin dem BMF zu."
+                  }
+                ]
+              },
+              {
+                "stellen_id": "bs190",
+                "beziehungsart": "fachaufsicht",
+                "belege": [
+                  {
+                    "fundstelle": "https://www.gesetze-im-internet.de/findag/__2.html",
+                    "abrufdatum": "2026-12-14",
+                    "bemerkung": "§ 2 FinDAG ordnet die Fachaufsicht über die BaFin dem BMF zu."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
