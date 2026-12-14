@@ -57,6 +57,352 @@
       ],
       "abrufdatum": "2026-12-12",
       "bemerkung": "Der Datensatz liegt im Altarchiv. Stand November 2011 und Familienkasse Direktion laut Deckblatt. Heutige Geltung der Fassung prüfen. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Zuordnung zur Veröffentlichung: bs158. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "fds195-mwl-namensliste-bs4717",
+      "art": "stelle",
+      "stellen_id": "bs4717",
+      "titel": "MWL Sachsen-Anhalt: Namenslisten nach Regeltyp",
+      "abrufdatum": "2026-12-14",
+      "bemerkung": "Die vollständige Antwort nennt fünf Dienstvereinbarungen, zwei Rahmendienstvereinbarungen und keine der ausdrücklich erfragten Einzelrahmendienstvereinbarungen.",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+      ],
+      "aenderungen": {
+        "hat_regeltypen": [
+          {
+            "regeltyp": "dienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Die vollständige Antwort des MWL vom 03.12.2026 nennt fünf Dienstvereinbarungen für das Ministerium."
+              }
+            ],
+            "namensliste": {
+              "status": "vollstaendig",
+              "eingegangen_am": "2026-12-03",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                  "abrufdatum": "2026-12-14",
+                  "bemerkung": "Die vollständige Antwort des MWL vom 03.12.2026 nennt fünf Dienstvereinbarungen für das Ministerium."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+                }
+              ]
+            }
+          },
+          {
+            "regeltyp": "rahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Die vollständige Antwort des MWL vom 03.12.2026 nennt zwei Rahmendienstvereinbarungen für das Ministerium."
+              }
+            ],
+            "namensliste": {
+              "status": "vollstaendig",
+              "eingegangen_am": "2026-12-03",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                  "abrufdatum": "2026-12-14",
+                  "bemerkung": "Die vollständige Antwort des MWL vom 03.12.2026 nennt zwei Rahmendienstvereinbarungen für das Ministerium."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+                }
+              ]
+            }
+          }
+        ],
+        "hat_regeltypen_nicht": [
+          {
+            "regeltyp": "einzelrahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Die vollständige Antwort nennt keinen Titel dieses ausdrücklich erfragten Typs. Die Nichtgeltung ist aus der Antwort abgeleitet und nicht ausdrücklich erklärt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-mwl-geltung-r940",
+      "art": "regel",
+      "dokument_id": "r940",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung zum flexiblen Arbeiten",
+      "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+      ],
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4717",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf."
+              }
+            ]
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-03",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-mwl-geltung-r941",
+      "art": "regel",
+      "dokument_id": "r941",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung über ein betriebliches Eingliederungsmanagement",
+      "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+      ],
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4717",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf."
+              }
+            ]
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-03",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-mwl-geltung-r942",
+      "art": "regel",
+      "dokument_id": "r942",
+      "regeltyp": "rahmendienstvereinbarung",
+      "titel": "Rahmen-Dienstvereinbarung über ein betriebliches Eingliederungsmanagement für den Geschäftsbereich des Ministeriums für Wissenschaft und Wirtschaft",
+      "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf. Der historische Ressortname bleibt im Titel; keine zusätzliche Stelle wird aus dem Titel abgeleitet.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+      ],
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4717",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf. Der historische Ressortname bleibt im Titel; keine zusätzliche Stelle wird aus dem Titel abgeleitet."
+              }
+            ]
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-03",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf. Der historische Ressortname bleibt im Titel; keine zusätzliche Stelle wird aus dem Titel abgeleitet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-mwl-geltung-r943",
+      "art": "regel",
+      "dokument_id": "r943",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung zur Wahrung des Nichtraucherschutzes im MW",
+      "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+      ],
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4717",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf."
+              }
+            ]
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-03",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-mwl-geltung-r944",
+      "art": "regel",
+      "dokument_id": "r944",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Dienstvereinbarung zur Einführung einer Rahmenarbeitszeit mit Funktionszeit MW",
+      "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+      ],
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4717",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf."
+              }
+            ]
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-03",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-mwl-geltung-r945",
+      "art": "regel",
+      "dokument_id": "r945",
+      "regeltyp": "rahmendienstvereinbarung",
+      "titel": "Rahmendienstvereinbarung zur Konfliktbewältigung am Arbeitsplatz und Verhinderung von Diskriminierung, Mobbing und sexueller Belästigung",
+      "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+      ],
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4717",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf."
+              }
+            ]
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-03",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-mwl-archiv-r939",
+      "art": "regel",
+      "dokument_id": "r939",
+      "regeltyp": "dienstvereinbarung",
+      "titel": "Befristete Dienstvereinbarung zu Schließzeiten für die Bediensteten des MWL zum Jahreswechsel 2026/2027",
+      "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf. Identischer Titel im Altarchiv; kein Volltext in der Antwort.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+        "https://github.com/betriebsregeln/Database-Archive/blob/4417a9c3a93764e98bc0a267be2d01b7df2c0863/regeln.alt/Vereinbarungen/r939/dokument.md"
+      ],
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs4717",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf. Identischer Titel im Altarchiv; kein Volltext in der Antwort."
+              }
+            ]
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-03",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf. Identischer Titel im Altarchiv; kein Volltext in der Antwort."
+          }
+        ],
+        "titel": "Befristete Dienstvereinbarung zu Schließzeiten für die Bediensteten des MWL zum Jahreswechsel 2026/2027",
+        "titel.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf. Identischer Titel im Altarchiv; kein Volltext in der Antwort."
+          }
+        ],
+        "regeltyp": "dienstvereinbarung",
+        "regeltyp.belege": [
+          {
+            "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+            "abrufdatum": "2026-12-14",
+            "bemerkung": "Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf. Identischer Titel im Altarchiv; kein Volltext in der Antwort."
+          }
+        ],
+        "volltext.transkriptionsstatus": "nicht_transkribiert"
+      }
     }
   ]
 }
