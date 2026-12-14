@@ -6,6 +6,8 @@ from pathlib import Path
 from urllib.parse import urlsplit, parse_qsl
 import yaml
 import public_v2
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'skripte'))
+from schema_v2 import trifft_geltungsauswahl_zu
 from scope_model import GID, project_scope, public_rule_evidence, public_tarifkontakte
 root=Path(sys.argv[1])
 commit=sys.argv[2]
@@ -52,7 +54,7 @@ def load(p):
             if line.rstrip()=='---':break
             head.append(line)
         return yaml.load(''.join(head),Loader=getattr(yaml,'CSafeLoader',yaml.SafeLoader))
-out=[]; names={}; fds={}; linked={}
+out=[]; names={}; fds={}; linked={}; type_places={}
 indexed_groups={}
 for p in sorted((root/'Gruppen').glob('g*.md')):
     if not GID.fullmatch(p.stem):continue
@@ -65,6 +67,8 @@ for p in sorted((root/'Stellen').rglob('bs*.md')):
     m=load(p); i=m['stellen_id']
     assert i==p.stem and i not in names,p
     o=flatten(m,'Stelle');o.update(ergebnisart='Stelle',pfad=p.relative_to(root).as_posix(),anzeige=o.get('name',i))
+    if (m.get('fragdenstaat') or {}).get('classification') or m.get('hat_regeltypen'):
+        type_places[i]=m
     projected, links = public_v2.place(m,text_value)
     o.update(projected); linked[i]=links
     if o.get('wikidata_id')=='Q26678':o['suchnamen']=['BMW AG','Bayerische Motoren Werke AG','Bayerische Motoren Werke Aktiengesellschaft']
@@ -73,6 +77,8 @@ for p in sorted((root/'Stellen').rglob('bs*.md')):
     names[i]=o; key=o.get('fragdenstaat_id')
     if key is not None:fds[str(key)]=o
     out.append(o)
+public_v2.resolve_types(type_places, linked, text_value, trifft_geltungsauswahl_zu)
+del type_places
 from collections import Counter
 ct=Counter()
 rule_numbers={}
@@ -98,7 +104,7 @@ for folder in ('Vereinbarungen','Weisungen','Gruppenregeln'):
         for key in ('gilt_fuer.stellen_id','gilt_fuer.fragdenstaat_id'):
             o.pop(key,None)
         try:
-            if 'titel.fundstelle' in m:
+            if 'titel.fundstelle' in m or 'titel.belege' in m:
                 scopes, fields=public_v2.v2_scope(m,names,linked,text_value),{}
             else:
                 scopes, fields=project_scope(m,indexed_groups,names,fds)

@@ -13,7 +13,7 @@ import yaml
 
 from datenfelder import (LESEFASSUNG, PRUEFSCHEMA, aussagen, belegpflicht_aktiv,
                          feldbelege_pruefen, feldschema, felder_pruefen, pruefschema_datei)
-from schema_v2 import (SCHEMA_V2, belegte_regeltypen, domainname, format_v2, fragdenstaat_zustaendigkeit, pruefen_v2,
+from schema_v2 import (SCHEMA_V2, belegte_regeltypen, domainname, format_v2, fragdenstaat_typ_id, fragdenstaat_zustaendigkeit, pruefen_v2,
                        schema_laden, stellentypen_doku_pruefen)
 from stellengeltung import regelgeltung, stellenmodell, weitergeltung
 from gruppengeltung import Gruppennetz, bemerkung_aktiv, gruppenmodell
@@ -57,6 +57,7 @@ def geltungsvorgaben_geaendert(meta, old):
             or bool(old.get("geltung_auch_fuer"))
             or geaendert(meta.get("ist_eine"), old.get("ist_eine"))
             or geaendert(meta.get("tarifbereiche"), old.get("tarifbereiche"))
+            or fragdenstaat_typ_id(meta) != fragdenstaat_typ_id(old)
             or fragdenstaat_zustaendigkeit(meta) != fragdenstaat_zustaendigkeit(old))
 
 

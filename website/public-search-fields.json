@@ -57,6 +57,8 @@
     "anfragen.ziele.geprueft_am"
   ],
   "Stelle": [
+    "fragdenstaat.classification.id",
+    "fragdenstaat.classification.name",
     "stellen_id",
     "name",
     "zustaendigkeit",

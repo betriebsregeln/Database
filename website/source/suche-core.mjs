@@ -1,6 +1,7 @@
 import {ruleNumber} from './regel-id.mjs';
 
 export const namen = {
+ 'fragdenstaat.classification.name':'Behördentyp (FragDenStaat)', 'fragdenstaat.classification.id':'Behördentyp-ID (FragDenStaat)',
  suchnamen:'Weitere Namen', ergebnisart:'Art des Treffers', anzeige:'Name oder Titel', dokument_id:'Regel-ID', stellen_id:'Stellen-ID', fragdenstaat_id:'FragDenStaat-ID', wikidata_id:'Wikidata-ID', ist_eine:'Stellenart (Wikidata)', zustaendigkeit:'Bund / Land', haupttext_status:'Text verfügbar', heutige_geltung:'Heutige Geltung', original:'Originalquelle', themen:'Thema', regeltyp:'Regeltyp', 'hat_regeltypen.regeltyp':'Belegte Regeltypen der Stelle', 'hat_regeltypen_nicht.regeltyp':'Nicht geltende Regeltypen der Stelle', 'hat_regeltypen.regeltyp_sicherheit':'Sicherheit der Regeltypen der Stelle', regeltyp_sicherheit:'Sicherheit des Regeltyps', bereitgestellt_von:'ID der Quellstelle', quellstelle:'Bereitgestellt von', geltende_stellen:'Gilt für', zugeordnete_regeln:'Anzahl zugeordneter Regeln', inkrafttreten:'In Kraft seit', zuletzt_abgeglichen:'Zuletzt abgeglichen', 'transparenzvorschriften.vorschriften.tag':'Transparenzvorschrift', geltende_gruppen:'Geltende Gruppen',ausgenommene_gruppen:'Ausgenommene Gruppen',art:'Ablagekategorie'
 };
 export const ruleTypeLabels=Object.freeze({
