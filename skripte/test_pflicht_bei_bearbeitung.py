@@ -14,7 +14,7 @@ PROOF = {"fundstelle": "https://fragdenstaat.de/anfrage/beispiel/",
 PLACE = {"stellen_id": "bs1", "belege": [PROOF]}
 RULE = {"dokument_id": "r1", "titel": "Beispiel", "regeltyp": "dienstvereinbarung",
         "titel.belege": [PROOF], "regeltyp.belege": [PROOF]}
-COMPLETE = {**RULE, "bereitgestellt_von": [PLACE], "gilt_fuer": [PLACE],
+COMPLETE = {**RULE, "gilt_fuer": [PLACE],
             "heutige_geltung": "gilt noch", "heutige_geltung.belege": [PROOF],
             "heutige_geltung.bestaetigt_am": "2025-01-01"}
 
@@ -34,7 +34,7 @@ class PflichtBeiBearbeitung(unittest.TestCase):
     def test_bestand_unveraendert_aber_pflicht_fuer_neu_und_geaendert(self):
         self.check(RULE, bearbeitet=False, old=RULE)
         self.check(COMPLETE)
-        for key in ("bereitgestellt_von", "heutige_geltung", "gilt_fuer"):
+        for key in ("heutige_geltung", "gilt_fuer"):
             with self.subTest(key=key):
                 data = {k: v for k, v in COMPLETE.items() if k != key}
                 if key == "heutige_geltung":
@@ -42,13 +42,6 @@ class PflichtBeiBearbeitung(unittest.TestCase):
                     data.pop("heutige_geltung.bestaetigt_am")
                 with self.assertRaisesRegex(ValueError, key):
                     self.check(data, old=RULE)
-
-    def test_bereitstellung_pro_stelle_und_belegpflicht(self):
-        data = {**COMPLETE, "bereitgestellt_von": "bs1", "bereitgestellt_von.belege": [PROOF]}
-        with self.assertRaisesRegex(ValueError, "Liste mit eigenen Belegen"):
-            self.check(data)
-        with self.assertRaisesRegex(ValueError, "Mindestens ein Beleg"):
-            self.check({**COMPLETE, "bereitgestellt_von": [{"stellen_id": "bs1", "belege": []}]})
 
     def test_altwert_fuer_geltung_darf_nicht_fortgeschrieben_werden(self):
         data = {**COMPLETE, "heutige_geltung": "ungeprüft"}
@@ -115,14 +108,14 @@ class PflichtImPullRequest(unittest.TestCase):
             git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "Bestand")
             self.assertEqual(pruefen(root, "HEAD"), {})
             path.write_text(data + "\nEin Textabsatz wurde ergänzt.\n")
-            with self.assertRaisesRegex(Formatfehler, "bereitgestellt_von"):
+            with self.assertRaisesRegex(Formatfehler, "heutige_geltung"):
                 pruefen(root, "HEAD")
             path.write_text(data)
             neu = root / "Vereinbarungen/r2/dokument.md"
             neu.parent.mkdir()
             neu.write_text("---\n" + json.dumps({**RULE, "dokument_id": "r2"}) + "\n---\n")
             git("add", ".")
-            with self.assertRaisesRegex(Formatfehler, "r2.*bereitgestellt_von"):
+            with self.assertRaisesRegex(Formatfehler, "r2.*heutige_geltung"):
                 pruefen(root, "HEAD")
 
     def test_bestandsnachfolger_blockiert_neue_geltungszusage_fuer_vorgaenger(self):
@@ -148,4 +141,33 @@ class PflichtImPullRequest(unittest.TestCase):
             git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "Bestand")
             schreiben("Vereinbarungen/r1/dokument.md", COMPLETE)
             with self.assertRaisesRegex(Formatfehler, "r2/dokument.md: ersetzt nennt r1"):
+                pruefen(root, "HEAD")
+
+    def test_isolierte_entfernung_erlaubt_keine_weitere_datenaenderung(self):
+        import yaml
+        from neue_regeln import entferne_altfeld_bereitstellung
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+
+            def git(*args):
+                subprocess.run(["git", "-C", str(root), *args], check=True, capture_output=True)
+
+            git("init", "-q")
+            for name in ("DATENFELDER.md", "PRUEFSCHEMA-V2.json"):
+                (root / name).write_bytes((REPO / name).read_bytes())
+            path = root / "Vereinbarungen/r1/dokument.md"
+            path.parent.mkdir(parents=True)
+            data = "---\n" + yaml.safe_dump({**RULE, "bereitgestellt_von": "bs1"}) + "---\n\nOriginaltext.\n"
+            path.write_text(data)
+            git("add", ".")
+            git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "Bestand")
+            neu = entferne_altfeld_bereitstellung(data)
+            path.write_text(neu)
+            result = pruefen(root, "HEAD")
+            self.assertEqual(len(result), 1)
+            saved = json.loads(next(iter(result.values())))
+            self.assertNotIn("bereitgestellt_von", saved["metadaten"])
+            self.assertEqual(saved["text_markdown"], "Originaltext.\n")
+            path.write_text(neu.replace("Originaltext.", "Geändert."))
+            with self.assertRaisesRegex(Formatfehler, "heutige_geltung"):
                 pruefen(root, "HEAD")

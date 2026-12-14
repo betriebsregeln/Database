@@ -60,7 +60,7 @@ class Gruppentest(unittest.TestCase):
 
     def rule(self, yes=("g1",), no=("g2",), **kwargs):
         data = {"dokument_id": "r1", "titel": "Test", "regeltyp": "dienstvereinbarung",
-                "regeltyp_sicherheit": "unsicher", "bereitgestellt_von": "bs1",
+                "regeltyp_sicherheit": "unsicher",
                 "gilt_fuer": list(yes), "gilt_nicht_fuer": list(no), **kwargs}
         data["feldbelege"] = belege(*app.aussagen(data, "Betriebsregel"))
         self.record("Vereinbarungen/r1/dokument.md", data)

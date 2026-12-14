@@ -76,7 +76,6 @@
   },
   "pflicht_bei_bearbeitung": {
     "regel": [
-      "bereitgestellt_von",
       "heutige_geltung"
     ],
     "stelle": [
@@ -97,22 +96,6 @@
       "titel": "text",
       "regeltyp": "regeltyp",
       "sprache": "text",
-      "bereitgestellt_von": {
-        "typ": "beliebig_definiert",
-        "varianten": [
-          "stellenid",
-          {
-            "typ": "liste",
-            "eintrag": {
-              "typ": "objekt",
-              "felder": {
-                "stellen_id": "stellenid",
-                "belege": "belegliste"
-              }
-            }
-          }
-        ]
-      },
       "unterzeichnet_am": "datum",
       "inkrafttreten": "datum",
       "gueltig_bis": "datum",
@@ -233,9 +216,6 @@
       "sprache.fundstelle": "url",
       "sprache.abrufdatum": "datum",
       "sprache.bemerkung": "text",
-      "bereitgestellt_von.fundstelle": "url",
-      "bereitgestellt_von.abrufdatum": "datum",
-      "bereitgestellt_von.bemerkung": "text",
       "unterzeichnet_am.fundstelle": "url",
       "unterzeichnet_am.abrufdatum": "datum",
       "unterzeichnet_am.bemerkung": "text",
@@ -256,7 +236,6 @@
       "titel.belege": "belegliste",
       "regeltyp.belege": "belegliste",
       "sprache.belege": "belegliste",
-      "bereitgestellt_von.belege": "belegliste",
       "unterzeichnet_am.belege": "belegliste",
       "inkrafttreten.belege": "belegliste",
       "gueltig_bis.belege": "belegliste",
@@ -290,7 +269,6 @@
       "titel",
       "regeltyp",
       "sprache",
-      "bereitgestellt_von",
       "unterzeichnet_am",
       "inkrafttreten",
       "gueltig_bis",

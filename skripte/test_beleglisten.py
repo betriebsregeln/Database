@@ -63,11 +63,10 @@ class Beleglisten(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.check({**self.regel, **extra})
 
-    def test_bereitstellung(self):
-        self.check({**self.regel, "bereitgestellt_von": [ziel("bs1"), ziel("bs2")]})
-        for rows in ([], [ziel("bs3")], [ziel("bs1")]*2, [{"stellen_id": "bs1"}]):
-            with self.assertRaises(ValueError):
-                self.check({**self.regel, "bereitgestellt_von": rows})
+    def test_entferntes_feld_wird_abgewiesen(self):
+        for key in ("bereitgestellt_von", "bereitgestellt_von.fundstelle"):
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, "nicht im Prüfschema"):
+                self.check({**self.regel, key: "Altwert"})
 
     def test_anteile_und_richtung(self):
         ref = {**ziel("bs2"), "beziehungsart": "beteiligung", "kapitalanteil": 0, "stimmrechtsanteil": 12.5}

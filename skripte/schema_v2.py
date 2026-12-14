@@ -378,10 +378,7 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok,
     for k in spec["skalare_mit_beleg"]:
         proof = {suffix: meta[k+"."+suffix] for suffix in ("fundstelle","abrufdatum","bemerkung","belege")
                  if k+"."+suffix in meta}
-        if k == "bereitgestellt_von" and isinstance(meta.get(k), list):
-            if proof or not meta[k]:
-                raise ValueError(f"{k}: Belege je Stelle in einer nichtleeren Liste erwartet.")
-        elif k in meta:
+        if k in meta:
             belegt(proof, k)
         elif proof:
             raise ValueError(f"{k}: Beleg ohne zugehörigen Wert.")
@@ -389,8 +386,6 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok,
     for k in pflege.get(art, ()):
         if not meta.get(k):
             raise ValueError(f"{art}.{k}: Pflichtfeld bei neuen und bearbeiteten Datensätzen.")
-    if pflege and art == "regel" and not isinstance(meta.get("bereitgestellt_von"), list):
-        raise ValueError("bereitgestellt_von: Liste mit eigenen Belegen pro Stelle erwartet.")
 
     def stellenliste(parent, key, path):
         out = set()
@@ -523,10 +518,6 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok,
                 raise ValueError(f"{p}.tarifbereich: nicht in der Liste der zulässigen Tarifbereiche.")
         return
 
-    if isinstance(meta.get("bereitgestellt_von"), list):
-        stellenliste(meta, "bereitgestellt_von", "bereitgestellt_von")
-    elif meta.get("bereitgestellt_von") and not stelle_ok(meta["bereitgestellt_von"]):
-        raise ValueError("bereitgestellt_von: Stelle fehlt oder ist nicht eindeutig.")
     direct=stellenliste(meta,"gilt_fuer","gilt_fuer")
     zentral = set()
     if pflege:

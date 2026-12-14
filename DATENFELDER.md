@@ -47,7 +47,7 @@ Bei Dokumenten auf FragDenStaat führt der Link zur öffentlichen Dokumentvorsch
 
 ## Regeln
 
-Die änderungsbezogenen Pflichten für `bereitgestellt_von`, `gilt_fuer`, `tarifbereiche` und `heutige_geltung` gelten für neue oder bearbeitete Regeldateien. Unveränderte Bestandsregeln müssen nicht nachgepflegt werden. Eine reine Neuerzeugung von `dokument.json` ist keine Bearbeitung. Technisch gilt das Prüfschema des Basiscommits.
+Die änderungsbezogenen Pflichten für `gilt_fuer`, `tarifbereiche` und `heutige_geltung` gelten für neue oder bearbeitete Regeldateien. Unveränderte Bestandsregeln müssen nicht nachgepflegt werden. Eine reine Neuerzeugung von `dokument.json` ist keine Bearbeitung. Technisch gilt das Prüfschema des Basiscommits.
 
 Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML.
 
@@ -70,12 +70,6 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `fundstelle`                       | Link zur geprüften Fassung                                                    | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | In welcher Sprache der Haupttext verfasst ist                                 |  |
-| │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`bereitgestellt_von`** | **Liste:** Ein Eintrag pro bereitstellender Stelle. Die Bereitstellung sagt nicht, für wen die Regel gilt. | Pflicht: mindestens ein Eintrag mit genau einer `stellen_id`. Geltung separat unter `gilt_fuer` erfassen. |
-| ↳ `belege` | **Liste:** Belege für die Bereitstellung durch diese Stelle. | Mindestens ein Beleg je Eintrag. |
-| │ ↳ `fundstelle`                       | Link zur Veröffentlichung oder Nachricht mit dem Dokument, nicht nur zum Titelnachweis                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
-| │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
-| │ ↳ `bemerkung`                        | Wer das Dokument auf welchem Weg bereitgestellt hat                           |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
 | `dokument_id`                          | Eindeutige interne `r…`-ID                                                    | Pflicht. Darf sich nicht doppelt. muss mit r anfangen |
 | **`gilt_fuer`** | **Liste:** direkt erfasste Stellen, je Eintrag eine interne `bs…`-ID. | Mindestens ein belegter Eintrag. Ausgenommen sind `tarifvertrag` und die unter [Zuordnung der Gesetze](#zuordnung-der-gesetze) genannten Regeltypen mit zentral belegter Zuordnung. Jede Stelle höchstens einmal. Nicht direkt eintragen, wenn sie für denselben Regeltyp bereits über `hat_regeltypen[].gilt_auch_fuer` einer direkt eingetragenen Stelle erfasst ist. Das gilt auch für Zuordnungen über `auswahl`. |

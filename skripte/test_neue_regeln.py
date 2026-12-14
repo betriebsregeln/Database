@@ -51,12 +51,12 @@ class NeueRegelnTest(unittest.TestCase):
         output.write_text(text)
 
     def rule(self, folder="Weisungen/r2", typ="dienstanweisung", extra="",
-             identifier="r2", title="Neue Anweisung", certainty="unsicher", provider="bs62", default_scope=True):
+             identifier="r2", title="Neue Anweisung", certainty="unsicher", default_scope=True):
         if default_scope and "gilt_fuer:" not in extra:
             extra += "gilt_fuer: [{stellen_id: bs62, begruendung: Geltung, fundstelle: https://example.org/regel.pdf}]\n"
         self.put(f"{folder}/dokument.md",
                  f"---\ndokument_id: {identifier}\ntitel: {title}\nregeltyp: {typ}\nregeltyp_sicherheit: {certainty}\n"
-                 f"bereitgestellt_von: {provider}\n{extra}---\n\n## Text\n")
+                 f"{extra}---\n\n## Text\n")
         self.git("add", ".")
 
     def zuordnung(self, number=62, fundstelle="https://example.org/regel.pdf#page=1", certainty="sicher"):
@@ -455,7 +455,7 @@ class NeueRegelnTest(unittest.TestCase):
         path = "Weisungen/r2/dokument.md"
         self.rule()
         raw = (self.root / path).read_text()
-        for field in ("dokument_id", "titel", "regeltyp", "regeltyp_sicherheit", "bereitgestellt_von"):
+        for field in ("dokument_id", "titel", "regeltyp", "regeltyp_sicherheit"):
             with self.subTest(field=field):
                 self.put(path, "".join(line for line in raw.splitlines(keepends=True)
                                       if not line.startswith(f"{field}:")))
@@ -486,19 +486,6 @@ class NeueRegelnTest(unittest.TestCase):
         self.put("Weisungen/r2/dokument.json", '{"metadaten":{"art":"weisung"}}')
         self.git("add", ".")
         with self.assertRaisesRegex(app.Formatfehler, "art auch in dokument.json"):
-            app.pruefen(self.root, self.base)
-
-    def test_provider_must_be_an_existing_bs_id(self):
-        for provider in ("85", "bs0", "BS62", "bs00062", "bs999", "null", "[bs62]"):
-            with self.subTest(provider=provider):
-                self.rule(provider=provider)
-                with self.assertRaisesRegex(app.Formatfehler, "bereitgestellt_von"):
-                    app.pruefen(self.root, self.base)
-
-    def test_provider_metadata_must_match_file(self):
-        self.put("Stellen/00001-00400/bs62.md", "---\nstellen_id: bs63\n---\n")
-        self.rule()
-        with self.assertRaisesRegex(app.Formatfehler, "passt nicht"):
             app.pruefen(self.root, self.base)
 
     def test_typed_hamburg_agreement(self):
