@@ -162,6 +162,36 @@ def lesen_md(text):
     return data, match
 
 
+def entferne_altfeld_bereitstellung(raw):
+    """Mechanische Bereinigung; alle übrigen Bytes bleiben erhalten."""
+    meta, marker = lesen_md(raw)
+    keys = [k for k in meta if k == "bereitgestellt_von" or k.startswith("bereitgestellt_von.")]
+    if not keys:
+        return raw
+    # YAML-Zeilenmarken erfassen auch umgebrochene Werte und Listen.
+    spans = set()
+    for key, value in yaml.compose(marker[1], Loader=Loader).value:
+        if key.value not in keys:
+            continue
+        if key.start_mark.column != 0:
+            raise Formatfehler("Feldentfernung erwartet ein Feld auf oberster Ebene.")
+        ende = max(key.start_mark.line + 1, value.end_mark.line + (value.end_mark.column > 0))
+        spans.update(range(key.start_mark.line, ende))
+    front = "".join(line for i, line in enumerate(marker[1].splitlines(keepends=True)) if i not in spans)
+    neu = raw[:marker.start(1)] + front + raw[marker.end(1):]
+    if not spans or lesen_md(neu)[0] != {k: v for k, v in meta.items() if k not in keys}:
+        raise Formatfehler("Feldentfernung würde weitere Daten ändern.")
+    return neu
+
+
+def pruefe_reine_feldentfernung(vorher, nachher):
+    try:
+        ergebnis = entferne_altfeld_bereitstellung(vorher)
+    except Formatfehler:
+        return False
+    return vorher != ergebnis and nachher == ergebnis
+
+
 def ist_beleg_url(wert):
     if (not isinstance(wert, str) or not wert
             or any(c.isspace() or ord(c) < 33 or ord(c) == 127 for c in wert)
@@ -372,22 +402,6 @@ def gruppenherausgabe_pruefen(root, meta):
         raise Formatfehler(f"Herausgebende Gruppe {gruppe} wurde nicht gefunden.")
 
 
-def bereitstellung_pruefen(root, meta, stellen):
-    bs = meta.get("bereitgestellt_von")
-    if "gruppen_id" in meta:
-        if bs is not None:
-            raise Formatfehler("Herausgebende Gruppe oder bereitstellende Stelle angeben, nicht beides.")
-        gruppenherausgabe_pruefen(root, meta)
-        return
-    if not isinstance(bs, str) or not STELLEN_ID.fullmatch(bs):
-        raise Formatfehler("bereitgestellt_von braucht eine BS-ID (z. B. bs62), keine FragDenStaat-ID.")
-    matches = stellen.get(bs, [])
-    if len(matches) != 1:
-        raise Formatfehler(f"bereitgestellt_von: {bs} ist unter Stellen/ nicht eindeutig vorhanden.")
-    if lesen_md(lesen(root, matches[0]))[0].get("stellen_id") != bs:
-        raise Formatfehler(f"bereitgestellt_von: stellen_id in {matches[0]} passt nicht zu {bs}.")
-
-
 def json_lesen(raw):
     obj = json.loads(raw, object_pairs_hook=json_mapping)
     if not isinstance(obj, dict) or not isinstance(obj.get("metadaten"), dict):
@@ -436,8 +450,8 @@ def neue_dateien(root, folder, members, mapping, generated_ok, stellen, generate
     meta, marker = lesen_md(source)
     art = feldformat(meta, folder, mapping, stellenaktiv=stellenaktiv)
     regeltyp_nachweis_pruefen(meta, kanonisch=kanonisch)
-    if not stellenaktiv or "bereitgestellt_von" in meta:
-        bereitstellung_pruefen(root, meta, stellen)
+    if "gruppen_id" in meta:
+        gruppenherausgabe_pruefen(root, meta)
     has_art = "art" in meta
     prior_json = None
     if generated_from:
@@ -807,7 +821,7 @@ def zuordnungen(meta, strict=False):
 def geltungsbelege(meta):
     links = zuordnungen(meta, strict=True)
     if not links:
-        raise Formatfehler("gilt_fuer: Mindestens eine belegte Stelle ist Pflicht. bereitgestellt_von zählt nicht.")
+        raise Formatfehler("gilt_fuer: Mindestens eine belegte Stelle ist Pflicht.")
     for number, rows in links.items():
         if len(rows) != 1:
             raise Formatfehler(f"gilt_fuer: Stellen-ID {number} ist mehrfach eingetragen.")
@@ -1446,9 +1460,17 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                     if meta.get("dokument_id") != folder.name:
                         raise Formatfehler("dokument_id muss zum Ordnernamen passen.")
                     pflege = is_new or bool(changed & ((members | prior[folder]) - {js}))
-                    pruefen_v2(meta, old, "regel", v2, mapping, url_ok=ist_beleg_url,
-                               stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok, read_stelle=read_stelle,
-                               read_regel=v2_regel_lesen, bei_bearbeitung=pflege)
+                    reine_bereinigung = (
+                        not is_new and md in prior[folder] and md in changed
+                        and "bereitgestellt_von" not in v2["regel"]["felder"]
+                        and not (changed & ((members | prior[folder]) - {md, js}))
+                        and set(members) == set(prior[folder])
+                        and pruefe_reine_feldentfernung(git_blob(root, base, md), lesen(root, md))
+                    )
+                    if not reine_bereinigung:
+                        pruefen_v2(meta, old, "regel", v2, mapping, url_ok=ist_beleg_url,
+                                   stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok, read_stelle=read_stelle,
+                                   read_regel=v2_regel_lesen, bei_bearbeitung=pflege)
                     if (pflege and "pflicht_bei_bearbeitung" in v2
                             and meta.get("heutige_geltung") == "gilt noch"
                             and old.get("heutige_geltung") != "gilt noch"):
@@ -1496,7 +1518,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 if gruppenaktiv:
                     neue_regelwerte_pruefen(meta, old)
                 if meta.get("gruppen_id") is not None:
-                    bereitstellung_pruefen(root, meta, stellen)
+                    gruppenherausgabe_pruefen(root, meta)
                 changed_scope = (is_new or meta.get("gilt_fuer") != old.get("gilt_fuer")) and not (
                     meta.get("gruppen_id") is not None and meta.get("gilt_fuer") in (None, [])
                 )
@@ -1511,8 +1533,6 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                     modern = isinstance(rows, list) and any(isinstance(v, str) and v.startswith("bs") for v in rows)
                     if scope_edit or (modern and status_changed):
                         regelgeltung(meta, mapping, read_stelle, valid_stelle)
-                    if "bereitgestellt_von" in meta and (is_new or meta.get("bereitgestellt_von") != old.get("bereitgestellt_von")):
-                        bereitstellung_pruefen(root, meta, stellen)
                 group_scope = gruppenaktiv and (is_new or any(
                     meta.get(k) != old.get(k) or (k in meta) != (k in old)
                     for k in ("gilt_fuer", "gilt_nicht_fuer")) or gruppengeltung_vorhanden(meta))

@@ -17,7 +17,6 @@
 | `art` | |
 | `regeltyp` | |
 | `regeltyp_sicherheit` | |
-| `bereitgestellt_von` | |
 | `gruppen_id` | |
 | `gilt_fuer` | |
 | `gilt_nicht_fuer` | |

@@ -55,11 +55,6 @@ def migrieren(alt, schema):
     neu = deepcopy(alt)
     for feld in [*schema["regel"]["skalare_mit_beleg"], "volltext"]:
         belege(neu, feld + ".")
-    if isinstance(neu.get("bereitgestellt_von"), str):
-        if not neu.get("bereitgestellt_von.belege"):
-            raise ValueError("Bereitstellung ohne Beleg")
-        neu["bereitgestellt_von"] = [{"stellen_id": neu["bereitgestellt_von"],
-                                      "belege": neu.pop("bereitgestellt_von.belege")}]
     for feld in ("gilt_fuer", "gilt_nicht_fuer", "tarifgebiet", "ersetzt", "ersetzt_durch", "ergaenzt", "anlagen"):
         for row in neu.get(feld, []):
             if feld == "anlagen" and not ("fundstelle" in row or "abrufdatum" in row):

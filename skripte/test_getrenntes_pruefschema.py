@@ -88,7 +88,7 @@ class GetrenntesPruefschema(unittest.TestCase):
         regel.parent.mkdir(parents=True)
         meta = {"dokument_id": "r1", "titel": "Test", "regeltyp": "dienstvereinbarung",
                 "titel.belege": [beleg, {**beleg, "Belegart": "Ergänzung", "bemerkung": "Seite 2"}],
-                "regeltyp.belege": [beleg], "bereitgestellt_von": [{"stellen_id": "bs1", "belege": [beleg]}],
+                "regeltyp.belege": [beleg],
                 "gilt_fuer": [{"stellen_id": "bs1", "belege": [beleg]}],
                 "heutige_geltung": "gilt noch", "heutige_geltung.bestaetigt_am": "2025-01-02",
                 "heutige_geltung.belege": [beleg]}

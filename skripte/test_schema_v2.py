@@ -190,7 +190,6 @@ class RegelbeziehungenImPullRequest(unittest.TestCase):
         stelle.write_text("---\nstellen_id: bs1\nname: Beispiel\n---\n")
         self.commit()  # unveränderte Bestandsstelle braucht noch keine Stellenart
         self.regel("r1", "ergaenzung", ergaenzt=rows, **{
-            "bereitgestellt_von": [{"stellen_id": "bs1", "belege": [BELEG]}],
             "gilt_fuer": [{"stellen_id": "bs1", "belege": [BELEG]}],
             "heutige_geltung": "gilt noch", "heutige_geltung.bestaetigt_am": "2020-01-01",
             "heutige_geltung.belege": [BELEG],

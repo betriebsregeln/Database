@@ -14,8 +14,8 @@ class RegelnMigrieren(unittest.TestCase):
         self.beleg = {"fundstelle": "https://fragdenstaat.de/anfrage/test/#nachricht-1",
                       "bemerkung": "Seite 2"}
         self.alt = {"dokument_id": "r3", "titel": "Test", "regeltyp": "dienstvereinbarung",
-                    "bereitgestellt_von": "bs1", "gilt_fuer": [{"stellen_id": "bs2", **self.beleg}]}
-        for feld in ("titel", "regeltyp", "bereitgestellt_von"):
+                    "gilt_fuer": [{"stellen_id": "bs2", **self.beleg}]}
+        for feld in ("titel", "regeltyp"):
             self.alt.update({feld + "." + k: v for k, v in self.beleg.items()})
 
     def test_quellen_und_geltung_bleiben_getrennt(self):
@@ -23,7 +23,6 @@ class RegelnMigrieren(unittest.TestCase):
         neu = migrieren(self.alt, self.schema)
         self.assertEqual(self.alt, original)
         self.assertEqual(neu["titel.belege"], [self.beleg])
-        self.assertEqual(neu["bereitgestellt_von"], [{"stellen_id": "bs1", "belege": [self.beleg]}])
         self.assertEqual(neu["gilt_fuer"], [{"stellen_id": "bs2", "belege": [self.beleg]}])
         self.assertEqual(neu, migrieren(neu, self.schema))
 
