@@ -1,7 +1,6 @@
 ---
 dokument_id: r945
-titel: Rahmendienstvereinbarung zur Konfliktbewältigung am Arbeitsplatz und Verhinderung von Diskriminierung, Mobbing und
-  sexueller Belästigung
+titel: Rahmendienstvereinbarung zur Konfliktbewältigung am Arbeitsplatz und Verhinderung von Diskriminierung, Mobbing und sexueller Belästigung
 titel.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/
 titel.bemerkung: Titelnachweis aus der vorhandenen Quelle.
 regeltyp: rahmendienstvereinbarung
@@ -20,4 +19,8 @@ heutige_geltung.belege:
 - fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867
   abrufdatum: '2026-12-14'
   bemerkung: Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf.
+- fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488
+  abrufdatum: '2026-12-14'
+  bemerkung: Das LAGB führt am 09.12.2026 eine für das Landesamt geltende Rahmendienstvereinbarung mit wortgleichem Titel auf. Beleg für die genannte Regel, nicht für die pauschale Geltung
+    weiterer Rahmenvereinbarungen des MWL.
 ---
