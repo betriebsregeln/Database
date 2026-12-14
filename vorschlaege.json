@@ -57,6 +57,158 @@
       ],
       "abrufdatum": "2026-12-12",
       "bemerkung": "Der Datensatz liegt im Altarchiv. Stand November 2011 und Familienkasse Direktion laut Deckblatt. Heutige Geltung der Fassung prüfen. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Zuordnung zur Veröffentlichung: bs158. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "fds195-lagb-nachordnung-bs4674",
+      "art": "stelle",
+      "stellen_id": "bs4674",
+      "titel": "LAGB: Landesoberbehörde, dem Wirtschaftsministerium nachgeordnet",
+      "abrufdatum": "2026-12-14",
+      "bemerkung": "Das LAGB beschreibt sich als obere Landesbehörde im Geschäftsbereich des MWL. Das Ministerium führt es unter seinen nachgeordneten Behörden.",
+      "fundstellen": [
+        "https://lagb.sachsen-anhalt.de/das-lagb/ueber-uns",
+        "https://mwl.sachsen-anhalt.de/ministerium/page/aufbau-organisation"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Landesoberbehörde",
+            "belege": [
+              {
+                "fundstelle": "https://lagb.sachsen-anhalt.de/das-lagb/ueber-uns",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Die Eigendarstellung bezeichnet das LAGB als obere Landesbehörde."
+              }
+            ],
+            "zugeordnet_zu": [
+              {
+                "stellen_id": "bs4717",
+                "beziehungsart": "nachordnung",
+                "belege": [
+                  {
+                    "fundstelle": "https://mwl.sachsen-anhalt.de/ministerium/page/aufbau-organisation",
+                    "abrufdatum": "2026-12-14",
+                    "bemerkung": "Das Ministerium führt das LAGB unter seinen nachgeordneten Behörden."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fds195-lagb-rahmen-bs4717",
+      "art": "stelle",
+      "stellen_id": "bs4717",
+      "titel": "MWL: Geltung von Rahmendienstvereinbarungen beim LAGB ableiten",
+      "abrufdatum": "2026-12-14",
+      "bemerkung": "Beide Antworten nennen die Rahmendienstvereinbarung zur Konfliktbewältigung wortgleich (r945). Das Landesamt ist dem MWL nachgeordnet. Die Zuordnung des Regeltyps ist daraus redaktionell abgeleitet. Beim kürzer benannten Eingliederungsmanagement bleibt offen, ob beide Antworten dieselbe Fassung meinen (r942).",
+      "fundstellen": [
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488",
+        "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+        "https://mwl.sachsen-anhalt.de/ministerium/page/aufbau-organisation",
+        "https://mi.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/MI/3._Themen/Landesorganisation/Verwaltungsmodernisierung_und_Funktionalreform/OrgG_LSA.pdf#page=6"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Oberste Landesbehörde",
+            "belege": [
+              {
+                "fundstelle": "https://mi.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/MI/3._Themen/Landesorganisation/Verwaltungsmodernisierung_und_Funktionalreform/OrgG_LSA.pdf#page=6",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "§ 8 Abs. 1 OrgG LSA ordnet Ministerien den obersten Landesbehörden zu."
+              },
+              {
+                "fundstelle": "https://mwl.sachsen-anhalt.de/ministerium/page/aufbau-organisation",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Eigendarstellung des Ministeriums für Wirtschaft, Tourismus, Landwirtschaft und Forsten."
+              }
+            ]
+          }
+        ],
+        "hat_regeltypen": [
+          {
+            "regeltyp": "dienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Die vollständige Antwort des MWL vom 03.12.2026 nennt fünf Dienstvereinbarungen für das Ministerium."
+              }
+            ],
+            "namensliste": {
+              "status": "vollstaendig",
+              "eingegangen_am": "2026-12-03",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                  "abrufdatum": "2026-12-14",
+                  "bemerkung": "Die vollständige Antwort des MWL vom 03.12.2026 nennt fünf Dienstvereinbarungen für das Ministerium."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+                }
+              ]
+            }
+          },
+          {
+            "regeltyp": "rahmendienstvereinbarung",
+            "belege": [
+              {
+                "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Die vollständige Antwort des MWL vom 03.12.2026 nennt zwei Rahmendienstvereinbarungen für das Ministerium."
+              }
+            ],
+            "namensliste": {
+              "status": "vollstaendig",
+              "eingegangen_am": "2026-12-03",
+              "belege": [
+                {
+                  "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                  "abrufdatum": "2026-12-14",
+                  "bemerkung": "Die vollständige Antwort des MWL vom 03.12.2026 nennt zwei Rahmendienstvereinbarungen für das Ministerium."
+                }
+              ],
+              "anfragen": [
+                {
+                  "url": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/",
+                  "reaktion": "Namensliste geliefert",
+                  "antwort": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867"
+                }
+              ]
+            },
+            "gilt_auch_fuer": [
+              {
+                "stellen_id": "bs4674",
+                "belege": [
+                  {
+                    "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-128/#nachricht-1174488",
+                    "abrufdatum": "2026-12-14",
+                    "bemerkung": "Das Landesamt führt die Rahmendienstvereinbarung zur Konfliktbewältigung als geltend auf."
+                  },
+                  {
+                    "fundstelle": "https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867",
+                    "abrufdatum": "2026-12-14",
+                    "bemerkung": "Das MWL nennt genau denselben Titel; Vergleich der beiden Namenslisten als Beleg für die Ableitung."
+                  },
+                  {
+                    "fundstelle": "https://mwl.sachsen-anhalt.de/ministerium/page/aufbau-organisation",
+                    "abrufdatum": "2026-12-14",
+                    "bemerkung": "Das MWL führt das LAGB unter seinen nachgeordneten Behörden."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
