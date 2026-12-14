@@ -16,4 +16,10 @@ volltext.transkriptionsstatus: nicht_transkribiert
 volltext.fundstelle: https://fragdenstaat.de/dokumente/253443-2024-10-26-bmf-anhang4/?page=1
 volltext.abrufdatum: '2026-12-08'
 volltext.bemerkung: Im Bestand verlinktes Original der erfassten Fassung.
+heutige_geltung: gilt noch
+heutige_geltung.bestaetigt_am: '2026-02-27'
+heutige_geltung.belege:
+- fundstelle: https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2
+  abrufdatum: '2026-12-14'
+  bemerkung: Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.
 ---

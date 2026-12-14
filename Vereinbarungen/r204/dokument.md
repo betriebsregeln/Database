@@ -13,4 +13,10 @@ gilt_fuer:
   bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
     Geltung sind nicht geprüft.
 volltext.transkriptionsstatus: nicht_transkribiert
+heutige_geltung: gilt noch
+heutige_geltung.bestaetigt_am: '2026-02-27'
+heutige_geltung.belege:
+- fundstelle: https://fragdenstaat.de/dokumente/275048-coo-7005-100-2-14216325_geschwaerzt/?page=2
+  abrufdatum: '2026-12-14'
+  bemerkung: Der BMF-Bescheid vom 27.02.2026 führt diese Dienstvereinbarung auf Seite 2 ausdrücklich als im BMF geltend. Der Bescheid belegt die Geltung an diesem Datum, nicht das Inkrafttreten, die konkrete Fassung oder die Geltung bei weiteren Stellen.
 ---
