@@ -57,6 +57,106 @@
       ],
       "abrufdatum": "2026-12-12",
       "bemerkung": "Der Datensatz liegt im Altarchiv. Stand November 2011 und Familienkasse Direktion laut Deckblatt. Heutige Geltung der Fassung prüfen. Die BA ist die veröffentlichende Stelle. Die Ausarbeitung stammt von der Familienkasse Direktion. Für Durchführungsanweisungen fehlt ein gleichnamiger Regeltyp. Die Redaktion muss die Zuordnung zum vorhandenen Typ dienstanweisung oder einen eigenen Regeltyp entscheiden. Vorgeschlagene Zuordnung zur Veröffentlichung: bs158. Das BA-Original als Volltextquelle verlinken."
+    },
+    {
+      "id": "stellenart-20261214-bs196",
+      "art": "stelle",
+      "stellen_id": "bs196",
+      "titel": "Bundesanstalt für Materialforschung und -prüfung: Rechtsform AöR",
+      "bemerkung": "§ 44 Abs. 1 SprengG bestimmt die Rechtsform als bundesunmittelbare, nicht rechtsfähige Anstalt des öffentlichen Rechts.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://www.gesetze-im-internet.de/sprengg_1976/__44.html"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "AöR",
+            "belege": [
+              {
+                "fundstelle": "https://www.gesetze-im-internet.de/sprengg_1976/__44.html",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "§ 44 Abs. 1 SprengG bestimmt die Rechtsform als bundesunmittelbare, nicht rechtsfähige Anstalt des öffentlichen Rechts."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261214-bs192",
+      "art": "stelle",
+      "stellen_id": "bs192",
+      "titel": "Bundesanstalt für Geowissenschaften und Rohstoffe: Behörde",
+      "bemerkung": "Die Bundesregierung führt die BGR ausdrücklich als Behörde im Geschäftsbereich des Bundeswirtschaftsministeriums auf.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://www.bundesregierung.de/breg-de/schwerpunkte/bundeswirtschaftsministerium-aufgeben-999730"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Behörde",
+            "belege": [
+              {
+                "fundstelle": "https://www.bundesregierung.de/breg-de/schwerpunkte/bundeswirtschaftsministerium-aufgeben-999730",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "Die Bundesregierung führt die BGR ausdrücklich als Behörde im Geschäftsbereich des Bundeswirtschaftsministeriums auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261214-bs45",
+      "art": "stelle",
+      "stellen_id": "bs45",
+      "titel": "Bundesinstitut für Berufsbildung: Rechtsform AöR",
+      "bemerkung": "§ 89 BBiG legt die Rechtsform als bundesunmittelbare rechtsfähige Anstalt des öffentlichen Rechts fest.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://www.gesetze-im-internet.de/bbig_2005/__89.html"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "AöR",
+            "belege": [
+              {
+                "fundstelle": "https://www.gesetze-im-internet.de/bbig_2005/__89.html",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "§ 89 BBiG legt die Rechtsform als bundesunmittelbare rechtsfähige Anstalt des öffentlichen Rechts fest."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261214-bs77",
+      "art": "stelle",
+      "stellen_id": "bs77",
+      "titel": "Bundespatentgericht: Staatliche Stelle",
+      "bemerkung": "§ 65 Abs. 1 PatG errichtet das Bundespatentgericht als selbständiges und unabhängiges Bundesgericht. Der Oberbegriff Staatliche Stelle vermeidet eine Einordnung als Verwaltungsbehörde.",
+      "abrufdatum": "2026-12-14",
+      "fundstellen": [
+        "https://www.gesetze-im-internet.de/patg/__65.html"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Staatliche Stelle",
+            "belege": [
+              {
+                "fundstelle": "https://www.gesetze-im-internet.de/patg/__65.html",
+                "abrufdatum": "2026-12-14",
+                "bemerkung": "§ 65 Abs. 1 PatG errichtet das Bundespatentgericht als selbständiges und unabhängiges Bundesgericht. Der Oberbegriff Staatliche Stelle vermeidet eine Einordnung als Verwaltungsbehörde."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
