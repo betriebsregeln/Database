@@ -47,7 +47,7 @@ Bei Dokumenten auf FragDenStaat führt der Link zur öffentlichen Dokumentvorsch
 
 ## Regeln
 
-Die neuen Pflicht- und Zuordnungsregeln in dieser Dokumentation sind noch nicht vollständig im Prüfschema umgesetzt.
+Die änderungsbezogenen Pflichten für `bereitgestellt_von`, `gilt_fuer`, `tarifbereiche` und `heutige_geltung` gelten für neue oder bearbeitete Regeldateien. Unveränderte Bestandsregeln müssen nicht nachgepflegt werden. Eine reine Neuerzeugung von `dokument.json` ist keine Bearbeitung. Technisch gilt das Prüfschema des Basiscommits.
 
 Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerückte Block einmal pro Eintrag wiederholt. Die Pfeile selbst gehören nicht ins YAML.
 
@@ -73,7 +73,7 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
 | **`bereitgestellt_von`** | **Liste:** Ein Eintrag pro bereitstellender Stelle. Die Bereitstellung sagt nicht, für wen die Regel gilt. | Pflicht: mindestens ein Eintrag mit genau einer `stellen_id`. Geltung separat unter `gilt_fuer` erfassen. |
 | ↳ `belege` | **Liste:** Belege für die Bereitstellung durch diese Stelle. | Mindestens ein Beleg je Eintrag. |
-| │ ↳ `fundstelle`                       | Link zur Veröffentlichung oder zur Nachricht mit dem Dokument                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| │ ↳ `fundstelle`                       | Link zur Veröffentlichung oder Nachricht mit dem Dokument, nicht nur zum Titelnachweis                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Wer das Dokument auf welchem Weg bereitgestellt hat                           |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
@@ -90,11 +90,12 @@ Pfeile zeigen, welche Angaben zusammengehören. Bei **Liste** wird der eingerüc
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                        | Welche Stelle die Quelle in welchem Umfang ausnimmt                           |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
-| **`tarifbereich`** | **Liste:** Ein Eintrag pro Tarifbereich | Pflicht bei `regeltyp: tarifvertrag`. Das Tarifbereich muss in [Tarifbereich](#tarifbereiche). aufgeführt sein |
-| ↳ `belege`                             | **Liste** Belege für Tarifbereiche für diese Stelle                           | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
-| │ ↳ `fundstelle`                       | Link zum Tarifvertrag oder zur Gebietsklausel                                 | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
+| **`tarifbereiche`** | **Liste:** Ein Eintrag pro belegtem Tarifbereich. | Bei neuen oder bearbeiteten Tarifverträgen mindestens ein Eintrag. `tarifgebiet[].gebiet` bleibt ein Bestandsformat. |
+| ↳ `tarifbereich` | Name des Tarifbereichs | Exakt wie in der Liste der [zulässigen Tarifbereiche](#tarifbereiche). |
+| ↳ `belege` | **Liste:** Belege für die Zuordnung dieses Vertrags zum Tarifbereich. | Mindestens ein Beleg je Eintrag. |
+| │ ↳ `fundstelle` | Link zum Tarifvertrag oder zur Klausel, die den Tarifbereich belegt. | Nur URLs aus [zulässigen Quellen](#zulässige-quellen). |
 | │ ↳ `abrufdatum`                       | Datum des Abrufs (`JJJJ-MM-TT`)                                               | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
-| │ ↳ `bemerkung`                        | Wo das Gebiet und mögliche räumliche Einschränkungen stehen                   |  |
+| │ ↳ `bemerkung`                        | Woraus sich der Tarifbereich und mögliche Einschränkungen ergeben                   |  |
 | │ ↳ `Belegart`                         | Z. B. Korrektur, Ergänzung oder Bestätigung                                   | Nur [zulässige Belegarten](#zulässige-belegarten). |
 | **`unterzeichnet_am`**                 | Datum der Unterzeichnung (`JJJJ-MM-TT`)                                       |  |
 | ↳ `unterzeichnet_am.belege`            | **Liste** · Datum der Unterzeichnung                                          | Mindestens ein Beleg, wenn die Angabe erfasst ist. |
@@ -163,7 +164,7 @@ Eine Ergänzung liegt einmal als selbstständige Regel unter `Vereinbarungen/`, 
 
 ### Zuordnung der Gesetze
 
-Die Tabelle ist für belegte zentrale Zuordnungen vorgesehen. Solange eine Zeile keine Stellen und Belege enthält, lässt sich daraus keine Geltung für einzelne Stellen ableiten.
+Eine Ausnahme von `gilt_fuer` setzt für die konkrete Regel-ID eine belegte zentrale Zuordnung im Prüfschema voraus (`pflicht_bei_bearbeitung.zentrale_zuordnungen`). Der Regeltyp allein reicht nicht. Bis diese Zuordnung belegt ist, gilt die normale Pflicht.
 
 | Rechtsgrundlage | `regeltyp` | Zugeordnete Stellen | Belege |
 | --- | --- | --- | --- |
@@ -172,7 +173,7 @@ Die Tabelle ist für belegte zentrale Zuordnungen vorgesehen. Solange eine Zeile
 
 ### Tarifbereiche
 
-Die Tabelle ist noch leer. Eine Prüfung gegen die erste Spalte setzt voraus, dass die zulässigen Tarifbereiche eingetragen sind.
+Das Prüfschema führt die erlaubten Namen unter `pflicht_bei_bearbeitung.tarifbereiche`. Die Liste ist noch leer: Neue oder bearbeitete Tarifverträge können erst geprüft und übernommen werden, wenn ihr Tarifbereich belegt eingetragen ist. Unveränderte Tarifverträge bleiben im Bestand.
 
 | Name des Tarifbereichs | Zuständige Gewerkschaft | Zuständiger Arbeitgeber oder Arbeitgeberverband | Belege |
 | --- | --- | --- | --- |

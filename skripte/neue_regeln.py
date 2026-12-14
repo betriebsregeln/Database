@@ -1316,14 +1316,17 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
             raise Formatfehler(f"{SCHEMA_V2}: aktives Prüfschema darf nicht gelöscht werden.")
         schema_geaendert = git_paths(root, "diff", "--name-only", "-z", base, "--", SCHEMA_V2)
         if schema_geaendert or git_paths(root, "diff", "--name-only", "-z", base, "--", LESEFASSUNG):
-            zur_doku = schema_laden(lesen(root, v2_path)) if schema_geaendert else v2
+            raw_schema = lesen(root, v2_path) if schema_geaendert else None
+            vorgeschlagen = json.loads(raw_schema) if raw_schema is not None else v2
             lesefassung = lesen(root, PurePosixPath(LESEFASSUNG))
-            stellentypen_doku_pruefen(lesefassung, zur_doku)
-            if nur_v2 and "regeltypen" not in zur_doku:
+            if nur_v2 and "regeltypen" not in vorgeschlagen:
                 raise Formatfehler(f"{SCHEMA_V2}: V2-Regeltyp-Zuordnung darf nicht entfernt werden.")
-            if "regeltypen" in zur_doku:
-                if typen_aus_tabelle(lesefassung) != zur_doku["regeltypen"]:
+            if "regeltypen" in vorgeschlagen:
+                if typen_aus_tabelle(lesefassung) != vorgeschlagen["regeltypen"]:
                     raise Formatfehler(f"{LESEFASSUNG}: Regeltypen stimmen nicht mit {SCHEMA_V2} überein.")
+            zur_doku = schema_laden(raw_schema) if raw_schema is not None else v2
+            stellentypen_doku_pruefen(lesefassung, zur_doku)
+            if "regeltypen" in zur_doku:
                 if not nur_v2 and zur_doku["regeltypen"] != {**legacy_mapping, **v2.get("typen_ergaenzung", {})}:
                     raise Formatfehler(f"{SCHEMA_V2}: Bei der Umstellung bleiben die zulässigen Regeltypen gleich.")
         # Live-V2 verwendet ausschließlich den vollständigen Katalog vom Basiscommit.
@@ -1379,16 +1382,25 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     references = defaultdict(set)
     places_v2 = set()
     v2_defaults_changed = set()
+    erneut_geltend = set()
     live_ids = defaultdict(int)
+    regelpfade = {}
     for folder, members in folders.items():
         if folder / "dokument.md" in members:
             live_ids[folder.name] += 1
+            regelpfade[folder.name] = folder / "dokument.md"
 
     def v2_stelle_ok(sid):
         return valid_stelle(sid)
 
     def v2_regel_ok(rid):
         return live_ids[rid] == 1
+
+    def v2_regel_lesen(rid):
+        if not v2_regel_ok(rid):
+            return {}
+        meta = lesen_md(lesen(root, regelpfade[rid]))[0]
+        return meta if meta.get("dokument_id") == rid else {}
 
     def altmeta(path):
         try:
@@ -1407,7 +1419,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                     if meta.get("stellen_id") != path.stem:
                         raise Formatfehler("stellen_id muss zum Dateinamen passen.")
                     pruefen_v2(meta, old, "stelle", v2, mapping, url_ok=ist_beleg_url,
-                               stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok)
+                               stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok, bei_bearbeitung=True)
                     places_v2.add(path)
                     if geltungsvorgaben_geaendert(meta, old):
                         v2_defaults_changed.add(path.stem)
@@ -1433,8 +1445,14 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 if nur_v2 or format_v2(meta, "regel"):
                     if meta.get("dokument_id") != folder.name:
                         raise Formatfehler("dokument_id muss zum Ordnernamen passen.")
+                    pflege = is_new or bool(changed & ((members | prior[folder]) - {js}))
                     pruefen_v2(meta, old, "regel", v2, mapping, url_ok=ist_beleg_url,
-                               stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok, read_stelle=read_stelle)
+                               stelle_ok=v2_stelle_ok, regel_ok=v2_regel_ok, read_stelle=read_stelle,
+                               read_regel=v2_regel_lesen, bei_bearbeitung=pflege)
+                    if (pflege and "pflicht_bei_bearbeitung" in v2
+                            and meta.get("heutige_geltung") == "gilt noch"
+                            and old.get("heutige_geltung") != "gilt noch"):
+                        erneut_geltend.add(meta["dokument_id"])
                     pdfs = [meta.get("volltext.link_zum_dokument_im_repo"),
                             *(a.get("link_zum_dokument_im_repo") for a in meta.get("anlagen", []))]
                     for pdf in filter(None, pdfs):
@@ -1566,7 +1584,7 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
     if v2:
         weggefallene_regeln = {folder.name for folder, members in prior.items()
                                if folder / "dokument.md" in members and not v2_regel_ok(folder.name)}
-        if weggefallene_regeln:
+        if weggefallene_regeln or erneut_geltend:
             for folder, members in folders.items():
                 path = folder / "dokument.md"
                 if path not in members or path in changed:
@@ -1574,9 +1592,15 @@ def pruefen(root, base, generated_ok=False, mapping=None, generated_from=None, t
                 try:
                     raw = lesen(root, path)
                     marker = FRONTMATTER.fullmatch(raw)
-                    if not marker or "ergaenzt" not in marker[1]:
+                    if not marker or not (
+                            (weggefallene_regeln and "ergaenzt" in marker[1]) or
+                            (erneut_geltend and "ersetzt" in marker[1])):
                         continue
                     meta = lesen_md(raw)[0]
+                    for bezug in meta.get("ersetzt", []):
+                        if bezug["dokument_id"] in erneut_geltend:
+                            errors.append(f"{path}: ersetzt nennt {bezug['dokument_id']}, "
+                                          "die jetzt als „gilt noch“ eingetragen ist.")
                     for bezug in meta.get("ergaenzt", []):
                         if bezug["dokument_id"] in weggefallene_regeln:
                             errors.append(f"{path}: ergaenzt verweist weiterhin auf "

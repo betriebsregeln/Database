@@ -23,7 +23,10 @@ class TrackingLinks(unittest.TestCase):
         self.vorher = (
             "---\nstellen_id: bs1\nname: Beispiel\n"
             f"name.fundstelle: {TRACKED}\n"
-            "name.abrufdatum: '2026-12-10'\nname.bemerkung: Behördenprofil.\n---\n"
+            "name.abrufdatum: '2026-12-10'\nname.bemerkung: Behördenprofil.\n"
+            "ist_eine:\n- bezeichnung: Staatliche Stelle\n  belege:\n"
+            "  - fundstelle: https://fragdenstaat.de/anfrage/amt/\n"
+            "    abrufdatum: '2025-01-01'\n    bemerkung: Behördenprofil.\n---\n"
         )
         self.stelle.write_text(self.vorher, encoding="utf-8")
         self.git("init", "-q")

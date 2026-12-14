@@ -81,13 +81,17 @@ class GetrenntesPruefschema(unittest.TestCase):
         stelle.parent.mkdir(parents=True)
         beleg = {"fundstelle": "https://fragdenstaat.de/anfrage/test/", "abrufdatum": "2025-01-02",
                  "bemerkung": "Seite 1", "Belegart": "Bestätigung"}
-        meta = {"stellen_id": "bs1", "name": "Test", "name.belege": [beleg]}
+        meta = {"stellen_id": "bs1", "name": "Test", "name.belege": [beleg],
+                "ist_eine": [{"bezeichnung": "Staatliche Stelle", "belege": [beleg]}]}
         stelle.write_text("---\n" + json.dumps(meta) + "\n---\n")
         regel = self.root / "Vereinbarungen/r1/dokument.md"
         regel.parent.mkdir(parents=True)
         meta = {"dokument_id": "r1", "titel": "Test", "regeltyp": "dienstvereinbarung",
                 "titel.belege": [beleg, {**beleg, "Belegart": "Ergänzung", "bemerkung": "Seite 2"}],
-                "regeltyp.belege": [beleg], "bereitgestellt_von": [{"stellen_id": "bs1", "belege": [beleg]}]}
+                "regeltyp.belege": [beleg], "bereitgestellt_von": [{"stellen_id": "bs1", "belege": [beleg]}],
+                "gilt_fuer": [{"stellen_id": "bs1", "belege": [beleg]}],
+                "heutige_geltung": "gilt noch", "heutige_geltung.bestaetigt_am": "2025-01-02",
+                "heutige_geltung.belege": [beleg]}
         regel.write_text("---\n" + json.dumps(meta) + "\n---\n")
         self.git("add", ".")
         result = pruefen(self.root, "HEAD")
@@ -111,6 +115,9 @@ class GetrenntesPruefschema(unittest.TestCase):
         self.git("add", ".")
         with self.assertRaisesRegex(Formatfehler, "keine zulässige Quelle"):
             pruefen(self.root, "HEAD")
+        meta["ist_eine"] = [{"bezeichnung": "Staatliche Stelle", "belege": [{
+            "fundstelle": "https://fragdenstaat.de/anfrage/amt/", "abrufdatum": "2025-01-01",
+            "bemerkung": "Behördenprofil"}]}]
         meta["name.belege"][0]["fundstelle"] = "https://a.b.amt.example/files/bericht.pdf"
         path.write_text("---\n" + json.dumps(meta) + "\n---\n")
         self.assertEqual(pruefen(self.root, "HEAD"), {})
