@@ -8,8 +8,15 @@ regeltyp.fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/
 regeltyp.bemerkung: Der belegte Titel nennt den Regeltyp.
 gilt_fuer:
 - stellen_id: bs4717
-  fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/
-  bemerkung: Die Regel ist für diese Stelle im öffentlichen Betriebsregeln-Katalog belegt. Genauer Geltungsbereich und heutige
-    Geltung sind nicht geprüft.
+  belege:
+  - fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867
+    abrufdatum: '2026-12-14'
+    bemerkung: Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf.
 volltext.transkriptionsstatus: nicht_transkribiert
+heutige_geltung: gilt noch
+heutige_geltung.bestaetigt_am: '2026-12-03'
+heutige_geltung.belege:
+- fundstelle: https://fragdenstaat.de/anfrage/dienstvereinbarungen-108/#nachricht-1172867
+  abrufdatum: '2026-12-14'
+  bemerkung: Das MWL führt die Regel in seiner Antwort vom 03.12.2026 als für das Ministerium geltend auf.
 ---
