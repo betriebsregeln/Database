@@ -157,6 +157,106 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-20261215-bs4518",
+      "art": "stelle",
+      "stellen_id": "bs4518",
+      "titel": "Amtsgericht Bitterfeld-Wolfen: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Bitterfeld-Wolfen“ auf.",
+      "abrufdatum": "2026-12-15",
+      "fundstellen": [
+        "https://ag-btf.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-btf.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-15",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Bitterfeld-Wolfen“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261215-bs4519",
+      "art": "stelle",
+      "stellen_id": "bs4519",
+      "titel": "Amtsgericht Burg: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Burg“ auf.",
+      "abrufdatum": "2026-12-15",
+      "fundstellen": [
+        "https://ag-brg.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-brg.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-15",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Burg“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261215-bs4521",
+      "art": "stelle",
+      "stellen_id": "bs4521",
+      "titel": "Amtsgericht Eisleben: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Eisleben“ auf.",
+      "abrufdatum": "2026-12-15",
+      "fundstellen": [
+        "https://ag-eil.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-eil.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-15",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Eisleben“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261215-bs4523",
+      "art": "stelle",
+      "stellen_id": "bs4523",
+      "titel": "Amtsgericht Halberstadt: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Halberstadt“ auf.",
+      "abrufdatum": "2026-12-15",
+      "fundstellen": [
+        "https://ag-hbs.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-hbs.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-15",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Halberstadt“ auf."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
