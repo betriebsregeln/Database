@@ -257,6 +257,127 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1654-20261215",
+      "art": "regel",
+      "dokument_id": "r1654",
+      "titel": "Arbeitslosengeld für ehemalige EU-Bedienstete",
+      "bemerkung": "Das BA-Original nennt auf dem Deckblatt 23.06.2026 als Geltungsbeginn und fortlaufende Gültigkeit. Die aktuelle amtliche Weisungssammlung verlinkt dieselbe Fassung.",
+      "abrufdatum": "2026-12-15",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "heutige_geltung": "gilt",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba035885.pdf#page=1",
+            "abrufdatum": "2026-12-15",
+            "bemerkung": "Das Deckblatt nennt fortlaufende Gültigkeit ab 23.06.2026."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-15",
+            "bemerkung": "Die aktuelle amtliche Weisungssammlung verlinkt dieselbe PDF-Fassung zum Arbeitslosengeld für ehemalige Bedienstete der Europäischen Union."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-15"
+      }
+    },
+    {
+      "id": "regelpruefung-r1655-20261215",
+      "art": "regel",
+      "dokument_id": "r1655",
+      "titel": "Arbeitslosenversicherung nach dem Brexit",
+      "bemerkung": "Die amtliche BA-Sammlung verlinkt die ausdrücklich von der BA-Zentrale verantwortete Fachliche Weisung. Ergänzt wird nur die Bundesagentur für Arbeit (bs158), keine pauschale Zuordnung zu nachgeordneten Stellen.",
+      "abrufdatum": "2026-12-15",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-grossbritannien-und-briten_ba032445.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-grossbritannien-und-briten_ba032445.pdf#page=5",
+                "abrufdatum": "2026-12-15",
+                "bemerkung": "Die BA-Zentrale verantwortet die Fachlichen Weisungen; Abschnitt 1.2 erläutert die Behandlung von Arbeitslosengeldfällen im Verhältnis zu Großbritannien (PDF S. 5)."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+                "abrufdatum": "2026-12-15",
+                "bemerkung": "Die BA führt die identische Fassung in ihrer amtlichen Weisungssammlung. Belegt wird hier nur die Zuordnung zur Bundesagentur für Arbeit."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1656-20261215",
+      "art": "regel",
+      "dokument_id": "r1656",
+      "titel": "Arbeitslosenversicherung: deutsch-jugoslawisches Abkommen",
+      "bemerkung": "Die amtliche BA-Sammlung verlinkt die ausdrücklich von der BA-Zentrale verantwortete Fachliche Weisung. Ergänzt wird nur die Bundesagentur für Arbeit (bs158), keine pauschale Zuordnung zu nachgeordneten Stellen.",
+      "abrufdatum": "2026-12-15",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba023115.pdf#page=10",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv_ba023115.pdf#page=10",
+                "abrufdatum": "2026-12-15",
+                "bemerkung": "Die BA-Zentrale verantwortet die Fachlichen Weisungen. Abschnitt 4.5.1 regelt die Zuständigkeit des Operativen Service für die Bescheinigung Av-1 (PDF S. 10)."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+                "abrufdatum": "2026-12-15",
+                "bemerkung": "Die BA führt die identische Fassung in ihrer amtlichen Weisungssammlung. Belegt wird hier nur die Zuordnung zur Bundesagentur für Arbeit."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1657-20261215",
+      "art": "regel",
+      "dokument_id": "r1657",
+      "titel": "Arbeitslosenversicherung: deutsch-schweizerisches Abkommen",
+      "bemerkung": "Die amtliche BA-Sammlung verlinkt die ausdrücklich von der BA-Zentrale verantwortete Fachliche Weisung. Ergänzt wird nur die Bundesagentur für Arbeit (bs158), keine pauschale Zuordnung zu nachgeordneten Stellen.",
+      "abrufdatum": "2026-12-15",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fachliche-weisung-internationales-recht-arbeitslosenversicherung_ba057762.pdf#page=4",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fachliche-weisung-internationales-recht-arbeitslosenversicherung_ba057762.pdf#page=4",
+                "abrufdatum": "2026-12-15",
+                "bemerkung": "Die BA-Zentrale verantwortet die Fachlichen Weisungen. Abschnitt 2.1 nennt für Zweifelsfälle die Regionaldirektion Baden-Württemberg (PDF S. 4); daraus folgt keine pauschale Zuordnung zu jeder Dienststelle."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+                "abrufdatum": "2026-12-15",
+                "bemerkung": "Die BA führt die identische Fassung in ihrer amtlichen Weisungssammlung. Belegt wird hier nur die Zuordnung zur Bundesagentur für Arbeit."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
