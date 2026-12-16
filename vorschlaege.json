@@ -478,6 +478,34 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1671-20261216",
+      "art": "regel",
+      "dokument_id": "r1671",
+      "titel": "Verwaltungsvorschrift des Kultusministeriums über den Referenzrahmen Schulqualität Baden-Württemberg",
+      "bemerkung": "§ 3 der Schulevaluationsverordnung vom 03.02.2026 bestätigt ausdrücklich die Geltung dieser Verwaltungsvorschrift. Die aktuelle Ministeriumsübersicht verlinkt weiterhin genau die erfasste Fassung. Keine neue Stellenzuordnung.",
+      "abrufdatum": "2026-12-16",
+      "fundstellen": [
+        "https://www.landtag-bw.de/resource/blob/621446/140cc9f828cc6dc41b28b07054decd33/GBl2026010.pdf#page=2",
+        "https://km.baden-wuerttemberg.de/de/service/gesetze-und-verordnungen"
+      ],
+      "aenderungen": {
+        "heutige_geltung": "gilt",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.landtag-bw.de/resource/blob/621446/140cc9f828cc6dc41b28b07054decd33/GBl2026010.pdf#page=2",
+            "abrufdatum": "2026-12-16",
+            "bemerkung": "§ 3 auf Seite 2 der Schulevaluationsverordnung vom 03.02.2026 nennt die geltende Verwaltungsvorschrift zum Referenzrahmen ausdrücklich."
+          },
+          {
+            "fundstelle": "https://km.baden-wuerttemberg.de/de/service/gesetze-und-verordnungen",
+            "abrufdatum": "2026-12-16",
+            "bemerkung": "Unter Verwaltungsvorschriften verlinkt das Kultusministerium exakt die erfasste Fassung des Referenzrahmens mit Geltungsbeginn 01.08.2023."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-02-03"
+      }
     }
   ]
 }
