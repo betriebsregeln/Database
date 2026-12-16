@@ -378,6 +378,106 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-20261216-bs4524",
+      "art": "stelle",
+      "stellen_id": "bs4524",
+      "titel": "Amtsgericht Haldensleben: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Haldensleben“ auf.",
+      "abrufdatum": "2026-12-16",
+      "fundstellen": [
+        "https://ag-hdl.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-hdl.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-16",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Haldensleben“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261216-bs4526",
+      "art": "stelle",
+      "stellen_id": "bs4526",
+      "titel": "Amtsgericht Köthen: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Köthen“ auf.",
+      "abrufdatum": "2026-12-16",
+      "fundstellen": [
+        "https://ag-koet.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-koet.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-16",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Köthen“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261216-bs4528",
+      "art": "stelle",
+      "stellen_id": "bs4528",
+      "titel": "Amtsgericht Merseburg: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Merseburg“ auf.",
+      "abrufdatum": "2026-12-16",
+      "fundstellen": [
+        "https://ag-mer.sachsen-anhalt.de/amtsgericht-merseburg"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-mer.sachsen-anhalt.de/amtsgericht-merseburg",
+                "abrufdatum": "2026-12-16",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Merseburg“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261216-bs4529",
+      "art": "stelle",
+      "stellen_id": "bs4529",
+      "titel": "Amtsgericht Naumburg: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Naumburg“ auf.",
+      "abrufdatum": "2026-12-16",
+      "fundstellen": [
+        "https://ag-nmb.sachsen-anhalt.de/amtsgericht-naumburg"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-nmb.sachsen-anhalt.de/amtsgericht-naumburg",
+                "abrufdatum": "2026-12-16",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Naumburg“ auf."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
