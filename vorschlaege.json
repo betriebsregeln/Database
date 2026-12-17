@@ -606,6 +606,151 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1649-20261217",
+      "art": "regel",
+      "dokument_id": "r1649",
+      "titel": "FW IntRecht Alv: Bescheinigung deutscher Zeiten (PD U1 und SEDs U002 bzw. U017 und ggf. U004) – FW zur Umsetzung der EG-Verordnungen 883/04 und 987/09",
+      "bemerkung": "Das Original nennt den 23.06.2026 als Beginn und kein Enddatum; die BA verlinkt weiterhin dieselbe Fassung. Abschnitt 1.4 ordnet die Ausstellung der Bescheinigungen den regional zuständigen Operativen Services, Teams Alg Plus, zu.",
+      "abrufdatum": "2026-12-17",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-bescheinigung_ba035865.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-bescheinigung_ba035865.pdf#page=7",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-17",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-bescheinigung_ba035865.pdf#page=7",
+                "abrufdatum": "2026-12-17",
+                "bemerkung": "Abschnitt 1.4 ordnet die Ausstellung der Bescheinigungen den regional zuständigen Operativen Services, Teams Alg Plus, zu. Erfasst wird die BA; keine pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1650-20261217",
+      "art": "regel",
+      "dokument_id": "r1650",
+      "titel": "FW IntRecht Alv: Arbeitslosengeld nach Auslandsbeschäftigung bzw. bei ausländischem Wohnort – FW zur Umsetzung der EG-Verordnungen 883/04 und 987/09",
+      "bemerkung": "Das Original nennt den 23.06.2026 als Beginn und kein Enddatum; die BA verlinkt weiterhin dieselbe Fassung. Abschnitt 3.2.2 nennt für den dort beschriebenen Grenzgängerfall die dem Wohnort nächstliegende Agentur für Arbeit.",
+      "abrufdatum": "2026-12-17",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-ausland_ba035880.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-ausland_ba035880.pdf#page=17",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-17",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-ausland_ba035880.pdf#page=17",
+                "abrufdatum": "2026-12-17",
+                "bemerkung": "Abschnitt 3.2.2 nennt für den dort beschriebenen Grenzgängerfall die dem Wohnort nächstliegende Agentur für Arbeit. Erfasst wird die BA; keine pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1651-20261217",
+      "art": "regel",
+      "dokument_id": "r1651",
+      "titel": "FW IntRecht Alv: Bezug von Arbeitslosengeld bei Arbeitsuche im Ausland (\"Mitnahme / Export\") – FW zur Umsetzung der EG-Verordnungen 883/04 und 987/09",
+      "bemerkung": "Das Original nennt den 23.06.2026 als Beginn und kein Enddatum; die BA verlinkt weiterhin dieselbe Fassung. Abschnitt 1.3 teilt die Beratung zum Leistungsexport zwischen Vermittlungsbereich und Team Alg Plus auf.",
+      "abrufdatum": "2026-12-17",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-internationales-recht-alv-bezug-von-arbeitslosengeld-bei-arbeitsuche-im-ausland_ba038381.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-internationales-recht-alv-bezug-von-arbeitslosengeld-bei-arbeitsuche-im-ausland_ba038381.pdf#page=7",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-17",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-internationales-recht-alv-bezug-von-arbeitslosengeld-bei-arbeitsuche-im-ausland_ba038381.pdf#page=7",
+                "abrufdatum": "2026-12-17",
+                "bemerkung": "Abschnitt 1.3 teilt die Beratung zum Leistungsexport zwischen Vermittlungsbereich und Team Alg Plus auf. Erfasst wird die BA; keine pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1652-20261217",
+      "art": "regel",
+      "dokument_id": "r1652",
+      "titel": "FW IntRecht Alv: Bezug von ausländischem Arbeitslosengeld bei Arbeitsuche in Deutschland („Import“) – FW zur Umsetzung der EG-Verordnungen 883/04 und 987/09",
+      "bemerkung": "Das Original nennt den 23.06.2026 als Beginn und kein Enddatum; die BA verlinkt weiterhin dieselbe Fassung. Abschnitte 1 und 2 weisen der Eingangszone und der Arbeitsvermittlung Aufgaben bei der Einreise mit ausländischem Arbeitslosengeld zu.",
+      "abrufdatum": "2026-12-17",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-ausl-alg_ba035875.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-ausl-alg_ba035875.pdf#page=4",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-17",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-ausl-alg_ba035875.pdf#page=4",
+                "abrufdatum": "2026-12-17",
+                "bemerkung": "Abschnitte 1 und 2 weisen der Eingangszone und der Arbeitsvermittlung Aufgaben bei der Einreise mit ausländischem Arbeitslosengeld zu. Erfasst wird die BA; keine pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1653-20261217",
+      "art": "regel",
+      "dokument_id": "r1653",
+      "titel": "FW IntRecht Alv: Erstattungsverfahren Grenzgänger – FW zur Umsetzung der EG-Verordnungen 883/04 und 987/09",
+      "bemerkung": "Das Original nennt den 23.06.2026 als Beginn und kein Enddatum; die BA verlinkt weiterhin dieselbe Fassung. Abschnitt 5.1 weist die Bearbeitung ausländischer Erstattungsforderungen den zuständigen Teams Alg Erstattungen Grenzgänger zu.",
+      "abrufdatum": "2026-12-17",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-grenzgaenger_ba031565.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-grenzgaenger_ba031565.pdf#page=7",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-17",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-grenzgaenger_ba031565.pdf#page=7",
+                "abrufdatum": "2026-12-17",
+                "bemerkung": "Abschnitt 5.1 weist die Bearbeitung ausländischer Erstattungsforderungen den zuständigen Teams Alg Erstattungen Grenzgänger zu. Erfasst wird die BA; keine pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
