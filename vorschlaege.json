@@ -506,6 +506,106 @@
         ],
         "heutige_geltung.bestaetigt_am": "2026-02-03"
       }
+    },
+    {
+      "id": "stellenart-20261217-bs4530",
+      "art": "stelle",
+      "stellen_id": "bs4530",
+      "titel": "Amtsgericht Oschersleben: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Oschersleben“ auf.",
+      "abrufdatum": "2026-12-17",
+      "fundstellen": [
+        "https://ag-oc.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-oc.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-17",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Oschersleben“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261217-bs4531",
+      "art": "stelle",
+      "stellen_id": "bs4531",
+      "titel": "Amtsgericht Quedlinburg: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Quedlinburg“ auf.",
+      "abrufdatum": "2026-12-17",
+      "fundstellen": [
+        "https://ag-qlb.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-qlb.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-17",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Quedlinburg“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261217-bs4532",
+      "art": "stelle",
+      "stellen_id": "bs4532",
+      "titel": "Amtsgericht Salzwedel: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Salzwedel“ auf.",
+      "abrufdatum": "2026-12-17",
+      "fundstellen": [
+        "https://ag-saw.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-saw.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-17",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Salzwedel“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261217-bs4533",
+      "art": "stelle",
+      "stellen_id": "bs4533",
+      "titel": "Amtsgericht Sangerhausen: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Sangerhausen“ auf.",
+      "abrufdatum": "2026-12-17",
+      "fundstellen": [
+        "https://ag-sgh.sachsen-anhalt.de/amtsgericht/"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-sgh.sachsen-anhalt.de/amtsgericht/",
+                "abrufdatum": "2026-12-17",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Sangerhausen“ auf."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
