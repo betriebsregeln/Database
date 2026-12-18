@@ -851,6 +851,59 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1647-20261218",
+      "art": "regel",
+      "dokument_id": "r1647",
+      "titel": "FW Arbeitnehmerüberlassungsgesetz (AÜG) – Fachliche Weisung AÜG",
+      "bemerkung": "Das Deckblatt nennt den Geltungsbeginn 01.07.2026 und fortlaufende Gültigkeit. Die BA verlinkt weiterhin dieselbe Fassung; die einführende Weisung 202606008 ist unbefristet.",
+      "abrufdatum": "2026-12-18",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-aueg_ba026870.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/weisung-202606008_ba058072.pdf#page=1",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-18",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-aueg_ba026870.pdf#page=1",
+            "abrufdatum": "2026-12-18",
+            "bemerkung": "Das Deckblatt nennt den Geltungsbeginn 01.07.2026 und fortlaufende Gültigkeit. Die BA verlinkt weiterhin dieselbe Fassung; die einführende Weisung 202606008 ist unbefristet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1648-20261218",
+      "art": "regel",
+      "dokument_id": "r1648",
+      "titel": "FW IntRecht Alv: Allgemeine Hinweise – FW zur Umsetzung der EG-Verordnungen 883/04 und 987/09",
+      "bemerkung": "Abschnitt 8.1 benennt die nach § 327 SGB III zuständige Agentur; Abschnitt 7.4 beschreibt die Weiterleitung bestimmter Eingänge durch BA-Dienststellen.",
+      "abrufdatum": "2026-12-18",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-allgemein_ba035870.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-allgemein_ba035870.pdf#page=12",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen"
+      ],
+      "aenderungen": {
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-18",
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-intrecht-alv-allgemein_ba035870.pdf#page=12",
+                "abrufdatum": "2026-12-18",
+                "bemerkung": "Abschnitt 8.1 benennt die nach § 327 SGB III zuständige Agentur; Abschnitt 7.4 beschreibt die Weiterleitung bestimmter Eingänge durch BA-Dienststellen. Keine pauschale Zuordnung jeder Dienststelle."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
