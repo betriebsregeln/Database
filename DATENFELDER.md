@@ -250,6 +250,10 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │ │ ↳ `url`                       | Link zur Anfrage                                                                            |  |
 | │ │ ↳ `reaktion`                  | Z. B. Liste geliefert, Eingrenzung erbeten, Kosten angekündigt, abgelehnt                   | Sichtbar in Redaktion und GitHub-Markdown, nicht auf der öffentlichen Website. |
 | │ │ ↳ `antwort`                   | Link zur konkreten Antwort                                                                  | Pflicht, wenn eine `reaktion` eingetragen ist. |
+| │ ↳ **`deckt_ab`**               | **Optionale Liste · Entwurf:** Welche weiteren Stellen die zentrale Namensliste abdeckt. | [Abdeckung zentraler Namenslisten](#abdeckung-zentraler-namenslisten). Noch nicht im Prüfschema freigegeben. |
+| │ │ ↳ `auswahl.nachgeordnet_zu`  | Interne `bs…`-ID der Stelle, von der aus die Nachordnung verfolgt wird. | In diesem Entwurf die ID der Stelle, bei der die Namensliste gespeichert ist. |
+| │ │ ↳ `auswahl.ebenen`           | `direkt` oder `alle`. | `direkt` umfasst die unmittelbar zugeordneten Stellen, `alle` zusätzlich die indirekt nachgeordneten. |
+| │ │ ↳ `belege`                  | **Liste** · Beleg für die Abdeckung der Namensliste. | Mindestens ein Beleg für den gewählten Umfang. Eine Quelle zur Organisationsstruktur allein reicht nicht. |
 | ↳ **`gilt_auch_fuer`**            | Liste weiterer Stellen oder belegter Auswahlen                                              | Optional. Je Eintrag `stellen_id` oder `auswahl`. Keine Übertragung der Namensliste. |
 | │ ↳ `stellen_id`                  | Interne `bs…`-ID der weiteren Stelle                                                        | Genau eine ID, falls keine `auswahl` gesetzt ist. |
 | │ ↳ **`auswahl`**                 | Kriterien für die Auswahl weiterer Stellen                                                  | Ohne `stellen_id` mindestens ein Kriterium. Alle müssen zutreffen (UND). |
@@ -275,6 +279,30 @@ Die Angaben unter `fragdenstaat` und `wikidata` werden eingerückt. Sie geben de
 | │ ↳ `abrufdatum`                  | Datum des Abrufs (`JJJJ-MM-TT`)                                                             | Bei Altbelegen darf ein unbekanntes Datum fehlen. |
 | │ ↳ `bemerkung`                   | Warum der Tarifbereich zutrifft und für welchen Standort er belegt ist                      |  |
 | │ ↳ `Belegart`                    | Z. B. Korrektur, Ergänzung oder Bestätigung                                                 | Nur [zulässige Belegarten](#zulässige-belegarten). |
+
+### Abdeckung zentraler Namenslisten
+
+> **Entwurf:** `namensliste.deckt_ab` beschreibt nur das geplante Datenmodell. Das Prüfschema, die Redaktion und die Website unterstützen das Feld noch nicht. Bis dahin keine Bestandsdaten damit speichern.
+
+Die Namensliste bleibt bei der Stelle, die sie führt. Die Auswahl folgt ausschließlich belegten Beziehungen mit `beziehungsart: nachordnung` unter `ist_eine[].zugeordnet_zu` und einer konkreten `stellen_id`. Aufsicht, eine gemeinsame Zuständigkeit oder `fragdenstaat.parent` allein reichen nicht. Bei `ebenen: alle` werden die Stellen über mehrere Ebenen ermittelt und nur einmal angezeigt. Ändert sich die belegte Nachordnung, ändert sich die abgeleitete Zuordnung; es werden keine Kopien der Namensliste gespeichert.
+
+Die Abdeckung und der Status der Liste beziehen sich auf die **zentral erfassten Titel**. Eine vollständige zentrale Namensliste bedeutet weder, dass sämtliche darin genannten Weisungen für jede ausgewählte Stelle gelten, noch, dass eigene Weisungen einer nachgeordneten Stelle erfasst sind oder fehlen. `gilt_auch_fuer`, `gilt_fuer` und `gilt_nicht_fuer` behalten ihre bisherige Bedeutung. Ist die Abdeckung aller Ebenen nicht belegt, wird `alle` nicht gesetzt.
+
+**Beispiel für `bs158` (Bundesagentur für Arbeit), nur bei entsprechendem Beleg:**
+
+```yaml
+hat_regeltypen:
+  - regeltyp: fachliche_weisung
+    namensliste:
+      deckt_ab:
+        - auswahl:
+            nachgeordnet_zu: bs158
+            ebenen: alle
+          belege:
+            - fundstelle: "<URL zum Beleg für den Umfang der Namensliste>"
+              abrufdatum: "<JJJJ-MM-TT>"
+              bemerkung: "<Welche Ebenen und welche zentralen Weisungen die Liste erfasst>"
+```
 
 **Status je Stelle und Regeltyp:** In `hat_regeltypen` bedeutet **gilt**, in `hat_regeltypen_nicht` bedeutet **gilt nicht**. Steht ein Typ in keiner Liste, ist er **unbekannt** (noch zu prüfen). Dieser Status wird berechnet, nicht gespeichert. „Unbekannt“ ist kein Beleg für Geltung. Der Stand der Namensliste und die Weitergeltung einzelner Regeln werden getrennt erfasst.
 
