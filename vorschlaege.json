@@ -751,6 +751,106 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-20261218-bs4516",
+      "art": "stelle",
+      "stellen_id": "bs4516",
+      "titel": "Amtsgericht Aschersleben: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Aschersleben“ auf.",
+      "abrufdatum": "2026-12-18",
+      "fundstellen": [
+        "https://ag-asl.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-asl.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-18",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Aschersleben“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261218-bs4517",
+      "art": "stelle",
+      "stellen_id": "bs4517",
+      "titel": "Amtsgericht Bernburg: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Bernburg“ auf.",
+      "abrufdatum": "2026-12-18",
+      "fundstellen": [
+        "https://ag-bbg.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-bbg.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-18",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Bernburg“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261218-bs4522",
+      "art": "stelle",
+      "stellen_id": "bs4522",
+      "titel": "Amtsgericht Gardelegen: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Gardelegen“ auf.",
+      "abrufdatum": "2026-12-18",
+      "fundstellen": [
+        "https://ag-ga.sachsen-anhalt.de/amtsgericht-gardelegen"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-ga.sachsen-anhalt.de/amtsgericht-gardelegen",
+                "abrufdatum": "2026-12-18",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Gardelegen“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261218-bs4534",
+      "art": "stelle",
+      "stellen_id": "bs4534",
+      "titel": "Amtsgericht Schönebeck: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Schönebeck“ auf.",
+      "abrufdatum": "2026-12-18",
+      "fundstellen": [
+        "https://ag-sbk.sachsen-anhalt.de/amtsgericht-schoenebeck"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-sbk.sachsen-anhalt.de/amtsgericht-schoenebeck",
+                "abrufdatum": "2026-12-18",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Schönebeck“ auf."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
