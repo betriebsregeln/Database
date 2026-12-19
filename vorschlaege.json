@@ -851,6 +851,260 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1637-20261219",
+      "art": "regel",
+      "dokument_id": "r1637",
+      "titel": "Pauschalierung – Fachliche Weisungen § 110 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und keine Befristung; die BA verlinkt weiterhin genau diese Fassung. Die Weisung regelt in Nr. 1.2, wann die Agentur für Arbeit einen Erstattungsanspruch nicht geltend macht.",
+      "abrufdatum": "2026-12-19",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-110_ba024915.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-110_ba024915.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-110_ba024915.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Deckblatt: gültig ab 20.12.2018."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-19",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-110_ba024915.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Das Deckblatt nennt keinen Endtermin."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Die amtliche Sammlung verlinkt weiterhin die unverändert fortlaufende Originalfassung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-110_ba024915.pdf#page=5",
+                "abrufdatum": "2026-12-19",
+                "bemerkung": "Die Weisung regelt in Nr. 1.2, wann die Agentur für Arbeit einen Erstattungsanspruch nicht geltend macht."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1638-20261219",
+      "art": "regel",
+      "dokument_id": "r1638",
+      "titel": "Ausschlussfrist – Fachliche Weisungen § 111 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und keine Befristung; die BA verlinkt weiterhin genau diese Fassung. Nr. 2 und 3 regeln die Geltendmachung und Fristberechnung bei Erstattungsansprüchen; Nr. 3.2 erläutert die Anwendung bei der Sachbearbeitung einer Agentur für Arbeit.",
+      "abrufdatum": "2026-12-19",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-111_ba024930.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-111_ba024930.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-111_ba024930.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Deckblatt: gültig ab 20.12.2018."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-19",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-111_ba024930.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Das Deckblatt nennt keinen Endtermin."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Die amtliche Sammlung verlinkt weiterhin die unverändert fortlaufende Originalfassung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-111_ba024930.pdf#page=5",
+                "abrufdatum": "2026-12-19",
+                "bemerkung": "Nr. 2 und 3 regeln die Geltendmachung und Fristberechnung bei Erstattungsansprüchen; Nr. 3.2 erläutert die Anwendung bei der Sachbearbeitung einer Agentur für Arbeit."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1639-20261219",
+      "art": "regel",
+      "dokument_id": "r1639",
+      "titel": "Rückerstattung – Fachliche Weisungen § 112 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und keine Befristung; die BA verlinkt weiterhin genau diese Fassung. Nr. 1.2 regelt das Verfahren der Rückerstattung und veranschaulicht es anhand einer Agentur für Arbeit. Der Titel wird an das Deckblatt angepasst: „Rückerstattung“ statt „Rückabwicklung“.",
+      "abrufdatum": "2026-12-19",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-112_ba024900.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-112_ba024900.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-112_ba024900.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Deckblatt: gültig ab 20.12.2018."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-19",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-112_ba024900.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Das Deckblatt nennt keinen Endtermin."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Die amtliche Sammlung verlinkt weiterhin die unverändert fortlaufende Originalfassung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-112_ba024900.pdf#page=5",
+                "abrufdatum": "2026-12-19",
+                "bemerkung": "Nr. 1.2 regelt das Verfahren der Rückerstattung und veranschaulicht es anhand einer Agentur für Arbeit."
+              }
+            ]
+          }
+        ],
+        "titel": "Rückerstattung – Fachliche Weisungen § 112 SGB X",
+        "titel.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-112_ba024900.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Das Deckblatt nennt „Rückerstattung“; die amtliche Sammlung verwendet den Kurztitel „Rückabwicklung“."
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1640-20261219",
+      "art": "regel",
+      "dokument_id": "r1640",
+      "titel": "Verjährung – Fachliche Weisungen § 113 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und keine Befristung; die BA verlinkt weiterhin genau diese Fassung. Nr. 1 und 2 regeln die Verjährung bei Erstattung und Rückerstattung; Nr. 2.2 erläutert die Fristberechnung anhand der Sachbearbeitung einer Agentur für Arbeit.",
+      "abrufdatum": "2026-12-19",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-113_ba024955.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-113_ba024955.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-113_ba024955.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Deckblatt: gültig ab 20.12.2018."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-19",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-113_ba024955.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Das Deckblatt nennt keinen Endtermin."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Die amtliche Sammlung verlinkt weiterhin die unverändert fortlaufende Originalfassung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-113_ba024955.pdf#page=5",
+                "abrufdatum": "2026-12-19",
+                "bemerkung": "Nr. 1 und 2 regeln die Verjährung bei Erstattung und Rückerstattung; Nr. 2.2 erläutert die Fristberechnung anhand der Sachbearbeitung einer Agentur für Arbeit."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1641-20261219",
+      "art": "regel",
+      "dokument_id": "r1641",
+      "titel": "Ansprüche gegen Schadenersatzpflichtige – Fachliche Weisungen § 116 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 01.01.2023 als Beginn und keine Befristung; die BA verlinkt weiterhin genau diese Fassung. Abschnitt A 2.2 verpflichtet Agenturen für Arbeit und weitere Aufgabenbereiche im Operativen Service zur Weiterleitung möglicher Fälle an die Regress-Teams. Keine pauschale Zuordnung zu Jobcentern. Nur bei gewählter Serviceleistung und zusätzlicher Vereinbarung regelt Abschnitt B 3.1 die Zusammenarbeit mit gemeinsamen Einrichtungen.",
+      "abrufdatum": "2026-12-19",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-116_ba031135.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-116_ba031135.pdf#page=11",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-116_ba031135.pdf#page=24"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2023-01-01",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-116_ba031135.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Deckblatt: gültig ab 01.01.2023."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-19",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-116_ba031135.pdf#page=1",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Das Deckblatt nennt keinen Endtermin."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-19",
+            "bemerkung": "Die amtliche Sammlung verlinkt weiterhin die unverändert fortlaufende Originalfassung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-116_ba031135.pdf#page=11",
+                "abrufdatum": "2026-12-19",
+                "bemerkung": "Abschnitt A 2.2 verpflichtet Agenturen für Arbeit und weitere Aufgabenbereiche im Operativen Service zur Weiterleitung möglicher Fälle an die Regress-Teams. Keine pauschale Zuordnung zu Jobcentern."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
