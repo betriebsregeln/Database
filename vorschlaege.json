@@ -851,6 +851,106 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-20261219-bs4536",
+      "art": "stelle",
+      "stellen_id": "bs4536",
+      "titel": "Amtsgericht Weißenfels: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Weißenfels“ auf.",
+      "abrufdatum": "2026-12-19",
+      "fundstellen": [
+        "https://ag-wsf.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-wsf.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-19",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Weißenfels“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261219-bs4537",
+      "art": "stelle",
+      "stellen_id": "bs4537",
+      "titel": "Amtsgericht Wernigerode: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Wernigerode“ auf.",
+      "abrufdatum": "2026-12-19",
+      "fundstellen": [
+        "https://ag-wr.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-wr.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-19",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Wernigerode“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261219-bs4538",
+      "art": "stelle",
+      "stellen_id": "bs4538",
+      "titel": "Amtsgericht Wittenberg: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Wittenberg“ auf.",
+      "abrufdatum": "2026-12-19",
+      "fundstellen": [
+        "https://ag-wb.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-wb.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-19",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Wittenberg“ auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261219-bs4539",
+      "art": "stelle",
+      "stellen_id": "bs4539",
+      "titel": "Amtsgericht Zeitz: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Zeitz“ auf.",
+      "abrufdatum": "2026-12-19",
+      "fundstellen": [
+        "https://ag-zz.sachsen-anhalt.de/amtsgericht"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-zz.sachsen-anhalt.de/amtsgericht",
+                "abrufdatum": "2026-12-19",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Zeitz“ auf."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
