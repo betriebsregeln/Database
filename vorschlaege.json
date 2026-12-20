@@ -851,6 +851,31 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-20261220-bs4540",
+      "art": "stelle",
+      "stellen_id": "bs4540",
+      "titel": "Amtsgericht Zerbst: Amtsgericht",
+      "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Zerbst“ auf.",
+      "abrufdatum": "2026-12-20",
+      "fundstellen": [
+        "https://ag-ze.sachsen-anhalt.de/amtsgericht/"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Amtsgericht",
+            "belege": [
+              {
+                "fundstelle": "https://ag-ze.sachsen-anhalt.de/amtsgericht/",
+                "abrufdatum": "2026-12-20",
+                "bemerkung": "Die amtliche Gerichtsseite führt die Stelle als „Amtsgericht Zerbst“ auf."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
