@@ -851,6 +851,211 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1634-20261220",
+      "art": "regel",
+      "dokument_id": "r1634",
+      "titel": "Anspruch des nachrangig verpflichteten Leistungsträgers – Fachliche Weisungen § 104 SGB X",
+      "bemerkung": "Gültig ab 28.02.2020. Das Deckblatt nennt eine fortlaufende Geltung. Nr. 1.1 behandelt Erstattungsansprüche im Rechtskreis SGB II gegen die Bundesagentur für Arbeit im Rechtskreis SGB III.",
+      "abrufdatum": "2026-12-20",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-104_ba029545.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-104_ba029545.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2020-02-28",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-104_ba029545.pdf#page=1",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Deckblatt: gültig ab 28.02.2020."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-20",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-104_ba029545.pdf#page=1",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Das Deckblatt nennt eine fortlaufende Geltung."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Die amtliche BA-Sammlung verlinkt weiterhin genau die geprüfte Fassung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-104_ba029545.pdf#page=5",
+                "abrufdatum": "2026-12-20",
+                "bemerkung": "Nr. 1.1 behandelt Erstattungsansprüche im Rechtskreis SGB II gegen die Bundesagentur für Arbeit im Rechtskreis SGB III."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1635-20261220",
+      "art": "regel",
+      "dokument_id": "r1635",
+      "titel": "Anspruch des unzuständigen Leistungsträgers – Fachliche Weisungen § 105 SGB X",
+      "bemerkung": "Gültig ab 20.12.2018. Das Deckblatt nennt eine fortlaufende Geltung. Die BA-Zentrale regelt hier die Bearbeitung von Erstattungsfällen wegen anfänglicher Unzuständigkeit; Nr. 1.3 verweist für Verfahren und Rechtsweg auf ihre Fachlichen Weisungen zu § 103.",
+      "abrufdatum": "2026-12-20",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-105_ba024910.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-105_ba024910.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-105_ba024910.pdf#page=1",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Deckblatt: gültig ab 20.12.2018."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-20",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-105_ba024910.pdf#page=1",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Das Deckblatt nennt eine fortlaufende Geltung."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Die amtliche BA-Sammlung verlinkt weiterhin genau die geprüfte Fassung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-105_ba024910.pdf#page=5",
+                "abrufdatum": "2026-12-20",
+                "bemerkung": "Die BA-Zentrale regelt hier die Bearbeitung von Erstattungsfällen wegen anfänglicher Unzuständigkeit; Nr. 1.3 verweist für Verfahren und Rechtsweg auf ihre Fachlichen Weisungen zu § 103."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1636-20261220",
+      "art": "regel",
+      "dokument_id": "r1636",
+      "titel": "Erfüllung – Fachliche Weisungen § 107 SGB X",
+      "bemerkung": "Gültig ab 20.12.2018. Das Deckblatt nennt eine fortlaufende Geltung. Nr. 1 erläutert die Erfüllungswirkung eines Erstattungsanspruchs anhand eines Arbeitslosengeldfalls der Agentur für Arbeit.",
+      "abrufdatum": "2026-12-20",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-107_ba024880.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-107_ba024880.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-107_ba024880.pdf#page=1",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Deckblatt: gültig ab 20.12.2018."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-20",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-107_ba024880.pdf#page=1",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Das Deckblatt nennt eine fortlaufende Geltung."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Die amtliche BA-Sammlung verlinkt weiterhin genau die geprüfte Fassung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-107_ba024880.pdf#page=5",
+                "abrufdatum": "2026-12-20",
+                "bemerkung": "Nr. 1 erläutert die Erfüllungswirkung eines Erstattungsanspruchs anhand eines Arbeitslosengeldfalls der Agentur für Arbeit."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1643-20261220",
+      "art": "regel",
+      "dokument_id": "r1643",
+      "titel": "Fachliche Weisung zur Durchführung der Schlussabrechnung (Erstattungsverfahren) – Sozialdienstleister-Einsatzgesetz (SodEG), Rechtskreis SGB III",
+      "bemerkung": "Gültig ab 07.06.2022. Die unbefristete Einführungsweisung 202206004 regelt die Schlussabrechnung durch den Operativen Service Leipzig. Der Zuschusszeitraum ist kein Ablaufdatum dieser Weisung. Auf Seite 3 nennt die Weisung das zentrale SodEG-Team im Operativen Service Leipzig für die Agenturen für Arbeit. Keine lokale Bearbeitung unterstellt.",
+      "abrufdatum": "2026-12-20",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=3",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+        "https://www.arbeitsagentur.de/datei/w202206004_ba037260.pdf#page=2"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2022-06-07",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=1",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Deckblatt: gültig ab 07.06.2022."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-20",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/w202206004_ba037260.pdf#page=1",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Die unbefristete Einführungsweisung 202206004 regelt die Schlussabrechnung durch den Operativen Service Leipzig. Der Zuschusszeitraum ist kein Ablaufdatum dieser Weisung."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sonstige-rechtsnormen",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Die amtliche BA-Sammlung verlinkt weiterhin genau die geprüfte Fassung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=3",
+                "abrufdatum": "2026-12-20",
+                "bemerkung": "Auf Seite 3 nennt die Weisung das zentrale SodEG-Team im Operativen Service Leipzig für die Agenturen für Arbeit. Keine lokale Bearbeitung unterstellt."
+              }
+            ]
+          }
+        ],
+        "titel": "Fachliche Weisung zur Durchführung der Schlussabrechnung (Erstattungsverfahren) – Sozialdienstleister-Einsatzgesetz (SodEG), Rechtskreis SGB III",
+        "titel.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-zur-durchfuehrung-der-schlussabrechnung-sodeg-sgb3_ba037255.pdf#page=1",
+            "abrufdatum": "2026-12-20",
+            "bemerkung": "Das Deckblatt nennt die Schlussabrechnung (Erstattungsverfahren) im Rechtskreis SGB III; es enthält keinen doppelt wiederholten Titel."
+          }
+        ]
+      }
     }
   ]
 }
