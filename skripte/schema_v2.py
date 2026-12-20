@@ -283,6 +283,13 @@ def fragdenstaat_zustaendigkeit(stelle):
     return value.get("name") if isinstance(value, dict) else value
 
 
+def fragdenstaat_typ_id(stelle):
+    fd = stelle.get("fragdenstaat") if isinstance(stelle, dict) else None
+    typ = fd.get("classification") if isinstance(fd, dict) else None
+    wert = typ.get("id") if isinstance(typ, dict) else None
+    return wert if type(wert) is int and wert > 0 else None
+
+
 def trifft_geltungsauswahl_zu(auswahl, stelle, url_ok):
     """Alle gesetzten Kriterien müssen exakt passen; Listeneinträge brauchen Belege."""
     if not auswahl:
@@ -311,6 +318,10 @@ def trifft_geltungsauswahl_zu(auswahl, stelle, url_ok):
               "regeltypen.regeltyp": (positive_regeltypen_feld(stelle), "regeltyp"),
               "hat_regeltypen.regeltyp": (positive_regeltypen_feld(stelle), "regeltyp")}
     for feld, wert in auswahl.items():
+        if feld == "fragdenstaat.classification.id":
+            if type(wert) is not int or wert != fragdenstaat_typ_id(stelle):
+                return False
+            continue
         wert = auswahlwert(wert)
         if not wert:
             return False
@@ -405,6 +416,9 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok,
                 raise ValueError(f"{path}: FragDenStaat-Vorschau statt Direktdownload verlinken.")
 
     if art == "stelle":
+        fd = meta.get("fragdenstaat", {})
+        if "classification" in fd and ("id" not in fd or not {"id", "name"} <= fd["classification"].keys()):
+            raise ValueError("fragdenstaat.classification braucht eine Behörden-ID sowie Typ-ID und Typname.")
         stellentypen = schema.get("stellentypen")
 
         def typenwert_pruefen(wert, altwerte, pfad):
@@ -484,7 +498,7 @@ def pruefen_v2(meta, old, art, schema, mapping, *, url_ok, stelle_ok, regel_ok,
                     if {"regeltypen.regeltyp", "hat_regeltypen.regeltyp"} <= selector.keys():
                         raise ValueError(f"{q}.auswahl: dasselbe Regeltyp-Kriterium nicht doppelt verwenden.")
                     key = tuple(sorted(
-                        ("hat_regeltypen.regeltyp" if k == "regeltypen.regeltyp" else k, auswahlwert(v))
+                        ("hat_regeltypen.regeltyp" if k == "regeltypen.regeltyp" else k, v if type(v) is int else auswahlwert(v))
                         for k, v in selector.items()))
                     if key in selections:
                         raise ValueError(f"{q}.auswahl: doppelt.")
