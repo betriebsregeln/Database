@@ -851,6 +851,252 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1629-20261221",
+      "art": "regel",
+      "dokument_id": "r1629",
+      "titel": "Aufhebung eines Verwaltungsaktes mit Dauerwirkung bei Änderung der Verhältnisse – Fachliche Weisungen § 48 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin diese Fassung. Die BA-Zentrale legt in Nr. 1.4 die Aufhebungspflicht der Agentur für Arbeit in den Fällen des § 330 Abs. 3 SGB III dar. Das bereits verlinkte Prüfschema ist Anlage 5 zur übergeordneten Geschäftsanweisung und wird in der Fachlichen Weisung ausdrücklich herangezogen.",
+      "abrufdatum": "2026-12-21",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-48_ba024355.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-48_ba024355.pdf#page=7",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+        "https://www.arbeitsagentur.de/datei/dok_ba024795.pdf#page=1"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-48_ba024355.pdf#page=1",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-21",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-48_ba024355.pdf#page=1",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen SGB-X-Sammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-48_ba024355.pdf#page=7",
+                "abrufdatum": "2026-12-21",
+                "bemerkung": "Die BA-Zentrale legt in Nr. 1.4 die Aufhebungspflicht der Agentur für Arbeit in den Fällen des § 330 Abs. 3 SGB III dar. Erfasst wird die BA ohne pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1630-20261221",
+      "art": "regel",
+      "dokument_id": "r1630",
+      "titel": "Erstattung zu Unrecht erbrachter Leistungen – Fachliche Weisungen § 50 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin diese Fassung. Nr. 2.2 weist der Agentur für Arbeit Aufgaben bei der Festsetzung und der Zusammenarbeit mit dem Inkasso-Service zu.",
+      "abrufdatum": "2026-12-21",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-50_ba024385.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-50_ba024385.pdf#page=10",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-50_ba024385.pdf#page=1",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-21",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-50_ba024385.pdf#page=1",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen SGB-X-Sammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-50_ba024385.pdf#page=10",
+                "abrufdatum": "2026-12-21",
+                "bemerkung": "Nr. 2.2 weist der Agentur für Arbeit Aufgaben bei der Festsetzung und der Zusammenarbeit mit dem Inkasso-Service zu. Erfasst wird die BA ohne pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1631-20261221",
+      "art": "regel",
+      "dokument_id": "r1631",
+      "titel": "Hemmung der Verjährung durch Verwaltungsakt – Fachliche Weisungen § 52 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin diese Fassung. Nr. 1 behandelt öffentlich-rechtliche Ansprüche und grenzt privatrechtliche Ansprüche der BA ausdrücklich aus.",
+      "abrufdatum": "2026-12-21",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-52_ba024360.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-52_ba024360.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-52_ba024360.pdf#page=1",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-21",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-52_ba024360.pdf#page=1",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen SGB-X-Sammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-52_ba024360.pdf#page=5",
+                "abrufdatum": "2026-12-21",
+                "bemerkung": "Nr. 1 behandelt öffentlich-rechtliche Ansprüche und grenzt privatrechtliche Ansprüche der BA ausdrücklich aus. Erfasst wird die BA ohne pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1632-20261221",
+      "art": "regel",
+      "dokument_id": "r1632",
+      "titel": "Anspruch des vorläufig leistenden Leistungsträgers – Fachliche Weisungen § 102 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin diese Fassung. Im Verfahren bei einem nicht befriedigten Erstattungsanspruch nennt die Weisung die Agentur für Arbeit.",
+      "abrufdatum": "2026-12-21",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-102_ba027590.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-102_ba027590.pdf#page=7",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-102_ba027590.pdf#page=1",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-21",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-102_ba027590.pdf#page=1",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen SGB-X-Sammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-102_ba027590.pdf#page=7",
+                "abrufdatum": "2026-12-21",
+                "bemerkung": "Im Verfahren bei einem nicht befriedigten Erstattungsanspruch nennt die Weisung die Agentur für Arbeit. Erfasst wird die BA ohne pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1633-20261221",
+      "art": "regel",
+      "dokument_id": "r1633",
+      "titel": "Anspruch des Leistungsträgers, dessen Leistungsverpflichtung nachträglich entfallen ist – Fachliche Weisungen § 103 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 28.02.2020 als Beginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin diese Fassung. Die Weisung nennt die Agentur für Arbeit bei nicht befriedigtem Anspruch und grenzt den Rang gegenüber den §§ 102, 104 und 105 ab.",
+      "abrufdatum": "2026-12-21",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-103_ba029530.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-103_ba029530.pdf#page=8",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2020-02-28",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-103_ba029530.pdf#page=1",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Das Deckblatt nennt den 28.02.2020 als Beginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung": "gilt noch",
+        "heutige_geltung.bestaetigt_am": "2026-12-21",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-103_ba029530.pdf#page=1",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Das Deckblatt nennt den 28.02.2020 als Beginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-21",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen SGB-X-Sammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-103_ba029530.pdf#page=8",
+                "abrufdatum": "2026-12-21",
+                "bemerkung": "Die Weisung nennt die Agentur für Arbeit bei nicht befriedigtem Anspruch und grenzt den Rang gegenüber den §§ 102, 104 und 105 ab. Erfasst wird die BA ohne pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
