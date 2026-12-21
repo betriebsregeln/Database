@@ -851,6 +851,106 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-20261221-bs190",
+      "art": "stelle",
+      "stellen_id": "bs190",
+      "titel": "Bundesanstalt für Finanzdienstleistungsaufsicht: AöR",
+      "bemerkung": "Das amtliche Impressum nennt die BaFin als bundesunmittelbare, rechtsfähige Anstalt des öffentlichen Rechts.",
+      "abrufdatum": "2026-12-21",
+      "fundstellen": [
+        "https://kontenvergleich.bafin.de/en/imprint"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "AöR",
+            "belege": [
+              {
+                "fundstelle": "https://kontenvergleich.bafin.de/en/imprint",
+                "abrufdatum": "2026-12-21",
+                "bemerkung": "Das amtliche Impressum nennt die BaFin als bundesunmittelbare, rechtsfähige Anstalt des öffentlichen Rechts."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261221-bs194",
+      "art": "stelle",
+      "stellen_id": "bs194",
+      "titel": "Bundesanstalt für Immobilienaufgaben: AöR",
+      "bemerkung": "Die BImA nennt in ihrer amtlichen Selbstdarstellung die Rechtsform als bundesunmittelbare, rechtsfähige Anstalt des öffentlichen Rechts.",
+      "abrufdatum": "2026-12-21",
+      "fundstellen": [
+        "https://www.bundesimmobilien.de/unternehmen-266ae9726f82b9cb"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "AöR",
+            "belege": [
+              {
+                "fundstelle": "https://www.bundesimmobilien.de/unternehmen-266ae9726f82b9cb",
+                "abrufdatum": "2026-12-21",
+                "bemerkung": "Die BImA nennt in ihrer amtlichen Selbstdarstellung die Rechtsform als bundesunmittelbare, rechtsfähige Anstalt des öffentlichen Rechts."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261221-bs195",
+      "art": "stelle",
+      "stellen_id": "bs195",
+      "titel": "Bundesanstalt für Landwirtschaft und Ernährung: AöR",
+      "bemerkung": "§ 1 BLEG nennt die BLE und bestimmt ihre Rechtsform als bundesunmittelbare, rechtsfähige Anstalt des öffentlichen Rechts.",
+      "abrufdatum": "2026-12-21",
+      "fundstellen": [
+        "https://www.gesetze-im-internet.de/bleg/__1.html"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "AöR",
+            "belege": [
+              {
+                "fundstelle": "https://www.gesetze-im-internet.de/bleg/__1.html",
+                "abrufdatum": "2026-12-21",
+                "bemerkung": "§ 1 BLEG nennt die BLE und bestimmt ihre Rechtsform als bundesunmittelbare, rechtsfähige Anstalt des öffentlichen Rechts."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261221-bs197",
+      "art": "stelle",
+      "stellen_id": "bs197",
+      "titel": "Bundesanstalt für Post und Telekommunikation: AöR",
+      "bemerkung": "Die amtliche Selbstdarstellung der Bundesanstalt für Post und Telekommunikation Deutsche Bundespost nennt die Rechtsform als Anstalt des öffentlichen Rechts.",
+      "abrufdatum": "2026-12-21",
+      "fundstellen": [
+        "https://www.banst-pt.de/karriere/arbeiten-bei-der-banst-pt/audit-berufundfamilie"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "AöR",
+            "belege": [
+              {
+                "fundstelle": "https://www.banst-pt.de/karriere/arbeiten-bei-der-banst-pt/audit-berufundfamilie",
+                "abrufdatum": "2026-12-21",
+                "bemerkung": "Die amtliche Selbstdarstellung der Bundesanstalt für Post und Telekommunikation Deutsche Bundespost nennt die Rechtsform als Anstalt des öffentlichen Rechts."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
