@@ -851,6 +851,255 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1624-20261222",
+      "art": "regel",
+      "dokument_id": "r1624",
+      "titel": "Finanzielle Leistungen – Fachliche Weisungen Reha/ SB § 217 SGB IX",
+      "bemerkung": "Das Deckblatt nennt den 01.01.2026 als Beginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin diese Fassung. Nr. 2 (1) beschreibt die Voraussetzungen der BA als Rehabilitationsträger; betriebsbezogene Förderung aus der Ausgleichsabgabe ist dagegen Sache der Integrationsämter. Fassungsstand 20.12.2025; kein Unterschriftsdatum belegt.",
+      "abrufdatum": "2026-12-22",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba026485.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba026485.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2026-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026485.pdf#page=1",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Das Deckblatt nennt den 01.01.2026 als Beginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-22",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026485.pdf#page=1",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Das Deckblatt nennt den 01.01.2026 als Beginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026485.pdf#page=5",
+                "abrufdatum": "2026-12-22",
+                "bemerkung": "Nr. 2 (1) beschreibt die Voraussetzungen der BA als Rehabilitationsträger; betriebsbezogene Förderung aus der Ausgleichsabgabe ist dagegen Sache der Integrationsämter. Erfasst wird die BA ohne pauschale Zuordnung jeder Dienststelle."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1625-20261222",
+      "art": "regel",
+      "dokument_id": "r1625",
+      "titel": "Begriff und Aufgaben der Werkstatt für behinderte Menschen – Fachliche Weisungen Reha § 219 SGB IX",
+      "bemerkung": "Das Deckblatt nennt den 01.01.2018 als Beginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin diese Fassung. Nr. 1 (2) beschränkt die BA-Leistungen in Werkstätten auf Eingangsverfahren und Berufsbildungsbereich; Nr. 2 (2) beschreibt die Zusammenarbeit mit Agenturen für Arbeit. S. 6 grenzt angegliederte Einrichtungen grundsätzlich von der BA-Förderung ab. Das Fachkonzept wird erwähnt, ist aber keine nachgewiesene Anlage dieser Weisung.",
+      "abrufdatum": "2026-12-22",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba026475.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba026475.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+        "https://www.arbeitsagentur.de/datei/doc_ba026475.pdf#page=6"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026475.pdf#page=1",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Das Deckblatt nennt den 01.01.2018 als Beginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-22",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026475.pdf#page=1",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Das Deckblatt nennt den 01.01.2018 als Beginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026475.pdf#page=5",
+                "abrufdatum": "2026-12-22",
+                "bemerkung": "Nr. 1 (2) beschränkt die BA-Leistungen in Werkstätten auf Eingangsverfahren und Berufsbildungsbereich; Nr. 2 (2) beschreibt die Zusammenarbeit mit Agenturen für Arbeit. Erfasst wird die BA ohne pauschale Zuordnung jeder Dienststelle."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1626-20261222",
+      "art": "regel",
+      "dokument_id": "r1626",
+      "titel": "Anerkennungsverfahren – Fachliche Weisungen Reha/ SB § 225 SGB IX",
+      "bemerkung": "Das Deckblatt nennt den 01.01.2018 als Beginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin diese Fassung. Nr. 1 legt das Anerkennungsverfahren der BA im Einvernehmen mit dem überörtlichen Sozialhilfeträger fest, durchgeführt vom Operativen Service Team AMDL am Sitz der Regionaldirektion. S. 6 nennt die Regionaldirektion und weitere Dienste bei Bedarf. Das Fachkonzept EV/BBB wird herangezogen, nicht als eigene Anlage ausgewiesen.",
+      "abrufdatum": "2026-12-22",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba026470.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba026470.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+        "https://www.arbeitsagentur.de/datei/doc_ba026470.pdf#page=6"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026470.pdf#page=1",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Das Deckblatt nennt den 01.01.2018 als Beginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-22",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026470.pdf#page=1",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Das Deckblatt nennt den 01.01.2018 als Beginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026470.pdf#page=5",
+                "abrufdatum": "2026-12-22",
+                "bemerkung": "Nr. 1 legt das Anerkennungsverfahren der BA im Einvernehmen mit dem überörtlichen Sozialhilfeträger fest, durchgeführt vom Operativen Service Team AMDL am Sitz der Regionaldirektion. Erfasst wird die BA ohne pauschale Zuordnung jeder Dienststelle."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1627-20261222",
+      "art": "regel",
+      "dokument_id": "r1627",
+      "titel": "Rücknahme eines rechtswidrigen nicht begünstigenden Verwaltungsaktes – Fachliche Weisungen § 44 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin diese Fassung. Nr. 2.2 weist den Rücknahmeantrag der örtlich zuständigen Agentur für Arbeit zum Zeitpunkt des verfahrensauslösenden Umstands zu. S. 10 verweist auf FW zu § 330 Abs. 1 SGB III; dies belegt kein Ersatzverhältnis.",
+      "abrufdatum": "2026-12-22",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-44_ba024380.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-44_ba024380.pdf#page=9",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-44_ba024380.pdf#page=10"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-44_ba024380.pdf#page=1",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-22",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-44_ba024380.pdf#page=1",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-44_ba024380.pdf#page=9",
+                "abrufdatum": "2026-12-22",
+                "bemerkung": "Nr. 2.2 weist den Rücknahmeantrag der örtlich zuständigen Agentur für Arbeit zum Zeitpunkt des verfahrensauslösenden Umstands zu. Erfasst wird die BA ohne pauschale Zuordnung jeder Dienststelle."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1628-20261222",
+      "art": "regel",
+      "dokument_id": "r1628",
+      "titel": "Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes – Fachliche Weisungen § 45 SGB X",
+      "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin diese Fassung. Nr. 2.2 verweist für die zuständige Arbeitsagentur auf § 44 Abs. 3 SGB X; Nr. 2.5 regelt die Aufhebungsverfügung. Nr. 2.1 nennt ausdrücklich das schon erfasste Prüfschema, Anlage 4 zur übergeordneten Geschäftsanweisung SGB X. Das verlinkte PDF bestätigt diese Bezeichnung.",
+      "abrufdatum": "2026-12-22",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-45_ba024300.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/fw-sgb-x-45_ba024300.pdf#page=15",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+        "https://www.arbeitsagentur.de/datei/dok_ba024765.pdf#page=1"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-12-20",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-45_ba024300.pdf#page=1",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-22",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-45_ba024300.pdf#page=1",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Das Deckblatt nennt den 20.12.2018 als Beginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbx-sozialverwaltungsverfahren",
+            "abrufdatum": "2026-12-22",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/fw-sgb-x-45_ba024300.pdf#page=15",
+                "abrufdatum": "2026-12-22",
+                "bemerkung": "Nr. 2.2 verweist für die zuständige Arbeitsagentur auf § 44 Abs. 3 SGB X; Nr. 2.5 regelt die Aufhebungsverfügung. Erfasst wird die BA ohne pauschale Zuordnung jeder Dienststelle."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
