@@ -851,6 +851,106 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-20261222-bs1074",
+      "art": "stelle",
+      "stellen_id": "bs1074",
+      "titel": "Justizvollzugsanstalt Aachen: Stellenart",
+      "bemerkung": "Das amtliche Vollzugsanstaltenverzeichnis (Stand 20.11.2025, S. 1) nennt Justizvollzugsanstalt Aachen; Identität anhand der aktuellen Behördenwebsite abgeglichen.",
+      "abrufdatum": "2026-12-22",
+      "fundstellen": [
+        "https://www.justiz.nrw/sites/default/files/2025-11/Verzeichnis%20der%20Vollzugsanstalten%20in%20Deutschland%20Stand%2020.11.2025.pdf#page=1"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "belege": [
+              {
+                "fundstelle": "https://www.justiz.nrw/sites/default/files/2025-11/Verzeichnis%20der%20Vollzugsanstalten%20in%20Deutschland%20Stand%2020.11.2025.pdf#page=1",
+                "abrufdatum": "2026-12-22",
+                "bemerkung": "Das amtliche Vollzugsanstaltenverzeichnis (Stand 20.11.2025, S. 1) nennt Justizvollzugsanstalt Aachen; Identität anhand der aktuellen Behördenwebsite abgeglichen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261222-bs1075",
+      "art": "stelle",
+      "stellen_id": "bs1075",
+      "titel": "Justizvollzugsanstalt Attendorn: Stellenart",
+      "bemerkung": "Das amtliche Vollzugsanstaltenverzeichnis (Stand 20.11.2025, S. 2) nennt Justizvollzugsanstalt Attendorn; Identität anhand der aktuellen Behördenwebsite abgeglichen.",
+      "abrufdatum": "2026-12-22",
+      "fundstellen": [
+        "https://www.justiz.nrw/sites/default/files/2025-11/Verzeichnis%20der%20Vollzugsanstalten%20in%20Deutschland%20Stand%2020.11.2025.pdf#page=2"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "belege": [
+              {
+                "fundstelle": "https://www.justiz.nrw/sites/default/files/2025-11/Verzeichnis%20der%20Vollzugsanstalten%20in%20Deutschland%20Stand%2020.11.2025.pdf#page=2",
+                "abrufdatum": "2026-12-22",
+                "bemerkung": "Das amtliche Vollzugsanstaltenverzeichnis (Stand 20.11.2025, S. 2) nennt Justizvollzugsanstalt Attendorn; Identität anhand der aktuellen Behördenwebsite abgeglichen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261222-bs1077",
+      "art": "stelle",
+      "stellen_id": "bs1077",
+      "titel": "Justizvollzugsanstalt Bielefeld-Brackwede: Stellenart",
+      "bemerkung": "Die amtliche Website führt die Stelle als Justizvollzugsanstalt Bielefeld-Brackwede.",
+      "abrufdatum": "2026-12-22",
+      "fundstellen": [
+        "https://www.jva-bielefeld-brackwede.nrw.de/"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "belege": [
+              {
+                "fundstelle": "https://www.jva-bielefeld-brackwede.nrw.de/",
+                "abrufdatum": "2026-12-22",
+                "bemerkung": "Die amtliche Website führt die Stelle als Justizvollzugsanstalt Bielefeld-Brackwede."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261222-bs1079",
+      "art": "stelle",
+      "stellen_id": "bs1079",
+      "titel": "Justizvollzugsanstalt Bochum: Stellenart",
+      "bemerkung": "Die amtliche Website führt die Stelle als Justizvollzugsanstalt Bochum.",
+      "abrufdatum": "2026-12-22",
+      "fundstellen": [
+        "https://www.jva-bochum.nrw.de/"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "belege": [
+              {
+                "fundstelle": "https://www.jva-bochum.nrw.de/",
+                "abrufdatum": "2026-12-22",
+                "bemerkung": "Die amtliche Website führt die Stelle als Justizvollzugsanstalt Bochum."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
