@@ -851,6 +851,106 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-20261223-bs49",
+      "art": "stelle",
+      "stellen_id": "bs49",
+      "titel": "Bundesinstitut für Sportwissenschaft: Institut",
+      "bemerkung": "Der eigene Jahresbericht 2024, S. 42, benennt das Bundesinstitut und beschreibt seine sportwissenschaftlichen Forschungs- und Transferaufgaben.",
+      "abrufdatum": "2026-12-23",
+      "fundstellen": [
+        "https://www.bisp.de/SharedDocs/Downloads/Publikationen/Publikationssuche_BISp_Report/BISp-Jahresbericht_2024.pdf?__blob=publicationFile&v=7#page=42"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Institut",
+            "belege": [
+              {
+                "fundstelle": "https://www.bisp.de/SharedDocs/Downloads/Publikationen/Publikationssuche_BISp_Report/BISp-Jahresbericht_2024.pdf?__blob=publicationFile&v=7#page=42",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Der eigene Jahresbericht 2024, S. 42, benennt das Bundesinstitut und beschreibt seine sportwissenschaftlichen Forschungs- und Transferaufgaben."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261223-bs4669",
+      "art": "stelle",
+      "stellen_id": "bs4669",
+      "titel": "Justizvollzugsanstalt Burg: Justizvollzugsanstalt",
+      "bemerkung": "Die amtliche Stellenseite nennt die Justizvollzugsanstalt Burg ausdrücklich und führt deren Anschrift getrennt vom privaten Partner.",
+      "abrufdatum": "2026-12-23",
+      "fundstellen": [
+        "https://jva-brg.sachsen-anhalt.de/justizvollzugsanstalt-burg"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "belege": [
+              {
+                "fundstelle": "https://jva-brg.sachsen-anhalt.de/justizvollzugsanstalt-burg",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Die amtliche Stellenseite nennt die Justizvollzugsanstalt Burg ausdrücklich und führt deren Anschrift getrennt vom privaten Partner."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261223-bs4670",
+      "art": "stelle",
+      "stellen_id": "bs4670",
+      "titel": "Justizvollzugsanstalt Halle: Justizvollzugsanstalt",
+      "bemerkung": "Die amtliche Stellenseite nennt die Justizvollzugsanstalt Halle ausdrücklich mit ihrer Anschrift.",
+      "abrufdatum": "2026-12-23",
+      "fundstellen": [
+        "https://jva-hal.sachsen-anhalt.de/justizvollzugsanstalt-halle"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "belege": [
+              {
+                "fundstelle": "https://jva-hal.sachsen-anhalt.de/justizvollzugsanstalt-halle",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Die amtliche Stellenseite nennt die Justizvollzugsanstalt Halle ausdrücklich mit ihrer Anschrift."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261223-bs4671",
+      "art": "stelle",
+      "stellen_id": "bs4671",
+      "titel": "Justizvollzugsanstalt Volkstedt: Justizvollzugsanstalt",
+      "bemerkung": "Die amtliche Stellenseite nennt die Justizvollzugsanstalt Volkstedt ausdrücklich mit ihrer Anschrift.",
+      "abrufdatum": "2026-12-23",
+      "fundstellen": [
+        "https://jva-vol.sachsen-anhalt.de/justizvollzugsanstalt-volkstedt"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Justizvollzugsanstalt",
+            "belege": [
+              {
+                "fundstelle": "https://jva-vol.sachsen-anhalt.de/justizvollzugsanstalt-volkstedt",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Die amtliche Stellenseite nennt die Justizvollzugsanstalt Volkstedt ausdrücklich mit ihrer Anschrift."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
