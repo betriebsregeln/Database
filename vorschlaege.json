@@ -851,6 +851,263 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1619-20261223",
+      "art": "regel",
+      "dokument_id": "r1619",
+      "titel": "Zusammenwirken der Arbeitgeber mit der Bundesagentur für Arbeit und den Integrationsämtern – Fachliche Weisungen SB § 163 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn. Ein Enddatum wird in der Fassung nicht angegeben. Die amtliche Sammlung verlinkt genau diese Fassung. Abschnitt 1 weist der BA das Anzeigeverfahren zu, die Ausgleichsabgabe dagegen den Integrationsämtern. PDF-S. 6 Nr. 2 (7) nennt das Team SB-AV des Operativen Service; keine pauschale Zuordnung jeder Dienststelle. Stand 12/2025. Das Deckblatt nennt den Geltungsbeginn; ein Geltungsende wird nicht angegeben. Die amtliche Weisungssammlung verlinkt weiterhin genau diese Fassung.",
+      "abrufdatum": "2026-12-23",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=5",
+        "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=6",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2026-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=1",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn. Ein Enddatum wird in der Fassung nicht angegeben."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-23",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=1",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn. Ein Enddatum wird in der Fassung nicht angegeben."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=5",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Abschnitt 1 weist der BA das Anzeigeverfahren zu; die Erhebung der Ausgleichsabgabe obliegt den Integrationsämtern."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=6",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Nr. 2 (6)–(8) bestimmt die örtlich zuständige AA und den Operativen Service Team SB-AV; Feststellungsbescheide bleiben bei bisheriger Zuständigkeit. Keine pauschale Zuordnung jeder Dienststelle."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1620-20261223",
+      "art": "regel",
+      "dokument_id": "r1620",
+      "titel": "Finanzielle Leistungen – Fachliche Weisungen Reha/ SB § 196 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 26.09.2022 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt genau diese Fassung. Nr. 1 (1)–(3) betrifft die Beauftragung von Integrationsfachdiensten durch die BA als zuständigen Rehabilitationsträger. Die Trägerzulassung ist für eine fachdienstliche Stellungnahme nicht erforderlich. Stand 09/2022; Nr. 2 (4) verweist auf eine Anlage der Gemeinsamen Empfehlung IFD, nicht auf eine eigene Anlage dieser Weisung.",
+      "abrufdatum": "2026-12-23",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba029275.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba029275.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2022-09-26",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029275.pdf#page=1",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Das Deckblatt nennt 26.09.2022 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-23",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029275.pdf#page=1",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Das Deckblatt nennt 26.09.2022 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029275.pdf#page=5",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Nr. 1 (1)–(3) betrifft die Beauftragung von Integrationsfachdiensten durch die BA als zuständigen Rehabilitationsträger. Die Trägerzulassung ist für eine fachdienstliche Stellungnahme nicht erforderlich."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1621-20261223",
+      "art": "regel",
+      "dokument_id": "r1621",
+      "titel": "Widerspruchsausschüsse der Bundesagentur für Arbeit – Fachliche Weisungen SB § 203 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt genau diese Fassung. Nr. 1 und 2: Die BA richtet Widerspruchsausschüsse bei den Regionaldirektionen ein; die Berufung obliegt deren Geschäftsführung nach § 203 SGB IX. Keine Zuordnung zu jeder Agentur. Stand 20.12.2025; keine separate Unterschrift oder Anlage im PDF nachgewiesen.",
+      "abrufdatum": "2026-12-23",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba029280.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba029280.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2026-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029280.pdf#page=1",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-23",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029280.pdf#page=1",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029280.pdf#page=5",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Nr. 1 und 2: Die BA richtet Widerspruchsausschüsse bei den Regionaldirektionen ein; die Berufung obliegt deren Geschäftsführung nach § 203 SGB IX. Keine Zuordnung zu jeder Agentur."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1622-20261223",
+      "art": "regel",
+      "dokument_id": "r1622",
+      "titel": "Begriff und Personenkreis – Fachliche Weisungen Reha/ SB § 215 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt genau diese Fassung. Nr. 2 (2) konkretisiert den Personenkreis psychisch kranker behinderter oder von Behinderung bedrohter Menschen ausdrücklich für Aufgaben der BA anhand von § 19 SGB III. Keine pauschale Zuordnung der Inklusionsbetriebe. Stand 20.12.2025; keine separate Unterschrift oder Anlage nachgewiesen.",
+      "abrufdatum": "2026-12-23",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba026490.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba026490.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2026-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026490.pdf#page=1",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-23",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026490.pdf#page=1",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026490.pdf#page=5",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Nr. 2 (2) konkretisiert den Personenkreis psychisch kranker behinderter oder von Behinderung bedrohter Menschen ausdrücklich für Aufgaben der BA anhand von § 19 SGB III. Keine pauschale Zuordnung der Inklusionsbetriebe."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1623-20261223",
+      "art": "regel",
+      "dokument_id": "r1623",
+      "titel": "Aufgaben – Fachliche Weisungen Reha/ SB § 216 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2018 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt genau diese Fassung. Nr. 2 der rechtlichen Einordnung verweist auf § 217 Abs. 2 SGB IX: Finanzierung individueller Leistungen durch den zuständigen Rehabilitationsträger. Die aktuelle BA-Weisung zu § 217 Nr. 2 (1) konkretisiert die Zuständigkeit der BA. Keine pauschale Geltung an Inklusionsbetrieben. Stand 20.12.2017; die Aufgaben der Inklusionsbetriebe sind von der Rolle der BA als Rehabilitationsträger zu trennen.",
+      "abrufdatum": "2026-12-23",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba026480.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba026480.pdf#page=4",
+        "https://www.arbeitsagentur.de/datei/doc_ba026485.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026480.pdf#page=1",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Das Deckblatt nennt 01.01.2018 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-23",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026480.pdf#page=1",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Das Deckblatt nennt 01.01.2018 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-23",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026480.pdf#page=4",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Nr. 2 der rechtlichen Einordnung verweist auf § 217 Abs. 2 SGB IX: Finanzierung individueller Leistungen durch den zuständigen Rehabilitationsträger."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba026485.pdf#page=5",
+                "abrufdatum": "2026-12-23",
+                "bemerkung": "Fachliche Weisung zu § 217 SGB IX, Nr. 1 (2) und 2 (1), erläutert die Finanzierung von Leistungen nach § 216 durch die BA, sofern diese Rehabilitationsträger ist. Keine pauschale Geltung an Inklusionsbetrieben."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
