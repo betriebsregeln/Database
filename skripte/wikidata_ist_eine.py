@@ -41,7 +41,13 @@ def store_ids(root):
         meta = yaml.safe_load("".join(lines))
         if not isinstance(meta, dict):
             raise ValueError(f"Kein YAML-Objekt: {path}")
-        value = meta.get("wikidata_id")
+        # V2 stores the Q-ID in wikidata.id; accept the old field as a fallback.
+        wikidata = meta.get("wikidata")
+        current = wikidata.get("id") if isinstance(wikidata, dict) else None
+        legacy = meta.get("wikidata_id")
+        if qid(current) and qid(legacy) and current != legacy:
+            raise ValueError(f"Widersprüchliche Wikidata-IDs in {path}: {current} / {legacy}")
+        value = current if qid(current) else legacy
         if qid(value):
             ids.add(value)
     return ids
