@@ -851,6 +851,106 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-20261224-bs40",
+      "art": "stelle",
+      "stellen_id": "bs40",
+      "titel": "Bundesdruckerei GmbH: GmbH",
+      "bemerkung": "Die Konzernübersicht führt die Bundesdruckerei GmbH ausdrücklich als Tochtergesellschaft der separat benannten Bundesdruckerei Gruppe GmbH auf.",
+      "abrufdatum": "2026-12-24",
+      "fundstellen": [
+        "https://www.bundesdruckerei.de/de/konzern/konzernstruktur"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "GmbH",
+            "belege": [
+              {
+                "fundstelle": "https://www.bundesdruckerei.de/de/konzern/konzernstruktur",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Die Konzernübersicht führt die Bundesdruckerei GmbH ausdrücklich als Tochtergesellschaft der separat benannten Bundesdruckerei Gruppe GmbH auf."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261224-bs48",
+      "art": "stelle",
+      "stellen_id": "bs48",
+      "titel": "Bundesinstitut für Risikobewertung: AöR",
+      "bemerkung": "Das eigene Impressum bestätigt die Rechtsform als Anstalt des öffentlichen Rechts.",
+      "abrufdatum": "2026-12-24",
+      "fundstellen": [
+        "https://www.bfr.bund.de/impressum/"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "AöR",
+            "belege": [
+              {
+                "fundstelle": "https://www.bfr.bund.de/impressum/",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Das eigene Impressum bestätigt die Rechtsform als Anstalt des öffentlichen Rechts."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261224-bs95",
+      "art": "stelle",
+      "stellen_id": "bs95",
+      "titel": "Bundesrepublik Deutschland - Finanzagentur GmbH: GmbH",
+      "bemerkung": "Das eigene Impressum bestätigt die Rechtsform als Gesellschaft mit beschränkter Haftung (HRB 51411).",
+      "abrufdatum": "2026-12-24",
+      "fundstellen": [
+        "https://www.deutsche-finanzagentur.de/impressum"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "GmbH",
+            "belege": [
+              {
+                "fundstelle": "https://www.deutsche-finanzagentur.de/impressum",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Das eigene Impressum bestätigt die Rechtsform als Gesellschaft mit beschränkter Haftung (HRB 51411)."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261224-bs148",
+      "art": "stelle",
+      "stellen_id": "bs148",
+      "titel": "BVVG Bodenverwertungs- und -verwaltungs GmbH: GmbH",
+      "bemerkung": "Das eigene Impressum nennt die Gesellschaft mit ihrem vollständigen GmbH-Namen und dem Handelsregistereintrag HRB 43990.",
+      "abrufdatum": "2026-12-24",
+      "fundstellen": [
+        "https://www.bvvg.de/impressum/"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "GmbH",
+            "belege": [
+              {
+                "fundstelle": "https://www.bvvg.de/impressum/",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Das eigene Impressum nennt die Gesellschaft mit ihrem vollständigen GmbH-Namen und dem Handelsregistereintrag HRB 43990."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
