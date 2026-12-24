@@ -851,6 +851,293 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1614-20261224",
+      "art": "regel",
+      "dokument_id": "r1614",
+      "titel": "Begriff des Arbeitsplatzes – Fachliche Weisungen SB § 156 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt genau diese Fassung. Abschnitt 5 weist Widersprüche zur Anerkennung von Arbeitsplätzen dem Operativen Service Team SGG am Standort der Regionaldirektion zu; das Team SB-AV informiert bei bereits vorliegender Anzeige das Integrationsamt. Stand 12/2024. Nr. 2 (3) grenzt kurzzeitige Beschäftigung vom Arbeitsplatz ab. Keine pauschale Zuordnung jeder Agentur.",
+      "abrufdatum": "2026-12-24",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba034450.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba034450.pdf#page=10",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2025-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034450.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-24",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034450.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034450.pdf#page=10",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Abschnitt 5 weist Widersprüche zur Anerkennung von Arbeitsplätzen dem Operativen Service Team SGG am Standort der Regionaldirektion zu; das Team SB-AV informiert bei bereits vorliegender Anzeige das Integrationsamt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1615-20261224",
+      "art": "regel",
+      "dokument_id": "r1615",
+      "titel": "Berechnung der Mindestzahl von Arbeitsplätzen und der Pflichtarbeitsplatzzahl – Fachliche Weisungen SB § 157 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2018 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt genau diese Fassung. BA Zentrale GR4: Die Weisung konkretisiert die Berechnung der Pflichtarbeitsplätze und die Behandlung von Ausbildungsplätzen; Nr. 2 (3) verweist auf die Fachliche Weisung zu § 156 SGB IX. Stand 20.12.2017. Deckblatt und wiedergegebener Gesetzestitel schreiben Pflichtarbeitszahl; die amtliche Sammlung verwendet Pflichtarbeitsplatzzahl wie im Bestand. Keine neue Fassung aus diesem Unterschied ableiten.",
+      "abrufdatum": "2026-12-24",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba029305.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba029305.pdf#page=5",
+        "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029305.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Das Deckblatt nennt 01.01.2018 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-24",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029305.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Das Deckblatt nennt 01.01.2018 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029305.pdf#page=5",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "BA Zentrale GR4: Die Weisung konkretisiert die Berechnung der Pflichtarbeitsplätze und die Behandlung von Ausbildungsplätzen; Nr. 2 (3) verweist auf die Fachliche Weisung zu § 156 SGB IX."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=5",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Abschnitt 1 der Fachlichen Weisung § 163 nennt die Zuständigkeit der BA für das Anzeigeverfahren. Die Berechnung nach § 157 gehört zu diesem Verfahren; keine pauschale Zuordnung aller Dienststellen."
+              }
+            ]
+          }
+        ],
+        "titel.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Der Titel der aktuellen amtlichen Sammlung lautet wie im Bestand mit Pflichtarbeitsplatzzahl."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029305.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Die Titelseite der genau verlinkten Fassung nennt Pflichtarbeitszahl; die abweichende Schreibweise ist dokumentiert."
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1616-20261224",
+      "art": "regel",
+      "dokument_id": "r1616",
+      "titel": "Anrechnung Beschäftigter auf die Zahl der Pflichtarbeitsplätze für schwerbehinderte Menschen – Fachliche Weisungen SB § 158 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt genau diese Fassung. Nr. 3 (5)–(6): Der Operative Service Team SB-AV bearbeitet und entscheidet Anrechnungsanträge und korrigiert die Anzeige; die BA informiert Arbeitgeber und Integrationsamt. Stand 12/2024. Eine Arbeitshilfe im IT-Fachverfahren ist nicht als Anlage dieser Weisung nachgewiesen. Keine pauschale Zuordnung aller Stellen.",
+      "abrufdatum": "2026-12-24",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba034430.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba034430.pdf#page=7",
+        "https://www.arbeitsagentur.de/datei/doc_ba034430.pdf#page=8",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2025-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034430.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-24",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034430.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034430.pdf#page=7",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Nr. 3 (5)–(6): Der Operative Service Team SB-AV bearbeitet und entscheidet Anrechnungsanträge und korrigiert die Anzeige; die BA informiert Arbeitgeber und Integrationsamt."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034430.pdf#page=8",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Nr. 3 (9): Widersprüche sind dem Operativen Service Team SGG am Standort der RD zuzuleiten."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1617-20261224",
+      "art": "regel",
+      "dokument_id": "r1617",
+      "titel": "Mehrfachanrechnung – Fachliche Weisungen SB § 159 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt genau diese Fassung. Nr. 2 (1) und (4): Der zuständige Operative Service Team SB-AV bearbeitet und entscheidet Anträge auf Mehrfachanrechnung. Stand 12/2024. Nr. 5 (2), PDF-S. 10: Hinweis an Arbeitgeber vor Ende der zweijährigen gesetzlichen Mehrfachanrechnung. Die Befristung im Einzelfall ist kein Ablaufdatum der Weisung.",
+      "abrufdatum": "2026-12-24",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba030115.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba030115.pdf#page=5",
+        "https://www.arbeitsagentur.de/datei/doc_ba030115.pdf#page=6",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2025-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba030115.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-24",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba030115.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba030115.pdf#page=5",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Nr. 2 (1) und (4): Der zuständige Operative Service Team SB-AV bearbeitet und entscheidet Anträge auf Mehrfachanrechnung."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba030115.pdf#page=6",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Nr. 2 (8): Widerspruchsausschüsse der BA bei den Regionaldirektionen; Zuleitung an die SGG-Stelle am Sitz der RD."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1618-20261224",
+      "art": "regel",
+      "dokument_id": "r1618",
+      "titel": "Ausgleichsabgabe – Fachliche Weisungen SB § 160 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt genau diese Fassung. BA Zentrale KPI 22: Abschnitt 3 konkretisiert die Berechnung von Beschäftigungsquote und Ausgleichsabgabe. Stand 12/2025. Aktualisierung ab 01.01.2026; die Tabelle auf PDF-S. 6 enthält angepasste Beträge ab 01.01.2025. Das ist nicht das Inkrafttreten der Weisung.",
+      "abrufdatum": "2026-12-24",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba029285.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba029285.pdf#page=6",
+        "https://www.arbeitsagentur.de/datei/doc_ba029285.pdf#page=7",
+        "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2026-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029285.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-24",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029285.pdf#page=1",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Das Deckblatt nennt 01.01.2026 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-24",
+            "bemerkung": "Die BA führt weiterhin genau diese Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029285.pdf#page=6",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "BA Zentrale KPI 22: Abschnitt 3 konkretisiert die Berechnung von Beschäftigungsquote und Ausgleichsabgabe."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029285.pdf#page=7",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Nr. 3 (5) verweist für die Frist auf die Fachliche Weisung § 163 SGB IX Nr. 5.3."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=5",
+                "abrufdatum": "2026-12-24",
+                "bemerkung": "Abschnitt 1 der Fachlichen Weisung § 163 unterscheidet BA-Anzeigeverfahren und Erhebung der Ausgleichsabgabe durch die Integrationsämter. Hier ist nur die BA für ihre fachliche Weisung zum Verfahren erfasst, nicht pauschal Integrationsämter oder Arbeitgeber."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
