@@ -851,6 +851,293 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1609-20261225",
+      "art": "regel",
+      "dokument_id": "r1609",
+      "titel": "Reisekosten – Fachliche Weisungen Reha § 73 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.03.2026 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin genau diese Fassung. Stand 03/2026; Deckblatt und Änderungshistorie nennen die Aktualisierung zum 01.03.2026. Ab S. 4 verblieb im Kopf das frühere Datum 01.10.2025; daher wird der Geltungsbeginn der auf dem Deckblatt bezeichneten Gesamtfassung erfasst. Vereinbarung und Musterkalkulation sind separat erwähnte Arbeitsmittel, nicht als Anlagen belegt.",
+      "abrufdatum": "2026-12-25",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=2",
+        "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=4",
+        "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=13",
+        "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=14",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2026-03-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=1",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Das Deckblatt nennt 01.03.2026 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=2",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Die Änderungshistorie bestätigt die Aktualisierung zum 01.03.2026."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=4",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Im Kopf der Gesetzestextseite verblieb das frühere Datum 01.10.2025. Maßgeblich für die bezeichnete Gesamtfassung sind Deckblatt und Änderungshistorie."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-25",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=1",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Das Deckblatt nennt 01.03.2026 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Die BA führt weiterhin genau diese PDF-Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=13",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Nr. 73.4.24–25 regeln die Fahrkostenvereinbarung der Agentur für Arbeit mit dem Leistungserbringer und Erfassung durch OS AMDL."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029320.pdf#page=14",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Nr. 73.4.26 regelt die Auszahlung durch OS BAB/Reha. Kein Anhaltspunkt für pauschale Geltung an jedem Leistungserbringer."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1610-20261225",
+      "art": "regel",
+      "dokument_id": "r1610",
+      "titel": "Haushalts- oder Betriebshilfe und Kinderbetreuungskosten – Fachliche Weisungen Reha § 74 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin genau diese Fassung. Stand 11.12.2024. Die Weisung betrifft das Reha-Verfahren der BA; keine Aussage über Geltung für alle anderen Rehabilitationsträger.",
+      "abrufdatum": "2026-12-25",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba031055.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/dok_ba031055.pdf#page=5",
+        "https://www.arbeitsagentur.de/datei/dok_ba031055.pdf#page=6",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2025-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba031055.pdf#page=1",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-25",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba031055.pdf#page=1",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Die BA führt weiterhin genau diese PDF-Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba031055.pdf#page=5",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "BA Zentrale FGL33/KPI2: Abschnitt 2 konkretisiert die Gewährung von Haushaltshilfe im Reha-Verfahren."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba031055.pdf#page=6",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Abschnitt 4 regelt die Entscheidung über die Kinderbetreuungskosten unter Verweis auf § 87 SGB III; die Beträge sind von der Einzelfallentscheidung zu unterscheiden."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1611-20261225",
+      "art": "regel",
+      "dokument_id": "r1611",
+      "titel": "Geltungsbereich – Fachliche Weisungen Reha/ SB zu § 151 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 15.09.2023 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin genau diese Fassung. Stand 09/2023. Die gesetzliche Gleichstellung und Sonderform nach Abs. 4 sind zu unterscheiden. Keine pauschale Zuordnung gemeinsamer Einrichtungen aufgrund der Erwähnung ihrer Beschäftigten.",
+      "abrufdatum": "2026-12-25",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba032315.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba032315.pdf#page=5",
+        "https://www.arbeitsagentur.de/datei/doc_ba032315.pdf#page=6",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2023-09-15",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba032315.pdf#page=1",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Das Deckblatt nennt 15.09.2023 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-25",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba032315.pdf#page=1",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Das Deckblatt nennt 15.09.2023 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Die BA führt weiterhin genau diese PDF-Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba032315.pdf#page=5",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Abschnitt 2 regelt das Gleichstellungsverfahren in BA-Fachverfahren einschließlich Schutzkennzeichnung. Anlage 7 ist eine Anlage der dort ausdrücklich genannten Weisung 202305002, nicht dieser Fachlichen Weisung."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba032315.pdf#page=6",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Abschnitt 3 unterscheidet den maßgeblichen Eingang des Antrags bei der Agentur für Arbeit von der vorherigen Feststellung durch die zuständige Stelle."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1612-20261225",
+      "art": "regel",
+      "dokument_id": "r1612",
+      "titel": "Pflicht der Arbeitgeber zur Beschäftigung schwerbehinderter Menschen – Fachliche Weisungen SB § 154 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin genau diese Fassung. Stand 12/2024. Die gesetzlich verpflichteten Arbeitgeber sind nicht automatisch Adressaten der internen BA-Weisung.",
+      "abrufdatum": "2026-12-25",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba034445.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba034445.pdf#page=6",
+        "https://www.arbeitsagentur.de/datei/doc_ba034445.pdf#page=7",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2025-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034445.pdf#page=1",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-25",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034445.pdf#page=1",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Die BA führt weiterhin genau diese PDF-Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034445.pdf#page=6",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Nr. 3 (3) weist OS SB-AV die Prüfung und Korrektur von Arbeitgeberarten im Anzeigeverfahren zu."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034445.pdf#page=7",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Nr. 3 (7) unterscheidet Anzeige gegenüber BA und Zusammenrechnung durch Integrationsämter; Abschnitt 4 nennt Ausnahmen von der gesetzlichen Beschäftigungspflicht."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1613-20261225",
+      "art": "regel",
+      "dokument_id": "r1613",
+      "titel": "Beschäftigung besonderer Gruppen schwerbehinderter Menschen – Fachliche Weisungen SB § 155 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2018 als Geltungsbeginn und fortlaufende Gültigkeit. Die amtliche Sammlung verlinkt weiterhin genau diese Fassung. Stand 20.12.2017. Gesetzliche Beschäftigungspflicht und BA-Verfahrensaufgabe getrennt; keine pauschale Zuordnung der Arbeitgeber.",
+      "abrufdatum": "2026-12-25",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/doc_ba029315.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/doc_ba029315.pdf#page=4",
+        "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=5",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2018-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029315.pdf#page=1",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Das Deckblatt nennt 01.01.2018 als Geltungsbeginn und fortlaufende Gültigkeit."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-25",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029315.pdf#page=1",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Das Deckblatt nennt 01.01.2018 als Geltungsbeginn und fortlaufende Gültigkeit."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-25",
+            "bemerkung": "Die BA führt weiterhin genau diese PDF-Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba029315.pdf#page=4",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "BA Zentrale GR4: Die fachliche Erläuterung konkretisiert die Beschäftigungspflicht nach § 154 für bestimmte Personengruppen und Stellen der beruflichen Bildung."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/doc_ba034440.pdf#page=5",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Abschnitt 1 der Fachlichen Weisung § 163 weist der BA die Durchführung des Anzeigeverfahrens zu; die Erhebung der Ausgleichsabgabe obliegt den Integrationsämtern."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
