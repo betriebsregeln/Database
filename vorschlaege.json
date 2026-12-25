@@ -851,6 +851,106 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-bs115-20261225",
+      "art": "stelle",
+      "stellen_id": "bs115",
+      "titel": "Bernhard-Nocht-Institut für Tropenmedizin: Institut",
+      "bemerkung": "Die institutionelle Eigendarstellung nennt das BNITM als selbstständiges Forschungsinstitut; Rechtsform seit 2008: Stiftung öffentlichen Rechts. Die Rechtsform ist im aktuellen Stellentypenkatalog nicht enthalten.",
+      "abrufdatum": "2026-12-25",
+      "fundstellen": [
+        "https://www.bnitm.de/institut/ueber-uns"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Institut",
+            "belege": [
+              {
+                "fundstelle": "https://www.bnitm.de/institut/ueber-uns",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Die institutionelle Eigendarstellung nennt das BNITM als selbstständiges Forschungsinstitut; Rechtsform seit 2008: Stiftung öffentlichen Rechts. Die Rechtsform ist im aktuellen Stellentypenkatalog nicht enthalten."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-bs219-20261225",
+      "art": "stelle",
+      "stellen_id": "bs219",
+      "titel": "Deutsche Akkreditierungsstelle GmbH: GmbH",
+      "bemerkung": "Das Impressum nennt die Deutsche Akkreditierungsstelle GmbH, eingetragen beim Amtsgericht Berlin-Charlottenburg unter HRB 122846 B.",
+      "abrufdatum": "2026-12-25",
+      "fundstellen": [
+        "https://www.dakks.de/de/impressum.html"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "GmbH",
+            "belege": [
+              {
+                "fundstelle": "https://www.dakks.de/de/impressum.html",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Das Impressum nennt die Deutsche Akkreditierungsstelle GmbH, eingetragen beim Amtsgericht Berlin-Charlottenburg unter HRB 122846 B."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-bs378-20261225",
+      "art": "stelle",
+      "stellen_id": "bs378",
+      "titel": "Friedrich-Loeffler-Institut: Institut",
+      "bemerkung": "Die Eigendarstellung bezeichnet das FLI als Bundesforschungsinstitut für Tiergesundheit und selbstständige Bundesoberbehörde. Bundesoberbehörde ist als eigener Stellentyp derzeit nicht zugelassen.",
+      "abrufdatum": "2026-12-25",
+      "fundstellen": [
+        "https://www.fli.de/de/ueber-das-fli/das-fli"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Institut",
+            "belege": [
+              {
+                "fundstelle": "https://www.fli.de/de/ueber-das-fli/das-fli",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Die Eigendarstellung bezeichnet das FLI als Bundesforschungsinstitut für Tiergesundheit und selbstständige Bundesoberbehörde. Bundesoberbehörde ist als eigener Stellentyp derzeit nicht zugelassen."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-bs396-20261225",
+      "art": "stelle",
+      "stellen_id": "bs396",
+      "titel": "Goethe-Institut e.V.: Verein",
+      "bemerkung": "Das Impressum nennt das Goethe-Institut e. V. und dessen Eintrag beim Vereinsregister des Amtsgerichts München, VR 5007.",
+      "abrufdatum": "2026-12-25",
+      "fundstellen": [
+        "https://www.goethe.de/prj/lek/de/imp.html"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "Verein",
+            "belege": [
+              {
+                "fundstelle": "https://www.goethe.de/prj/lek/de/imp.html",
+                "abrufdatum": "2026-12-25",
+                "bemerkung": "Das Impressum nennt das Goethe-Institut e. V. und dessen Eintrag beim Vereinsregister des Amtsgerichts München, VR 5007."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
