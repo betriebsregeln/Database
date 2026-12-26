@@ -851,6 +851,295 @@
           }
         ]
       }
+    },
+    {
+      "id": "regelpruefung-r1604-20261226",
+      "art": "regel",
+      "dokument_id": "r1604",
+      "titel": "Berechnungsgrundlage in Sonderfällen – Fachliche Weisungen Reha § 68 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2024 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 01/2024). Die amtliche Sammlung verlinkt weiterhin genau diese Fassung. Vordruck Reha 104 und Fachkonzept BAB/Reha sind erwähnte Arbeitsmittel, nicht als eigene Anlagen ausgewiesen.",
+      "abrufdatum": "2026-12-26",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba024465.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/dok_ba024465.pdf#page=5",
+        "https://www.arbeitsagentur.de/datei/dok_ba024465.pdf#page=8",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2024-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba024465.pdf#page=1",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Das Deckblatt nennt 01.01.2024 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 01/2024)."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-26",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba024465.pdf#page=1",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Das Deckblatt nennt 01.01.2024 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 01/2024)."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Die BA führt weiterhin genau diese PDF-Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba024465.pdf#page=5",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Nr. 2 (2)–(3) weist die Prüfung der Beratungsfachkraft Reha/SB und Berechnung sowie Bewilligung dem Operativen Service Team BAB/Reha zu."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba024465.pdf#page=8",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Nr. 4 regelt die Dokumentation und Übermittlung der Bemessungsgrundlage an OS BAB/Reha."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1605-20261226",
+      "art": "regel",
+      "dokument_id": "r1605",
+      "titel": "Kontinuität der Bemessungsgrundlage – Fachliche Weisungen Reha § 69 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 12/2024). Die amtliche Sammlung verlinkt weiterhin genau diese Fassung. Krankenkassen und andere Rehabilitationsträger sind nicht pauschal Adressaten der BA-Weisung. Verweise auf § 70 SGB IX und FW § 116 SGB III sind keine Ablösungsbeziehungen.",
+      "abrufdatum": "2026-12-26",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba026495.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/dok_ba026495.pdf#page=5",
+        "https://www.arbeitsagentur.de/datei/dok_ba026495.pdf#page=6",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2025-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba026495.pdf#page=1",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 12/2024)."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-26",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba026495.pdf#page=1",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 12/2024)."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Die BA führt weiterhin genau diese PDF-Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba026495.pdf#page=5",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Die BA-Fachlichen Weisungen regeln die Ermittlung der Vorbezugsleistungen anderer Träger und die Dokumentation in der eAkte Abg/Übg; Nr. 2 (2) nennt Ausnahmen."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba026495.pdf#page=6",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Nr. 2 (5) erläutert ausdrücklich die Beitragsbemessungsgrenze für den Beitrag zur BA."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1606-20261226",
+      "art": "regel",
+      "dokument_id": "r1606",
+      "titel": "Anpassung der Entgeltersatzleistungen – Fachliche Weisungen Reha § 70 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.07.2026 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 06/2026). Die amtliche Sammlung verlinkt weiterhin genau diese Fassung. Anlage 1 ist Bestandteil desselben PDFs auf Seite 7; keine separate Datei. Die Jahresfrist eines Anpassungsfaktors ist kein Ablaufdatum der Fachlichen Weisung.",
+      "abrufdatum": "2026-12-26",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba037235.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/dok_ba037235.pdf#page=5",
+        "https://www.arbeitsagentur.de/datei/dok_ba037235.pdf#page=6",
+        "https://www.arbeitsagentur.de/datei/dok_ba037235.pdf#page=7",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2026-07-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba037235.pdf#page=1",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Das Deckblatt nennt 01.07.2026 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 06/2026)."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-26",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba037235.pdf#page=1",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Das Deckblatt nennt 01.07.2026 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 06/2026)."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Die BA führt weiterhin genau diese PDF-Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba037235.pdf#page=5",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Die BA Zentrale FGL3 erläutert die Anpassung des Übergangsgeldes und die Ermittlung des Anpassungstages."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba037235.pdf#page=6",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Nr. 3–4 regeln die Anpassungsfaktoren und den Ausschluss einer negativen Anpassung im BA-Verfahren."
+              }
+            ]
+          }
+        ],
+        "anlagen": [
+          {
+            "bezeichnung": "Anlage 1 zur Weisung zu § 70 SGB IX: Anpassungsfaktoren",
+            "transkriptionsstatus": "nicht_transkribiert",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba037235.pdf#page=7",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Die Anlage ist die letzte Seite des Hauptdokuments. Die Tabelle nennt die Anpassungsfaktoren bis einschließlich 1. Juli 2026."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1607-20261226",
+      "art": "regel",
+      "dokument_id": "r1607",
+      "titel": "Weiterzahlung der Leistungen – Fachliche Weisungen Reha § 71 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 12/2024). Die amtliche Sammlung verlinkt weiterhin genau diese Fassung. Dreimonatsfrist betrifft den einzelnen Leistungsanspruch, nicht das Ende der Fachlichen Weisung.",
+      "abrufdatum": "2026-12-26",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba029360.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/dok_ba029360.pdf#page=8",
+        "https://www.arbeitsagentur.de/datei/dok_ba029360.pdf#page=9",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2025-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029360.pdf#page=1",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 12/2024)."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-26",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029360.pdf#page=1",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Das Deckblatt nennt 01.01.2025 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 12/2024)."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Die BA führt weiterhin genau diese PDF-Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029360.pdf#page=8",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Abschnitt 4 regelt die Arbeitslosmeldung bei der Agentur für Arbeit als Voraussetzung für Anschluss-Übergangsgeld."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029360.pdf#page=9",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Nr. 4 (5)–(6) behandelt die Verfügbarkeit für die Vermittlung durch die Agentur und die zeitliche Begrenzung des Leistungsanspruchs."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regelpruefung-r1608-20261226",
+      "art": "regel",
+      "dokument_id": "r1608",
+      "titel": "Einkommensanrechnung – Fachliche Weisungen Reha § 72 SGB IX",
+      "bemerkung": "Das Deckblatt nennt 01.01.2024 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 01/2024). Die amtliche Sammlung verlinkt weiterhin genau diese Fassung. Die Änderungshistorie nennt die Nichtanrechnung des Weiterbildungsgeldes; keine allgemeine Weisungswirkung an Arbeitgebern oder anderen Rehaträgern.",
+      "abrufdatum": "2026-12-26",
+      "fundstellen": [
+        "https://www.arbeitsagentur.de/datei/dok_ba029325.pdf#page=1",
+        "https://www.arbeitsagentur.de/datei/dok_ba029325.pdf#page=5",
+        "https://www.arbeitsagentur.de/datei/dok_ba029325.pdf#page=9",
+        "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation"
+      ],
+      "aenderungen": {
+        "inkrafttreten": "2024-01-01",
+        "heutige_geltung": "gilt noch",
+        "inkrafttreten.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029325.pdf#page=1",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Das Deckblatt nennt 01.01.2024 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 01/2024)."
+          }
+        ],
+        "heutige_geltung.bestaetigt_am": "2026-12-26",
+        "heutige_geltung.belege": [
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029325.pdf#page=1",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Das Deckblatt nennt 01.01.2024 als Geltungsbeginn und fortlaufende Gültigkeit (Stand 01/2024)."
+          },
+          {
+            "fundstelle": "https://www.arbeitsagentur.de/ueber-uns/veroeffentlichungen/gesetze-und-weisungen/sgbix-rehabilitation",
+            "abrufdatum": "2026-12-26",
+            "bemerkung": "Die BA führt weiterhin genau diese PDF-Fassung in der amtlichen Weisungssammlung."
+          }
+        ],
+        "gilt_fuer": [
+          {
+            "stellen_id": "bs158",
+            "belege": [
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029325.pdf#page=5",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Die BA Zentrale FGL3 beschreibt die Anrechnung von Einkommen auf das Übergangsgeld mit Ausnahme für einmalig gezahltes Arbeitsentgelt."
+              },
+              {
+                "fundstelle": "https://www.arbeitsagentur.de/datei/dok_ba029325.pdf#page=9",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Nr. 2.5 grenzt Altersrenten bei BA-Leistungen zur Teilhabe am Arbeitsleben ab; Nr. 3 beschreibt den begrenzten gesetzlichen Anspruchsübergang auf die BA."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
