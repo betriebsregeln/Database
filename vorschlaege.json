@@ -851,6 +851,106 @@
           }
         ]
       }
+    },
+    {
+      "id": "stellenart-20261226-bs10017",
+      "art": "stelle",
+      "stellen_id": "bs10017",
+      "titel": "Deutsche Bahn AG: AG",
+      "bemerkung": "Das eigene Impressum nennt Deutsche Bahn AG und HRB 50000 beim Amtsgericht Berlin-Charlottenburg. Damit ist die Rechtsform der Gesellschaft, nicht diejenige aller Konzernunternehmen, belegt.",
+      "abrufdatum": "2026-12-26",
+      "fundstellen": [
+        "https://www.deutschebahn.com/en/legal-6934532"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "AG",
+            "belege": [
+              {
+                "fundstelle": "https://www.deutschebahn.com/en/legal-6934532",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Das eigene Impressum nennt Deutsche Bahn AG und HRB 50000 beim Amtsgericht Berlin-Charlottenburg. Damit ist die Rechtsform der Gesellschaft, nicht diejenige aller Konzernunternehmen, belegt."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261226-bs226",
+      "art": "stelle",
+      "stellen_id": "bs226",
+      "titel": "DFS Deutsche Flugsicherung GmbH: GmbH",
+      "bemerkung": "Das eigene Impressum nennt DFS Deutsche Flugsicherung GmbH und HRB 34977 beim Amtsgericht Offenbach am Main.",
+      "abrufdatum": "2026-12-26",
+      "fundstellen": [
+        "https://www.dfs.de/homepage/de/impressum/"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "GmbH",
+            "belege": [
+              {
+                "fundstelle": "https://www.dfs.de/homepage/de/impressum/",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Das eigene Impressum nennt DFS Deutsche Flugsicherung GmbH und HRB 34977 beim Amtsgericht Offenbach am Main."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261226-bs239",
+      "art": "stelle",
+      "stellen_id": "bs239",
+      "titel": "Deutsche Energie-Agentur GmbH: GmbH",
+      "bemerkung": "Das eigene Impressum nennt Deutsche Energie-Agentur GmbH (dena) und HRB 78448 B beim Amtsgericht Charlottenburg.",
+      "abrufdatum": "2026-12-26",
+      "fundstellen": [
+        "https://www.dena.de/impressum"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "GmbH",
+            "belege": [
+              {
+                "fundstelle": "https://www.dena.de/impressum",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Das eigene Impressum nennt Deutsche Energie-Agentur GmbH (dena) und HRB 78448 B beim Amtsgericht Charlottenburg."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stellenart-20261226-bs242",
+      "art": "stelle",
+      "stellen_id": "bs242",
+      "titel": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH: GmbH",
+      "bemerkung": "Das eigene Impressum nennt Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH und die Registereinträge HRB 18384 in Bonn und HRB 12394 in Frankfurt am Main.",
+      "abrufdatum": "2026-12-26",
+      "fundstellen": [
+        "https://www.giz.de/de/impressum"
+      ],
+      "aenderungen": {
+        "ist_eine": [
+          {
+            "bezeichnung": "GmbH",
+            "belege": [
+              {
+                "fundstelle": "https://www.giz.de/de/impressum",
+                "abrufdatum": "2026-12-26",
+                "bemerkung": "Das eigene Impressum nennt Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH und die Registereinträge HRB 18384 in Bonn und HRB 12394 in Frankfurt am Main."
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
